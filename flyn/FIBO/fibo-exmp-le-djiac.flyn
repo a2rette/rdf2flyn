@@ -1,0 +1,456 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/
+
+$fibo_exmp_le_djiac[€_Lie]=Site.Ontology.'fibo-exmp-le-djiac'~T
+$fibo_exmp_le_djiac[€_Lie]='fibo-exmp-le-djiac'~T.Individual.{'AlphabetInc-US-CA'~T, AlphabetIncBusinessEntityIdentifier, AlphabetIncCorporateAddress, AlphabetIncIncorporationDate, 'AppleInc-US-CA'~T, AppleIncBusinessEntityIdentifier, AppleIncCorporateAddress, AppleIncIncorporationDate, 'InternationalBusinessMachinesCorporation-US-NY'~T, InternationalBusinessMachinesCorporationAddress, InternationalBusinessMachinesCorporationBusinessEntityIdentifier, InternationalBusinessMachinesCorporationBusinessIdentifierCode, InternationalBusinessMachinesCorporationBusinessPartyPrefix, InternationalBusinessMachinesCorporationBusinessPartySuffix, InternationalBusinessMachinesCorporationIncorporationDate, 'TheCoca-ColaCompany-US-DE'~T, 'TheCoca-ColaCompanyBusinessEntityIdentifier'~T, 'TheCoca-ColaCompanyBusinessIdentifierCode'~T, 'TheCoca-ColaCompanyBusinessPartyPrefix'~T, 'TheCoca-ColaCompanyBusinessPartySuffix'~T, 'TheCoca-ColaCompanyCorporateAddress'~T, 'TheCoca-ColaCompanyIncorporationDate'~T, TheHomeDepotBusinessEntityIdentifier, 'TheHomeDepotInc-US-DE'~T, TheHomeDepotIncCorporateAddress, TheHomeDepotIncorporationDate, 'TheProctorAndGambleCompany-US-OH'~T, TheProctorAndGambleCompanyBusinessEntityIdentifier, TheProctorAndGambleCompanyBusinessIdentifierCode, TheProctorAndGambleCompanyBusinessPartyPrefix, TheProctorAndGambleCompanyBusinessPartySuffix, TheProctorAndGambleCompanyCorporateAddress, TheProctorAndGambleCompanyDateEstablished, TheProctorAndGambleCompanyIncorporationDate}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='gleif-L1-data'~T.$type~T.$nom~T, $gleif_L1_data[€nom]=€id}
+{$id='fibo-be-le-lei'~T.$type~T.$nom~T, $fibo_be_le_lei[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='fibo-fbc-fct-breg'~T.$type~T.$nom~T, $fibo_fbc_fct_breg[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='fibo-be-le-cb'~T.$type~T.$nom~T, $fibo_be_le_cb[€nom]=€id}
+{$id='fibo-be-ge-usj'~T.$type~T.$nom~T, $fibo_be_ge_usj[€nom]=€id}
+{$id='fibo-be-le-fbo'~T.$type~T.$nom~T, $fibo_be_le_fbo[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-fbc-fct-usjrga'~T.$type~T.$nom~T, $fibo_fbc_fct_usjrga[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='cmns-ra'~T.$type~T.$nom~T, $cmns_ra[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='fibo-fnd-plc-adr'~T.$type~T.$nom~T, $fibo_fnd_plc_adr[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='lcc-3166-2-us'~T.$type~T.$nom~T, $lcc_3166_2_us[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-fbc-fct-fse'~T.$type~T.$nom~T, $fibo_fbc_fct_fse[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='fibo-fbc-fct-bci'~T.$type~T.$nom~T, $fibo_fbc_fct_bci[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-exmp-le-djiac'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Dow Jones Industrial Average Companies'
+-.€dcterms[abstract].'This ontology includes example entities that are companies in the US that issue stock and that are represented in the Dow Jones Industrial Average (DJIA), to demonstrate how to begin to model those entities in FIBO. Note that the examples included are a subset of the DJIA, not the entire set of companies, and the content may be dated. There is no guarantee that the content is current.'~X
+-.€dcterms[license]."Copyright (c) 2020-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2020-2025 Object Management Group, Inc.
+		
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/CorporateBodies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/FormalBusinessOrganizations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/LEIEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/BusinessCentersIndividuals/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/BusinessRegistries/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/FinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/Addresses/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V, 'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/NorthAmericanEntities/DowJonesIndustrialAverageCompanies.rdf version of the ontology was modified to merge details from the old corporations ontology into the corporate bodies for consistency and useability (BE-259).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/NorthAmericanEntities/DowJonesIndustrialAverageCompanies.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/NorthAmericanEntities/DowJonesIndustrialAverageCompanies.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/NorthAmericanEntities/DowJonesIndustrialAverageCompanies.rdf version of the ontology was moved to a new Examples (EXMP) domain in FIBO to clarify it's purpose for FIBO users and improve the correspondence with the GLEIF LEI data to provide examples for mapping purposes (FND-407)."~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/NorthAmericanEntities/DowJonesIndustrialAverageCompanies.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/NorthAmericanEntities/DowJonesIndustrialAverageCompanies.rdf version of this ontology was revised to make incorporation and registration dates explicit dates and to replace references to the legacy LCC UnitedStates country representation with UnitedStatesOfAmerica.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/NorthAmericanEntities/DowJonesIndustrialAverageCompanies.rdf version of this ontology was revised to replace uses of hasTag in Relations with hasTag from LCC, as the more complex union of datatypes in the Relations concept is not needed here.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/NorthAmericanEntities/DowJonesIndustrialAverageCompanies.rdf version of this ontology was revised to update a dead link.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/NorthAmericanEntities/DowJonesIndustrialAverageCompanies.rdf version of this ontology was revised to update the LEI format to use the form published by the GLEIF at data.world.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 Object Management Group, Inc.', 'Copyright (c) 2020-2026 EDM Association dba EDM Council, Inc.'}
+€gleif_L1_data['L-2572IBTT8CCZW6AU4141'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'The Proctor & Gamble Company legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for The Proctor & Gamble Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'2572IBTT8CCZW6AU4141'
+-[-].€cmns_id[identifies].€fibo_exmp_le_djiac['TheProctorAndGambleCompany-US-OH'~T]
+€gleif_L1_data['L-2572IBTT8CCZW6AU4141-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'The Proctor & Gamble Company legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for The Proctor & Gamble Company'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-11-28T20:59:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-09-09T18:05:24'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-09-12T17:58:27'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-2572IBTT8CCZW6AU4141'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-2572IBTT8CCZW6AU4141'~T]
+€gleif_L1_data['L-5493006MHB84DD0ZWV18'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Alphabet Inc. legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Alphabet Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'5493006MHB84DD0ZWV18'
+-[-].€cmns_id[identifies].€fibo_exmp_le_djiac['AlphabetInc-US-CA'~T]
+€gleif_L1_data['L-5493006MHB84DD0ZWV18-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Alphabet Inc. legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for Alphabet Inc.'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2015-08-31T16:16:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-09-17T06:23:04'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-09-17T15:55:34'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].{€gleif_L1_data['L-5493006MHB84DD0ZWV18'~T], €gleif_L1_data['L-5493006MHB84DD0ZWV18-LEI'~T]}
+-[-].€cmns_doc[records].€gleif_L1_data['L-5493006MHB84DD0ZWV18'~T]
+€gleif_L1_data['L-HWUPKR0MPOU8FGXBT394'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Apple Inc. legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Apple Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'HWUPKR0MPOU8FGXBT394'
+-[-].€cmns_id[identifies].€fibo_exmp_le_djiac['AppleInc-US-CA'~T]
+€gleif_L1_data['L-HWUPKR0MPOU8FGXBT394-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Apple Inc. legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for for Apple Inc.'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T15:53:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2026-03-03T16:34:33'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2027-03-08T17:27:20'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-HWUPKR0MPOU8FGXBT394'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-HWUPKR0MPOU8FGXBT394'~T]
+€gleif_L1_data['L-QEKMOTMBBKA8I816DO57'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'The Home Depot, Inc. legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for The Home Depot, Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'QEKMOTMBBKA8I816DO57'
+-[-].€cmns_id[identifies].€fibo_exmp_le_djiac['TheHomeDepotInc-US-DE'~T]
+€gleif_L1_data['L-QEKMOTMBBKA8I816DO57-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'The Home Depot, Inc. legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for The Home Depot, Inc.'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T15:51:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2024-03-28T13:30:03'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[LapsedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2024-03-27T17:08:14'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-QEKMOTMBBKA8I816DO57'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-QEKMOTMBBKA8I816DO57'~T]
+€gleif_L1_data['L-UWJKFUJFZ02DKWI3RY53'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'The Coca-Cola Company legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for The Coca-Cola Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'UWJKFUJFZ02DKWI3RY53'
+-[-].€cmns_id[identifies].€fibo_exmp_le_djiac['TheCoca-ColaCompany-US-DE'~T]
+€gleif_L1_data['L-UWJKFUJFZ02DKWI3RY53-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'The Coca-Cola Company legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for The Coca-Cola Company'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-10-19T18:57:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2026-03-04T16:54:07'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2027-03-12T11:55:23'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-UWJKFUJFZ02DKWI3RY53'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-UWJKFUJFZ02DKWI3RY53'~T]
+€gleif_L1_data['L-VGRQXHF3J8VDLUA7XE92'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'International Business Machines Corporation legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for International Business Machines Corporation'
+-[-].€fibo_fnd_rel_rel[hasTag].'VGRQXHF3J8VDLUA7XE92'
+-[-].€cmns_id[identifies].€fibo_exmp_le_djiac['InternationalBusinessMachinesCorporation-US-NY'~T]
+€gleif_L1_data['L-VGRQXHF3J8VDLUA7XE92-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'International Business Machines Corporation legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for International Business Machines Corporation'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-27T11:47:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-11-07T10:19:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-11-28T19:09:05'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-VGRQXHF3J8VDLUA7XE92'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-VGRQXHF3J8VDLUA7XE92'~T]
+€fibo_exmp_le_djiac['AlphabetInc-US-CA'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[ForProfitCorporation], €fibo_be_le_cb[PubliclyHeldCompany]}
+-[-].€rdfs[label].'Alphabet Inc. US-CA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'publicly held company and for profit corporation legal entity for Alphabet Inc., a Delaware stock corporation'
+-[-].€fibo_be_le_cb[hasDateOfIncorporation].€fibo_exmp_le_djiac[AlphabetIncIncorporationDate]
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_djiac[AlphabetIncCorporateAddress]
+-[-].€fibo_fbc_fct_breg[hasTradingOrOperationalName].'Alphabet'
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationServiceCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Alphabet Inc.'
+-[-].€cmns_org[hasWebsite].'https://abc.xyz/'~V
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_djiac[AlphabetIncBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'Alphabet Inc. business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'registration identifier assigned by the Delaware Department of Corporations for Alphabet Inc.'
+-[-].€fibo_fbc_fct_breg[hasEntityStatus].€fibo_fbc_fct_breg[ActiveStatus]
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2015-07-23'~D
+-[-].€fibo_fnd_rel_rel[hasTag].'5786925'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_djiac['AlphabetInc-US-CA'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_exmp_le_djiac[AlphabetIncCorporateAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'Alphabet Inc. corporate address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'registration address for Alphabet Inc.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'1600 Amphitheatre Parkway'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'94043'
+-[-].€cmns_loc[hasCityName].'Mountain View'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[California]
+€fibo_exmp_le_djiac[AlphabetIncIncorporationDate].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Alphabet Inc. incorporation date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'date that Alphabet Inc. was first registered as a corporation in the State of Delaware'
+-[-].€cmns_dt[hasDateValue].'2015-07-23'~D
+€fibo_exmp_le_djiac['AppleInc-US-CA'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[ForProfitCorporation], €fibo_be_le_cb[PubliclyHeldCompany]}
+-[-].€rdfs[label].'Apple Inc. US-CA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'publicly held company and for profit corporation legal entity for Apple Inc., a California stock corporation'
+-[-].€fibo_be_le_cb[hasDateOfIncorporation].€fibo_exmp_le_djiac[AppleIncIncorporationDate]
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfCaliforniaJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_djiac[AppleIncCorporateAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_djiac[AppleIncCorporateAddress]
+-[-].€fibo_fbc_fct_breg[hasPriorLegalName].'Apple Computer, Inc.'
+-[-].€fibo_fbc_fct_breg[hasTradingOrOperationalName].'Apple'
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Apple Inc.'
+-[-].€cmns_org[hasWebsite].'https://www.apple.com/'~V
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_djiac[AppleIncBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'Apple Inc. business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€rdfs[seeAlso].'https://bizfileonline.sos.ca.gov/search/business'~V
+-[-].€skos[definition].'registration identifier assigned by the California Department of Corporations for Apple Inc.'
+-[-].€fibo_fbc_fct_breg[hasEntityStatus].€fibo_fbc_fct_breg[ActiveStatus]
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'1977-01-03'~D
+-[-].€fibo_fnd_rel_rel[hasTag].'806592'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[CaliforniaBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_djiac['AppleInc-US-CA'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[CaliforniaBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfCaliforniaJurisdiction]
+€fibo_exmp_le_djiac[AppleIncCorporateAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'Apple Inc. corporate address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'registration address for Apple Inc.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'One Apple Park WY'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'95014'
+-[-].€cmns_loc[hasCityName].'Cupertino'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[California]
+€fibo_exmp_le_djiac[AppleIncIncorporationDate].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Apple Inc. incorporation date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'date that Apple Inc. was first registered as a corporation in the State of California'
+-[-].€cmns_dt[hasDateValue].'1977-01-03'~D
+€fibo_exmp_le_djiac['InternationalBusinessMachinesCorporation-US-NY'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[ForProfitCorporation], €fibo_be_le_cb[PubliclyHeldCompany]}
+-[-].€rdfs[label].'International Business Machines Corporation US-NY'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'publicly held company and for profit corporation legal entity for International Business Machines Corporation, a New York domestic business corporation'
+-[-].€fibo_be_le_cb[hasDateOfIncorporation].€fibo_exmp_le_djiac[InternationalBusinessMachinesCorporationIncorporationDate]
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfNewYorkJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_djiac[InternationalBusinessMachinesCorporationAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_djiac[InternationalBusinessMachinesCorporationAddress]
+-[-].€fibo_fbc_fct_breg[hasPriorLegalName].'COMPUTING-TABULATING-RECORDING-CO.'
+-[-].€fibo_fbc_fct_breg[hasTradingOrOperationalName].'IBM'
+-[-].€fibo_fnd_rel_rel[hasLegalName].'International Business Machines Corporation'
+-[-].€cmns_org[hasWebsite].'https://www.ibm.com/'~V
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_djiac[InternationalBusinessMachinesCorporationAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'International Business Machines Corporation address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'registration address for International Business Machines Corporation'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'New Orchard Road'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'10504'
+-[-].€cmns_loc[hasCityName].'Armonk'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NewYork]
+€fibo_exmp_le_djiac[InternationalBusinessMachinesCorporationBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'International Business Machines Corporation business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'registration identifier assigned by the New York Division of Corporations for International Business Machines Corporation'
+-[-].€fibo_fbc_fct_breg[hasEntityStatus].€fibo_fbc_fct_breg[ActiveStatus]
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'1924-02-14'~D
+-[-].€fibo_fnd_rel_rel[hasTag].'30059'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[NewYorkBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_djiac['InternationalBusinessMachinesCorporation-US-NY'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NewYorkBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfNewYorkJurisdiction]
+€fibo_exmp_le_djiac[InternationalBusinessMachinesCorporationBusinessIdentifierCode].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessIdentifierCode]}
+-[-].€rdfs[label].'International Business Machines Corporation Business Identifier Code (BIC)'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'business identifier code (BIC) for International Business Machines Corporation'
+-[-].€fibo_fnd_rel_rel[hasTag].'IBMXUS33XXX'
+-[-].€cmns_col[comprises].{€fibo_exmp_le_djiac[InternationalBusinessMachinesCorporationBusinessPartyPrefix], €fibo_exmp_le_djiac[InternationalBusinessMachinesCorporationBusinessPartySuffix], €lcc_3166_1[US]}
+-[-].€cmns_cxtdsg[appliesTo].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_id[identifies].€fibo_exmp_le_djiac['InternationalBusinessMachinesCorporation-US-NY'~T]
+€fibo_exmp_le_djiac[InternationalBusinessMachinesCorporationBusinessPartyPrefix].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessPartyPrefix]}
+-[-].€rdfs[label].'International Business Machines Corporation business party prefix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'business party prefix for International Business Machines Corporation'
+-[-].€fibo_fnd_rel_rel[hasTag].'IBMX'
+-[-].€cmns_col[isIncludedIn].€fibo_exmp_le_djiac[InternationalBusinessMachinesCorporationBusinessIdentifierCode]
+€fibo_exmp_le_djiac[InternationalBusinessMachinesCorporationBusinessPartySuffix].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessPartySuffix]}
+-[-].€rdfs[label].'International Business Machines Corporation business party suffix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'business party suffix for International Business Machines Corporation'
+-[-].€fibo_fnd_rel_rel[hasTag].'33'
+-[-].€cmns_col[isIncludedIn].€fibo_exmp_le_djiac[InternationalBusinessMachinesCorporationBusinessIdentifierCode]
+€fibo_exmp_le_djiac[InternationalBusinessMachinesCorporationIncorporationDate].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'International Business Machines Corporation incorporation date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'date that International Business Machines Corporation was first registered as a corporation in the State of New York'
+-[-].€cmns_dt[hasDateValue].'1911-06-16'~D
+€fibo_exmp_le_djiac['TheCoca-ColaCompany-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[ForProfitCorporation], €fibo_be_le_cb[PubliclyHeldCompany]}
+-[-].€rdfs[label].'The Coca-Cola Company US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'publicly held company and for profit corporation legal entity for The Coca-Cola Company, a Delaware corporation'
+-[-].€fibo_be_le_cb[hasDateOfIncorporation].€fibo_exmp_le_djiac['TheCoca-ColaCompanyIncorporationDate'~T]
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_djiac['TheCoca-ColaCompanyCorporateAddress'~T]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_djiac['TheCoca-ColaCompanyCorporateAddress'~T]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationTrustCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'The Coca-Cola Company'
+-[-].€cmns_org[hasWebsite].'https://www.coca-colacompany.com/'~V
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_djiac['TheCoca-ColaCompanyBusinessEntityIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'The Coca-Cola Company business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'registration identifier assigned by the Delaware Division of Corporations for The Coca-Cola Company'
+-[-].€fibo_fbc_fct_breg[hasEntityStatus].€fibo_fbc_fct_breg[ActiveStatus]
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'1919-09-05'~D
+-[-].€fibo_fnd_rel_rel[hasTag].'88529'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_djiac['TheCoca-ColaCompany-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_exmp_le_djiac['TheCoca-ColaCompanyBusinessIdentifierCode'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessIdentifierCode]}
+-[-].€rdfs[label].'The Coca-Cola Company business identifier code (BIC)'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'business identifier code (BIC) for The Coca-Cola Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'TCCCUS33XXX'
+-[-].€cmns_col[comprises].{€fibo_exmp_le_djiac['TheCoca-ColaCompanyBusinessPartyPrefix'~T], €fibo_exmp_le_djiac['TheCoca-ColaCompanyBusinessPartySuffix'~T], €lcc_3166_1[US]}
+-[-].€cmns_cxtdsg[appliesTo].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_id[identifies].€fibo_exmp_le_djiac['TheCoca-ColaCompany-US-DE'~T]
+€fibo_exmp_le_djiac['TheCoca-ColaCompanyBusinessPartyPrefix'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessPartyPrefix]}
+-[-].€rdfs[label].'The Coca-Cola Company business party prefix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'business party prefix for The Coca-Cola Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'TCCC'
+-[-].€cmns_col[isIncludedIn].€fibo_exmp_le_djiac['TheCoca-ColaCompanyBusinessIdentifierCode'~T]
+€fibo_exmp_le_djiac['TheCoca-ColaCompanyBusinessPartySuffix'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessPartySuffix]}
+-[-].€rdfs[label].'The Coca-Cola Company business party suffix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'business party suffix for The Coca-Cola Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'33'
+-[-].€cmns_col[isIncludedIn].€fibo_exmp_le_djiac['TheCoca-ColaCompanyBusinessIdentifierCode'~T]
+€fibo_exmp_le_djiac['TheCoca-ColaCompanyCorporateAddress'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'The Coca-Cola Company corporate address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'registration address for The Coca-Cola Company'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'One Coca-Cola Plaza'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'30313'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Atlanta]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Georgia]
+€fibo_exmp_le_djiac['TheCoca-ColaCompanyIncorporationDate'~T].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'The Coca-Cola Company incorporation date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'date that The Coca-Cola Company was first registered as a corporation in the State of Delaware'
+-[-].€cmns_dt[hasDateValue].'1919-09-05'~D
+€fibo_exmp_le_djiac[TheHomeDepotBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'The Home Depot, Inc. business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'registration identifier assigned by the Delaware Division of Corporations for The Home Depot, Inc.'
+-[-].€fibo_fbc_fct_breg[hasEntityStatus].€fibo_fbc_fct_breg[ActiveStatus]
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'1978-06-29'~D
+-[-].€fibo_fnd_rel_rel[hasTag].'856429'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_djiac['TheHomeDepotInc-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_exmp_le_djiac['TheHomeDepotInc-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[ForProfitCorporation], €fibo_be_le_cb[PubliclyHeldCompany]}
+-[-].€rdfs[label].'The Home Depot, Inc. US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'publicly held company and for profit corporation legal entity for The Home Depot, Inc., a Delaware corporation'
+-[-].€fibo_be_le_cb[hasDateOfIncorporation].€fibo_exmp_le_djiac[TheHomeDepotIncorporationDate]
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_djiac[TheHomeDepotIncCorporateAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_djiac[TheHomeDepotIncCorporateAddress]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationServiceCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'The Home Depot, Inc.'
+-[-].€cmns_org[hasWebsite].'https://www.homedepot.com/'~V
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_djiac[TheHomeDepotIncCorporateAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'The Home Depot, Inc. corporate address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'registration address for The Home Depot, Inc.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'2455 Paces Ferry Road'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'30339'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Atlanta]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Georgia]
+€fibo_exmp_le_djiac[TheHomeDepotIncorporationDate].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'The Home Depot, Inc. incorporation date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'date that The Home Depot, Inc. was first registered as a corporation in the State of Delaware'
+-[-].€cmns_dt[hasDateValue].'1978-06-29'~D
+€fibo_exmp_le_djiac['TheProctorAndGambleCompany-US-OH'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[ForProfitCorporation], €fibo_be_le_cb[PubliclyHeldCompany]}
+-[-].€rdfs[label].'The Proctor & Gamble Company US-OH'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'publicly held company and for profit corporation legal entity for The Proctor & Gamble Company, an Ohio corporation'
+-[-].€fibo_be_le_cb[hasDateOfIncorporation].€fibo_exmp_le_djiac[TheProctorAndGambleCompanyIncorporationDate]
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfOhioJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_djiac[TheProctorAndGambleCompanyCorporateAddress]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'The Proctor & Gamble Company'
+-[-].€cmns_org[hasWebsite].'https://us.pg.com/'~V
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_djiac[TheProctorAndGambleCompanyBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'The Proctor & Gamble Company business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'registration identifier assigned by the Ohio Department of Corporations for The Proctor & Gamble Company'
+-[-].€fibo_fbc_fct_breg[hasEntityStatus].€fibo_fbc_fct_breg[ActiveStatus]
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'1905-05-05'~D
+-[-].€fibo_fnd_rel_rel[hasTag].'20677'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[OhioBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_djiac['TheProctorAndGambleCompany-US-OH'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[OhioBusinessFilingPortal]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfOhioJurisdiction]
+€fibo_exmp_le_djiac[TheProctorAndGambleCompanyBusinessIdentifierCode].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessIdentifierCode]}
+-[-].€rdfs[label].'The Proctor & Gamble Company business identifier code (BIC)'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'business identifier code (BIC) for The Proctor & Gamble Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'PGGTUS33XXX'
+-[-].€cmns_col[comprises].{€fibo_exmp_le_djiac[TheProctorAndGambleCompanyBusinessPartyPrefix], €fibo_exmp_le_djiac[TheProctorAndGambleCompanyBusinessPartySuffix], €lcc_3166_1[US]}
+-[-].€cmns_cxtdsg[appliesTo].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_id[identifies].€fibo_exmp_le_djiac['TheProctorAndGambleCompany-US-OH'~T]
+€fibo_exmp_le_djiac[TheProctorAndGambleCompanyBusinessPartyPrefix].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessPartyPrefix]}
+-[-].€rdfs[label].'The Proctor & Gamble Company business party prefix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'business party prefix for The Proctor & Gamble Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'PGGT'
+-[-].€cmns_col[isIncludedIn].€fibo_exmp_le_djiac[TheProctorAndGambleCompanyBusinessIdentifierCode]
+€fibo_exmp_le_djiac[TheProctorAndGambleCompanyBusinessPartySuffix].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessPartySuffix]}
+-[-].€rdfs[label].'The Proctor & Gamble Company business party suffix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'business party suffix for The Proctor & Gamble Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'33'
+-[-].€cmns_col[isIncludedIn].€fibo_exmp_le_djiac[TheProctorAndGambleCompanyBusinessIdentifierCode]
+€fibo_exmp_le_djiac[TheProctorAndGambleCompanyCorporateAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'The Proctor & Gamble Company corporate address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'registration address for The Proctor & Gamble Company'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'1 Procter & Gamble Plaza'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'45202'
+-[-].€cmns_loc[hasCityName].'Cincinnati'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Ohio]
+€fibo_exmp_le_djiac[TheProctorAndGambleCompanyDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'The Proctor & Gamble Company date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'date that The Proctor & Gamble was founded'
+-[-].€cmns_dt[hasDateValue].'1837-01-01'~D
+€fibo_exmp_le_djiac[TheProctorAndGambleCompanyIncorporationDate].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'The Proctor & Gamble Company incorporation date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V
+-[-].€skos[definition].'date that The Proctor & Gamble Company was first registered as a corporation in the State of Ohio'
+-[-].€cmns_dt[hasDateValue].'1905-05-05'~D

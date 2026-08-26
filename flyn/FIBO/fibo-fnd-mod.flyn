@@ -1,0 +1,87 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/MetadataFND/
+
+$fibo_fnd_mod[€_Lie]=Site.Ontology.'fibo-fnd-mod'~T
+$fibo_fnd_mod[€_Lie]='fibo-fnd-mod'~T.Individual.{FNDDomain}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='fibo-fnd-acc-mod'~T.$type~T.$nom~T, $fibo_fnd_acc_mod[€nom]=€id}
+{$id='fibo-fnd-aap-mod'~T.$type~T.$nom~T, $fibo_fnd_aap_mod[€nom]=€id}
+{$id='fibo-fnd-agr-mod'~T.$type~T.$nom~T, $fibo_fnd_agr_mod[€nom]=€id}
+{$id='fibo-fnd-arr-mod'~T.$type~T.$nom~T, $fibo_fnd_arr_mod[€nom]=€id}
+{$id='fibo-fnd-dt-mod'~T.$type~T.$nom~T, $fibo_fnd_dt_mod[€nom]=€id}
+{$id='fibo-fnd-gao-mod'~T.$type~T.$nom~T, $fibo_fnd_gao_mod[€nom]=€id}
+{$id='fibo-fnd-law-mod'~T.$type~T.$nom~T, $fibo_fnd_law_mod[€nom]=€id}
+{$id='fibo-fnd-org-mod'~T.$type~T.$nom~T, $fibo_fnd_org_mod[€nom]=€id}
+{$id='fibo-fnd-oac-mod'~T.$type~T.$nom~T, $fibo_fnd_oac_mod[€nom]=€id}
+{$id='fibo-fnd-pty-mod'~T.$type~T.$nom~T, $fibo_fnd_pty_mod[€nom]=€id}
+{$id='fibo-fnd-plc-mod'~T.$type~T.$nom~T, $fibo_fnd_plc_mod[€nom]=€id}
+{$id='fibo-fnd-pas-mod'~T.$type~T.$nom~T, $fibo_fnd_pas_mod[€nom]=€id}
+{$id='fibo-fnd-rel-mod'~T.$type~T.$nom~T, $fibo_fnd_rel_mod[€nom]=€id}
+{$id='fibo-fnd-txn-mod'~T.$type~T.$nom~T, $fibo_fnd_txn_mod[€nom]=€id}
+{$id='fibo-fnd-utl-mod'~T.$type~T.$nom~T, $fibo_fnd_utl_mod[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-mod'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Metadata for the FIBO Foundations (FND) Domain'
+-.€dcterms[abstract].'This ontology provides metadata about the FIBO Foundations (FND) domain area, which defines general purpose concepts supporting other domain areas of FIBO. The primary focus of Foundations is on agreements and contracts, their legal underpinnings, and related constructs.'~X
+-.€dcterms[issued].'2018-08-27T18:00:00'~S
+-.€dcterms[license]."Copyright (c) 2013-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2013-2026 Object Management Group
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€dcterms[modified].'2026-04-15T18:00:00'~S
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/MetadataFNDAccounting/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/AgentsAndPeople/MetadataFNDAgentsAndPeople/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/MetadataFNDAgreements/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/MetadataFNDArrangements/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/MetadataFNDDatesAndTimes/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/GoalsAndObjectives/MetadataFNDGoalsAndObjectives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Law/MetadataFNDLaw/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Organizations/MetadataFNDOrganizations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/MetadataFNDOwnershipAndControl/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Parties/MetadataFNDParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/MetadataFNDPlaces/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/ProductsAndServices/MetadataFNDProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/MetadataFNDRelations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/TransactionsExt/MetadataFNDTransactionsExt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/MetadataFNDUtilities/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/MetadataFND/'~V
+-.€cmns_av[copyright].{'Copyright (c) 2013-2026 EDM Association dba EDM Council, Inc.', 'Copyright (c) 2013-2026 Object Management Group'}
+€fibo_fnd_mod[FNDDomain].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_utl_av[Module]}
+-[-].€rdfs[label].'foundations domain'
+-[-].€dcterms[abstract].'The Foundations (FND) domain includes ontologies that define general purpose concepts required to support other FIBO domains. These include concepts and relationships about people, organizations, places, and most importantly, contracts that are essential to many aspects of financial services.
+
+The scope of the definitions provided in FND is limited to coverage of exactly those concepts needed by other FIBO domain areas. They may be useful for other domains, such as insurance, but are intentionally underspecified to avoid unintended consequences and thus do not provide exhaustive coverage for any concept contained herein. However, Foundations is designed for growth over time. The expectation is that as additional foundational knowledge is needed to define concepts in other FIBO domain areas, additional ontologies and/or concepts will be integrated into Foundations.'~X
+-[-].€dcterms[creator].'https://wiki.edmcouncil.org/display/FND/FIBO+-+FCT+-+Foundations+Home'~V
+-[-].€dcterms[hasPart].{€fibo_fnd_acc_mod[AccountingModule], €fibo_fnd_aap_mod[AgentsAndPeopleModule], €fibo_fnd_agr_mod[AgreementsModule], €fibo_fnd_arr_mod[ArrangementsModule], €fibo_fnd_dt_mod[DatesAndTimesModule], €fibo_fnd_gao_mod[GoalsAndObjectivesModule], €fibo_fnd_law_mod[LawModule], €fibo_fnd_org_mod[OrganizationsModule], €fibo_fnd_oac_mod[OwnershipAndControlModule], €fibo_fnd_pty_mod[PartiesModule], €fibo_fnd_plc_mod[PlacesModule], €fibo_fnd_pas_mod[ProductsAndServicesModule], €fibo_fnd_rel_mod[RelationsModule], €fibo_fnd_txn_mod[TransactionsExtModule], €fibo_fnd_utl_mod[UtilitiesModule]}
+-[-].€dcterms[issued].'2018-08-27T18:00:00'~S
+-[-].€dcterms[license]."Copyright (c) 2013-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2013-2026 Object Management Group
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-[-].€dcterms[modified].'2026-04-15T18:00:00'~S
+-[-].€dcterms[title].{'FIBO FND Domain', 'Financial Industry Business Ontology (FIBO) Foundations (FND) Domain'}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/MetadataFND/'~V
+-[-].€rdfs[seeAlso].'https://spec.edmcouncil.org/fibo/'~V
+-[-].€skos[altLabel].'Foundations (FND)'
+-[-].€cmns_av[copyright].{'Copyright (c) 2013-2026 EDM Association dba EDM Council, Inc.', 'Copyright (c) 2013-2026 Object Management Group'}

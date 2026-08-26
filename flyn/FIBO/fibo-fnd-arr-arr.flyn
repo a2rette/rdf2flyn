@@ -1,0 +1,61 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Arrangements/
+
+$fibo_fnd_arr_arr[€_Lie]=Site.Ontology.'fibo-fnd-arr-arr'~T
+$fibo_fnd_arr_arr[€_Lie]='fibo-fnd-arr-arr'~T.Class.{Scheme}
+$fibo_fnd_arr_arr[€_Lie]='fibo-fnd-arr-arr'~T.Property.{hasCollectionSize}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='cmns-cds'~T.$type~T.$nom~T, $cmns_cds[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-arr-arr'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Arrangements Ontology'
+-.€dcterms[abstract].'This ontology defines abstract structural concepts, extending the Commons concept of an arrangement to represent schemes.'
+-.€dcterms[license].'https://opensource.org/licenses/MIT'~V
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/CodesAndCodeSets/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Arrangements/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Arrangements.rdf version of the ontology was modified to eliminate deprecations that are more than 6 months old.', "The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Arrangements.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Arrangements.rdf version of this ontology was introduced as a part of the issue resolutions identified in the FIBO FND 1.0 FTF report and in https://spec.edmcouncil.org/fibo/ontology/FND/1.0/AboutFND-1.0/. It was further revised in the FTF in advance of the Long Beach meeting to promote Collection to the top level in the hierarchy, resulting in https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Arrangements/.'~X, "The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Arrangements.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Arrangements.rdf version of this ontology was revised as a part of the issue resolutions identified in the FIBO FND 1.2 RTF report to add a definition for a structured collection.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Arrangements.rdf version of this ontology was revised for the FIBO 2.0 RFC report to add a general definition for scheme, add dated collection, and add mappings to LCC.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Arrangements.rdf version of this ontology was revised to add a restriction to structured collection pointing to the arrangement used to organize that collection, and to revise the definition accordingly.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Arrangements.rdf version of this ontology was revised to address hygiene issues with respect to text formatting.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Arrangements.rdf version of this ontology was revised to eliminate duplication with concepts in LCC for classes including arrangement, collection, code element, code set, etc to simplify the hierarchy and usage for FIBO users.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Arrangements.rdf version of this ontology was revised to loosen the range on hasObservedDateTime such that it can be used more generally.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Arrangements.rdf version of this ontology was revised to loosen the restriction on hasObservedDateTime so that it can be used with the new CombinedDateTime datatype (in FinancialDates, which is not imported herein to avoid circular dependencies), with finer granularity than seconds as appropriate for trades, for example.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Arrangements.rdf version of this ontology was revised to move the concepts of a dated collection and dated collection constituent to Financial Dates in order to improve usability and simplify reasoning and make definitions ISO 704 compliant.'~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2014-2023 EDM Council, Inc.', 'Copyright (c) 2014-2023 Object Management Group, Inc.'}
+€fibo_fnd_arr_arr[Scheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[Arrangement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[minCardinality].'0'~E
+	})
+€fibo_fnd_arr_arr[Scheme].€rdfs[label].'scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Arrangements/'~V
+-[-].€skos[definition].'structure or means of organizing information such as a blueprint, schema, numbering system, organization structure, measurement system, plan, taxonomy, or language for organizing information'
+€fibo_fnd_arr_arr[hasCollectionSize].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has collection size'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Arrangements/'~V
+-[-].€rdfs[range].€xsd[nonNegativeInteger]
+-[-].€skos[definition].'indicates the number of elements in a given collection'
+€cmns_cds[CodeSet].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_arr[Scheme]

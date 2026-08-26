@@ -1,0 +1,124 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets/
+
+$fibo_sec_sec_bsk[€_Lie]=Site.Ontology.'fibo-sec-sec-bsk'~T
+$fibo_sec_sec_bsk[€_Lie]='fibo-sec-sec-bsk'~T.Class.{BasketOfIndices, BasketOfIndicesConstituent, BasketOfSecurities, MixedBasket, SecuritiesBasketConstituent}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-fnd-dt-fd'~T.$type~T.$nom~T, $fibo_fnd_dt_fd[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-ind-ei-ei'~T.$type~T.$nom~T, $fibo_ind_ei_ei[€nom]=€id}
+{$id='fibo-ind-ind-ind'~T.$type~T.$nom~T, $fibo_ind_ind_ind[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-sec-sec-bsk'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Baskets Ontology'
+-.€dcterms[abstract].'This ontology defines the concept of a tradable container of securities, indices, and/or market rates, and identifies the elements that can be constituents of a such a basket.'
+-.€dcterms[license]."Copyright (c) 2016-2025 EDM Council, Inc.
+Copyright (c) 2018-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/EconomicIndicators/EconomicIndicators/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/Indicators/Indicators/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/Baskets/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets.rdf version of the ontology was modified to replace hasConstituent with hasMember for better semantic consistency (FND-396).', "The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", "The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets.rdf version of this ontology was revised to add the date a given constituent is added to a basket, and use involves rather than hasIdentity to link a security or index to the basket constituent it is referenced by.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets.rdf version of this ontology was revised to augment the definitions of various baskets to include weighting and to be dated, as needed to represent various benchmarks and funds based on these baskets.'~X, "The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets.rdf version of this ontology was revised to reflect the move of dated collections from arrangements to financial dates, and replace 'involves' with 'comprises' for consistency across basket definitions."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2016-2025 EDM Council, Inc.', 'Copyright (c) 2018-2025 Object Management Group, Inc.'}
+€fibo_sec_sec_bsk[BasketOfIndices].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[WeightedBasket], €fibo_fnd_dt_fd[DatedStructuredCollection]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_sec_sec_bsk[BasketOfIndicesConstituent]
+	})
+€fibo_sec_sec_bsk[BasketOfIndices].€rdfs[label].'market basket'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets/'~V
+-[-].€skos[definition].'basket composed of market indices'
+-[-].€skos[example].'For example, certain equities derivatives have an underlying basket which is a basket of more than one index, not a basket of securities.'
+€fibo_sec_sec_bsk[BasketOfIndicesConstituent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[WeightedBasketConstituent], €fibo_fnd_dt_fd[DatedCollectionConstituent]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[allValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_ind_ei_ei[EconomicIndicator], €fibo_ind_ind_ind[MarketRate]}
+		})
+	})
+€fibo_sec_sec_bsk[BasketOfIndicesConstituent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_fd[hasDateAdded],
+	€owl[onClass].€cmns_dt[ExplicitDate],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€fibo_sec_sec_bsk[BasketOfIndicesConstituent].€rdfs[label].'basket Of indices constituent'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets/'~V
+-[-].€skos[definition].'single constituent of a basket of indices'
+€fibo_sec_sec_bsk[BasketOfSecurities].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[WeightedBasket], €fibo_fnd_dt_fd[DatedStructuredCollection]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_sec_sec_bsk[SecuritiesBasketConstituent]
+	})
+€fibo_sec_sec_bsk[BasketOfSecurities].€rdfs[label].'basket of securities'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets/'~V
+-[-].€skos[definition].'basket composed of securities, typically of a particular asset class such as equities or bonds'
+€fibo_sec_sec_bsk[MixedBasket].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[WeightedBasket], €fibo_fnd_dt_fd[DatedStructuredCollection]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_sec_sec_bsk[BasketOfIndicesConstituent], €fibo_sec_sec_bsk[SecuritiesBasketConstituent]}
+		})
+	})
+€fibo_sec_sec_bsk[MixedBasket].€rdfs[label].'mixed basket'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets/'~V
+-[-].€skos[definition].'basket that has a mix of constituents, including securities and indices'
+€fibo_sec_sec_bsk[SecuritiesBasketConstituent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[WeightedBasketConstituent], €fibo_fnd_dt_fd[DatedCollectionConstituent]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[allValuesFrom].€fibo_fbc_fi_fi[Security]
+	})
+€fibo_sec_sec_bsk[SecuritiesBasketConstituent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_fd[hasDateAdded],
+	€owl[onClass].€cmns_dt[ExplicitDate],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€fibo_sec_sec_bsk[SecuritiesBasketConstituent].€rdfs[label].'securities basket constituent'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets/'~V
+-[-].€skos[definition].'security identified as a component of a basket of securities'

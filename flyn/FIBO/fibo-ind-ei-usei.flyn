@@ -1,0 +1,230 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/
+
+$fibo_ind_ei_usei[€_Lie]=Site.Ontology.'fibo-ind-ei-usei'~T
+$fibo_ind_ei_usei[€_Lie]='fibo-ind-ei-usei'~T.Class.{AmericanStatisticsPublisher, ConsumerExpenditureSurvey, CurrentEmploymentStatistics, CurrentPopulationSurvey, EmploymentSituationEstablishmentSurvey, EmploymentSituationHouseholdSurvey, EmploymentSituationSurvey, PointOfPurchaseSurvey, USProducerPriceIndex, UrbanConsumerPriceIndex, UrbanConsumersUniverse}
+$fibo_ind_ei_usei[€_Lie]='fibo-ind-ei-usei'~T.Individual.{BureauOfLaborStatistics, UnitedStatesDepartmentOfLabor}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-ind-ei-ei'~T.$type~T.$nom~T, $fibo_ind_ei_ei[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='fibo-fnd-utl-alx'~T.$type~T.$nom~T, $fibo_fnd_utl_alx[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-be-fct-pub'~T.$type~T.$nom~T, $fibo_be_fct_pub[€nom]=€id}
+{$id='fibo-be-ge-usj'~T.$type~T.$nom~T, $fibo_be_ge_usj[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-ind-ei-usei'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'American Economic Indicators Ontology'
+-.€dcterms[abstract].'This ontology provides specific parameters which make up the various types of market economic indicators applicable to the American economy.'
+-.€dcterms[license]."Copyright (c) 2016-2025 EDM Council, Inc.
+Copyright (c) 2016-2025 Object Management Group, Inc.
+		
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/Publishers/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/Analytics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/EconomicIndicators/EconomicIndicators/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators.rdf version of the ontology was modified to further reflect changes made in Commons v1.2 (FBC-338).', 'The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators.rdf version of this ontology was added to the IND specification per the issue resolutions identified in the FIBO IND 1.0 FTF 3 report.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators.rdf version of this ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'~X, "The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators.rdf version of this ontology was revised per the FIBO 2.0 RFC.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators.rdf version of this ontology was revised to correct out of date links.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators.rdf version of this ontology was revised to eliminate duplication of concepts in LCC, merge countries with locations in FND, and eliminate a redundant superclass declaration on UrbanConsumerPriceIndex.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators.rdf version of this ontology was revised to merge statistical information publisher with economic indicators.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators.rdf version of this ontology was revised to reflect the new hasCoverageArea property and migration of statistical measures in FND.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2016-2025 EDM Council, Inc.', 'Copyright (c) 2016-2025 Object Management Group, Inc.'}
+€fibo_ind_ei_usei[AmericanStatisticsPublisher].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ei_ei[StatisticalInformationPublisher]
+-[-].€rdfs[label].'American statistics publisher'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/'~V
+-[-].€skos[definition].'statistical information publisher comprised of the government agencies and departments that publish statistical information on behalf of the U.S. Federal Government'
+-[-].€skos[example].'Examples of American statistical information publishers include the Department of Commerce, Bureau of Economic Analysis (Commerce), Census Bureau (Commerce), Bureau of Labor Statistics (Labor), Department of the Treasury, and the Federal Reserve Board, among others.'~X
+€fibo_ind_ei_usei[BureauOfLaborStatistics].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentAgency]}
+-[-].€rdfs[label].'Bureau of Labor Statistics'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/'~V
+-[-].€rdfs[seeAlso].'http://www.bls.gov/'~V
+-[-].€skos[definition].'the Bureau of Labor Statistics, the principal Federal agency responsible for measuring labor market activity, working conditions, and price changes in the economy'
+-[-].€cmns_av[abbreviation].'BLS'
+-[-].€cmns_av[adaptedFrom].'http://www.bls.gov/bls/infohome.htm'~V
+-[-].€cmns_av[explanatoryNote].'Its mission is to collect, analyze, and disseminate essential economic information to support public and private decision-making. As an independent statistical agency, BLS serves its diverse user communities by providing products and services that are objective, timely, accurate, and relevant.'~X
+-[-].€cmns_col[isPartOf].€fibo_ind_ei_usei[UnitedStatesDepartmentOfLabor]
+-[-].€cmns_loc[hasCoverageArea].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_ind_ei_usei[ConsumerExpenditureSurvey].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_utl_alx[StatisticalProgram]
+-[-].€rdfs[label].'consumer expenditure survey'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/'~V
+-[-].€skos[definition].'statistical program conducted on a regular basis that provides information on the buying habits of consumers, including data on their expenditures, income, and consumer unit (families and single consumers) characteristics'
+-[-].€cmns_av[adaptedFrom].'http://www.bls.gov/cex/'~V
+€fibo_ind_ei_usei[CurrentEmploymentStatistics].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_utl_alx[StatisticalProgram]
+-[-].€rdfs[label].'current employment statistics'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/'~V
+-[-].€skos[definition].'survey conducted on a regular basis that presents analytical information related to businesses and government agencies, in order to provide detailed industry data on employment, hours, and earnings of workers'
+-[-].€cmns_av[adaptedFrom].'http://www.bls.gov/ces/'~V
+€fibo_ind_ei_usei[CurrentPopulationSurvey].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_utl_alx[StatisticalProgram]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[specifies],
+	€owl[someValuesFrom].€fibo_ind_ei_ei[CivilianNonInstitutionalPopulation]
+	})
+€fibo_ind_ei_usei[CurrentPopulationSurvey].€rdfs[label].'current population survey'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/'~V
+-[-].€skos[definition].'survey conducted on a regular basis that presents analytical information related to the general population of a given statistical area with respect to labor force, employment, unemployment, persons not in the labor force, hours of work, earnings, and other demographic and labor force characteristics'~X
+-[-].€cmns_av[adaptedFrom].'http://www.bls.gov/cps/'~V
+€fibo_ind_ei_usei[EmploymentSituationEstablishmentSurvey].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ei_usei[EmploymentSituationSurvey]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[someValuesFrom].€fibo_ind_ei_ei[Establishment]
+	})
+€fibo_ind_ei_usei[EmploymentSituationEstablishmentSurvey].€rdfs[label].'employment situation establishment survey'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/'~V
+-[-].€rdfs[seeAlso].'https://www.bls.gov/news.release/empsit.tn.htm'~V
+-[-].€skos[definition].'survey conducted on a regular basis that presents analytical information related to the labor force of a given statistical area, surveyed with respect to businesses, and is, for the most part, seasonally adjusted'
+-[-].€cmns_av[adaptedFrom].'U.S. Bureau of Labor Statistics and Statistics Canada reference definitions - https://wiki.edmcouncil.org/pages/viewpage.action?pageId=6358041'
+€fibo_ind_ei_usei[EmploymentSituationHouseholdSurvey].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ei_usei[EmploymentSituationSurvey]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[someValuesFrom].€fibo_ind_ei_ei[Household]
+	})
+€fibo_ind_ei_usei[EmploymentSituationHouseholdSurvey].€rdfs[label].'employment situation household survey'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/'~V
+-[-].€rdfs[seeAlso].'https://www.bls.gov/news.release/empsit.tn.htm'~V
+-[-].€skos[definition].'a survey conducted on a regular basis that presents analytical information related to the labor force of a given statistical area, surveyed with respect to households, and is, for the most part, seasonally adjusted'
+-[-].€cmns_av[adaptedFrom].'U.S. Bureau of Labor Statistics and Statistics Canada reference definitions - https://wiki.edmcouncil.org/pages/viewpage.action?pageId=6358041'
+€fibo_ind_ei_usei[EmploymentSituationSurvey].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_ind_ei_usei[CurrentEmploymentStatistics], €fibo_ind_ei_usei[CurrentPopulationSurvey]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_ind_ei_ei[isSeasonallyAdjusted],
+	€owl[onDataRange].€xsd[boolean],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_ind_ei_usei[EmploymentSituationSurvey].€rdfs[label].'employment situation survey'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/'~V
+-[-].€skos[definition].'a survey conducted on a regular basis that presents analytical information focused on the employment characteristics of a given statistical area'
+-[-].€cmns_av[adaptedFrom].'http://www.bls.gov/opub/reports/about.htm'~V
+€fibo_ind_ei_usei[PointOfPurchaseSurvey].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_utl_alx[StatisticalProgram]
+-[-].€rdfs[label].'point of purchase survey'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/'~V
+-[-].€skos[definition].'a program conducted on a regular basis that provides information on purchases of various items and services by consumers'
+-[-].€cmns_av[adaptedFrom].'http://www.bls.gov/respondents/cpi/tpops/'~V
+€fibo_ind_ei_usei[USProducerPriceIndex].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ei_ei[ProducerPriceIndex]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_fct_pub[isPublishedBy],
+	€owl[hasValue].€fibo_ind_ei_usei[BureauOfLaborStatistics]
+	})
+€fibo_ind_ei_usei[USProducerPriceIndex].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_fct_pub[hasPublisher],
+	€owl[someValuesFrom].€fibo_ind_ei_usei[AmericanStatisticsPublisher]
+	})
+€fibo_ind_ei_usei[USProducerPriceIndex].€rdfs[label].'U.S. producer price index'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/'~V
+-[-].€skos[definition].'an economic indicator representing a measure of the change over time in the selling prices received by domestic producers for their output'
+-[-].€cmns_av[adaptedFrom].'http://www.bls.gov/ppi/'~V
+€fibo_ind_ei_usei[UnitedStatesDepartmentOfLabor].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentDepartment]}
+-[-].€rdfs[label].'United States Department of Labor'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/'~V
+-[-].€rdfs[seeAlso].'https://www.dol.gov/'~V
+-[-].€skos[definition].'individual representing the U.S. Department of Labor, a government department whose mission is to foster, promote, and develop the welfare of the wage earners, job seekers, and retirees of the United States; improve working conditions; advance opportunities for profitable employment; and assure work-related benefits and rights'~X
+-[-].€cmns_av[abbreviation].'DOL'
+-[-].€cmns_av[adaptedFrom].'https://www.dol.gov/general/aboutdol'~V
+-[-].€cmns_col[isPartOf].€fibo_be_ge_usj[UnitedStatesGovernment]
+-[-].€cmns_loc[hasCoverageArea].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+€fibo_ind_ei_usei[UrbanConsumerPriceIndex].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ei_ei[ConsumerPriceIndex]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_fct_pub[isPublishedBy],
+	€owl[hasValue].€fibo_ind_ei_usei[BureauOfLaborStatistics]
+	})
+€fibo_ind_ei_usei[UrbanConsumerPriceIndex].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasArgument],
+	€owl[onClass].€fibo_ind_ei_usei[UrbanConsumersUniverse],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_ind_ei_usei[UrbanConsumerPriceIndex].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_fct_pub[hasPublisher],
+	€owl[someValuesFrom].€fibo_ind_ei_usei[AmericanStatisticsPublisher]
+	})
+€fibo_ind_ei_usei[UrbanConsumerPriceIndex].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_ind_ei_usei[UrbanConsumersUniverse]
+	})
+€fibo_ind_ei_usei[UrbanConsumerPriceIndex].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasArgument],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[Basket]
+	})
+€fibo_ind_ei_usei[UrbanConsumerPriceIndex].€rdfs[label].'urban consumer price index'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/'~V
+-[-].€skos[definition].'an economic indicator representing a measure of the average change over time in the prices paid by urban consumers for a market basket of consumer goods and services'
+-[-].€cmns_av[abbreviation].'CPI-U'
+-[-].€cmns_av[adaptedFrom].'http://www.bls.gov/cpi/'~V
+€fibo_ind_ei_usei[UrbanConsumersUniverse].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ei_ei[CivilianNonInstitutionalPopulation]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[playsRole],
+		€owl[someValuesFrom].€fibo_ind_ei_ei[UltimateConsumer]
+		})
+	})
+€fibo_ind_ei_usei[UrbanConsumersUniverse].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[someValuesFrom].€fibo_ind_ei_usei[ConsumerExpenditureSurvey]
+	})
+€fibo_ind_ei_usei[UrbanConsumersUniverse].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[someValuesFrom].€fibo_ind_ei_usei[PointOfPurchaseSurvey]
+	})
+€fibo_ind_ei_usei[UrbanConsumersUniverse].€rdfs[label].'urban consumers universe'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/'~V
+-[-].€skos[definition].'a statistical universe for consumer expenditure surveys consisting of people within a household that make joint expenditure decisions'
+-[-].€cmns_av[adaptedFrom].'U.S. Bureau of Labor Statistics, http://www.bls.gov/cpi/'
+-[-].€cmns_av[explanatoryNote].'In the United States, the CPI-U population, which covers about 88 percent of the U.S. population, covers households in all areas of the United States except people living in rural nonmetropolitan areas, in farm households, on military installations, in religious communities, and in institutions such as prisons and mental hospitals.'~X

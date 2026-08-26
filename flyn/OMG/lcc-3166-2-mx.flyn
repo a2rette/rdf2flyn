@@ -1,0 +1,665 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/
+
+$lcc_3166_2_mx[€_Lie]=Site.Ontology.'lcc-3166-2-mx'~T
+$lcc_3166_2_mx[€_Lie]='lcc-3166-2-mx'~T.Individual.{'MX-239-RegionKind'~T, Estado, 'MX-341-RegionKind'~T, DistritoFederal, 'MX-AGU-Subdivision'~T, Aguascalientes, 'MX-AGU-RegionIdentifier'~T, 'MX-AGU'~T, 'MX-BCN-Subdivision'~T, BajaCalifornia, 'MX-BCN-RegionIdentifier'~T, 'MX-BCN'~T, 'MX-BCS-Subdivision'~T, BajaCaliforniaSur, 'MX-BCS-RegionIdentifier'~T, 'MX-BCS'~T, 'MX-CAM-Subdivision'~T, Campeche, 'MX-CAM-RegionIdentifier'~T, 'MX-CAM'~T, 'MX-CHH-Subdivision'~T, Chihuahua, 'MX-CHH-RegionIdentifier'~T, 'MX-CHH'~T, 'MX-CHP-Subdivision'~T, Chiapas, 'MX-CHP-RegionIdentifier'~T, 'MX-CHP'~T, 'MX-COA-Subdivision'~T, CoahuilaDeZaragoza, 'MX-COA-RegionIdentifier'~T, 'MX-COA'~T, 'MX-COL-Subdivision'~T, Colima, 'MX-COL-RegionIdentifier'~T, 'MX-COL'~T, 'MX-DUR-Subdivision'~T, Durango, 'MX-DUR-RegionIdentifier'~T, 'MX-DUR'~T, 'MX-GRO-Subdivision'~T, Guerrero, 'MX-GRO-RegionIdentifier'~T, 'MX-GRO'~T, 'MX-GUA-Subdivision'~T, Guanajuato, 'MX-GUA-RegionIdentifier'~T, 'MX-GUA'~T, 'MX-HID-Subdivision'~T, Hidalgo, 'MX-HID-RegionIdentifier'~T, 'MX-HID'~T, 'MX-JAL-Subdivision'~T, Jalisco, 'MX-JAL-RegionIdentifier'~T, 'MX-JAL'~T, 'MX-MEX-Subdivision'~T, Mexico, 'MX-MEX-RegionIdentifier'~T, 'MX-MEX'~T, 'MX-MIC-Subdivision'~T, MichoacanDeOcampo, 'MX-MIC-RegionIdentifier'~T, 'MX-MIC'~T, 'MX-MOR-Subdivision'~T, Morelos, 'MX-MOR-RegionIdentifier'~T, 'MX-MOR'~T, 'MX-NAY-Subdivision'~T, Nayarit, 'MX-NAY-RegionIdentifier'~T, 'MX-NAY'~T, 'MX-NLE-Subdivision'~T, NuevoLeon, 'MX-NLE-RegionIdentifier'~T, 'MX-NLE'~T, 'MX-OAX-Subdivision'~T, Oaxaca, 'MX-OAX-RegionIdentifier'~T, 'MX-OAX'~T, 'MX-PUE-Subdivision'~T, Puebla, 'MX-PUE-RegionIdentifier'~T, 'MX-PUE'~T, 'MX-QUE-Subdivision'~T, Queretaro, 'MX-QUE-RegionIdentifier'~T, 'MX-QUE'~T, 'MX-ROO-Subdivision'~T, QuintanaRoo, 'MX-ROO-RegionIdentifier'~T, 'MX-ROO'~T, 'MX-SIN-Subdivision'~T, Sinaloa, 'MX-SIN-RegionIdentifier'~T, 'MX-SIN'~T, 'MX-SLP-Subdivision'~T, SanLuisPotosi, 'MX-SLP-RegionIdentifier'~T, 'MX-SLP'~T, 'MX-SON-Subdivision'~T, Sonora, 'MX-SON-RegionIdentifier'~T, 'MX-SON'~T, 'MX-TAB-Subdivision'~T, Tabasco, 'MX-TAB-RegionIdentifier'~T, 'MX-TAB'~T, 'MX-TAM-Subdivision'~T, Tamaulipas, 'MX-TAM-RegionIdentifier'~T, 'MX-TAM'~T, 'MX-TLA-Subdivision'~T, Tlaxcala, 'MX-TLA-RegionIdentifier'~T, 'MX-TLA'~T, 'MX-VER-Subdivision'~T, VeracruzDeIgnacioDeLaLlave, 'MX-VER-RegionIdentifier'~T, 'MX-VER'~T, 'MX-YUC-Subdivision'~T, Yucatan, 'MX-YUC-RegionIdentifier'~T, 'MX-YUC'~T, 'MX-ZAC-Subdivision'~T, Zacatecas, 'MX-ZAC-RegionIdentifier'~T, 'MX-ZAC'~T, 'MX-CMX-Subdivision'~T, CiudadDeMexico, 'MX-CMX-RegionIdentifier'~T, 'MX-CMX'~T}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=sm.$type~T.$nom~T, $sm[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='lcc-cr'~T.$type~T.$nom~T, $lcc_cr[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='lcc-lr'~T.$type~T.$nom~T, $lcc_lr[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'lcc-3166-2-mx'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'ISO 3166-2 Subdivision Codes for Mexico Ontology'
+-.€sm[copyright].{'Copyright (c) 2015-2021 Object Management Group, Inc.'~P, 'Copyright (c) 2015-2020 Adaptive Inc.'~P, 'Copyright (c) 2021 agnos.ai UK Ltd.'~P, 'Copyright (c) 2015-2021 Thematix Partners LLC'~P, 'Copyright (c) 2015-2017 Unisys'~P}
+-.€dcterms[license].'http://opensource.org/licenses/MIT'~V
+-.€sm[filename].'ISO3166-2-SubdivisionCodes-MX.rdf'~P
+-.€sm[fileAbbreviation].'lcc-3166-2-mx'~P
+-.€owl[versionIRI].'https://www.omg.org/spec/LCC/20211101/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+-.€sm[fileAbstract].'This ontology represents the subset of the ISO 3166 standard that includes the actual ISO 3166-2 subdivision codes for Mexico, with the ontology and codes for the other parts of the standard represented in models that this ontology depends on.'~P
+-.€dcterms[issued].'2021-10-30T01:57:18.464529+02:00'~S
+-.€sm[dependsOn].{'https://www.omg.org/spec/LCC/Languages/LanguageRepresentation/'~V, 'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/'~V}
+-.€sm[contentLanguage].'https://www.w3.org/TR/owl2-quick-reference/'~V
+-.€rdfs[seeAlso].{'https://www.omg.org/spec/LCC/AboutLCC/'~V, 'https://www.omg.org/spec/LCC/Countries/AboutCountries/'~V}
+-.€owl[imports].{'https://www.omg.org/spec/LCC/Languages/LanguageRepresentation/'~V, 'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/'~V}
+€lcc_3166_2_mx['MX-239-RegionKind'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionKind]}
+-[-].€rdfs[label].('estado'.Langue.es)
+-[-].€skos[definition].'subdivision category estado in the country of Mexico'
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Estado].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+€lcc_3166_2_mx['MX-341-RegionKind'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionKind]}
+-[-].€rdfs[label].('distrito federal'.Langue.es)
+-[-].€skos[definition].'subdivision category distrito federal in the country of Mexico'
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[DistritoFederal].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-341-RegionKind'~T]
+€lcc_3166_2_mx['MX-AGU-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Aguascalientes'.Langue.es)
+-[-].€skos[definition].'the estado of Aguascalientes in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Aguascalientes'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Aguascalientes].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-AGU-Subdivision'~T]
+€lcc_3166_2_mx['MX-AGU-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Aguascalientes in the country of Mexico'
+-[-].€rdfs[label].'MX-AGU'
+-[-].€lcc_lr[hasTag].'MX-AGU'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-AGU-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-AGU-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-AGU'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-AGU-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-BCN-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Baja California'.Langue.es)
+-[-].€skos[definition].'the estado of Baja California in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Baja California'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[BajaCalifornia].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-BCN-Subdivision'~T]
+€lcc_3166_2_mx['MX-BCN-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Baja California in the country of Mexico'
+-[-].€rdfs[label].'MX-BCN'
+-[-].€lcc_lr[hasTag].'MX-BCN'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-BCN-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-BCN-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-BCN'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-BCN-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-BCS-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Baja California Sur'.Langue.es)
+-[-].€skos[definition].'the estado of Baja California Sur in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Baja California Sur'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[BajaCaliforniaSur].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-BCS-Subdivision'~T]
+€lcc_3166_2_mx['MX-BCS-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Baja California Sur in the country of Mexico'
+-[-].€rdfs[label].'MX-BCS'
+-[-].€lcc_lr[hasTag].'MX-BCS'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-BCS-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-BCS-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-BCS'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-BCS-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-CAM-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Campeche'.Langue.es)
+-[-].€skos[definition].'the estado of Campeche in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Campeche'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Campeche].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-CAM-Subdivision'~T]
+€lcc_3166_2_mx['MX-CAM-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Campeche in the country of Mexico'
+-[-].€rdfs[label].'MX-CAM'
+-[-].€lcc_lr[hasTag].'MX-CAM'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-CAM-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-CAM-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-CAM'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-CAM-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-CHH-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Chihuahua'.Langue.es)
+-[-].€skos[definition].'the estado of Chihuahua in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Chihuahua'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Chihuahua].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-CHH-Subdivision'~T]
+€lcc_3166_2_mx['MX-CHH-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Chihuahua in the country of Mexico'
+-[-].€rdfs[label].'MX-CHH'
+-[-].€lcc_lr[hasTag].'MX-CHH'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-CHH-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-CHH-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-CHH'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-CHH-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-CHP-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Chiapas'.Langue.es)
+-[-].€skos[definition].'the estado of Chiapas in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Chiapas'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Chiapas].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-CHP-Subdivision'~T]
+€lcc_3166_2_mx['MX-CHP-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Chiapas in the country of Mexico'
+-[-].€rdfs[label].'MX-CHP'
+-[-].€lcc_lr[hasTag].'MX-CHP'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-CHP-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-CHP-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-CHP'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-CHP-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-COA-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Coahuila de Zaragoza'.Langue.es)
+-[-].€skos[definition].'the estado of Coahuila de Zaragoza in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Coahuila de Zaragoza'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[CoahuilaDeZaragoza].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-COA-Subdivision'~T]
+€lcc_3166_2_mx['MX-COA-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Coahuila de Zaragoza in the country of Mexico'
+-[-].€rdfs[label].'MX-COA'
+-[-].€lcc_lr[hasTag].'MX-COA'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-COA-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-COA-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-COA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-COA-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-COL-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Colima'.Langue.es)
+-[-].€skos[definition].'the estado of Colima in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Colima'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Colima].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-COL-Subdivision'~T]
+€lcc_3166_2_mx['MX-COL-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Colima in the country of Mexico'
+-[-].€rdfs[label].'MX-COL'
+-[-].€lcc_lr[hasTag].'MX-COL'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-COL-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-COL-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-COL'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-COL-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-DUR-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Durango'.Langue.es)
+-[-].€skos[definition].'the estado of Durango in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Durango'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Durango].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-DUR-Subdivision'~T]
+€lcc_3166_2_mx['MX-DUR-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Durango in the country of Mexico'
+-[-].€rdfs[label].'MX-DUR'
+-[-].€lcc_lr[hasTag].'MX-DUR'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-DUR-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-DUR-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-DUR'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-DUR-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-GRO-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Guerrero'.Langue.es)
+-[-].€skos[definition].'the estado of Guerrero in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Guerrero'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Guerrero].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-GRO-Subdivision'~T]
+€lcc_3166_2_mx['MX-GRO-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Guerrero in the country of Mexico'
+-[-].€rdfs[label].'MX-GRO'
+-[-].€lcc_lr[hasTag].'MX-GRO'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-GRO-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-GRO-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-GRO'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-GRO-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-GUA-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Guanajuato'.Langue.es)
+-[-].€skos[definition].'the estado of Guanajuato in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Guanajuato'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Guanajuato].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-GUA-Subdivision'~T]
+€lcc_3166_2_mx['MX-GUA-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Guanajuato in the country of Mexico'
+-[-].€rdfs[label].'MX-GUA'
+-[-].€lcc_lr[hasTag].'MX-GUA'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-GUA-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-GUA-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-GUA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-GUA-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-HID-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Hidalgo'.Langue.es)
+-[-].€skos[definition].'the estado of Hidalgo in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Hidalgo'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Hidalgo].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-HID-Subdivision'~T]
+€lcc_3166_2_mx['MX-HID-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Hidalgo in the country of Mexico'
+-[-].€rdfs[label].'MX-HID'
+-[-].€lcc_lr[hasTag].'MX-HID'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-HID-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-HID-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-HID'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-HID-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-JAL-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Jalisco'.Langue.es)
+-[-].€skos[definition].'the estado of Jalisco in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Jalisco'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Jalisco].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-JAL-Subdivision'~T]
+€lcc_3166_2_mx['MX-JAL-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Jalisco in the country of Mexico'
+-[-].€rdfs[label].'MX-JAL'
+-[-].€lcc_lr[hasTag].'MX-JAL'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-JAL-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-JAL-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-JAL'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-JAL-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-MEX-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('México'.Langue.es)
+-[-].€skos[definition].'the estado of México in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('México'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Mexico].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-MEX-Subdivision'~T]
+€lcc_3166_2_mx['MX-MEX-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of México in the country of Mexico'
+-[-].€rdfs[label].'MX-MEX'
+-[-].€lcc_lr[hasTag].'MX-MEX'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-MEX-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-MEX-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-MEX'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-MEX-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-MIC-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Michoacán de Ocampo'.Langue.es)
+-[-].€skos[definition].'the estado of Michoacán de Ocampo in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Michoacán de Ocampo'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[MichoacanDeOcampo].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-MIC-Subdivision'~T]
+€lcc_3166_2_mx['MX-MIC-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Michoacán de Ocampo in the country of Mexico'
+-[-].€rdfs[label].'MX-MIC'
+-[-].€lcc_lr[hasTag].'MX-MIC'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-MIC-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-MIC-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-MIC'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-MIC-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-MOR-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Morelos'.Langue.es)
+-[-].€skos[definition].'the estado of Morelos in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Morelos'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Morelos].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-MOR-Subdivision'~T]
+€lcc_3166_2_mx['MX-MOR-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Morelos in the country of Mexico'
+-[-].€rdfs[label].'MX-MOR'
+-[-].€lcc_lr[hasTag].'MX-MOR'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-MOR-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-MOR-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-MOR'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-MOR-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-NAY-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Nayarit'.Langue.es)
+-[-].€skos[definition].'the estado of Nayarit in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Nayarit'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Nayarit].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-NAY-Subdivision'~T]
+€lcc_3166_2_mx['MX-NAY-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Nayarit in the country of Mexico'
+-[-].€rdfs[label].'MX-NAY'
+-[-].€lcc_lr[hasTag].'MX-NAY'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-NAY-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-NAY-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-NAY'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-NAY-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-NLE-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Nuevo León'.Langue.es)
+-[-].€skos[definition].'the estado of Nuevo León in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Nuevo León'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[NuevoLeon].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-NLE-Subdivision'~T]
+€lcc_3166_2_mx['MX-NLE-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Nuevo León in the country of Mexico'
+-[-].€rdfs[label].'MX-NLE'
+-[-].€lcc_lr[hasTag].'MX-NLE'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-NLE-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-NLE-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-NLE'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-NLE-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-OAX-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Oaxaca'.Langue.es)
+-[-].€skos[definition].'the estado of Oaxaca in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Oaxaca'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Oaxaca].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-OAX-Subdivision'~T]
+€lcc_3166_2_mx['MX-OAX-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Oaxaca in the country of Mexico'
+-[-].€rdfs[label].'MX-OAX'
+-[-].€lcc_lr[hasTag].'MX-OAX'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-OAX-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-OAX-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-OAX'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-OAX-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-PUE-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Puebla'.Langue.es)
+-[-].€skos[definition].'the estado of Puebla in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Puebla'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Puebla].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-PUE-Subdivision'~T]
+€lcc_3166_2_mx['MX-PUE-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Puebla in the country of Mexico'
+-[-].€rdfs[label].'MX-PUE'
+-[-].€lcc_lr[hasTag].'MX-PUE'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-PUE-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-PUE-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-PUE'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-PUE-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-QUE-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Querétaro'.Langue.es)
+-[-].€skos[definition].'the estado of Querétaro in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Querétaro'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Queretaro].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-QUE-Subdivision'~T]
+€lcc_3166_2_mx['MX-QUE-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Querétaro in the country of Mexico'
+-[-].€rdfs[label].'MX-QUE'
+-[-].€lcc_lr[hasTag].'MX-QUE'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-QUE-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-QUE-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-QUE'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-QUE-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-ROO-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Quintana Roo'.Langue.es)
+-[-].€skos[definition].'the estado of Quintana Roo in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Quintana Roo'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[QuintanaRoo].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-ROO-Subdivision'~T]
+€lcc_3166_2_mx['MX-ROO-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Quintana Roo in the country of Mexico'
+-[-].€rdfs[label].'MX-ROO'
+-[-].€lcc_lr[hasTag].'MX-ROO'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-ROO-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-ROO-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-ROO'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-ROO-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-SIN-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Sinaloa'.Langue.es)
+-[-].€skos[definition].'the estado of Sinaloa in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Sinaloa'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Sinaloa].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-SIN-Subdivision'~T]
+€lcc_3166_2_mx['MX-SIN-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Sinaloa in the country of Mexico'
+-[-].€rdfs[label].'MX-SIN'
+-[-].€lcc_lr[hasTag].'MX-SIN'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-SIN-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-SIN-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-SIN'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-SIN-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-SLP-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('San Luis Potosí'.Langue.es)
+-[-].€skos[definition].'the estado of San Luis Potosí in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('San Luis Potosí'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[SanLuisPotosi].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-SLP-Subdivision'~T]
+€lcc_3166_2_mx['MX-SLP-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of San Luis Potosí in the country of Mexico'
+-[-].€rdfs[label].'MX-SLP'
+-[-].€lcc_lr[hasTag].'MX-SLP'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-SLP-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-SLP-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-SLP'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-SLP-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-SON-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Sonora'.Langue.es)
+-[-].€skos[definition].'the estado of Sonora in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Sonora'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Sonora].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-SON-Subdivision'~T]
+€lcc_3166_2_mx['MX-SON-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Sonora in the country of Mexico'
+-[-].€rdfs[label].'MX-SON'
+-[-].€lcc_lr[hasTag].'MX-SON'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-SON-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-SON-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-SON'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-SON-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-TAB-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Tabasco'.Langue.es)
+-[-].€skos[definition].'the estado of Tabasco in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Tabasco'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Tabasco].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-TAB-Subdivision'~T]
+€lcc_3166_2_mx['MX-TAB-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Tabasco in the country of Mexico'
+-[-].€rdfs[label].'MX-TAB'
+-[-].€lcc_lr[hasTag].'MX-TAB'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-TAB-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-TAB-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-TAB'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-TAB-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-TAM-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Tamaulipas'.Langue.es)
+-[-].€skos[definition].'the estado of Tamaulipas in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Tamaulipas'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Tamaulipas].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-TAM-Subdivision'~T]
+€lcc_3166_2_mx['MX-TAM-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Tamaulipas in the country of Mexico'
+-[-].€rdfs[label].'MX-TAM'
+-[-].€lcc_lr[hasTag].'MX-TAM'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-TAM-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-TAM-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-TAM'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-TAM-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-TLA-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Tlaxcala'.Langue.es)
+-[-].€skos[definition].'the estado of Tlaxcala in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Tlaxcala'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Tlaxcala].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-TLA-Subdivision'~T]
+€lcc_3166_2_mx['MX-TLA-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Tlaxcala in the country of Mexico'
+-[-].€rdfs[label].'MX-TLA'
+-[-].€lcc_lr[hasTag].'MX-TLA'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-TLA-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-TLA-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-TLA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-TLA-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-VER-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Veracruz de Ignacio de la Llave'.Langue.es)
+-[-].€skos[definition].'the estado of Veracruz de Ignacio de la Llave in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Veracruz de Ignacio de la Llave'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[VeracruzDeIgnacioDeLaLlave].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-VER-Subdivision'~T]
+€lcc_3166_2_mx['MX-VER-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Veracruz de Ignacio de la Llave in the country of Mexico'
+-[-].€rdfs[label].'MX-VER'
+-[-].€lcc_lr[hasTag].'MX-VER'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-VER-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-VER-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-VER'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-VER-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-YUC-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Yucatán'.Langue.es)
+-[-].€skos[definition].'the estado of Yucatán in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Yucatán'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Yucatan].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-YUC-Subdivision'~T]
+€lcc_3166_2_mx['MX-YUC-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Yucatán in the country of Mexico'
+-[-].€rdfs[label].'MX-YUC'
+-[-].€lcc_lr[hasTag].'MX-YUC'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-YUC-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-YUC-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-YUC'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-YUC-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-ZAC-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Zacatecas'.Langue.es)
+-[-].€skos[definition].'the estado of Zacatecas in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Zacatecas'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-239-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[Zacatecas].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-ZAC-Subdivision'~T]
+€lcc_3166_2_mx['MX-ZAC-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the estado of Zacatecas in the country of Mexico'
+-[-].€rdfs[label].'MX-ZAC'
+-[-].€lcc_lr[hasTag].'MX-ZAC'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-ZAC-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-ZAC-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-ZAC'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-ZAC-RegionIdentifier'~T]
+€lcc_3166_2_mx['MX-CMX-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Ciudad de México'.Langue.es)
+-[-].€skos[definition].'the distrito federal of Ciudad de México in the country of Mexico'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Mexico]
+-[-].€lcc_cr[hasLocalShortName].('Ciudad de México'.Langue.es)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_mx['MX-341-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx[CiudadDeMexico].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-CMX-Subdivision'~T]
+€lcc_3166_2_mx['MX-CMX-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the distrito federal of Ciudad de México in the country of Mexico'
+-[-].€rdfs[label].'MX-CMX'
+-[-].€lcc_lr[hasTag].'MX-CMX'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_mx['MX-CMX-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_mx['MX-CMX-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V
+€lcc_3166_2_mx['MX-CMX'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_mx['MX-CMX-RegionIdentifier'~T]

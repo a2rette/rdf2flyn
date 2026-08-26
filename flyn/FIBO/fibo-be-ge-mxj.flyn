@@ -1,0 +1,76 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/MXGovernmentEntitiesAndJurisdictions/
+
+$fibo_be_ge_mxj[€_Lie]=Site.Ontology.'fibo-be-ge-mxj'~T
+$fibo_be_ge_mxj[€_Lie]='fibo-be-ge-mxj'~T.Individual.{FederalGovernmentOfMexico, MexicanEntity, MexicanJurisdiction}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='lcc-3166-2-mx'~T.$type~T.$nom~T, $lcc_3166_2_mx[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-ge-mxj'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Mexican Government Entities and Jurisdictions Ontology'
+-.€dcterms[abstract].'This ontology provides the set of basic federal government, provincial, and territory level entities and jurisdictions.'
+-.€dcterms[license]."Copyright (c) 2020-2025 EDM Council, Inc.
+Copyright (c) 2020-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V, 'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/NorthAmericanJurisdiction/MXGovernmentEntitiesAndJurisdictions/'~V
+-.€skos[changeNote].{"The http://www.omg.org/spec/EDMC-FIBO/BE/20200701/GovernmentEntities/NorthAmericanJurisdiction/MXGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to replace 'hasPartialSovereigntyOver' with 'hasSharedSovereigntyOver'.", 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/MXGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/MXGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/MXGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 EDM Council, Inc.', 'Copyright (c) 2020-2025 Object Management Group, Inc.'}
+€fibo_be_ge_mxj[FederalGovernmentOfMexico].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederalGovernment]}
+-[-].€rdfs[label].{('Federal Government of Mexico'.Langue.en), ('Gobierno Federal de México'.Langue.es_MX)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/MXGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.gob.mx/'~V
+-[-].€skos[definition].'federal presidential constitutional republic with shared sovereignty over the republic with the governments of the 31 individual Mexican states, which functions per the Constitution of the United Mexican States'
+-[-].€cmns_av[synonym].('Gobierno de la República'.Langue.es_MX)
+-[-].€cmns_rga[governs].€lcc_3166_1[Mexico]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_mxj[MexicanJurisdiction]
+€fibo_be_ge_mxj[MexicanEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederatedSovereignty]}
+-[-].€rdfs[label].'Mexican entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/MXGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.gob.mx/'~V
+-[-].€skos[definition].'federated sovereignty and polity that is Mexico'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Mexico]
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].{€lcc_3166_2_mx[Aguascalientes], €lcc_3166_2_mx[BajaCalifornia], €lcc_3166_2_mx[BajaCaliforniaSur], €lcc_3166_2_mx[Campeche], €lcc_3166_2_mx[Chiapas], €lcc_3166_2_mx[Chihuahua], €lcc_3166_2_mx[CiudadDeMexico], €lcc_3166_2_mx[CoahuilaDeZaragoza], €lcc_3166_2_mx[Colima], €lcc_3166_2_mx[Durango], €lcc_3166_2_mx[Guanajuato], €lcc_3166_2_mx[Guerrero], €lcc_3166_2_mx[Hidalgo], €lcc_3166_2_mx[Jalisco], €lcc_3166_2_mx[Mexico], €lcc_3166_2_mx[MichoacanDeOcampo], €lcc_3166_2_mx[Morelos], €lcc_3166_2_mx[Nayarit], €lcc_3166_2_mx[NuevoLeon], €lcc_3166_2_mx[Oaxaca], €lcc_3166_2_mx[Puebla], €lcc_3166_2_mx[Queretaro], €lcc_3166_2_mx[QuintanaRoo], €lcc_3166_2_mx[SanLuisPotosi], €lcc_3166_2_mx[Sinaloa], €lcc_3166_2_mx[Sonora], €lcc_3166_2_mx[Tabasco], €lcc_3166_2_mx[Tamaulipas], €lcc_3166_2_mx[Tlaxcala], €lcc_3166_2_mx[VeracruzDeIgnacioDeLaLlave], €lcc_3166_2_mx[Yucatan], €lcc_3166_2_mx[Zacatecas]}
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_mxj[FederalGovernmentOfMexico]
+€fibo_be_ge_mxj[MexicanJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'Mexican jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/MXGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.scjn.gob.mx/'~V
+-[-].€skos[definition].'jurisdiction of the Supreme Court of Justice of the Nation, including the system of courts that interprets and applies the law at the federal level in Mexico'
+-[-].€cmns_av[explanatoryNote]."The Supreme Court of Justice of the Nation (SCJN) is the Mexican institution serving as the country's federal high court and the spearhead organisation for the judiciary of the Mexican Federal Government. It consists of eleven magistrates, known as ministers of the court, one of whom is designated the court's president."~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Mexico]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_mxj[FederalGovernmentOfMexico]

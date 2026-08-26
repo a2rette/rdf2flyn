@@ -1,0 +1,1134 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/
+
+$fibo_fbc_dae_dbt[€_Lie]=Site.Ontology.'fibo-fbc-dae-dbt'~T
+$fibo_fbc_dae_dbt[€_Lie]='fibo-fbc-dae-dbt'~T.Class.{Accrual, AccruedInterest, Amortization, AmortizationSchedule, Borrower, BorrowerIdentificationScheme, BorrowerIdentifier, BorrowingCapacity, CapitalLease, Collateral, CollateralValueAsOfDate, CommittedCreditFacility, CommittedSubFacility, CreditAgreement, CreditAgreementRepaidAtMaturity, CreditAgreementRepaidPeriodically, CreditEnhancementAgreement, CreditEnhancementBeneficiary, CreditFacility, Creditor, DayCountConvention, Debt, DebtTerms, Debtor, ExplicitContractEventSchedule, FixedInterestRate, FloatingInterestRate, FullAmortization, Interest, InterestCalculation, InterestCalculationSchedule, InterestPayment, InterestPaymentSchedule, InterestPaymentTerms, InterestRateReset, InterestRateResetSchedule, InterestRateSettingEvent, Lease, Lender, ManagedInterestRate, MotorVehicleLease, NegativeAmortization, NonPhysicalCollateral, PartialAmortization, PhysicalCollateral, Principal, PrincipalPayment, PrincipalPaymentSchedule, PrincipalRepaymentTerms, ProjectedContractEventSchedule, RateResetTimeOfDay, RetailCreditFacility, RevolvingLineOfCredit, SecurityAgreement, SubFacility, UncommittedCreditFacility, UncommittedSubFacility, VariableInterestRate}
+$fibo_fbc_dae_dbt[€_Lie]='fibo-fbc-dae-dbt'~T.Individual.{'DayCountConvention-30360BondBasis'~T, 'DayCountConvention-30360US'~T, 'DayCountConvention-30365'~T, 'DayCountConvention-30E360'~T, 'DayCountConvention-30E360ISDA'~T, 'DayCountConvention-Actual360'~T, 'DayCountConvention-Actual365Fixed'~T, 'DayCountConvention-ActualActualICMA'~T, 'DayCountConvention-ActualActualISDA'~T}
+$fibo_fbc_dae_dbt[€_Lie]='fibo-fbc-dae-dbt'~T.Property.{governsPaymentOf, hasAccrualBasis, hasAmountOfCreditExtended, hasAnticipatedNumberOfPayments, hasAvailableAmount, hasBorrower, hasCompoundingFrequency, hasCreditLimit, hasDebtAmount, hasDenomination, hasFinalInterestPaymentDate, hasInitialExchangeDate, hasInitialInterestAccrualDate, hasInitialInterestPaymentDate, hasInitialPrincipalPaymentDate, hasInterestPaymentDay, hasInterestPaymentFrequency, hasInterestRate, hasInterestRateCap, hasLender, hasMaturityDate, hasMaximumAdvanceAmount, hasOriginalTimeToMaturity, hasOutstandingAmount, hasPrincipal, hasPrincipalPaymentDay, hasPrincipalPaymentFrequency, hasPrincipalRepaymentDate, isAmortizationOf, isBasedOn, isCollateralizationOf, isCollateralizedBy, isInterestOn, isOwed, isOwedBy, isOwedTo, isPrincipalOf, owes}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='fibo-fnd-dt-fd'~T.$type~T.$nom~T, $fibo_fnd_dt_fd[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-fnd-pas-psch'~T.$type~T.$nom~T, $fibo_fnd_pas_psch[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='fibo-fnd-pas-pas'~T.$type~T.$nom~T, $fibo_fnd_pas_pas[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='fibo-fnd-pty-pty'~T.$type~T.$nom~T, $fibo_fnd_pty_pty[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='fibo-fnd-arr-asmt'~T.$type~T.$nom~T, $fibo_fnd_arr_asmt[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-fnd-oac-own'~T.$type~T.$nom~T, $fibo_fnd_oac_own[€nom]=€id}
+{$id='fibo-fnd-agr-agr'~T.$type~T.$nom~T, $fibo_fnd_agr_agr[€nom]=€id}
+{$id='fibo-fnd-dt-bd'~T.$type~T.$nom~T, $fibo_fnd_dt_bd[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-fnd-dt-oc'~T.$type~T.$nom~T, $fibo_fnd_dt_oc[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fbc-dae-dbt'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Debt Ontology'
+-.€dcterms[abstract].'This ontology defines concepts that are common to all debt instruments, such as debt, borrower, lender, debtor, creditor, interest, principal, and the like. It is designed to be used by various other FIBO specifications, including but not limited to SEC/Debt and LOAN.'~X
+-.€dcterms[license]."Copyright (c) 2016-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2016-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Agreements/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Assessments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/BusinessDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/Occurrences/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Law/LegalCapacity/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Ownership/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Parties/Parties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/ProductsAndServices/PaymentsAndSchedules/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/ProductsAndServices/ProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt.rdf version of the ontology was modified to correct a typo in the definition of hasAnticipatedNumberOfPayments (GitHub-2154).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt.rdf version of the ontology was modified to eliminate long-time deprecated elements (FND-399).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt.rdf version of the ontology was modified to reflect migration of concepts from accounting equity to ownership in FND (FND-409).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt.rdf version of the ontology was modified to replace hasConstituent with hasMember for better semantic consistency (FND-396).', "The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt.rdf version of this ontology was extended to incorporate the concept of a lease.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt.rdf version of this ontology was modified to add concepts related to credit enhancement agreements (DER-55a), and to eliminate certain constructs that are redundant and will never be materialized to reduce the number of nodes required for various contract-related constructs (FND-391).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt.rdf version of this ontology was modified to add initial exchange date to any credit agreement.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt.rdf version of this ontology was modified to add several properties needed to define certain credit facilities (FBC-324) and replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt.rdf version of this ontology was modified to add the currency pertinent to a credit agreement (DER-55).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt.rdf version of this ontology was modified to add the starting point value of some collateral when it was acquired (DER-138) and to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt.rdf version of this ontology was modified to address a punning issue due to the use of hasMethod as the parent property for hasAccrualBasis that was not detected before the latest Commons ontologies were posted to the OMG site.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt.rdf version of this ontology was modified to include a definition for accrued interest, needed for pricing, and correct certain process (methodology) issues in the class hierarchy (SEC-185).'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt.rdf version of this ontology was modified to include a synonym of 'has dated date' for 'has initial interest accrual date' (FBC-322), to move the definition of promissory note to financial instruments and clarify the definitions of collateral and collateral agreement(LOAN-168), and to add a use of proceeds provision, optionally, to any credit agreement (LOAN-169)."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt.rdf version of this ontology was modified to incorporate certain general debt schedule terms that were previously in more specific ontologies (FBC-317).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt.rdf version of this ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/ version of this ontology was added to the FBC domain via the FIBO 2.0 RFC in support of several FIBO debt-oriented initiatives.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/ version of this ontology was modified to (1) add concepts including credit agreement whose principal is repaid at maturity and those whose principal is repaid over the course of the agreement, (2) move properties related to maturity to this ontology from FinancialInstruments and restructure the relationship between these two ontologies, (3) add the concept of a borrower identifier and the related scheme, (4) add the concept of an interest rate cap as a potential provision with respect to interest rate terms, and (5) clarified the definition of promissory note.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/ version of this ontology was modified to add more detailed schedule information to support management of the various kinds of events that can impact a given contract as well as the concept of a revolving line of credit.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/ version of this ontology was modified to add several common day count conventions used to calculate the amount of accrued interest or the present value when the next coupon payment is less than a full coupon period away, to support collateral agreements such as deeds of trust, UCC filings and the like, to add the concept of a rate reset time of day, to eliminate duplication of concepts in LCC, to simplify addresses, and to merge countries with locations.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/ version of this ontology was modified to address text formatting issues uncovered by hygiene testing.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/ version of this ontology was modified to make redemption provision a child of contractual commitment and move it to financial instruments, as such provisions apply to preferred shares and other instruments in addition to debt.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/ version of this ontology was modified to move the concept of an extension provision from Debt to Contracts to support representation of preferred shares and other extendable contracts, eliminate remaining circular definitions, integrate concepts defining credit facilities, and refine the concept of collateral to differentiate collateral that is real property from financial assets such as cash, various accounts, securities, and receivables.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/ version of this ontology was modified to use the generic statistical measures and measurements now in FND.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2016-2025 Object Management Group, Inc.', 'Copyright (c) 2016-2026 EDM Association dba EDM Council, Inc.'}
+€fibo_fbc_dae_dbt[Accrual].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_rlcmp[Role]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[onClass].€fibo_fbc_dae_dbt[Interest],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[Accrual].€rdfs[label].'accrual'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'the process of accumulating interest or other income that has been earned but not paid'
+-[-].€cmns_av[explanatoryNote].'There are legal contractual terms for the accrual of interest, as distinct from the payment of interest.'
+€fibo_fbc_dae_dbt[AccruedInterest].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[Interest]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_fd[hasAsOfDate],
+	€owl[someValuesFrom].€cmns_dt[ExplicitDate]
+	})
+€fibo_fbc_dae_dbt[AccruedInterest].€rdfs[label].('accrued interest'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'amount of interest that has been incurred, as of a specific date, on a loan or other financial obligation but has not yet been paid out'
+-[-].€cmns_av[explanatoryNote].('Accrued interest refers to the interest that has accumulated on a bond or other financial obligation since the last interest payment up to, but not including, the settlement date. This interest is earned over time but not yet paid out to the bondholder, for example. If this is a dirty price, this is the amount of accrued interest that is included in the price. This is therefore passed on to the purchaser of the bond or debt instrument.'~X.Langue.en)
+€fibo_fbc_dae_dbt[Amortization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_rlcmp[Role]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isAmortizationOf],
+	€owl[onClass].€fibo_fbc_dae_dbt[Debt],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[Amortization].€rdfs[label].'amortization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'the process of reduction of debt or other costs through periodic charges to assets or liabilities, such as through principal payments on mortgages'
+€fibo_fbc_dae_dbt[AmortizationSchedule].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_dae_dbt[ProjectedContractEventSchedule], €fibo_fnd_pas_psch[PaymentSchedule]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_fbc_dae_dbt[InterestPaymentSchedule],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[AmortizationSchedule].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_fbc_dae_dbt[PrincipalPaymentSchedule],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[AmortizationSchedule].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[embodies],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[Amortization]
+	})
+€fibo_fbc_dae_dbt[AmortizationSchedule].€rdfs[label].'amortization schedule'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'schedule of periodic payments (repayment installments) that specify changes in the balance of the debt over time'
+-[-].€cmns_av[explanatoryNote].'Payments are divided into equal amounts for the duration of the loan or debt instrument, making it the simplest repayment model. A greater amount of the payment is applied to interest at the beginning of the amortization schedule, while more money is applied to principal at the end.'~X
+€fibo_fbc_dae_dbt[Borrower].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_dae_dbt[Debtor], €fibo_fnd_agr_ctr[ContractParty], €fibo_fnd_pas_pas[Customer]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[owes],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[Debt]
+	})
+€fibo_fbc_dae_dbt[Borrower].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[someValuesFrom].€fibo_fbc_dae_dbt[CreditAgreement]
+		})
+	})
+€fibo_fbc_dae_dbt[Borrower].€rdfs[label].'borrower'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'party to a credit agreement that is obligated to repay the amount borrowed (principal) with interest and other fees according to the terms of the instrument'
+€fibo_fbc_dae_dbt[BorrowerIdentificationScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pty_pty[PartyRoleIdentificationScheme]
+-[-].€rdfs[label].'borrower identification scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[seeAlso].'https://www.fincen.gov/resources/statutes-regulations/guidance/guidance-customer-identification-regulations-financial'~V
+-[-].€skos[definition].'system for allocating identifiers to borrowers'
+-[-].€cmns_av[explanatoryNote].'Many banks and other financial institutions have internal systems for assigning identifiers to borrowers. In the United States, larger banks may use a Customer Information File (CIF) number, assigned as a part of their federally mandated Customer Information Program (CIP).'~X
+€fibo_fbc_dae_dbt[BorrowerIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pty_pty[PartyRoleIdentifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fbc_dae_dbt[Borrower],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_dae_dbt[BorrowerIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[onClass].€fibo_fbc_dae_dbt[BorrowerIdentificationScheme],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_dae_dbt[BorrowerIdentifier].€rdfs[label].'borrower identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[seeAlso].'https://www.fdic.gov/news/financial-institution-letters/1997/fil9786.pdf'~V
+-[-].€skos[definition].'sequence of characters, capable of uniquely identifying a borrower'
+-[-].€cmns_av[explanatoryNote].'A given identifier identifies a particular borrower with respect to at least some number of notes/facilities inside a particular institution according to some policy for minting identifiers. Optimally, there would be a single identifier for a given borrower, but due to operational issues, this is often not the case. A CIF number, or Customer Information File number, is used to link accounts across an institution to all notes/facilities owed by a given borrower.'~X
+€fibo_fbc_dae_dbt[BorrowingCapacity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isEvidencedBy],
+	€owl[someValuesFrom].€fibo_fnd_arr_asmt[AssessmentReport]
+	})
+€fibo_fbc_dae_dbt[BorrowingCapacity].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_asmt[hasDateOfAssessment],
+	€owl[someValuesFrom].€cmns_dt[ExplicitDate]
+	})
+€fibo_fbc_dae_dbt[BorrowingCapacity].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€cmns_org[LegalPerson]
+	})
+€fibo_fbc_dae_dbt[BorrowingCapacity].€rdfs[label].'borrowing capacity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'upper bound on the total amount of money that a lender believes a party has the ability to repay an obligation when due, as of some point in time'
+-[-].€cmns_av[explanatoryNote].'The notion of borrowing capacity is related to management decisions pertaining to credit, i.e., the creditworthiness of the borrower, loan amount, risk tolerance, and so forth, and may be reassessed from time to time depending on the type of credit agreement and regulatory requirements. Determining borrowing capacity is typically done as a part of loan origination, especially for residential mortgages.'~X
+€fibo_fbc_dae_dbt[CapitalLease].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[Lease]
+-[-].€rdfs[label].'capital lease'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition]."lease that must be reflected on an organization's balance sheet as an asset and as a corresponding liability"
+-[-].€cmns_av[explanatoryNote].'In the United States, such leases must be reported per Statement 13 of the Financial Accounting Standards Board. Generally, this applies to leases where the lessee acquires essentially all of the economic benefits and risks of the leased property.'
+-[-].€cmns_av[synonym].'financial lease'
+€fibo_fbc_dae_dbt[Collateral].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[Undergoer]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isCollateralizationOf],
+	€owl[onClass].€fibo_fnd_oac_own[Asset],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[Collateral].€rdfs[label].'collateral'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'something pledged as security to ensure fulfillment of an obligation to another party, to lend money, extend credit, or provision securities'
+€fibo_fbc_dae_dbt[CollateralValueAsOfDate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_asmt[AppraisedValue]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_asmt[hasDateOfAssessment],
+	€owl[someValuesFrom].€cmns_dt[ExplicitDate]
+	})
+€fibo_fbc_dae_dbt[CollateralValueAsOfDate].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_asmt[isEstimatedValueOf],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[Collateral]
+	})
+€fibo_fbc_dae_dbt[CollateralValueAsOfDate].€rdfs[label].'collateral value as of date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'appraised value of the collateral for an obligation as of a given date'
+€fibo_fbc_dae_dbt[CommittedCreditFacility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[CreditFacility]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[onClass].€fibo_fbc_dae_dbt[CommittedSubFacility],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[CommittedCreditFacility].€rdfs[label].('committed credit facility'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€owl[disjointWith].€fibo_fbc_dae_dbt[UncommittedCreditFacility]
+-[-].€skos[definition].('credit facility that is a confirmed source of financing for the borrower, as long as the borrower meets the conditions of the agreement'.Langue.en)
+€fibo_fbc_dae_dbt[CommittedSubFacility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[SubFacility]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isConstituentOf],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[CommittedCreditFacility]
+	})
+€fibo_fbc_dae_dbt[CommittedSubFacility].€rdfs[label].('committed sub-facility'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€owl[disjointWith].€fibo_fbc_dae_dbt[UncommittedSubFacility]
+-[-].€skos[definition].('contractually committed portion of a credit facility that is available to the borrower and may be associated with some specific collateral'.Langue.en)
+€fibo_fbc_dae_dbt[CreditAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[WrittenContract]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isCollateralizedBy],
+	€owl[onClass].€fibo_fbc_dae_dbt[Collateral],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[CreditAgreement].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_acc_cur[hasCurrency],
+	€owl[onClass].€fibo_fnd_acc_cur[Currency],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[CreditAgreement].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractualElement],
+	€owl[onClass].€fibo_fnd_agr_ctr[UseOfProceedsProvision],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[CreditAgreement].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasInitialExchangeDate],
+	€owl[onClass].€cmns_dt[ExplicitDate],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[CreditAgreement].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasMaturityDate],
+	€owl[onClass].€cmns_dt[ExplicitDate],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[CreditAgreement].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractParty],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[Creditor]
+	})
+€fibo_fbc_dae_dbt[CreditAgreement].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractParty],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[Debtor]
+	})
+€fibo_fbc_dae_dbt[CreditAgreement].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractualElement],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[DebtTerms]
+	})
+€fibo_fbc_dae_dbt[CreditAgreement].€rdfs[label].'credit agreement'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'contractual agreement in which a debtor receives something of value and typically agrees to repay the creditor by some date in the future, in some form (e.g., cash, securities, etc.), generally with interest'
+€fibo_fbc_dae_dbt[CreditAgreementRepaidAtMaturity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[CreditAgreement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasMaturityDate],
+	€owl[someValuesFrom].€cmns_dt[ExplicitDate]
+	})
+€fibo_fbc_dae_dbt[CreditAgreementRepaidAtMaturity].€rdfs[label].'credit agreement repaid at maturity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'credit agreement in which accrued interest may be periodically repaid or paid at maturity, but principal is paid at maturity'
+-[-].€skos[example].'The most common example of a credit agreement repaid at maturity is a bond.'
+€fibo_fbc_dae_dbt[CreditAgreementRepaidPeriodically].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[CreditAgreement]
+-[-].€rdfs[label].'credit agreement repaid periodically'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'credit agreement in which the principal and accrued interest may be periodically repaid or exchanged'
+-[-].€skos[example].'Examples include revolving lines of credit, commercial loans, construction loans, residential mortgages and so forth.'
+€fibo_fbc_dae_dbt[CreditEnhancementAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[CollateralAgreement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasBeneficiary],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[CreditEnhancementBeneficiary]
+	})
+€fibo_fbc_dae_dbt[CreditEnhancementAgreement].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isProvidedBy],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[ContractPrincipal]
+	})
+€fibo_fbc_dae_dbt[CreditEnhancementAgreement].€rdfs[label].('credit enhancement agreement'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].('collateral agreement that governs the exchange of collateral between parties to mitigate counterparty credit risk'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('A credit enhancement agreement ensures that collateral or a guarantee is established to secure obligations under the agreement. Features may include specification of the kinds of collateral or guarantee that may be used together with the relevant valuation methods, thresholds for the value of the collateral and haircuts applied based on mitigating market risk, margin requirements, dispute resolution with respect to collateral valuation and margin calls, and other operational details related to the transfer, substitution, and return of the collateral if established or posted.'~X.Langue.en)
+-[-].€cmns_av[synonym].{('collateralization'.Langue.en), ('credit support agreement'.Langue.en), ('financial collateral arrangement'.Langue.en), ('margin arrangement'.Langue.en)}
+€fibo_fbc_dae_dbt[CreditEnhancementBeneficiary].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_agr_agr[Beneficiary], €fibo_fnd_agr_ctr[Counterparty]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[onClass].€fibo_fbc_dae_dbt[CreditEnhancementAgreement],
+		€owl[minQualifiedCardinality].'0'~E
+		})
+	})
+€fibo_fbc_dae_dbt[CreditEnhancementBeneficiary].€rdfs[label].('credit enhancement beneficiary'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].('party that benefits from the collateral or guarantee established under the agreement, i.e., that is protected against counterparty credit risk because the collateral or guarantee serves as security for the obligation(s) owed to them'.Langue.en)
+€fibo_fbc_dae_dbt[CreditFacility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[CreditAgreementRepaidPeriodically]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[onClass].€fibo_fbc_dae_dbt[SubFacility],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[CreditFacility].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractualElement],
+	€owl[onClass].€fibo_fnd_agr_ctr[ConditionPrecedent],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[CreditFacility].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_acc_cur[hasMonetaryAmount],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[MonetaryAmount]
+	})
+€fibo_fbc_dae_dbt[CreditFacility].€rdfs[label].('credit facility'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].('credit agreement that allows the borrower to periodically take out money over an extended period of time rather than reapplying for a loan every time they need funds'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Credit facilities include revolving loans/lines of credit, committed facilities, letters of credit, and most retail credit accounts. They may define sub-facilities to which the lender is prepared to commit for specific purposes.'.Langue.en)
+-[-].€cmns_av[synonym].('master commitment'.Langue.en)
+€fibo_fbc_dae_dbt[Creditor].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_agr[Obligee]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[allValuesFrom].€cmns_org[LegalPerson]
+	})
+€fibo_fbc_dae_dbt[Creditor].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isOwed],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[Debt]
+	})
+€fibo_fbc_dae_dbt[Creditor].€rdfs[label].'creditor'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'a party to whom an obligation, such as an amount of money, or good, or performance of some service exists'
+€fibo_fbc_dae_dbt[DayCountConvention].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_dt_bd[BusinessRecurrenceIntervalConvention], €cmns_qtu[Expression]}
+-[-].€rdfs[label].'day-count convention'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'a business recurrence interval convention that is used to calculate the number of days in an interest payment, which applies to the amount of accrued interest or the present value for debt instruments'
+-[-].€cmns_av[explanatoryNote].'Day-count conventions apply to swaps, mortgages and forward rate agreements as well as bonds, each of which has its own day-count convention, which varies depending on the type of instrument, whether the interest rate is fixed or floating, and the country of issuance. Among the most common conventions are 30/360 or 365, actual/360 or 365, and actual/actual. A 30/360 convention assumes 30 days in a month and 360 days in a year. An actual/360 convention assumes the actual number of days in the given month and 360 days in the year. An actual/ actual convention uses the actual number of days in the given interest period and year.'~X
+€fibo_fbc_dae_dbt['DayCountConvention-30360BondBasis'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_dae_dbt[DayCountConvention]}
+-[-].€rdfs[label].'day-count convention 30/360 bond basis'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'day-count convention that uses 30 days in a month and 360 days in a year for calculating interest payments'
+-[-].€cmns_av[explanatoryNote].'See ISDA 2006 Section 4.16(f), https://web.archive.org/web/20140913145444/http://www.hsbcnet.com/gbm/attachments/standalone/2006-isda-definitions.pdf for more details on the calculation.'
+-[-].€cmns_av[synonym].'30A/360'
+€fibo_fbc_dae_dbt['DayCountConvention-30360US'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_dae_dbt[DayCountConvention]}
+-[-].€rdfs[label].'day-count convention 30/360 US'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'day-count convention that uses 30 days in a month and 360 days in a year for calculating interest payments'
+-[-].€cmns_av[explanatoryNote].{'See ISDA 2006 Section 4.16(f), https://web.archive.org/web/20140913145444/http://www.hsbcnet.com/gbm/attachments/standalone/2006-isda-definitions.pdf for more details on the calculation.', "This convention is used for US corporate bonds and many US agency issues. It is most commonly referred to as '30/360', but the term '30/360' may also refer to any of the other conventions of this class, depending on the context. See ISDA 2006 Section 4.16(f), https://web.archive.org/web/20140913145444/http://www.hsbcnet.com/gbm/attachments/standalone/2006-isda-definitions.pdf for more details on the calculation"~X}
+-[-].€cmns_av[synonym].'30/360'
+€fibo_fbc_dae_dbt['DayCountConvention-30365'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_dae_dbt[DayCountConvention]}
+-[-].€rdfs[label].'day-count convention 30/365'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'day-count convention that uses 30 days in a month and 365 days in a year for calculating interest payments'
+€fibo_fbc_dae_dbt['DayCountConvention-30E360'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_dae_dbt[DayCountConvention]}
+-[-].€rdfs[label].'day-count convention 30E/360'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'day-count convention that uses 30 days in a month and 360 days in a year for calculating interest payments'
+-[-].€cmns_av[explanatoryNote].'See ICMA Rule 251.1(ii), 251.2, and ISDA 2006 Section 4.16(g), https://web.archive.org/web/20140913145444/http://www.hsbcnet.com/gbm/attachments/standalone/2006-isda-definitions.pdf for more details on the calculation.'
+-[-].€cmns_av[synonym].{'30/360 ICMA', '30S/360', 'Eurobond basis (ISDA 2006)', 'Special German'}
+€fibo_fbc_dae_dbt['DayCountConvention-30E360ISDA'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_dae_dbt[DayCountConvention]}
+-[-].€rdfs[label].'day-count convention 30E/360 ISDA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'day-count convention that uses 30 days in a month and 360 days in a year for calculating interest payments'
+-[-].€cmns_av[explanatoryNote].'See ISDA 2006 Section 4.16(h), https://web.archive.org/web/20140913145444/http://www.hsbcnet.com/gbm/attachments/standalone/2006-isda-definitions.pdf for more details on the calculation.'
+-[-].€cmns_av[synonym].{'30/360 ICMA', 'Eurobond basis (ISDA 2006)', 'German'}
+€fibo_fbc_dae_dbt['DayCountConvention-Actual360'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_dae_dbt[DayCountConvention]}
+-[-].€rdfs[label].'day-count convention actual/360'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'day-count convention that uses the actual number of days in each month and 360 days in a year for calculating interest payments'
+-[-].€cmns_av[explanatoryNote].{'See ICMA Rule 251.1(i) (not sterling), ISDA 2006 Section 4.16(e), https://web.archive.org/web/20140913145444/http://www.hsbcnet.com/gbm/attachments/standalone/2006-isda-definitions.pdf for more details on the calculation.', 'This convention is used in money markets for short-term lending of currencies, including the US dollar and Euro, and is applied in ESCB monetary policy operations. It is the convention used with repurchase agreements.'}
+-[-].€cmns_av[synonym].{'French', 'a/360', 'act/360'}
+€fibo_fbc_dae_dbt['DayCountConvention-Actual365Fixed'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_dae_dbt[DayCountConvention]}
+-[-].€rdfs[label].'day-count convention actual/365 fixed'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'day-count convention that uses the actual number of days in each month and 365 days in a year for calculating interest payments'
+-[-].€cmns_av[explanatoryNote].'See ISDA 2006 Section 4.16(d), https://web.archive.org/web/20140913145444/http://www.hsbcnet.com/gbm/attachments/standalone/2006-isda-definitions.pdf for more details on the calculation.'
+-[-].€cmns_av[synonym].{'English', 'a/365 fixed', 'a/365f', 'act/365 fixed'}
+€fibo_fbc_dae_dbt['DayCountConvention-ActualActualICMA'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_dae_dbt[DayCountConvention]}
+-[-].€rdfs[label].'day-count convention actual/actual ICMA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'day-count convention that uses the actual number of days in each month and actual number of days in that year for calculating interest payments'
+-[-].€cmns_av[explanatoryNote].{'See ICMA Rule 251.1(iii), ISDA 2006 Section 4.16(c), https://web.archive.org/web/20140913145444/http://www.hsbcnet.com/gbm/attachments/standalone/2006-isda-definitions.pdf for more details on the calculation.', 'This method ensures that all coupon payments are always for the same amount. It also ensures that all days in a coupon period are valued equally. This is the convention used for US Treasury bonds and notes, among other securities.'}
+-[-].€cmns_av[synonym].{'ISMA-99', 'act/act ICMA', 'act/act ISMA', 'actual/actual'}
+€fibo_fbc_dae_dbt['DayCountConvention-ActualActualISDA'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_dae_dbt[DayCountConvention]}
+-[-].€rdfs[label].'day-count convention actual/actual ISDA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'day-count convention that uses the actual number of days in each month and actual number of days in that year for calculating interest payments'
+-[-].€cmns_av[explanatoryNote].{'See ISDA 2006 Section 4.16(b), https://web.archive.org/web/20140913145444/http://www.hsbcnet.com/gbm/attachments/standalone/2006-isda-definitions.pdf for more details on the calculation.', 'This convention accounts for days in the period based on the portion in a leap year and the portion in a non-leap year.'}
+-[-].€cmns_av[synonym].{'act/365', 'act/act', 'actual/365', 'actual/actual'}
+€fibo_fbc_dae_dbt[Debt].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_agr[Commitment]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isOwedBy],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[Debtor]
+	})
+€fibo_fbc_dae_dbt[Debt].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isOwedTo],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[Creditor]
+	})
+€fibo_fbc_dae_dbt[Debt].€rdfs[label].'debt'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'obligation to pay something, such as an amount of money, good, service, or instrument'
+-[-].€cmns_av[explanatoryNote].'In cases where the debtor and payer are the same legal person, then a debt is equivalent to a payment obligation.'
+€fibo_fbc_dae_dbt[DebtTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractualCommitment]
+-[-].€rdfs[label].'debt terms'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'contract terms that specify the formal rights and obligations of borrower and lender under a contract in which funds are lent from the one party to the other'
+-[-].€cmns_av[explanatoryNote].'These may be terms in a loan contract (including for example a mortgage contract) or they may be the contractual terms of a debt security.'
+€fibo_fbc_dae_dbt[Debtor].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_agr[Obligor]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[allValuesFrom].€cmns_org[LegalPerson]
+	})
+€fibo_fbc_dae_dbt[Debtor].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[owes],
+	€owl[onClass].€fibo_fbc_dae_dbt[Debt],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[Debtor].€rdfs[label].'debtor'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'a party that owes a debt or other obligation to another party'
+€fibo_fbc_dae_dbt[ExplicitContractEventSchedule].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_fd[AdHocSchedule]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[CreditAgreement]
+	})
+€fibo_fbc_dae_dbt[ExplicitContractEventSchedule].€rdfs[label].'explicit contract event schedule'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'schedule of events, including but not limited to payment events, rate reset events and others that will occur over the lifetime of the credit agreement'
+-[-].€cmns_av[explanatoryNote].'This is a schedule of actual dates and events that are terms of the contract.'
+€fibo_fbc_dae_dbt[FixedInterestRate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_acc_cur[InterestRate]
+-[-].€rdfs[label].'fixed interest rate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'interest rate that does not fluctuate over the lifetime of a loan or other debt instrument'
+€fibo_fbc_dae_dbt[FloatingInterestRate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[VariableInterestRate]
+-[-].€rdfs[label].'floating interest rate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[seeAlso].'http://recomparison.com/comparisons/100975/floating-vs-variable-vs-adjustable-interest-rate/'~V
+-[-].€skos[definition].'variable interest rate that is based on a specific index or benchmark rate'
+-[-].€skos[example].'Certain revolving credit, such as credit-card related debt, may adjust after a specified period of time to an absolute rate stated in the agreement (variable but not floating) rather than based on a benchmark rate (variable, floating).'
+-[-].€cmns_av[explanatoryNote].'The index used to determine the specific interest rate is generally included in the terms of the loan. In most cases, lenders will also charge a spread, or added percentage points on top of the established index rate. If a loan is billed as prime plus 2.5 percent, for a prime rate of 3.5 percent, the terms of the loan will require the borrower to pay off a 6 percent interest. Floating interest rates typically involve periodic reset dates for the loan, particularly when the index rate changes. Resets may also occur online at market predetermined intervals, with yearly adjustments being a common arrangement.'~X
+€fibo_fbc_dae_dbt[FullAmortization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[Amortization]
+-[-].€rdfs[label].'full amortization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'amortization in which the very last payment (which, if the schedule was calculated correctly, should be equal to all others) pays off all remaining principal and interest on the loan'
+€fibo_fbc_dae_dbt[Interest].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasInterestRate],
+	€owl[allValuesFrom].€fibo_fnd_acc_cur[InterestRate]
+	})
+€fibo_fbc_dae_dbt[Interest].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[hasDatePeriod],
+	€owl[allValuesFrom].€cmns_dt[DatePeriod]
+	})
+€fibo_fbc_dae_dbt[Interest].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isInterestOn],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[Debt]
+	})
+€fibo_fbc_dae_dbt[Interest].€rdfs[label].'interest'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition]."the cost of using credit, or another's money, expressed as a rate per period of time, payable by a debtor to a creditor in consideration of the credit extended to the debtor"
+€fibo_fbc_dae_dbt[InterestCalculation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[ContractLifecycleEventOccurrence], €fibo_fnd_dt_oc[Calculation]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasInterestRate],
+	€owl[onClass].€fibo_fnd_acc_cur[InterestRate],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_dae_dbt[InterestCalculation].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_acc_cur[hasMonetaryAmount],
+	€owl[onClass].€fibo_fnd_acc_cur[MonetaryAmount],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_dae_dbt[InterestCalculation].€rdfs[label].'interest calculation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'event reflecting the calculation of interest'
+€fibo_fbc_dae_dbt[InterestCalculationSchedule].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[ProjectedContractEventSchedule]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_oc[hasOccurrence],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[InterestCalculation]
+	})
+€fibo_fbc_dae_dbt[InterestCalculationSchedule].€rdfs[label].'interest calculation schedule'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'regular, contract-specific schedule including the dates on which interest is calculated'
+-[-].€cmns_av[explanatoryNote].'The dates may be fixed, or relative to the corresponding interest payment date. It may be the same as the payment date, in arrears, or forward looking to the next interest payment.'
+€fibo_fbc_dae_dbt[InterestPayment].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pas_psch[Payment]
+-[-].€rdfs[label].'interest payment'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'event reflecting the actual payment of interest'
+€fibo_fbc_dae_dbt[InterestPaymentSchedule].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_dae_dbt[ProjectedContractEventSchedule], €fibo_fnd_pas_psch[PaymentSchedule]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_oc[hasOccurrence],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[InterestPayment]
+	})
+€fibo_fbc_dae_dbt[InterestPaymentSchedule].€rdfs[label].'interest payment schedule'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'regular, contract-specific schedule including the dates on which interest is due to be paid'
+-[-].€cmns_av[explanatoryNote].'The dates may be fixed, or expressed as an offset of the calculation dates. Typically the payment dates are fixed and calculation dates are expressed as an offset, however.'
+€fibo_fbc_dae_dbt[InterestPaymentTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[DebtTerms]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasAccrualBasis],
+	€owl[onClass].€fibo_fbc_dae_dbt[DayCountConvention],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[InterestPaymentTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasInterestRate],
+	€owl[onClass].€fibo_fnd_acc_cur[InterestRate],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[InterestPaymentTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasInterestRateCap],
+	€owl[onClass].€fibo_fnd_acc_cur[InterestRate],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[InterestPaymentTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasInterestPaymentDay],
+	€owl[onClass].€fibo_fnd_dt_bd[DayOfMonth],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[InterestPaymentTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasCompoundingFrequency],
+	€owl[onClass].€fibo_fnd_dt_fd[RecurrenceInterval],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[InterestPaymentTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasInterestPaymentFrequency],
+	€owl[onClass].€fibo_fnd_dt_fd[RecurrenceInterval],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[InterestPaymentTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasInitialInterestAccrualDate],
+	€owl[onClass].€cmns_dt[Date],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[InterestPaymentTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasInitialInterestPaymentDate],
+	€owl[onClass].€cmns_dt[Date],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[InterestPaymentTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[governsPaymentOf],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[Interest]
+	})
+€fibo_fbc_dae_dbt[InterestPaymentTerms].€rdfs[label].'interest payment terms'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'contract terms for payment of interest on a debt'
+-[-].€cmns_av[explanatoryNote].{'Interest is usually payable on any outstanding principal amount, therefore interest relates to the amount of debt outstanding at any given point of time, not to the principal amount advanced at the time that the loan was advanced or the debt security issued (aside from the initial payment).'~X, 'Note that in most cases, the dates and payment frequencies for interest will coincide with the dates and payment frequencies related to the principal.'}
+€fibo_fbc_dae_dbt[InterestRateReset].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[InterestCalculation]
+-[-].€rdfs[label].'interest rate reset'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'event reflecting a potential adjustment to an interest rate, typically corresponding to a change in the underlying benchmark interest rate or index specified in the contract'
+-[-].€cmns_av[explanatoryNote].'Note that depending on the contract, a rate reset can occur daily or on some other timetable, and depending on the underlying benchmark, the actual rate may or may not change. Rate resets may be associated with variable interest rate loans, scheduled reset dates for loans and other debt instruments, for example, interest rate swaps, certain kinds of bonds, and the like. The date on which interest is (re)calculated may be an explicit or date relative.'~X
+€fibo_fbc_dae_dbt[InterestRateResetSchedule].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[ProjectedContractEventSchedule]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_oc[hasOccurrence],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[InterestRateReset]
+	})
+€fibo_fbc_dae_dbt[InterestRateResetSchedule].€rdfs[label].'interest rate reset schedule'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'regular, contract-specific schedule including the dates on which a rate reset, and corresponding actual rate, is recalculated'
+€fibo_fbc_dae_dbt[InterestRateSettingEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[InterestCalculation]
+-[-].€rdfs[label].'interest rate setting event'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'event on which an initial rate for a given contract is set, which may be relative the the occurrence of some other contract lifecycle event, such as the execution date'
+€fibo_fbc_dae_dbt[Lease].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[CreditAgreementRepaidPeriodically]
+-[-].€rdfs[label].'lease'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'credit agreement permitting the use of real estate, equipment or another asset, such as a vehicle, by the owner of that asset (the lessor) to a user (the lessee) for a specific period of time in return for payment as specified in the agreement'
+-[-].€cmns_av[explanatoryNote].'The lessor is the legal owner of the asset, while the lessee obtains the right to use the asset in return for rental payments. The lessee also agrees to abide by various conditions regarding their use of the property or equipment. For example, a person leasing a car may agree to the condition that the car will only be used for personal use.'~X
+-[-].€cmns_av[synonym].{'lease agreement', 'lease contract'}
+€fibo_fbc_dae_dbt[Lender].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_dae_dbt[Creditor], €fibo_fnd_agr_ctr[ContractParty]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[someValuesFrom].€fibo_fbc_dae_dbt[CreditAgreement]
+		})
+	})
+€fibo_fbc_dae_dbt[Lender].€rdfs[label].'lender'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'a party that extends credit or money to a borrower with the expectation of being repaid, usually with interest'
+€fibo_fbc_dae_dbt[ManagedInterestRate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[VariableInterestRate]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isManagedBy],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+	})
+€fibo_fbc_dae_dbt[ManagedInterestRate].€rdfs[label].'managed interest rate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'variable interest rate charged by a financial institution for borrowing that is not prescribed as a margin over base rate but is set from time to time by the institution'
+€fibo_fbc_dae_dbt[MotorVehicleLease].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[Lease]
+-[-].€rdfs[label].'motor vehicle lease'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'lease of a motor vehicle for a fixed period of time at an agreed amount of money'
+-[-].€cmns_av[explanatoryNote].'Motor vehicle leasing is commonly offered by dealers as an alternative to a vehicle purchase but is widely used by businesses as a method of acquiring (or having the use of) vehicles for business use, without the usually needed cash outlay. The key difference in a lease is that after the primary term (usually 2, 3 or 4 years) the vehicle has to either be returned to the leasing company or purchased for the residual value.'~X
+€fibo_fbc_dae_dbt[NegativeAmortization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[Amortization]
+-[-].€rdfs[label].'negative amortization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'amortization in which the payments made do not cover the interest due'
+€fibo_fbc_dae_dbt[NonPhysicalCollateral].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[Collateral]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isCollateralizationOf],
+	€owl[onClass].€fibo_fnd_oac_own[FinancialAsset],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[NonPhysicalCollateral].€rdfs[label].'non-physical collateral'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€owl[disjointWith].€fibo_fbc_dae_dbt[PhysicalCollateral]
+-[-].€skos[definition].'asset pledged as collateral that is a financial asset, rather than physical asset'
+-[-].€skos[example].'Examples of non-physical collateral include, but are not limited to, bank deposits, accounts receivable, stocks, bonds, other securities, and the like.'
+€fibo_fbc_dae_dbt[PartialAmortization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[Amortization]
+-[-].€rdfs[label].'partial amortization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'amortization in which the very last payment the last payment due may be a large balloon payment of all remaining principal and interest'
+€fibo_fbc_dae_dbt[PhysicalCollateral].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[Collateral]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isCollateralizationOf],
+	€owl[onClass].€fibo_fnd_oac_own[PhysicalAsset],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[PhysicalCollateral].€rdfs[label].'physical collateral'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'asset pledged as collateral that has a material form, i.e., is a physical asset of the obligor'
+-[-].€skos[example].'Examples of physical collateral include, but are not limited to, real estate, equipment, vehicles, spare parts, inventory, goods, supplies, fixtures, and leasehold improvements.'
+€fibo_fbc_dae_dbt[Principal].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Aspect]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_fnd_acc_cur[MonetaryAmount], €fibo_fnd_pas_pas[NegotiableCommodity]}
+	})
+€fibo_fbc_dae_dbt[Principal].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isPrincipalOf],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[Debt]
+	})
+€fibo_fbc_dae_dbt[Principal].€rdfs[label].'principal'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[seeAlso].'http://www.finra.org/investors/bond-glossary#p'~V
+-[-].€skos[definition].'with respect to a debt: the value of an obligation, such as a bond or loan, raised and that must be repaid at maturity; for investments: the original amount of money invested, separate from any associated interest, dividends or capital gains'
+€fibo_fbc_dae_dbt[PrincipalPayment].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pas_psch[Payment]
+-[-].€rdfs[label].'principal payment'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'event reflecting the actual payment of some amount of the principal of a debt'
+€fibo_fbc_dae_dbt[PrincipalPaymentSchedule].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_dae_dbt[ProjectedContractEventSchedule], €fibo_fnd_pas_psch[PaymentSchedule]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_oc[hasOccurrence],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[PrincipalPayment]
+	})
+€fibo_fbc_dae_dbt[PrincipalPaymentSchedule].€rdfs[label].'principal payment schedule'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'regular, contract-specific schedule including the dates on which some percentage or all of the principal is due to be (re)paid'
+-[-].€cmns_av[explanatoryNote].'The dates may be fixed, or expressed as an offset of the calculation dates. Typically the payment dates are fixed and calculation dates are expressed as an offset, however.'
+€fibo_fbc_dae_dbt[PrincipalRepaymentTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[DebtTerms]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasExtensionProvision],
+	€owl[onClass].€fibo_fnd_agr_ctr[ExtensionProvision],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€fibo_fbc_dae_dbt[PrincipalRepaymentTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasPrincipalPaymentDay],
+	€owl[onClass].€fibo_fnd_dt_bd[DayOfMonth],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[PrincipalRepaymentTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasPrincipalPaymentFrequency],
+	€owl[onClass].€fibo_fnd_dt_fd[RecurrenceInterval],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[PrincipalRepaymentTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasInitialPrincipalPaymentDate],
+	€owl[onClass].€cmns_dt[Date],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[PrincipalRepaymentTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasPrincipalRepaymentDate],
+	€owl[onClass].€cmns_dt[Date],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[PrincipalRepaymentTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[governsPaymentOf],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[Principal]
+	})
+€fibo_fbc_dae_dbt[PrincipalRepaymentTerms].€rdfs[label].'principal repayment terms'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'contract terms that specify requirements for repayment of the principal'
+€fibo_fbc_dae_dbt[ProjectedContractEventSchedule].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_fd[RegularSchedule]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[onClass].€fibo_fbc_dae_dbt[CreditAgreement],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[ProjectedContractEventSchedule].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasAnticipatedNumberOfPayments],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[someValuesFrom].€xsd[positiveInteger]
+	})
+€fibo_fbc_dae_dbt[ProjectedContractEventSchedule].€rdfs[label].'projected contract event schedule'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'schedule of events, including but not limited to anticipated payment events, rate reset events and others that are expected to occur over the lifetime of the contract'
+-[-].€cmns_av[explanatoryNote].'A projected schedule is a regular schedule that documents the anchor dates and frequency of occurrences, using rules, rather than providing an explicit list of dates. This method will project future event dates (transaction event dates), based on the frequencies specified and may be adjusted due to calendar restrictions and other rules to deal with holidays, weekends, and so forth in addition to contract-specific events.'~X
+€fibo_fbc_dae_dbt[RateResetTimeOfDay].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_dt[TimeOfDay]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_loc[hasBusinessCenter],
+	€owl[onClass].€cmns_loc[BusinessCenter],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[RateResetTimeOfDay].€rdfs[label].'rate reset time of day'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'time of day that an interest rate is reset, as indicated by some interest rate authority or market data provider'
+-[-].€skos[example].'Examples include certain rates published by the Federal Reserve Board in their H.15 schedule, which are published at 4:15 pm on business days that are not holidays in the US.'
+€fibo_fbc_dae_dbt[RetailCreditFacility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[CommittedCreditFacility]
+-[-].€rdfs[label].('retail credit facility'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].('credit facility that is a loan or line of credit used by retailers and real estate companies'.Langue.en)
+-[-].€skos[example].('Most consumer credit cards are retail credit facilities, for example.'.Langue.en)
+€fibo_fbc_dae_dbt[RevolvingLineOfCredit].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[CommittedCreditFacility]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isCollateralizedBy],
+	€owl[onClass].€fibo_fbc_dae_dbt[Collateral],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[RevolvingLineOfCredit].€rdfs[label].('revolving line of credit'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].('credit facility that enables the borrower to withdraw funds, repay, and withdraw again'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Revolving credit facilities are essentially lines of credit with variable interest rates.'.Langue.en)
+€fibo_fbc_dae_dbt[SecurityAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[CollateralAgreement]
+-[-].€rdfs[label].'security agreement'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'collateral agreement that grants a financial interest in some collateral to a party that is not an owner of that collateral, specifying terms including relative duties and rights, over and above those specified in the primary contract, regarding the disposition of the asset used as collateral'~X
+-[-].€skos[example].'Examples include deeds of trust and uniform commercial code (UCC) agreements.'
+-[-].€cmns_av[adaptedFrom].'ISO 20022'
+€fibo_fbc_dae_dbt[SubFacility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[WrittenContract]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isConstituentOf],
+	€owl[onClass].€fibo_fbc_dae_dbt[CreditFacility],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_dae_dbt[SubFacility].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_acc_cur[hasMonetaryAmount],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[MonetaryAmount]
+	})
+€fibo_fbc_dae_dbt[SubFacility].€rdfs[label].('sub-facility'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].('portion of a credit facility extended to the borrower for some purpose, possibly per some schedule specified in the facility'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Each sub-facility may have separate terms, and may be or include individual promissory notes, depending on the facility. The amount of associated with the individual sub-facilities sums to the total credit facility amount. Sub-facilities may, individually, have a stated purpose, such as to cover inventory, equipment, accounts receivable, working capital, letters of credit, and so forth.'~X.Langue.en)
+€fibo_fbc_dae_dbt[UncommittedCreditFacility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[CreditFacility]
+-[-].€rdfs[label].('uncommitted credit facility'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].('credit facility that has yet to be confirmed as a source of financing for the borrower'.Langue.en)
+€fibo_fbc_dae_dbt[UncommittedSubFacility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[SubFacility]
+-[-].€rdfs[label].('uncommitted sub-facility'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].('sub-facility that has yet to be confirmed as a source of financing for the borrower'.Langue.en)
+€fibo_fbc_dae_dbt[VariableInterestRate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_acc_cur[InterestRate]
+-[-].€rdfs[label].'variable interest rate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€owl[disjointWith].€fibo_fbc_dae_dbt[FixedInterestRate]
+-[-].€skos[definition].'an interest rate that is allowed to vary over the maturity of a loan or other debt instrument'
+-[-].€cmns_av[synonym].'adjustable rate'
+€fibo_fbc_dae_dbt[governsPaymentOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rga[governs]
+-[-].€rdfs[label].'governs payment of'
+-[-].€rdfs[domain].€fibo_fbc_dae_dbt[DebtTerms]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'links contractual terms embedded in a contract, such as interest or repayment terms to the element those terms apply to'
+€fibo_fbc_dae_dbt[hasAccrualBasis].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_dt_bd[hasBusinessRecurrenceIntervalConvention]
+-[-].€rdfs[label].'has accrual basis'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fbc_dae_dbt[DayCountConvention]
+-[-].€skos[definition].'identifies the convention that defines how interest accrues on something, that is the number of days in a month and days in a year that are counted when performing interest accrual calculations'
+€fibo_fbc_dae_dbt[hasAmountOfCreditExtended].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].'has amount of credit extended'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'specifies the gross amount of credit that has been provided to the borrower as of a given point in time with respect to a specific agreement (e.g. for line of credit)'
+€fibo_fbc_dae_dbt[hasAnticipatedNumberOfPayments].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_dt_fd[hasCount]
+-[-].€rdfs[label].'has anticipated number of payments'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€xsd[positiveInteger]
+-[-].€skos[definition].'specifies the number of payments promised per the terms of the contract over the lifetime of the contract assuming all payments are made'
+€fibo_fbc_dae_dbt[hasAvailableAmount].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].'has available amount'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].'indicates an amount of money available for an individual or organization to borrow'
+€fibo_fbc_dae_dbt[hasBorrower].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_agr_ctr[hasContractParty]
+-[-].€rdfs[label].'has borrower'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fbc_dae_dbt[Borrower]
+-[-].€skos[definition].'relates a contract, such as a debt instrument or credit agreement, to one or more parties that are incurring the debt'
+€fibo_fbc_dae_dbt[hasCompoundingFrequency].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_dt_fd[hasRecurrenceInterval]
+-[-].€rdfs[label].'has compounding frequency'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fnd_dt_fd[RecurrenceInterval]
+-[-].€skos[definition].'the frequency at which interest is added to the principal of the debt over the course of the agreement'
+€fibo_fbc_dae_dbt[hasCreditLimit].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].'has credit limit'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'specifies the maximum amount of credit that may be borrowed with respect to a specific agreement (e.g. for line of credit)'
+€fibo_fbc_dae_dbt[hasDebtAmount].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].'has debt amount'
+-[-].€rdfs[domain].€fibo_fbc_dae_dbt[CreditAgreement]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].'indicates the monetary amount of the debt'
+-[-].€cmns_av[explanatoryNote].'Represents the total debt amount including principal and interest'
+€fibo_fbc_dae_dbt[hasDenomination].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].'has denomination'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].'the face value of currency units, coins, or securities'
+€fibo_fbc_dae_dbt[hasFinalInterestPaymentDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasEndDate]
+-[-].€rdfs[label].'has final interest payment date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€cmns_dt[Date]
+-[-].€skos[definition].'the date on which the last interest payment is due'
+€fibo_fbc_dae_dbt[hasInitialExchangeDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€cmns_dt[hasExplicitDate], €cmns_dt[hasStartDate]}
+-[-].€rdfs[label].'has initial exchange date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].'indicates the specific date when the initial exchange of assets or funds takes place'
+-[-].€cmns_av[abbreviation].'IED'
+-[-].€cmns_av[explanatoryNote].'For a credit agreement, this is the initial funding date, such as the funding of the principal amount, or a portion thereof, but for other kinds of instruments, it may be something else. In the context of contracts related to swaps, options, or other derivative instruments, the initial exchange date marks the point where the parties legally commit to the terms of the agreement and exchange the initial required amounts.'~X
+€fibo_fbc_dae_dbt[hasInitialInterestAccrualDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasStartDate]
+-[-].€rdfs[label].'has initial interest accrual date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€cmns_dt[Date]
+-[-].€skos[definition].'the date from which interest begins to accrue'
+-[-].€cmns_av[synonym].'has dated date'
+€fibo_fbc_dae_dbt[hasInitialInterestPaymentDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasStartDate]
+-[-].€rdfs[label].'has initial interest payment date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€cmns_dt[Date]
+-[-].€skos[definition].'the date on which the first interest payment is due'
+€fibo_fbc_dae_dbt[hasInitialPrincipalPaymentDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasStartDate]
+-[-].€rdfs[label].'has initial principal payment date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€cmns_dt[Date]
+-[-].€skos[definition].'the date on which the first payment against the principal is due'
+€fibo_fbc_dae_dbt[hasInterestPaymentDay].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_dt_fd[hasRecurrenceInterval]
+-[-].€rdfs[label].'has interest payment day'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fnd_dt_fd[RecurrenceInterval]
+-[-].€skos[definition].'the day of the month on which interest payments must be made on the debt'
+€fibo_fbc_dae_dbt[hasInterestPaymentFrequency].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_dt_fd[hasRecurrenceInterval]
+-[-].€rdfs[label].'has interest payment frequency'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fnd_dt_fd[RecurrenceInterval]
+-[-].€skos[definition].'the frequency at which interest payments must be made on the debt'
+€fibo_fbc_dae_dbt[hasInterestRate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[hasQuantityValue]
+-[-].€rdfs[label].'has interest rate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[InterestRate]
+-[-].€skos[definition].'relates something, such as an agreement, or debt instrument, to the rate (typically annual) of interest that is to be paid by the debtor to the creditor on the debt'
+€fibo_fbc_dae_dbt[hasInterestRateCap].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fbc_dae_dbt[hasInterestRate]
+-[-].€rdfs[label].'has interest rate cap'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[InterestRate]
+-[-].€skos[definition].'relates something, such as an agreement, or debt instrument, to the upper bound (ceiling) rate (typically annual) of interest on variable-rate debt that is to be paid by the debtor to the creditor on the debt'
+€fibo_fbc_dae_dbt[hasLender].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_agr_ctr[hasContractParty]
+-[-].€rdfs[label].'has lender'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fbc_dae_dbt[Lender]
+-[-].€skos[definition].'relates a contract, such as a debt instrument or credit agreement, to one or more parties that are financing the debt'
+€fibo_fbc_dae_dbt[hasMaturityDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€cmns_dt[hasEndDate], €cmns_dt[hasExplicitDate]}
+-[-].€rdfs[label].'has maturity date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].'indicates the date on which the principal amount of an instrument is due to be repaid to the investor and interest or coupon payments stop, and/or the date on which the instrument may be redeemed'
+-[-].€cmns_av[explanatoryNote].'Maturity dates typically apply to debt instruments, such as notes, drafts, bonds, and other loans, but may also apply to preferred shares and other financial instruments.'
+€fibo_fbc_dae_dbt[hasMaximumAdvanceAmount].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].'has maximum advance amount'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'specifies the ceiling on the amount of credit that can be drawn by the borrower in a single request with respect to a specific agreement (e.g. for line of credit) within the specified credit limit'
+€fibo_fbc_dae_dbt[hasOriginalTimeToMaturity].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDuration]
+-[-].€rdfs[label].'has time to maturity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDuration]
+-[-].€skos[definition].'indicates the lifespan of credit agreement or offering, from the date of issuance to the scheduled maturity date'
+-[-].€cmns_av[synonym].'has term to maturity'
+€fibo_fbc_dae_dbt[hasOutstandingAmount].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].'has outstanding amount'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].'indicates an amount of money representing the principal, interest, or other amount owed at a specific point in time'
+€fibo_fbc_dae_dbt[hasPrincipal].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has principal'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fbc_dae_dbt[Principal]
+-[-].€skos[definition].'indicates the face value of an obligation, such as a bond or loan, that must be repaid at maturity, i.e., the base amount raised by a mortgage or other debt instrument'
+€fibo_fbc_dae_dbt[hasPrincipalPaymentDay].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_dt_fd[hasRecurrenceInterval]
+-[-].€rdfs[label].'has principal payment day'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fnd_dt_fd[RecurrenceInterval]
+-[-].€skos[definition].'the day of the month on which payments on the principal must be made'
+€fibo_fbc_dae_dbt[hasPrincipalPaymentFrequency].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_dt_fd[hasRecurrenceInterval]
+-[-].€rdfs[label].'has principal payment frequency'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fnd_dt_fd[RecurrenceInterval]
+-[-].€skos[definition].'the frequency at which payments on the principal must be made'
+€fibo_fbc_dae_dbt[hasPrincipalRepaymentDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasEndDate]
+-[-].€rdfs[label].'has principal repayment date'
+-[-].€rdfs[domain].€fibo_fbc_dae_dbt[PrincipalRepaymentTerms]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€cmns_dt[Date]
+-[-].€skos[definition].'relates an instrument to the date by which the principal must be repaid in full'
+-[-].€cmns_av[explanatoryNote].'Depending on the terms of the instrument (debt security, such as a bond, loan, etc.), this may be the date of a single payment of the debt principal or of the completion of scheduled partial redemption payments.'
+€fibo_fbc_dae_dbt[isAmortizationOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is amortization of'
+-[-].€rdfs[domain].€fibo_fbc_dae_dbt[Amortization]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'links the process of reduction of debt or other costs through periodic charges to the relevant asset or liability'
+€fibo_fbc_dae_dbt[isBasedOn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cxtdsg[appliesTo]
+-[-].€rdfs[label].'is based on'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'relates something to something else on which it rests, or that supports it in some way'
+€fibo_fbc_dae_dbt[isCollateralizationOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is collateralization of'
+-[-].€rdfs[domain].€fibo_fbc_dae_dbt[Collateral]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'relates some collateral to an agreement pledging the asset as security'
+€fibo_fbc_dae_dbt[isCollateralizedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is collateralized by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fbc_dae_dbt[Collateral]
+-[-].€skos[definition].'relates an agreement to an asset pledged as security'
+€fibo_fbc_dae_dbt[isInterestOn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is interest on'
+-[-].€rdfs[domain].€fibo_fbc_dae_dbt[Interest]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'links a monetary amount that is the cost of using credit to the debt that it applies to'
+€fibo_fbc_dae_dbt[isOwed].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is owed'
+-[-].€rdfs[domain].€fibo_fbc_dae_dbt[Creditor]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fbc_dae_dbt[Debt]
+-[-].€skos[definition].'links a creditor to a debt that is outstanding and payable to them'
+€fibo_fbc_dae_dbt[isOwedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is owed by'
+-[-].€rdfs[domain].€fibo_fbc_dae_dbt[Debt]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fbc_dae_dbt[Debtor]
+-[-].€owl[inverseOf].€fibo_fbc_dae_dbt[owes]
+-[-].€skos[definition].'links a debt to the party that owes it'
+€fibo_fbc_dae_dbt[isOwedTo].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is owed to'
+-[-].€rdfs[domain].€fibo_fbc_dae_dbt[Debt]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fbc_dae_dbt[Creditor]
+-[-].€skos[definition].'links a debt to the party to which it is payable'
+€fibo_fbc_dae_dbt[isPrincipalOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is principal of'
+-[-].€rdfs[domain].€fibo_fbc_dae_dbt[Principal]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€skos[definition].'links the value of a debt, excluding any interest or other costs of using credit, to the debt that it applies to'
+€fibo_fbc_dae_dbt[owes].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'owes'
+-[-].€rdfs[domain].€fibo_fbc_dae_dbt[Debtor]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/'~V
+-[-].€rdfs[range].€fibo_fbc_dae_dbt[Debt]
+-[-].€skos[definition].'links a party to a debt that they owe'
+€fibo_fnd_agr_ctr[CollateralAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isCollateralizedBy],
+	€owl[onClass].€fibo_fbc_dae_dbt[Collateral],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_agr_ctr[CollateralAgreement].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_asmt[hasEstimatedValue],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[MonetaryAmount]
+	})

@@ -1,0 +1,1947 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/
+
+$fibo_exmp_le_finst[€_Lie]=Site.Ontology.'fibo-exmp-le-finst'~T
+$fibo_exmp_le_finst[€_Lie]='fibo-exmp-le-finst'~T.Individual.{ABNAMROBank, ABNAMROBankNV, ABNAMROBankNVHeadquartersAddress, ABNAMROBankNVLegalAddress, ABNAMROBankNVLegalEntityIdentifierRegistryEntry, ABNAMROSecurities, ABNAMROSecuritiesHeadquartersAddress, ABNAMROSecuritiesLegalAddress, ABNAMROSecuritiesLegalEntityIdentifierRegistryEntry, 'ABNAMROSecuritiesUSALLC-US-DE'~T, 'BNPParibasUSAINC-US-DE'~T, BNYMellonNationalAssociation, 'BNYMellonNationalAssociation-US-DE'~T, BNYMellonNationalAssociationAddress, 'BNYMellonNationalAssociationBusinessEntityIdentifier-SD'~T, BNYMellonNationalAssociationBusinessIdentifierCode, BNYMellonNationalAssociationBusinessPartyPrefix, BNYMellonNationalAssociationBusinessPartySuffix, BNYMellonNationalAssociationDateEstablished, BNYMellonNationalAssociationDateInsured, BNYMellonNationalAssociationFDICCertificateNumber, BNYMellonNationalAssociationLegalEntityIdentifierRegistryEntry, BNYMellonNationalAssociationRSSDIdentifier, BNYMellonNationalAssociationRTN, BankOfAmericaEurope, BankOfAmericaEuropeEntity, BankOfAmericaEuropeHeadquartersAddress, BankOfAmericaEuropeLegalAddress, BankOfAmericaEuropeLegalEntityIdentifierRegistryEntry, BankOfAmericaNationalAssociation, 'BankOfAmericaNationalAssociation-US'~T, BankOfAmericaNationalAssociationDateEstablished, BankOfAmericaNationalAssociationDateInsured, BankOfAmericaNationalAssociationHeadquartersAddress, BankOfAmericaNationalAssociationLegalAddress, BankOfAmericaNationalAssociationLegalEntityIdentifierRegistryEntry, BankOfNewYorkMellonCorporation, 'BankOfNewYorkMellonCorporation-US-DE'~T, BankOfNewYorkMellonCorporationAddress, BankOfNewYorkMellonCorporationBusinessEntityIdentifier, BankOfNewYorkMellonCorporationIncorporationDate, BankOfNewYorkMellonCorporationLegalEntityIdentifierRegistryEntry, BankOfNewYorkMellonCorporationRSSDIdentifier, BankOfNewYorkMellonDateEstablished, BarclaysBank, BarclaysBankPlc, BarclaysBankPlcHeadquartersAddress, BarclaysBankPlcLegalAddress, BarclaysBankPlcLegalEntityIdentifierRegistryEntry, CitiCardsSouthDakotaAcceptanceCorp, 'CitiCardsSouthDakotaAcceptanceCorp-US-DE'~T, CitiCardsSouthDakotaAcceptanceCorpBusinessEntityIdentifier, CitiCardsSouthDakotaAcceptanceCorpHeadquartersAddress, CitiCardsSouthDakotaAcceptanceCorpIncorporationDate, CitiCardsSouthDakotaAcceptanceCorpOwnership, CitiCardsSouthDakotaAcceptanceCorpRSSDIdentifier, CitibankNA, 'CitibankNA-US-DE'~T, CitibankNABusinessEntityIdentifier, CitibankNADateEstablished, CitibankNADateInsured, CitibankNAFDICCertificateNumber, CitibankNAHeadquartersAddress, CitibankNAIncorporationDate, CitibankNALegalAddress, CitibankNALegalEntityIdentifierRegistryEntry, CitibankNAOwnership, CitibankNARSSDIdentifier, CitibankNARTN, CiticorpLLC, 'CiticorpLLC-US-DE'~T, CiticorpLLCBusinessEntityIdentifier, CiticorpLLCLegalEntityIdentifierRegistryEntry, CiticorpLLCOwnership, CiticorpLLCRSSDIdentifier, CiticorpLLCRegistrationDate, CitigroupInc, 'CitigroupInc-US-DE'~T, CitigroupIncBusinessEntityIdentifier, CitigroupIncHeadquartersAddress, CitigroupIncIncorporationDate, CitigroupIncLegalEntityIdentifierRegistryEntry, CitigroupIncRSSDIdentifier, Commerzbank, CommerzbankAG, CommerzbankAGHeadquartersAddress, CommerzbankAGLegalAddress, CommerzbankAGLegalEntityIdentifierRegistryEntry, 'DeutscheBankAktiengesellschaft-DE'~T, FMRLLC, 'FMRLLC-US-DE'~T, FMRLLCBusinessEntityIdentifier, FMRLLCDateEstablished, FMRLLCHeadquartersAddress, FMRLLCLegalEntityIdentifierRegistryEntry, FMRLLCRSSDIdentifier, 'GoldmanSachsAndCoLLC-US-NY'~T, INGBank, INGBankNV, INGBankNVHeadquartersAddress, INGBankNVLegalAddress, INGBankNVLegalEntityIdentifierRegistryEntry, JPMorganChaseAndCo, 'JPMorganChaseAndCo-US-DE'~T, JPMorganChaseAndCoBusinessEntityIdentifier, JPMorganChaseAndCoBusinessIdentifierCode, JPMorganChaseAndCoBusinessPartyPrefix, JPMorganChaseAndCoBusinessPartySuffix, JPMorganChaseAndCoHeadquartersAddress, JPMorganChaseAndCoIncorporationDate, JPMorganChaseAndCoLegalEntityIdentifierRegistryEntry, JPMorganChaseAndCoRSSDIdentifier, JPMorganChaseBankNationalAssociation, 'JPMorganChaseBankNationalAssociation-US'~T, JPMorganChaseBankNationalAssociationAddress, JPMorganChaseBankNationalAssociationBusinessEntityIdentifier, JPMorganChaseBankNationalAssociationBusinessIdentifierCode, JPMorganChaseBankNationalAssociationBusinessPartyPrefix, JPMorganChaseBankNationalAssociationBusinessPartySuffix, JPMorganChaseBankNationalAssociationDateEstablished, JPMorganChaseBankNationalAssociationDateInsured, JPMorganChaseBankNationalAssociationFDICCertificateNumber, JPMorganChaseBankNationalAssociationLegalEntityIdentifierRegistryEntry, JPMorganChaseBankNationalAssociationRSSDIdentifier, JPMorganChaseBankNationalAssociationRTN, JPMorganChaseBankNationalAssociationRegistrationDate, JPMorganSecurities, JPMorganSecuritiesPlc, JPMorganSecuritiesPlcHeadquartersAddress, JPMorganSecuritiesPlcLegalAddress, JPMorganSecuritiesPlcLegalEntityIdentifierRegistryEntry, MorganStanleyAndCoInternational, MorganStanleyAndCoInternationalPlc, MorganStanleyAndCoInternationalPlcHeadquartersAddress, MorganStanleyAndCoInternationalPlcLegalAddress, MorganStanleyAndCoInternationalPlcLegalEntityIdentifierRegistryEntry, MorganStanleyAndCoLLC, 'MorganStanleyAndCoLLC-US-DE'~T, MorganStanleyAndCoLLCHeadquartersAddress, MorganStanleyAndCoLLCLegalAddress, MorganStanleyAndCoLLCLegalEntityIdentifierRegistryEntry, NasdaqOMXGroup, NatWestMarkets, NatWestMarketsPlc, NatWestMarketsPlcHeadquartersAddress, NatWestMarketsPlcLegalAddress, NatWestMarketsPlcLegalEntityIdentifierRegistryEntry, PinnacleBank, 'PinnacleBank-US-CA'~T, PinnacleBankBusinessEntityIdentifier, PinnacleBankCaliforniaCertificateOfAuthority, PinnacleBankCaliforniaCertificateOfAuthorityIdentifier, PinnacleBankDateOfRegistration, PinnacleBankFDICCertificateNumber, PinnacleBankHeadquartersAddress, PinnacleBankLegalAddress, PinnacleBankRSSDIdentifier, PinnacleBankRTN, SocieteGenerale, SocieteGeneraleEntity, SocieteGeneraleHeadquartersAddress, SocieteGeneraleLegalAddress, SocieteGeneraleLegalEntityIdentifierRegistryEntry, StandardCharteredBank, StandardCharteredBankEntity, StandardCharteredBankHeadquartersAddress, StandardCharteredBankLegalAddress, StandardCharteredBankLegalEntityIdentifierRegistryEntry, 'StandardCharteredSecuritiesNorthAmericaLLC-US-DE'~T, StateStreetBankAndTrustCompany, 'StateStreetBankAndTrustCompany-US-MA'~T, StateStreetBankAndTrustCompanyBusinessEntityIdentifier, StateStreetBankAndTrustCompanyBusinessIdentifierCode, StateStreetBankAndTrustCompanyBusinessPartyPrefix, StateStreetBankAndTrustCompanyBusinessPartySuffix, StateStreetBankAndTrustCompanyDateEstablished, StateStreetBankAndTrustCompanyDateInsured, StateStreetBankAndTrustCompanyFDICCertificateNumber, StateStreetBankAndTrustCompanyLegalEntityIdentifierRegistryEntry, StateStreetBankAndTrustCompanyRSSDIdentifier, StateStreetBankAndTrustCompanyRTN, StateStreetBankAndTrustCompanyRegistrationDate, StateStreetCorporation, 'StateStreetCorporation-US-MA'~T, StateStreetCorporationBusinessEntityIdentifier, StateStreetCorporationHeadquartersAddress, StateStreetCorporationIncorporationDate, StateStreetCorporationLegalEntityIdentifierRegistryEntry, StateStreetCorporationRSSDIdentifier, WFCHoldingsLLC, 'WFCHoldingsLLC-US-DE'~T, WFCHoldingsLLCBusinessEntityIdentifier, WFCHoldingsLLCHeadquartersAddress, WFCHoldingsLLCIncorporationDate, WFCHoldingsLLCLegalEntityIdentifierRegistryEntry, WFCHoldingsLLCOwnership, WellsFargoAndCompany, 'WellsFargoAndCompany-US-DE'~T, WellsFargoAndCompanyBusinessEntityIdentifier, WellsFargoAndCompanyHeadquartersAddress, WellsFargoAndCompanyIncorporationDate, WellsFargoAndCompanyLegalEntityIdentifierRegistryEntry, WellsFargoAndCompanyRSSDIdentifier, WellsFargoBankNationalAssociation, 'WellsFargoBankNationalAssociation-US'~T, WellsFargoBankNationalAssociationBusinessIdentifierCode, WellsFargoBankNationalAssociationBusinessPartyPrefix, WellsFargoBankNationalAssociationBusinessPartySuffix, WellsFargoBankNationalAssociationDateEstablished, WellsFargoBankNationalAssociationDateInsured, WellsFargoBankNationalAssociationFDICCertificateNumber, WellsFargoBankNationalAssociationHeadquartersAddress, WellsFargoBankNationalAssociationLegalAddress, WellsFargoBankNationalAssociationLegalEntityIdentifierRegistryEntry, WellsFargoBankNationalAssociationOwnership, WellsFargoBankNationalAssociationRSSDIdentifier, WellsFargoBankNationalAssociationRTN}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='gleif-L1-data'~T.$type~T.$nom~T, $gleif_L1_data[€nom]=€id}
+{$id='fibo-be-le-lei'~T.$type~T.$nom~T, $fibo_be_le_lei[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-ra'~T.$type~T.$nom~T, $cmns_ra[€nom]=€id}
+{$id='fibo-fbc-fct-cra'~T.$type~T.$nom~T, $fibo_fbc_fct_cra[€nom]=€id}
+{$id='fibo-der-drc-bsc'~T.$type~T.$nom~T, $fibo_der_drc_bsc[€nom]=€id}
+{$id='fibo-der-drc-swp'~T.$type~T.$nom~T, $fibo_der_drc_swp[€nom]=€id}
+{$id='fibo-fbc-fct-fse'~T.$type~T.$nom~T, $fibo_fbc_fct_fse[€nom]=€id}
+{$id='fibo-fbc-fct-mkti'~T.$type~T.$nom~T, $fibo_fbc_fct_mkti[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='fibo-fbc-fct-eurga'~T.$type~T.$nom~T, $fibo_fbc_fct_eurga[€nom]=€id}
+{$id='fibo-be-le-cb'~T.$type~T.$nom~T, $fibo_be_le_cb[€nom]=€id}
+{$id='fibo-be-le-fbo'~T.$type~T.$nom~T, $fibo_be_le_fbo[€nom]=€id}
+{$id='fibo-fnd-plc-adr'~T.$type~T.$nom~T, $fibo_fnd_plc_adr[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='fibo-fbc-fct-bci'~T.$type~T.$nom~T, $fibo_fbc_fct_bci[€nom]=€id}
+{$id='fibo-fbc-fct-breg'~T.$type~T.$nom~T, $fibo_fbc_fct_breg[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-fbc-fct-usjrga'~T.$type~T.$nom~T, $fibo_fbc_fct_usjrga[€nom]=€id}
+{$id='lcc-3166-2-us'~T.$type~T.$nom~T, $lcc_3166_2_us[€nom]=€id}
+{$id='fibo-be-plc-plc'~T.$type~T.$nom~T, $fibo_be_plc_plc[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-fbc-fct-usfse'~T.$type~T.$nom~T, $fibo_fbc_fct_usfse[€nom]=€id}
+{$id='fibo-be-ge-usj'~T.$type~T.$nom~T, $fibo_be_ge_usj[€nom]=€id}
+{$id='fibo-be-oac-cctl'~T.$type~T.$nom~T, $fibo_be_oac_cctl[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-be-le-lp'~T.$type~T.$nom~T, $fibo_be_le_lp[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-be-oac-opty'~T.$type~T.$nom~T, $fibo_be_oac_opty[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='fibo-fbc-fct-rga'~T.$type~T.$nom~T, $fibo_fbc_fct_rga[€nom]=€id}
+{$id='fibo-fnd-law-lcap'~T.$type~T.$nom~T, $fibo_fnd_law_lcap[€nom]=€id}
+{$id='fibo-be-tr-tr'~T.$type~T.$nom~T, $fibo_be_tr_tr[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-exmp-le-finst'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Financial Institution Examples'
+-.€dcterms[abstract].'This ontology includes example individuals for US national banks, state chartered banks, and other institutions used in various FIBO training materials, use cases, and demonstrations.'
+-.€dcterms[license]."Copyright (c) 2015-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2015-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/CorporateBodies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/FormalBusinessOrganizations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/LEIEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/LegalPersons/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/ControlParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/CorporateControl/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/OwnershipParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/Trusts/Trusts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/DerivativesBasics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/Swaps/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/BusinessCentersIndividuals/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/BusinessRegistries/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/EuropeanEntities/EURegulatoryAgencies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/FinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/MarketsIndividuals/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/RegulatoryAgencies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Law/LegalCapacity/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/Addresses/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/ProductsAndServices/ProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V, 'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/USJurisdiction/USExampleIndividuals.rdf version of this ontology was modified per the FIBO 2.0 RFC.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/USJurisdiction/USExampleIndividuals.rdf version of this ontology was modified per the issue resolutions identified in the FIBO FBC 1.0 FTF report.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/USJurisdiction/USExampleIndividuals.rdf version of this ontology was modified to add information about the example corporations included in FIBO use cases for securities instrument data and various indices such as the DJIA, update LEI records generally, eliminate duplication of concepts in LCC, simplify addresses, and merge countries with locations in FND.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/USJurisdiction/USExampleIndividuals.rdf version of this ontology was modified to reflect revisions to the GLEIF LEI representation for validation level and entity ownership relations.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples.rdf version of the ontology was modified to add individuals needed for the ACTUS challenge (SEC-215) and to move details for DJIA companies to a separate vocabulary (FND-407).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples.rdf version of the ontology was modified to merge details from the old corporations ontology into corporate bodies for consistency and useability (BE-259).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples.rdf version of this ontology was revised to improve the representation of some of the LEI data and fix spelling errors.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples.rdf version of this ontology was revised to make incorporation and registration dates explicit and to replace references to the legacy LCC UnitedStates country representation with UnitedStatesOfAmerica.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples.rdf version of this ontology was revised to replace uses of hasTag in Relations with hasTag from LCC, as the more complex union of datatypes in the Relations concept is not needed here.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples.rdf version of this ontology was revised to update the LEI URIs to the new form published by the GLEIF on data.world.'~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2015-2025 Object Management Group, Inc.', 'Copyright (c) 2015-2026 EDM Association dba EDM Council, Inc.'}
+€gleif_L1_data['L-213800O66553ESU7RD35-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Société Générale Plc legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Société Générale'
+-[-].€fibo_fnd_rel_rel[hasTag].'213800O66553ESU7RD35'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[SocieteGeneraleEntity]
+€gleif_L1_data['L-3TK20IVIUJ8J3ZU0QE75-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'ING Bank NV legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for ING Bank NV'
+-[-].€fibo_fnd_rel_rel[hasTag].'3TK20IVIUJ8J3ZU0QE75'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[INGBankNV]
+€gleif_L1_data['L-4EP6JBYBTPTQ47LZOB67-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'BNY Mellon, National Association legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for BNY Mellon, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'4EP6JBYBTPTQ47LZOB67'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['BNYMellonNationalAssociation-US-DE'~T]
+€gleif_L1_data['L-4PQUHN3JPFGFNF3BB653-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Morgan Stanley & Co. International plc legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Morgan Stanley & Co. International plc'
+-[-].€fibo_fnd_rel_rel[hasTag].'4PQUHN3JPFGFNF3BB653'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[MorganStanleyAndCoInternationalPlc]
+€gleif_L1_data['L-5493003GCX71N8988W38-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Standard Chartered Securities (North America) LLC legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Standard Chartered Securities (North America) LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'5493003GCX71N8988W38'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['StandardCharteredSecuritiesNorthAmericaLLC-US-DE'~T]
+€gleif_L1_data['L-549300FIFV1CB6HD9A14-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'ABN AMRO Securities (USA) LLC legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for ABN AMRO Securities (USA) LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'549300FIFV1CB6HD9A14'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['ABNAMROSecuritiesUSALLC-US-DE'~T]
+€gleif_L1_data['L-549300PSHWOM1D1JVL23-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Citicorp LLC legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Citicorp LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'549300PSHWOM1D1JVL23'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['CiticorpLLC-US-DE'~T]
+€gleif_L1_data['L-549300QVEGJN81E8T563-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'BNP Paribas USA, INC. legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for BNP Paribas USA, INC.'
+-[-].€fibo_fnd_rel_rel[hasTag].'549300QVEGJN81E8T563'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['BNPParibasUSAINC-US-DE'~T]
+€gleif_L1_data['L-549300ZFEEJ2IP5VME73-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'State Street Corporation legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for State Street Corporation'
+-[-].€fibo_fnd_rel_rel[hasTag].'549300ZFEEJ2IP5VME73'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['StateStreetCorporation-US-MA'~T]
+€gleif_L1_data['L-571474TGEMMWANRLN572-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'State Street Bank and Trust Company legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for State Street Bank and Trust Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'571474TGEMMWANRLN572'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['StateStreetBankAndTrustCompany-US-MA'~T]
+€gleif_L1_data['L-6SHGI4ZSSLCXXQSBB395-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Citigroup Inc. legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Citigroup Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'6SHGI4ZSSLCXXQSBB395'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['CitigroupInc-US-DE'~T]
+€gleif_L1_data['L-6X064LF7Y6B4DKF2GZ26-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'FMR LLC legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for FMR LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'6X064LF7Y6B4DKF2GZ26'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['FMRLLC-US-DE'~T]
+€gleif_L1_data['L-7H6GLXDRUGQFU57RNE97-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'JPMorgan Chase Bank, National Association legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for JPMorgan Chase Bank, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'7H6GLXDRUGQFU57RNE97'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['JPMorganChaseBankNationalAssociation-US'~T]
+€gleif_L1_data['L-7LTWFZYICNSX8D621K86-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Deutsche Bank Aktiengesellschaft legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Deutsche Bank Aktiengesellschaft'
+-[-].€fibo_fnd_rel_rel[hasTag].'7LTWFZYICNSX8D621K86'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['DeutscheBankAktiengesellschaft-DE'~T]
+€gleif_L1_data['L-851WYGNLUQLFZBSYGB56-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Commerzbank AG legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Commerzbank AG'
+-[-].€fibo_fnd_rel_rel[hasTag].'851WYGNLUQLFZBSYGB56'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[CommerzbankAG]
+€gleif_L1_data['L-8I5DZWZKVSZI1NUHU748-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'JPMorgan Chase & Co. legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for JPMorgan Chase & Co.'
+-[-].€fibo_fnd_rel_rel[hasTag].'8I5DZWZKVSZI1NUHU748'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['JPMorganChaseAndCo-US-DE'~T]
+€gleif_L1_data['L-9R7GPTSO7KV3UQJZQ078-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Morgan Stanley & Co. LLC legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Morgan Stanley & Co. LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'9R7GPTSO7KV3UQJZQ078'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['MorganStanleyAndCoLLC-US-DE'~T]
+€gleif_L1_data['L-B4TYDEB6GKMZO031MB27-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Bank of America, National Association legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Bank of America, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'B4TYDEB6GKMZO031MB27'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['BankOfAmericaNationalAssociation-US'~T]
+€gleif_L1_data['L-BFXS5XCH7N0Y05NIXW11-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'ABN AMRO Bank N.V. legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for ABN AMRO Bank N.V.'
+-[-].€fibo_fnd_rel_rel[hasTag].'BFXS5XCH7N0Y05NIXW11'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[ABNAMROBankNV]
+€gleif_L1_data['L-E57ODZWZ7FF32TWEFA76-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Citibank, N.A. legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Citibank N.A.'
+-[-].€fibo_fnd_rel_rel[hasTag].'E57ODZWZ7FF32TWEFA76'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['CitibankNA-US-DE'~T]
+€gleif_L1_data['L-EQYXK86SF381Q21S3020-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Bank of America Europe legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Bank of America Europe Designated Activity Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'EQYXK86SF381Q21S3020'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[BankOfAmericaEuropeEntity]
+€gleif_L1_data['L-FOR8UP27PHTHYVLBNG30-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Goldman Sachs & Co. LLC legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Goldman Sachs & Co. LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'FOR8UP27PHTHYVLBNG30'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['GoldmanSachsAndCoLLC-US-NY'~T]
+€gleif_L1_data['L-G5GSEF7VJP5I7OUK5573-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Barclays Bank Plc legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Barclays Bank Plc'
+-[-].€fibo_fnd_rel_rel[hasTag].'G5GSEF7VJP5I7OUK5573'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[BarclaysBankPlc]
+€gleif_L1_data['L-K6Q0W1PS1L1O4IQL9C32-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'JP Morgan Securities legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for JP Morgan Securities'
+-[-].€fibo_fnd_rel_rel[hasTag].'K6Q0W1PS1L1O4IQL9C32'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[JPMorganSecuritiesPlc]
+€gleif_L1_data['L-KB1H1DSPRFMYMCUFXT09-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Wells Fargo Bank, National Association legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Wells Fargo Bank, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'KB1H1DSPRFMYMCUFXT09'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['WellsFargoBankNationalAssociation-US'~T]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[BloombergFinanceLPAsLocalOperatingUnit]
+€gleif_L1_data['L-OT19FZZ6Z7A27CCLDY33-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'WFC Holdings, LLC legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for WFC Holdings, LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'OT19FZZ6Z7A27CCLDY33'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['WFCHoldingsLLC-US-DE'~T]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[BloombergFinanceLPAsLocalOperatingUnit]
+€gleif_L1_data['L-PBLD0EJDB5FWOLXP3B76-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Wells Fargo & Company legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Wells Fargo & Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'PBLD0EJDB5FWOLXP3B76'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['WellsFargoAndCompany-US-DE'~T]
+€gleif_L1_data['L-RILFO74KP1CM8P6PCT96-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Standard Chartered Bank legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Standard Chartered Bank'
+-[-].€fibo_fnd_rel_rel[hasTag].'RILFO74KP1CM8P6PCT96'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[StandardCharteredBankEntity]
+€gleif_L1_data['L-RR3QWICWWIPCS8A4S074-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'NatWest Markets Plc legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for NatWest Markets Plc'
+-[-].€fibo_fnd_rel_rel[hasTag].'RR3QWICWWIPCS8A4S074'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[NatWestMarketsPlc]
+€gleif_L1_data['L-WFLLPEPC7FZXENRZV188-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'The Bank of New York Mellon Corporation legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for The Bank of New York Mellon Corporation'
+-[-].€fibo_fnd_rel_rel[hasTag].'WFLLPEPC7FZXENRZV188'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['BankOfNewYorkMellonCorporation-US-DE'~T]
+€fibo_exmp_le_finst[ABNAMROBank].€rdf[type].{€owl[NamedIndividual], €fibo_der_drc_bsc[IntroducingBroker], €fibo_der_drc_swp[SwapDealer], €fibo_fbc_fct_fse[BrokerageFirm], €fibo_fbc_fct_fse[CommercialBank], €fibo_fbc_fct_fse[CommodityTradingAdvisor], €fibo_fbc_fct_fse[InsuranceCompany]}
+-[-].€owl[sameAs].€fibo_fbc_fct_mkti['ServiceProvider-L-BFXS5XCH7N0Y05NIXW11'~T]
+-[-].€rdfs[label].'ABN AMRO Bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'ABN AMRO Bank functional entity, which it the third largest Dutch bank'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst[ABNAMROBankNV]
+-[-].€cmns_rga[isRegulatedBy].{€fibo_fbc_fct_eurga[EuropeanBankingAuthorityRegulator], €fibo_fbc_fct_eurga[EuropeanBankingRegulatoryAgencyAndCentralBank], €fibo_fbc_fct_eurga[FinancialConductAuthority], €fibo_fbc_fct_eurga[PrudentialRegulatoryAuthority]}
+€fibo_exmp_le_finst[ABNAMROBankNV].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'ABN AMRO Bank N.V.'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'ABN AMRO Bank N.V. legal entity that is a public limited company in the Netherlands'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[ABNAMROBankNVHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_finst[ABNAMROBankNVLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].('naamloze vennootschap, B5PM'.Langue.nl)
+-[-].€fibo_fnd_rel_rel[hasLegalName].'ABN AMRO Bank N.V.'
+€fibo_exmp_le_finst[ABNAMROBankNVHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'ABN AMRO Bank N.V. headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'headquarters address for ABN AMRO Bank N.V.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].('Gustav Mahlerlaan 10'.Langue.nl)
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'1082PP'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Netherlands]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Amsterdam]
+€fibo_exmp_le_finst[ABNAMROBankNVLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'ABN AMRO Bank N.V. legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal address for ABN AMRO Bank N.V.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].('Gustav Mahlerlaan 10'.Langue.nl)
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'1082PP'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Netherlands]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Amsterdam]
+€fibo_exmp_le_finst[ABNAMROBankNVLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'ABN AMRO Bank N.V. legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier Global LEI Index registry entry for ABN AMRO Bank N.V.'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T08:50:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-07-22T22:10:14-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-07-23T07:07:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-BFXS5XCH7N0Y05NIXW11-LEI'~T]
+€fibo_exmp_le_finst[ABNAMROSecurities].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BrokerageFirm]}
+-[-].€rdfs[label].'ABN AMRO Securities'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'ABN AMRO Securities functional entity, which is an indirect, wholly-owned subsidiary of ABN AMRO Bank N.V.'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst['ABNAMROSecuritiesUSALLC-US-DE'~T]
+-[-].€cmns_rga[isRegulatedBy].{€fibo_fbc_fct_usjrga[FinancialIndustryRegulatoryAuthority], €fibo_fbc_fct_usjrga[SecuritiesAndExchangeRegulator]}
+€fibo_exmp_le_finst[ABNAMROSecuritiesHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'ABN AMRO Securities (USA) LLC headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'headquarters address for ABN AMRO Securities (USA) LLC'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'c/o Cogency Global Inc.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine2].'850 New Burton Road Suite 201'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'19904'
+-[-].€cmns_loc[hasCityName].'Dover'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Delaware]
+€fibo_exmp_le_finst[ABNAMROSecuritiesLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'ABN AMRO Securities (USA) LLC legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal address for ABN AMRO Securities (USA) LLC'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'c/o Cogency Global Inc.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine2].'850 New Burton Road Suite 201'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'19904'
+-[-].€cmns_loc[hasCityName].'Dover'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Delaware]
+€fibo_exmp_le_finst[ABNAMROSecuritiesLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'ABN AMRO Securities (USA) LLC legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier Global LEI Index registry entry for ABN AMRO Securities (USA) LLC'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2015-03-13T19:03:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-11-24T03:42:02-08:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-12-08T16:02:07-08:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-549300FIFV1CB6HD9A14-LEI'~T]
+€fibo_exmp_le_finst['ABNAMROSecuritiesUSALLC-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_plc_plc[LimitedLiabilityCompany]}
+-[-].€rdfs[label].'ABN AMRO Securities (USA) LLC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'ABN AMRO Securities (USA) LLC legal entity that is a Delaware limited liability company'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[ABNAMROSecuritiesHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_finst[ABNAMROSecuritiesLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].'Limited Liability Company (en), HZEH'
+-[-].€fibo_fnd_rel_rel[hasLegalName].'ABN AMRO Securities (USA) LLC'
+€fibo_exmp_le_finst['BNPParibasUSAINC-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'BNP Paribas USA, INC.'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'Delaware corporation that is BNP Paribas USA, INC.'
+-[-].€fibo_fnd_rel_rel[hasLegalName].'BNP Paribas USA, INC.'
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_finst[BNYMellonNationalAssociation].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usfse[NationalBank]}
+-[-].€rdfs[label].'BNY Mellon, National Association'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'BNY Mellon, National Association functional entity that is a state-chartered bank and a member of the Federal Reserve based in New York'
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_exmp_le_finst[BNYMellonNationalAssociationDateEstablished]
+-[-].€fibo_fbc_fct_fse[hasDateInsured].€fibo_exmp_le_finst[BNYMellonNationalAssociationDateInsured]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst['BNYMellonNationalAssociation-US-DE'~T]
+€fibo_exmp_le_finst['BNYMellonNationalAssociation-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[StockCorporation]}
+-[-].€rdfs[label].'BNY Mellon, National Association US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'BNY Mellon, National Association legal entity that is a Delaware Corporation'
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[BNYMellonNationalAssociationAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_finst[BNYMellonNationalAssociationAddress]
+-[-].€fibo_be_oac_cctl[hasDomesticUltimateParent].€fibo_exmp_le_finst[BankOfNewYorkMellonCorporation]
+-[-].€fibo_fbc_fct_breg[hasPriorLegalName].{'Mellon Bank, N.A.', 'Mellon National Bank and Trust Company'}
+-[-].€fibo_fbc_fct_breg[hasTradingOrOperationalName].{'BNY Mellon', 'BNY Mellon Wealth Management', 'BNY Mellon, N.A.'}
+-[-].€fibo_fnd_rel_rel[hasLegalName].'BNY Mellon, National Association'
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_finst[BNYMellonNationalAssociationAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'BNY Mellon, National Association address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration address for BNY Mellon, National Association'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'500 Grant Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'15258'
+-[-].€cmns_loc[hasCityName].'Pittsburgh'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Pennsylvania]
+€fibo_exmp_le_finst['BNYMellonNationalAssociationBusinessEntityIdentifier-SD'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'business entity identifier for BNY Mellon, National Association'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'South Dakota Business Entity registration identifier for BNY Mellon, National Association'
+-[-].€fibo_fbc_fct_breg[hasEntityStatus].€fibo_fbc_fct_breg[ActiveStatus]
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'1997-06-05'~D
+-[-].€fibo_fnd_rel_rel[hasTag].'FK010222'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[SouthDakotaBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['BNYMellonNationalAssociation-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[SouthDakotaBusinessInformationRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfSouthDakotaJurisdiction]
+€fibo_exmp_le_finst[BNYMellonNationalAssociationBusinessIdentifierCode].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessIdentifierCode]}
+-[-].€rdfs[label].'BNY Mellon, National Association - Business Identifier Code (BIC)'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'business identifier code (BIC) for BNY Mellon, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'MELNUS3PXXX'
+-[-].€cmns_col[comprises].{€fibo_exmp_le_finst[BNYMellonNationalAssociationBusinessPartyPrefix], €fibo_exmp_le_finst[BNYMellonNationalAssociationBusinessPartySuffix], €lcc_3166_1[US]}
+-[-].€cmns_cxtdsg[appliesTo].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['BNYMellonNationalAssociation-US-DE'~T]
+€fibo_exmp_le_finst[BNYMellonNationalAssociationBusinessPartyPrefix].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessPartyPrefix]}
+-[-].€rdfs[label].'BNY Mellon, National Association business party prefix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€fibo_fnd_rel_rel[hasTag].'MELN'
+-[-].€cmns_col[isIncludedIn].€fibo_exmp_le_finst[BNYMellonNationalAssociationBusinessIdentifierCode]
+€fibo_exmp_le_finst[BNYMellonNationalAssociationBusinessPartySuffix].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessPartySuffix]}
+-[-].€rdfs[label].'BNY Mellon, National Association business party suffix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€fibo_fnd_rel_rel[hasTag].'3P'
+-[-].€cmns_col[isIncludedIn].€fibo_exmp_le_finst[BNYMellonNationalAssociationBusinessIdentifierCode]
+€fibo_exmp_le_finst[BNYMellonNationalAssociationDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'BNY Mellon, National Association date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that BNY Mellon, National Association (originally Mellon National Bank and Trust Company in Pennsylvania) was established according to the NIC Repository'
+-[-].€cmns_dt[hasDateValue].'1869-01-01'~D
+€fibo_exmp_le_finst[BNYMellonNationalAssociationDateInsured].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'BNY Mellon, National Association date insured'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that BNY Mellon, National Association (originally Mellon National Bank and Trust Company in Pennsylvania) was initially insured with respect to deposit insurance'
+-[-].€cmns_dt[hasDateValue].'1934-01-01'~D
+€fibo_exmp_le_finst[BNYMellonNationalAssociationFDICCertificateNumber].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FDICCertificateNumber]}
+-[-].€rdfs[label].'BNY Mellon, National Association FDIC Certificate number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'FDIC Certificate number for BNY Mellon, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'7946'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[BNYMellonNationalAssociation]
+€fibo_exmp_le_finst[BNYMellonNationalAssociationLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'BNY Mellon, National Association legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier registry entry for BNY Mellon, National Association'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-26T13:54:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2021-04-27T13:02:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2022-04-27T13:06:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-4EP6JBYBTPTQ47LZOB67-LEI'~T]
+€fibo_exmp_le_finst[BNYMellonNationalAssociationRSSDIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier]}
+-[-].€rdfs[label].'BNY Mellon, National Association RSSD identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'research statistics supervision discount identifier (RSSD ID), assigned by the Federal Reserve to BNY Mellon, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'934329'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[BNYMellonNationalAssociation]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NationalInformationCenterRepository]
+€fibo_exmp_le_finst[BNYMellonNationalAssociationRTN].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[RoutingTransitNumber]}
+-[-].€rdfs[label].'BNY Mellon, National Association RTN'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'routing transit number (RTN) for BNY Mellon, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'043019265'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[BNYMellonNationalAssociation]
+€fibo_exmp_le_finst[BankOfAmericaEurope].€rdf[type].{€owl[NamedIndividual], €fibo_der_drc_bsc[IntroducingBroker], €fibo_der_drc_swp[SwapDealer], €fibo_fbc_fct_fse[BrokerageFirm], €fibo_fbc_fct_fse[CommercialBank], €fibo_fbc_fct_fse[CommodityTradingAdvisor]}
+-[-].€rdfs[label].'Bank of America Europe'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition]."Bank of America Europe functional entity, a licenced credit institution and Bank of America Corporation's primary European banking entity"
+-[-].€cmns_av[explanatoryNote].'BofA Europe is a wholly owned subsidiary of Bank of America, N.A.'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst[BankOfAmericaEuropeEntity]
+-[-].€cmns_rga[isRegulatedBy].{€fibo_fbc_fct_eurga[EuropeanBankingAuthorityRegulator], €fibo_fbc_fct_eurga[EuropeanBankingRegulatoryAgencyAndCentralBank], €fibo_fbc_fct_eurga[FinancialConductAuthority]}
+€fibo_exmp_le_finst[BankOfAmericaEuropeEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'Bank of America Europe entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'the Bank of America Europe legal entity that is a Designated Activity Company in Ireland'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[BankOfAmericaEuropeHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_finst[BankOfAmericaEuropeLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].'Designated Activity Company (en), Cuideachta Ghníomhaíochta Ainmnithe (ga)'
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Bank of America Europe Designated Activity Company'
+€fibo_exmp_le_finst[BankOfAmericaEuropeHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Bank of America Europe headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'headquarters address for Bank of America Europe'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'Central Park'
+-[-].€fibo_fnd_plc_adr[hasAddressLine2].'Leopardstown'
+-[-].€fibo_fnd_plc_adr[hasAddressLine3].'Dublin 18'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'D02 XN96'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Ireland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Dublin]
+€fibo_exmp_le_finst[BankOfAmericaEuropeLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Bank of America Europe legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal address for Bank of America Europe'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'Two Park Place'
+-[-].€fibo_fnd_plc_adr[hasAddressLine2].'Hatch Street'
+-[-].€fibo_fnd_plc_adr[hasAddressLine3].'Dublin 2'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'D02 NP94'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Ireland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Dublin]
+€fibo_exmp_le_finst[BankOfAmericaEuropeLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Bank of America Europe legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier Global LEI Index registry entry for Bank of America Europe'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T08:51:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-08-29T01:36:57-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-09-06T23:33:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-EQYXK86SF381Q21S3020-LEI'~T]
+€fibo_exmp_le_finst[BankOfAmericaNationalAssociation].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usfse[NationalBank]}
+-[-].€rdfs[label].'Bank of America, National Association'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'national bank functional entity for Bank of America, National Association, a national bank based in Charlotte, North Carolina'
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_exmp_le_finst[BankOfAmericaNationalAssociationDateEstablished]
+-[-].€fibo_fbc_fct_fse[hasDateInsured].€fibo_exmp_le_finst[BankOfAmericaNationalAssociationDateInsured]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst['BankOfAmericaNationalAssociation-US'~T]
+€fibo_exmp_le_finst['BankOfAmericaNationalAssociation-US'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lp[BusinessEntity]}
+-[-].€rdfs[label].'Bank of America, National Association US'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'business entity for Bank of America, National Association, a national banking entity established under the National Banking Act of 1864'
+-[-].€fibo_be_le_cb[hasDateOfRegistration].€fibo_exmp_le_finst[BankOfAmericaNationalAssociationDateEstablished]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[BankOfAmericaNationalAssociationHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_finst[BankOfAmericaNationalAssociationLegalAddress]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Bank of America, National Association'
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_finst[BankOfAmericaNationalAssociationDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Bank of America, National Association date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that Bank of America, National Association was established'
+-[-].€cmns_dt[hasDateValue].'1904-10-16'~D
+€fibo_exmp_le_finst[BankOfAmericaNationalAssociationDateInsured].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Bank of America, National Association date insured'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that Bank of America, National Association was initially insured with respect to deposit insurance by the FDIC'
+-[-].€cmns_dt[hasDateValue].'1934-01-01'~D
+€fibo_exmp_le_finst[BankOfAmericaNationalAssociationHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'Bank of America, National Association headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration address that is identified as the headquarters address for Bank of America, National Association'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'100 North Tryon Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'28202'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Charlotte]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NorthCarolina]
+€fibo_exmp_le_finst[BankOfAmericaNationalAssociationLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'Bank of America, National Association legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration address that is identified as the legal address for Bank of America, National Association'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'100 North Tryon Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'28202'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Charlotte]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NorthCarolina]
+€fibo_exmp_le_finst[BankOfAmericaNationalAssociationLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Bank of America, National Association legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier registry entry for Bank of America, National Association'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T08:55:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-08-25T13:56:36-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-09-07T00:04:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-B4TYDEB6GKMZO031MB27-LEI'~T]
+€fibo_exmp_le_finst[BankOfNewYorkMellonCorporation].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usfse[FinancialHoldingCompany]}
+-[-].€rdfs[label].'The Bank of New York Mellon Corporation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'financial holding company functional entity for the Bank of New York Mellon Corporation'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst['BankOfNewYorkMellonCorporation-US-DE'~T]
+€fibo_exmp_le_finst['BankOfNewYorkMellonCorporation-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[ForProfitCorporation], €fibo_be_le_cb[PubliclyHeldCompany]}
+-[-].€rdfs[label].'The Bank of New York Mellon Corporation US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'publicly held company and for profit corporation that is The Bank of New York Mellon Corporation legal entity, incorporated in Delaware'
+-[-].€fibo_be_le_cb[hasDateOfRegistration].€fibo_exmp_le_finst[BankOfNewYorkMellonCorporationIncorporationDate]
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[BankOfNewYorkMellonCorporationAddress]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationTrustCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'The Bank of New York Mellon Corporation'
+-[-].€cmns_org[hasWebsite].'https://www.bnymellon.com/'~V
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_finst[BankOfNewYorkMellonCorporationAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'Bank of New York Mellon Corporation address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration address for The Bank of New York Mellon Corporation'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'225 Liberty Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'10286'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[New_York]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NewYork]
+€fibo_exmp_le_finst[BankOfNewYorkMellonCorporationBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'Bank of New York Mellon Corporation business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration identifier assigned by the Delaware Department of Corporations for the Bank of New York Mellon Corporation'
+-[-].€fibo_fbc_fct_breg[hasEntityStatus].€fibo_fbc_fct_breg[ActiveStatus]
+-[-].€fibo_fnd_rel_rel[hasTag].'4299124'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['BankOfNewYorkMellonCorporation-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_exmp_le_finst[BankOfNewYorkMellonCorporationIncorporationDate].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Bank of New York Mellon Corporation incorporation date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'the date that the Bank of New York Mellon Corporation was first incorporated in the State of Delaware'
+-[-].€cmns_dt[hasDateValue].'2007-02-09'~D
+€fibo_exmp_le_finst[BankOfNewYorkMellonCorporationLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Bank of New York Mellon Corporation legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier registry entry for The Bank of New York Mellon Corporation'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T15:53:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2021-09-01T15:31:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2022-08-03T23:22:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-WFLLPEPC7FZXENRZV188-LEI'~T]
+€fibo_exmp_le_finst[BankOfNewYorkMellonCorporationRSSDIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier]}
+-[-].€rdfs[label].'Bank of New York Mellon Corporation RSSD identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'research statistics supervision discount identifier (RSSD ID), assigned by the Federal Reserve to The Bank of New York Mellon Corporation'
+-[-].€fibo_fnd_rel_rel[hasTag].'3587146'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[BankOfNewYorkMellonCorporation]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NationalInformationCenterRepository]
+€fibo_exmp_le_finst[BankOfNewYorkMellonDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'The Bank of New York Mellon Corporation date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that The Bank of New York Mellon Corporation was established by Alexander Hamilton'
+-[-].€cmns_dt[hasDateValue].'1784-01-01'~D
+€fibo_exmp_le_finst[BarclaysBank].€rdf[type].{€owl[NamedIndividual], €fibo_der_drc_bsc[IntroducingBroker], €fibo_der_drc_swp[SwapDealer], €fibo_fbc_fct_fse[BrokerageFirm], €fibo_fbc_fct_fse[CommercialBank], €fibo_fbc_fct_fse[CommodityTradingAdvisor]}
+-[-].€owl[sameAs].€fibo_fbc_fct_mkti['ServiceProvider-L-G5GSEF7VJP5I7OUK5573'~T]
+-[-].€rdfs[label].'Barclays Bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'Barclays Bank functional entity, a diversified, multinational universal bank, and its functions span retail banking, corporate banking, investment banking, wealth management, and U.S. consumer finance'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst[BarclaysBankPlc]
+-[-].€cmns_rga[isRegulatedBy].{€fibo_fbc_fct_eurga[EuropeanBankingAuthorityRegulator], €fibo_fbc_fct_eurga[EuropeanBankingRegulatoryAgencyAndCentralBank], €fibo_fbc_fct_eurga[FinancialConductAuthority], €fibo_fbc_fct_eurga[PrudentialRegulatoryAuthority]}
+€fibo_exmp_le_finst[BarclaysBankPlc].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'Barclays Bank Plc'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'Barclays Bank Plc legal entity that is a Public Limited Company in the United Kingdom'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[BarclaysBankPlcHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_finst[BarclaysBankPlcLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].'Public Limited Company (en), Cwmni Cyfyngedig Cyhoeddus (cy), B6ES'
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Barclays Bank Plc'
+€fibo_exmp_le_finst[BarclaysBankPlcHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Barclays Bank Plc headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'headquarters address for Barclays Bank Plc'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'1 Churchill Place'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'E14 5HP'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedKingdomOfGreatBritainAndNorthernIreland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[London]
+€fibo_exmp_le_finst[BarclaysBankPlcLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Barclays Bank Plc legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal address for Barclays Bank Plc'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'1 Churchill Place'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'E14 5HP'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedKingdomOfGreatBritainAndNorthernIreland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[London]
+€fibo_exmp_le_finst[BarclaysBankPlcLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Barclays Bank Plc legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier Global LEI Index registry entry for Barclays Bank Plc'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T08:51:54-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-04-17T06:27:06-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-04-29T17:00:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-G5GSEF7VJP5I7OUK5573-LEI'~T]
+€fibo_exmp_le_finst[CitiCardsSouthDakotaAcceptanceCorp].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[FinanceCompany]}
+-[-].€rdfs[label].'Citi Cards South Dakota Acceptance Corp.'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'finance company functional entity for the Citi Cards South Dakota Acceptance Corp., a credit card provider based in Sioux Falls, South Dakota'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst['CitiCardsSouthDakotaAcceptanceCorp-US-DE'~T]
+€fibo_exmp_le_finst['CitiCardsSouthDakotaAcceptanceCorp-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[StockCorporation]}
+-[-].€rdfs[label].'Citi Cards South Dakota Acceptance Corp. US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'stock corporation legal entity for Citi Cards South Dakota Acceptance Corp., a Delaware Corporation headquartered in Sioux Falls, South Dakota'
+-[-].€fibo_be_le_cb[hasDateOfRegistration].€fibo_exmp_le_finst[CitiCardsSouthDakotaAcceptanceCorpIncorporationDate]
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[CitiCardsSouthDakotaAcceptanceCorpHeadquartersAddress]
+-[-].€fibo_be_oac_cctl[hasDomesticUltimateParent].€fibo_exmp_le_finst[CitigroupInc]
+-[-].€fibo_be_oac_opty[hasDirectOwnership].€fibo_exmp_le_finst[CitiCardsSouthDakotaAcceptanceCorpOwnership]
+-[-].€fibo_be_oac_opty[hasDirectOwningEntity].€fibo_exmp_le_finst['CitigroupInc-US-DE'~T]
+-[-].€fibo_fbc_fct_breg[hasTradingOrOperationalName].'Citibank, N.A.'
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationTrustCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Citi Cards South Dakota Acceptance Corp.'
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_finst[CitiCardsSouthDakotaAcceptanceCorpBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'Citi Cards South Dakota Acceptance Corp. business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration identifier assigned by the Delaware Department of Corporations for Citi Cards South Dakota Acceptance Corp.'
+-[-].€fibo_be_le_cb[hasDateOfRegistration].€fibo_exmp_le_finst[CitiCardsSouthDakotaAcceptanceCorpIncorporationDate]
+-[-].€fibo_fbc_fct_breg[hasEntityStatus].€fibo_fbc_fct_breg[ActiveStatus]
+-[-].€fibo_fnd_rel_rel[hasTag].'3686137'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['CitiCardsSouthDakotaAcceptanceCorp-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_exmp_le_finst[CitiCardsSouthDakotaAcceptanceCorpHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'Citi Cards South Dakota Acceptance Corp. headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration address for Citi Cards South Dakota Acceptance Corp.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'701 East 60th Street North'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'57104-0432'
+-[-].€cmns_loc[hasCityName].'Sioux Falls'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[SouthDakota]
+€fibo_exmp_le_finst[CitiCardsSouthDakotaAcceptanceCorpIncorporationDate].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Citi Cards South Dakota Acceptance Corp. incorporation date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that Citi Cards South Dakota Acceptance Corp. was first incorporated in the State of Delaware'
+-[-].€cmns_dt[hasDateValue].'2003-07-28'~D
+€fibo_exmp_le_finst[CitiCardsSouthDakotaAcceptanceCorpOwnership].€rdf[type].{€owl[NamedIndividual], €fibo_be_oac_opty[DirectConsolidation]}
+-[-].€rdfs[label].'Citi Cards South Dakota Acceptance Corp. ownership'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'entity ownership context for Citi Cards South Dakota Acceptance Corp., a wholly owned subsidiary of Citigroup Inc.'
+-[-].€fibo_be_le_lei[hasOwnershipPercentage].'100.0'~A
+-[-].€fibo_be_oac_opty[hasOwnedEntity].€fibo_exmp_le_finst['CitiCardsSouthDakotaAcceptanceCorp-US-DE'~T]
+-[-].€fibo_be_oac_opty[hasOwningEntity].€fibo_exmp_le_finst['CitigroupInc-US-DE'~T]
+-[-].€fibo_fnd_agr_ctr[isQualifiedBy].€fibo_be_le_lei[GenerallyAcceptedAccountingPrinciples]
+€fibo_exmp_le_finst[CitiCardsSouthDakotaAcceptanceCorpRSSDIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier]}
+-[-].€rdfs[label].'Citi Cards South Dakota Acceptance Corp. RSSD identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'research statistics supervision discount identifier (RSSD ID), assigned by the Federal Reserve to Citi Cards South Dakota Acceptance Corp.'
+-[-].€fibo_fnd_rel_rel[hasTag].'3225130'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[CitiCardsSouthDakotaAcceptanceCorp]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NationalInformationCenterRepository]
+€fibo_exmp_le_finst[CitibankNA].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usfse[NationalBank]}
+-[-].€rdfs[label].'Citibank, N.A.'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'national bank functional entity for Citibank, N.A. (National Association), a national bank based in Sioux Falls, South Dakota'
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_exmp_le_finst[CitibankNADateEstablished]
+-[-].€fibo_fbc_fct_fse[hasDateInsured].€fibo_exmp_le_finst[CitibankNADateInsured]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst['CitibankNA-US-DE'~T]
+€fibo_exmp_le_finst['CitibankNA-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[StockCorporation]}
+-[-].€rdfs[label].'Citibank, N.A. US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'stock corporation legal entity for Citibank, N.A. (National Association), a Delaware Corporation headquartered in Sioux Falls, South Dakota'
+-[-].€fibo_be_le_cb[hasDateOfRegistration].€fibo_exmp_le_finst[CitibankNAIncorporationDate]
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[CitibankNAHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_finst[CitibankNALegalAddress]
+-[-].€fibo_be_oac_cctl[hasDomesticUltimateParent].€fibo_exmp_le_finst[CitigroupInc]
+-[-].€fibo_fbc_fct_breg[hasPriorLegalName].{'First National City Bank', 'First National City Bank of New York'}
+-[-].€fibo_fbc_fct_breg[hasTradingOrOperationalName].'Citibank, N.A.'
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Citibank, National Association'
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_finst[CitibankNABusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'Citibank, N.A. business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration identifier assigned by the Delaware Department of Corporations for Citibank N.A.'
+-[-].€fibo_be_le_cb[hasDateOfRegistration].€fibo_exmp_le_finst[CitibankNAIncorporationDate]
+-[-].€fibo_fbc_fct_breg[hasEntityStatus].€fibo_fbc_fct_breg[ActiveStatus]
+-[-].€fibo_fnd_rel_rel[hasTag].'944169'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['CitibankNA-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_exmp_le_finst[CitibankNADateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Citibank, N.A. date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that Citibank, N.A. (originally First National City Bank Of New York) was established'
+-[-].€cmns_dt[hasDateValue].'1812-06-16'~D
+€fibo_exmp_le_finst[CitibankNADateInsured].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Citibank, N.A. date insured'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that Citibank, N.A. (as First National City Bank Of New York) was initially insured with respect to deposit insurance by the FDIC'
+-[-].€cmns_dt[hasDateValue].'1934-01-01'~D
+€fibo_exmp_le_finst[CitibankNAFDICCertificateNumber].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FDICCertificateNumber]}
+-[-].€rdfs[label].'Citibank, N.A. FDIC Certificate number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'FDIC Certificate number for Citibank, N.A.'
+-[-].€fibo_fnd_rel_rel[hasTag].'7213'
+-[-].€cmns_av[explanatoryNote].'From the NIC and FDIC records, it appears that Citibank, National Association (with RSSD of 112855 and FDIC certificate of 16100) and Citibank, N.A. have been merged into a single national bank, with the surviving FDIC certificate and RSSD as defined herein.'~X
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[CitibankNA]
+€fibo_exmp_le_finst[CitibankNAHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'Citibank, N.A headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration address that is identified as a headquarters address for Citibank N.A.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'399 Park Avenue'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'10022-4617'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[New_York]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NewYork]
+€fibo_exmp_le_finst[CitibankNAIncorporationDate].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Citibank, N.A. incorporation date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that Citibank, N.A. (National Association) was first incorporated in the State of Delaware'
+-[-].€cmns_dt[hasDateValue].'1982-09-10'~D
+€fibo_exmp_le_finst[CitibankNALegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'Citibank N.A. legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration address that is identified as a legal address for Citibank N.A. (National Association)'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'701 East 60th Street North'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'57104-0432'
+-[-].€cmns_loc[hasCityName].'Sioux Falls'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[SouthDakota]
+€fibo_exmp_le_finst[CitibankNALegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Citibank, N.A. legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier registry entry for Citibank, N.A.'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T15:53:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2021-05-27T19:56:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2022-05-27T20:19:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-E57ODZWZ7FF32TWEFA76-LEI'~T]
+€fibo_exmp_le_finst[CitibankNAOwnership].€rdf[type].{€owl[NamedIndividual], €fibo_be_oac_opty[DirectConsolidation]}
+-[-].€rdfs[label].'Citibank, N.A. ownership'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'entity ownership context for Citibank, N.A., a wholly owned subsidiary of Citicorp LLC'
+-[-].€fibo_be_le_lei[hasOwnershipPercentage].'100.0'~A
+-[-].€fibo_be_oac_opty[hasOwnedEntity].€fibo_exmp_le_finst['CitibankNA-US-DE'~T]
+-[-].€fibo_be_oac_opty[hasOwningEntity].€fibo_exmp_le_finst['CiticorpLLC-US-DE'~T]
+-[-].€fibo_fnd_agr_ctr[isQualifiedBy].€fibo_be_le_lei[GenerallyAcceptedAccountingPrinciples]
+€fibo_exmp_le_finst[CitibankNARSSDIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier]}
+-[-].€rdfs[label].'Citibank, N.A. RSSD identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'research statistics supervision discount identifier (RSSD ID), assigned by the Federal Reserve to Citibank, N.A.'
+-[-].€fibo_fnd_rel_rel[hasTag].'476810'
+-[-].€cmns_av[explanatoryNote].'From the NIC and FDIC records, it appears that Citibank, National Association (with RSSD of 112855 and FDIC certificate of 16100) and Citibank, N.A. have been merged into a single national bank, with the surviving FDIC certificate and RSSD as defined herein.'~X
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[CitibankNA]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NationalInformationCenterRepository]
+€fibo_exmp_le_finst[CitibankNARTN].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[RoutingTransitNumber]}
+-[-].€rdfs[label].'Citibank, N.A. RTN'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'routing transit number (RTN) for Citibank, N.A.'
+-[-].€fibo_fnd_rel_rel[hasTag].'021000089'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[CitibankNA]
+€fibo_exmp_le_finst[CiticorpLLC].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usfse[FinancialHoldingCompany]}
+-[-].€rdfs[label].'Citicorp LLC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'financial holding company functional entity for Citicorp LLC'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst['CiticorpLLC-US-DE'~T]
+€fibo_exmp_le_finst['CiticorpLLC-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_plc_plc[PrivateCompanyWithLimitedLiability]}
+-[-].€rdfs[label].'Citicorp LLC US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'private company with limited liability legal entity for Citicorp LLC, a Delaware Limited Liability Company'
+-[-].€fibo_be_le_cb[hasDateOfRegistration].€fibo_exmp_le_finst[CiticorpLLCRegistrationDate]
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[CitigroupIncHeadquartersAddress]
+-[-].€fibo_be_oac_cctl[hasSubsidiary].€fibo_exmp_le_finst[CitibankNA]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationTrustCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Citicorp LLC'
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_finst[CiticorpLLCBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'Citicorp LLC business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration identifier assigned by the Delaware Department of Corporations for Citicorp LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'3911630'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['CiticorpLLC-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_exmp_le_finst[CiticorpLLCLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Citicorp LLC legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier registry entry for Citicorp LLC'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2016-05-05T01:54:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2021-06-09T15:32:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2022-05-27T20:19:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-549300PSHWOM1D1JVL23-LEI'~T]
+€fibo_exmp_le_finst[CiticorpLLCOwnership].€rdf[type].{€owl[NamedIndividual], €fibo_be_oac_opty[DirectConsolidation]}
+-[-].€rdfs[label].'Citicorp LLC ownership'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'entity ownership context for Citicorp LLC, a wholly owned subsidiary of Citigroup Inc.'
+-[-].€fibo_be_le_lei[hasOwnershipPercentage].'100.0'~A
+-[-].€fibo_be_oac_opty[hasOwnedEntity].€fibo_exmp_le_finst['CiticorpLLC-US-DE'~T]
+-[-].€fibo_be_oac_opty[hasOwningEntity].€fibo_exmp_le_finst['CitigroupInc-US-DE'~T]
+-[-].€fibo_fnd_agr_ctr[isQualifiedBy].€fibo_be_le_lei[GenerallyAcceptedAccountingPrinciples]
+€fibo_exmp_le_finst[CiticorpLLCRSSDIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier]}
+-[-].€rdfs[label].'Citicorp LLC RSSD identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'research statistics supervision discount identifier (RSSD ID), assigned by the Federal Reserve to Citicorp LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'3375370'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[CiticorpLLC]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NationalInformationCenterRepository]
+€fibo_exmp_le_finst[CiticorpLLCRegistrationDate].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Citicorp LLC registration date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that Citicorp LLC was first registered as a limited liability company in the State of Delaware'
+-[-].€cmns_dt[hasDateValue].'2005-01-13'~D
+€fibo_exmp_le_finst[CitigroupInc].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usfse[FinancialHoldingCompany]}
+-[-].€rdfs[label].'Citigroup Inc.'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'financial holding company functional entity for Citigroup Inc.'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst['CitigroupInc-US-DE'~T]
+€fibo_exmp_le_finst['CitigroupInc-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[ForProfitCorporation], €fibo_be_le_cb[PubliclyHeldCompany]}
+-[-].€rdfs[label].'Citigroup Inc. US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'stock corporation legal entity for Citigroup Inc., a Delaware Corporation'
+-[-].€fibo_be_le_cb[hasDateOfRegistration].€fibo_exmp_le_finst[CitigroupIncIncorporationDate]
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[CitigroupIncHeadquartersAddress]
+-[-].€fibo_be_oac_cctl[hasSubsidiary].{€fibo_exmp_le_finst[CitiCardsSouthDakotaAcceptanceCorp], €fibo_exmp_le_finst[CiticorpLLC]}
+-[-].€fibo_fbc_fct_breg[hasPriorLegalName].{'Primerica Corporation', 'The Travelers Inc.', 'Travelers Group Inc.'}
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationTrustCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Citigroup Inc.'
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_finst[CitigroupIncBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'Citigroup Inc. business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration identifier assigned by the Delaware Department of Corporations for Citigroup Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'2154254'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['CitigroupInc-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_exmp_le_finst[CitigroupIncHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'Citigroup Inc. headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration address identified as a headquarters address for Citigroup Inc.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'388 Greenwich Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'10013'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[New_York]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NewYork]
+€fibo_exmp_le_finst[CitigroupIncIncorporationDate].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Citigroup Inc. incorporation date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that Citigroup Inc. was first registered as a corporation in the State of Delaware'
+-[-].€cmns_dt[hasDateValue].'1988-03-08'~D
+€fibo_exmp_le_finst[CitigroupIncLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Citigroup Inc. legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier registry entry for Citigroup Inc.'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T15:53:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2021-06-17T15:33:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2022-05-27T20:19:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-6SHGI4ZSSLCXXQSBB395-LEI'~T]
+€fibo_exmp_le_finst[CitigroupIncRSSDIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier]}
+-[-].€rdfs[label].'Citigroup Inc. RSSD identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'research statistics supervision discount identifier (RSSD ID), assigned by the Federal Reserve to Citigroup Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'1951350'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[CitigroupInc]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NationalInformationCenterRepository]
+€fibo_exmp_le_finst[Commerzbank].€rdf[type].{€owl[NamedIndividual], €fibo_der_drc_bsc[IntroducingBroker], €fibo_der_drc_swp[SwapDealer], €fibo_fbc_fct_fse[BrokerageFirm], €fibo_fbc_fct_fse[CommercialBank], €fibo_fbc_fct_fse[CommodityTradingAdvisor]}
+-[-].€owl[sameAs].€fibo_fbc_fct_mkti['ServiceProvider-L-851WYGNLUQLFZBSYGB56'~T]
+-[-].€rdfs[label].'Commerzbank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'Commerzbank functional entity, a multinational bank based in Germany, supporting retail and commercial customers, focused on digitalised banking with personal advice, consistent customer focus, and sustainability'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst[CommerzbankAG]
+-[-].€cmns_rga[isRegulatedBy].{€fibo_fbc_fct_eurga[EuropeanBankingAuthorityRegulator], €fibo_fbc_fct_eurga[EuropeanBankingRegulatoryAgencyAndCentralBank], €fibo_fbc_fct_eurga[FinancialConductAuthority]}
+€fibo_exmp_le_finst[CommerzbankAG].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[StockCorporation]}
+-[-].€rdfs[label].'Commerzbank AG'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'Commerzbank Aktiengesellschaft legal entity that is a stock corporation in Germany'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[CommerzbankAGHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_finst[CommerzbankAGLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].('Aktiengesellschaft, 6QQB'.Langue.de)
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Commerzbank AG'
+€fibo_exmp_le_finst[CommerzbankAGHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Commerzbank AG headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'headquarters address for Commerzbank AG'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].('Kaiserstraße 16'.Langue.de)
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'60311'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Germany]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Frankfurt]
+€fibo_exmp_le_finst[CommerzbankAGLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Commerzbank AG legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal address for Commerzbank AG'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].('Kaiserstraße 16'.Langue.de)
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'60311'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Germany]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Frankfurt]
+€fibo_exmp_le_finst[CommerzbankAGLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Commerzbank AG legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier Global LEI Index registry entry for Commerzbank AG'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T06:54:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2026-02-24T07:06:18-08:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2027-04-24T06:33:51-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-851WYGNLUQLFZBSYGB56-LEI'~T]
+€fibo_exmp_le_finst['DeutscheBankAktiengesellschaft-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'Deutsche Bank Aktiengesellschaft DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'business entity for Deutsche Bank Aktiengesellschaft, a national bank domiciled in Germany and operating in the US'
+€fibo_exmp_le_finst[FMRLLC].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[ManagementCompany]}
+-[-].€rdfs[label].'FMR LLC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'management company functional entity for FMR LLC, a multinational financial services corporation based in Boston, MA'
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_exmp_le_finst[FMRLLCDateEstablished]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst['FMRLLC-US-DE'~T]
+€fibo_exmp_le_finst['FMRLLC-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_plc_plc[PrivateCompanyWithLimitedLiability]}
+-[-].€rdfs[label].'FMR LLC US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'private company with limited liability legal entity for FMR LLC that is a Delaware Limited Liability Company'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[FMRLLCHeadquartersAddress]
+-[-].€fibo_fbc_fct_breg[hasPriorLegalName].'Fidelity Management and Research Company'
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationTrustCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'FMR LLC'
+-[-].€cmns_org[hasWebsite].'https://www.fidelity.com/'~V
+€fibo_exmp_le_finst[FMRLLCBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'FMR LLC business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration identifier assigned by the Delaware Department of Corporations for FMR LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'4403845'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['FMRLLC-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_exmp_le_finst[FMRLLCDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'FMR LLC date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that FMR LLC (originally Fidelity Management and Research Company) was first established'
+-[-].€cmns_dt[hasDateValue].'1946-01-01'~D
+€fibo_exmp_le_finst[FMRLLCHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'FMR LLC headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration address identified as a headquarters address for FMR LLC'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'245 Summer Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'02210'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Boston]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Massachusetts]
+€fibo_exmp_le_finst[FMRLLCLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'FMR LLC legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier registry entry for FMR LLC'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T15:52:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2021-06-28T12:47:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2022-06-28T12:51:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-6X064LF7Y6B4DKF2GZ26-LEI'~T]
+€fibo_exmp_le_finst[FMRLLCRSSDIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier]}
+-[-].€rdfs[label].'FMR LLC RSSD identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'research statistics supervision discount identifier (RSSD ID), assigned by the Federal Reserve to FMR LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'1245983'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[FMRLLC]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NationalInformationCenterRepository]
+€fibo_exmp_le_finst['GoldmanSachsAndCoLLC-US-NY'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_plc_plc[LimitedLiabilityCompany]}
+-[-].€rdfs[label].'Goldman Sachs & Co. LLC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'Goldman Sachs & Co. LLC legal entity that is a New York limited liability company'
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].'Limited Liability Company (en), HZEH'
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Goldman Sachs & Co. LLC'
+€fibo_exmp_le_finst[INGBank].€rdf[type].{€owl[NamedIndividual], €fibo_der_drc_bsc[IntroducingBroker], €fibo_der_drc_swp[SwapDealer], €fibo_fbc_fct_fse[BrokerageFirm], €fibo_fbc_fct_fse[CommercialBank], €fibo_fbc_fct_fse[CommodityTradingAdvisor]}
+-[-].€owl[sameAs].€fibo_fbc_fct_mkti['ServiceProvider-L-3TK20IVIUJ8J3ZU0QE75'~T]
+-[-].€rdfs[label].'ING Bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'ING Bank functional entity, a global, multinational banking and financial services corporation based in the Netherlands'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst[INGBankNV]
+-[-].€cmns_rga[isRegulatedBy].{€fibo_fbc_fct_eurga[EuropeanBankingAuthorityRegulator], €fibo_fbc_fct_eurga[EuropeanBankingRegulatoryAgencyAndCentralBank], €fibo_fbc_fct_eurga[FinancialConductAuthority], €fibo_fbc_fct_eurga[PrudentialRegulatoryAuthority]}
+€fibo_exmp_le_finst[INGBankNV].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'ING Bank N.V.'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'ING Bank N.V. legal entity that is a public limited company in the Netherlands'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[INGBankNVHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_finst[INGBankNVLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].('naamloze vennootschap, B5PM'.Langue.nl)
+-[-].€fibo_fnd_rel_rel[hasLegalName].'ING Bank N.V.'
+€fibo_exmp_le_finst[INGBankNVHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'ING Bank N.V. headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'headquarters address for ING Bank N.V.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].('BIJLMERDREEF 106'.Langue.nl)
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'1102 CT'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Netherlands]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Amsterdam]
+€fibo_exmp_le_finst[INGBankNVLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'ING Bank N.V. legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal address for ING Bank N.V.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].('BIJLMERDREEF 106'.Langue.nl)
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'1102 CT'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Netherlands]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Amsterdam]
+€fibo_exmp_le_finst[INGBankNVLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'ING Bank N.V. legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier Global LEI Index registry entry for ING Bank N.V.'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T08:54:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-10-07T04:50:28-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-11-29T16:00:00-08:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-3TK20IVIUJ8J3ZU0QE75-LEI'~T]
+€fibo_exmp_le_finst[JPMorganChaseAndCo].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usfse[FinancialHoldingCompany]}
+-[-].€rdfs[label].'JPMorgan Chase & Co.'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'financial holding company functional entity for JPMorgan Chase & Co.'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst['JPMorganChaseAndCo-US-DE'~T]
+€fibo_exmp_le_finst['JPMorganChaseAndCo-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[ForProfitCorporation], €fibo_be_le_cb[PubliclyHeldCompany]}
+-[-].€rdfs[label].'JPMorgan Chase & Co. US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'publicly held company and for profit corporation legal entity for the JPMorgan Chase & Co., a Delaware Corporation'
+-[-].€fibo_be_le_cb[hasDateOfRegistration].€fibo_exmp_le_finst[JPMorganChaseAndCoIncorporationDate]
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[JPMorganChaseAndCoHeadquartersAddress]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationTrustCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'JPMorgan Chase & Co.'
+-[-].€cmns_org[hasWebsite].'https://www.jpmorganchase.com/'~V
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_finst[JPMorganChaseAndCoBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'JPMorgan Chase & Co. business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration identifier assigned by the Delaware Department of Corporations for JPMorgan Chase & Co.'
+-[-].€fibo_fbc_fct_breg[hasEntityStatus].€fibo_fbc_fct_breg[ActiveStatus]
+-[-].€fibo_fnd_rel_rel[hasTag].'691011'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['JPMorganChaseAndCo-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_exmp_le_finst[JPMorganChaseAndCoBusinessIdentifierCode].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessIdentifierCode]}
+-[-].€rdfs[label].'JPMorgan Chase & Co. Business Identifier Code (BIC)'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'business identifier code (BIC) for JPMorgan Chase & Co.'
+-[-].€fibo_fnd_rel_rel[hasTag].'HAMQUS31XXX'
+-[-].€cmns_col[comprises].{€fibo_exmp_le_finst[JPMorganChaseAndCoBusinessPartyPrefix], €fibo_exmp_le_finst[JPMorganChaseAndCoBusinessPartySuffix], €lcc_3166_1[US]}
+-[-].€cmns_cxtdsg[appliesTo].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['JPMorganChaseAndCo-US-DE'~T]
+€fibo_exmp_le_finst[JPMorganChaseAndCoBusinessPartyPrefix].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessPartyPrefix]}
+-[-].€rdfs[label].'JPMorgan Chase & Co. business party prefix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'business party prefix for JPMorgan Chase & Co.'
+-[-].€fibo_fnd_rel_rel[hasTag].'HAMQ'
+-[-].€cmns_col[isIncludedIn].€fibo_exmp_le_finst[JPMorganChaseAndCoBusinessIdentifierCode]
+€fibo_exmp_le_finst[JPMorganChaseAndCoBusinessPartySuffix].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessPartySuffix]}
+-[-].€rdfs[label].'JPMorgan Chase & Co. business party suffix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'business party suffix for JPMorgan Chase & Co.'
+-[-].€fibo_fnd_rel_rel[hasTag].'31'
+-[-].€cmns_col[isIncludedIn].€fibo_exmp_le_finst[JPMorganChaseAndCoBusinessIdentifierCode]
+€fibo_exmp_le_finst[JPMorganChaseAndCoHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'JPMorgan Chase & Co. headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration address identified as the headquarters address for JPMorgan Chase & Co.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'270 Park Avenue'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'10017-2070'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[New_York]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NewYork]
+€fibo_exmp_le_finst[JPMorganChaseAndCoIncorporationDate].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'JPMorgan Chase & Co. incorporation date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that JPMorgan Chase & Co. was first registered as a corporation in the State of Delaware'
+-[-].€cmns_dt[hasDateValue].'1968-10-28'~D
+€fibo_exmp_le_finst[JPMorganChaseAndCoLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'JPMorgan Chase & Co. legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier registry entry for JPMorgan Chase & Co.'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T15:53:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2021-01-07T23:26:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2022-01-07T23:27:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-8I5DZWZKVSZI1NUHU748-LEI'~T]
+€fibo_exmp_le_finst[JPMorganChaseAndCoRSSDIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier]}
+-[-].€rdfs[label].'JPMorgan Chase & Co. RSSD identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'research statistics supervision discount identifier (RSSD ID), assigned by the Federal Reserve to JPMorgan Chase & Co.'
+-[-].€fibo_fnd_rel_rel[hasTag].'1039502'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[JPMorganChaseAndCo]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NationalInformationCenterRepository]
+€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociation].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usfse[NationalBank], €fibo_fbc_fct_usjrga[FederalReserveSystemMember]}
+-[-].€rdfs[label].'JPMorgan Chase Bank, National Association'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'national bank functional entity for JPMorgan Chase Bank, National Association'
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationDateEstablished]
+-[-].€fibo_fbc_fct_fse[hasDateInsured].€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationDateInsured]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst['JPMorganChaseBankNationalAssociation-US'~T]
+€fibo_exmp_le_finst['JPMorganChaseBankNationalAssociation-US'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lp[BusinessEntity]}
+-[-].€rdfs[label].'JPMorgan Chase Bank, National Association US'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'business entity for JPMorgan Chase Bank, National Association, a national banking entity established under the National Banking Act of 1864'
+-[-].€fibo_be_le_cb[hasDateOfRegistration].€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationRegistrationDate]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_finst[JPMorganChaseAndCoHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].'National Bank (en), 62VJ'
+-[-].€fibo_be_oac_cctl[hasDomesticUltimateParent].€fibo_exmp_le_finst[JPMorganChaseAndCo]
+-[-].€fibo_fbc_fct_breg[hasTradingOrOperationalName].'JPMorgan Chase Bank, N.A.'
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationTrustCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'JPMorgan Chase Bank, National Association'
+-[-].€cmns_org[hasWebsite].'https://www.chase.com/'~V
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'JPMorgan Chase Bank, National Association address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration address for JPMorgan Chase Bank, National Association'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'1111 Polaris Parkway'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'43240'
+-[-].€cmns_loc[hasCityName].'Columbus'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Ohio]
+€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'JPMorgan Chase Bank, National Association business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration identifier assigned by the Ohio Department of Corporations for JPMorgan Chase Bank, National Association'
+-[-].€fibo_fbc_fct_breg[hasEntityStatus].€fibo_fbc_fct_breg[ActiveStatus]
+-[-].€fibo_fnd_rel_rel[hasTag].'2118141'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[OhioBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['JPMorganChaseBankNationalAssociation-US'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[OhioBusinessFilingPortal]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfOhioJurisdiction]
+€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationBusinessIdentifierCode].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessIdentifierCode]}
+-[-].€rdfs[label].'JPMorgan Chase Bank, National Association - business identifier code (BIC)'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'business identifier code (BIC) for JPMorgan Chase Bank, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'CHASUS33XXX'
+-[-].€cmns_col[comprises].{€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationBusinessPartyPrefix], €fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationBusinessPartySuffix], €lcc_3166_1[US]}
+-[-].€cmns_cxtdsg[appliesTo].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['JPMorganChaseBankNationalAssociation-US'~T]
+€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationBusinessPartyPrefix].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessPartyPrefix]}
+-[-].€rdfs[label].'JPMorgan Chase Bank, National Association business party prefix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'business party prefix for JPMorgan Chase Bank, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'CHAS'
+-[-].€cmns_col[isIncludedIn].€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationBusinessIdentifierCode]
+€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationBusinessPartySuffix].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessPartySuffix]}
+-[-].€rdfs[label].'JPMorgan Chase Bank, National Association business party suffix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'business party suffix for JPMorgan Chase Bank, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'33'
+-[-].€cmns_col[isIncludedIn].€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationBusinessIdentifierCode]
+€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'JPMorgan Chase Bank, National Association date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that JPMorgan Chase Bank, National Association was established'
+-[-].€cmns_dt[hasDateValue].'1823-12-31'~D
+€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationDateInsured].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'JPMorgan Chase Bank, National Association date insured'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that JPMorgan Chase Bank, National Association was initially insured with respect to deposit insurance by the FDIC'
+-[-].€cmns_dt[hasDateValue].'1934-01-01'~D
+€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationFDICCertificateNumber].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FDICCertificateNumber]}
+-[-].€rdfs[label].'JPMorgan Chase Bank, National Association FDIC Certificate number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'FDIC Certificate number for JPMorgan Chase Bank, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'628'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociation]
+€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'JPMorgan Chase Bank, National Association legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier registry entry for JPMorgan Chase Bank, National Association'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T08:51:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-12-19T04:31:25-08:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-12-28T15:20:00-08:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-7H6GLXDRUGQFU57RNE97-LEI'~T]
+€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationRSSDIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier]}
+-[-].€rdfs[label].'JPMorgan Chase Bank, National Association RSSD identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'research statistics supervision discount identifier (RSSD ID), assigned by the Federal Reserve to JPMorgan Chase Bank, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'852218'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociation]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NationalInformationCenterRepository]
+€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationRTN].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[RoutingTransitNumber]}
+-[-].€rdfs[label].'JPMorgan Chase Bank, National Association RTN'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'routing transit number (RTN) for JPMorgan Chase Bank, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'021000021'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociation]
+€fibo_exmp_le_finst[JPMorganChaseBankNationalAssociationRegistrationDate].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'JPMorgan Chase Bank, National Association registration date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that JPMorgan Chase Bank, National Association was first registered as a corporation in the State of Ohio'
+-[-].€cmns_dt[hasDateValue].'2012-06-28'~D
+€fibo_exmp_le_finst[JPMorganSecurities].€rdf[type].{€owl[NamedIndividual], €fibo_der_drc_bsc[IntroducingBroker], €fibo_der_drc_swp[SwapDealer], €fibo_fbc_fct_fse[BrokerageFirm], €fibo_fbc_fct_fse[CommercialBank], €fibo_fbc_fct_fse[CommodityTradingAdvisor], €fibo_fbc_fct_fse[InsuranceCompany], €fibo_fbc_fct_fse[InvestmentBank]}
+-[-].€rdfs[label].'JP Morgan Securities'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'JP Morgan Securities functional entity, a global, multinational financial services corporation and subsidiary of JP Morgan Chase & Co. that provides commercial banking, global corporate banking, investment banking and other services to its clients'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst[JPMorganSecuritiesPlc]
+-[-].€cmns_rga[isRegulatedBy].{€fibo_fbc_fct_eurga[EuropeanBankingAuthorityRegulator], €fibo_fbc_fct_eurga[EuropeanBankingRegulatoryAgencyAndCentralBank], €fibo_fbc_fct_eurga[FinancialConductAuthority], €fibo_fbc_fct_eurga[PrudentialRegulatoryAuthority]}
+€fibo_exmp_le_finst[JPMorganSecuritiesPlc].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'JP Morgan Securities'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'JP Morgan Securities legal entity that is a public limited company in the United Kingdom'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[JPMorganSecuritiesPlcHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_finst[JPMorganSecuritiesPlcLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].'Public Limited Company (en), Cwmni Cyfyngedig Cyhoeddus (cy), B6ES'
+-[-].€fibo_fnd_rel_rel[hasLegalName].'JP Morgan Securities Plc'
+€fibo_exmp_le_finst[JPMorganSecuritiesPlcHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'JP Morgan Securities Plc headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'headquarters address for JP Morgan Securities Plc'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'25 Bank Street'
+-[-].€fibo_fnd_plc_adr[hasAddressLine2].'Canary Wharf'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'E14 5JP'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedKingdomOfGreatBritainAndNorthernIreland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[London]
+€fibo_exmp_le_finst[JPMorganSecuritiesPlcLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'JP Morgan Securities Plc legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal address for JP Morgan Securities Plc'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'25 Bank Street'
+-[-].€fibo_fnd_plc_adr[hasAddressLine2].'Canary Wharf'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'E14 5JP'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedKingdomOfGreatBritainAndNorthernIreland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[London]
+€fibo_exmp_le_finst[JPMorganSecuritiesPlcLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'JP Morgan Securities legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier Global LEI Index registry entry for JP Morgan Securities'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T08:53:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-12-12T06:54:59-08:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-12-28T07:20:38-08:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-K6Q0W1PS1L1O4IQL9C32-LEI'~T]
+€fibo_exmp_le_finst[MorganStanleyAndCoInternational].€rdf[type].{€owl[NamedIndividual], €fibo_der_drc_bsc[IntroducingBroker], €fibo_der_drc_swp[SwapDealer], €fibo_fbc_fct_fse[BrokerageFirm], €fibo_fbc_fct_fse[CommodityTradingAdvisor], €fibo_fbc_fct_fse[InvestmentBank]}
+-[-].€owl[sameAs].€fibo_fbc_fct_mkti['ServiceProvider-L-4PQUHN3JPFGFNF3BB653'~T]
+-[-].€rdfs[label].'Morgan Stanley & Co. International'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'Morgan Stanley & Co. International functional entity, an international financial services corporation and subsidiary of Morgan Stanley that provides investment banking, brokerage and other services to its clients'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst[MorganStanleyAndCoInternationalPlc]
+-[-].€cmns_rga[isRegulatedBy].{€fibo_fbc_fct_eurga[FinancialConductAuthority], €fibo_fbc_fct_eurga[PrudentialRegulatoryAuthority]}
+€fibo_exmp_le_finst[MorganStanleyAndCoInternationalPlc].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'Morgan Stanley & Co. International Plc'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'Morgan Stanley & Co. International Plc legal entity that is a public limited company in the United Kingdom'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[MorganStanleyAndCoInternationalPlcHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_finst[MorganStanleyAndCoInternationalPlcLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].'Public Limited Company (en), Cwmni Cyfyngedig Cyhoeddus (cy), B6ES'
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Morgan Stanley & Co. International Plc'
+€fibo_exmp_le_finst[MorganStanleyAndCoInternationalPlcHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Morgan Stanley & Co. International Plc headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'headquarters address for Morgan Stanley & Co. International Plc'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'Legal Department'
+-[-].€fibo_fnd_plc_adr[hasAddressLine2].'25 Cabot Square'
+-[-].€fibo_fnd_plc_adr[hasAddressLine3].'Canary Wharf'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'E14 4QA'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedKingdomOfGreatBritainAndNorthernIreland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[London]
+€fibo_exmp_le_finst[MorganStanleyAndCoInternationalPlcLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Morgan Stanley & Co. International Plc legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal address for Morgan Stanley & Co. International Plc'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'Legal Department'
+-[-].€fibo_fnd_plc_adr[hasAddressLine2].'25 Cabot Square'
+-[-].€fibo_fnd_plc_adr[hasAddressLine3].'Canary Wharf'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'E14 4QA'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedKingdomOfGreatBritainAndNorthernIreland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[London]
+€fibo_exmp_le_finst[MorganStanleyAndCoInternationalPlcLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Morgan Stanley & Co. International Plc legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier Global LEI Index registry entry for Morgan Stanley & Co. International Plc'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T08:54:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-10-15T08:23:11-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-11-15T00:32:00-08:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-4PQUHN3JPFGFNF3BB653-LEI'~T]
+€fibo_exmp_le_finst[MorganStanleyAndCoLLC].€rdf[type].{€owl[NamedIndividual], €fibo_der_drc_bsc[IntroducingBroker], €fibo_der_drc_swp[SwapDealer], €fibo_fbc_fct_fse[BrokerageFirm], €fibo_fbc_fct_fse[CommodityTradingAdvisor], €fibo_fbc_fct_fse[InvestmentBank]}
+-[-].€rdfs[label].'Morgan Stanley & Co. LLC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'Morgan Stanley & Co. LLC functional entity, which is an investment management company that provides wealth management, capital markets, investment banking, and other financial services to their clients world wide'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst['MorganStanleyAndCoLLC-US-DE'~T]
+-[-].€cmns_rga[isRegulatedBy].{€fibo_fbc_fct_usjrga[CommoditiesFuturesAndDerivativesRegulator], €fibo_fbc_fct_usjrga[FinancialIndustryRegulatoryAuthority], €fibo_fbc_fct_usjrga[SecuritiesAndExchangeRegulator]}
+€fibo_exmp_le_finst['MorganStanleyAndCoLLC-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_plc_plc[LimitedLiabilityCompany]}
+-[-].€rdfs[label].'Morgan Stanley & Co. LLC US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'Morgan Stanley & Co. LLC legal entity that is a Delaware limited liability company'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[MorganStanleyAndCoLLCHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_finst[MorganStanleyAndCoLLCLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].'Limited Liability Company (en), HZEH'
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Morgan Stanley & Co. LLC'
+€fibo_exmp_le_finst[MorganStanleyAndCoLLCHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Morgan Stanley & Co. LLC headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'headquarters address for Morgan Stanley & Co. LLC'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'1585 Broadway'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'10036'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[New_York]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NewYork]
+€fibo_exmp_le_finst[MorganStanleyAndCoLLCLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Morgan Stanley & Co. LLC legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal address for Morgan Stanley & Co. LLC'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'C/O THE CORPORATION TRUST COMPANY'
+-[-].€fibo_fnd_plc_adr[hasAddressLine2].'CORPORATION TRUST CENTER'
+-[-].€fibo_fnd_plc_adr[hasAddressLine3].'1209 ORANGE ST'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'19801'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Wilmington]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Delaware]
+€fibo_exmp_le_finst[MorganStanleyAndCoLLCLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Morgan Stanley & Co. LLC legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier Global LEI Index registry entry for Morgan Stanley & Co. LLC'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T08:51:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-10-15T08:27:23-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-11-15T00:05:00-08:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-9R7GPTSO7KV3UQJZQ078-LEI'~T]
+€fibo_exmp_le_finst[NasdaqOMXGroup].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'Nasdaq OMX Group'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'corporation that is a subsidiary of Nasdaq, Inc. that manages Nasdaq exchanges in Helsinki, Copenhagen, Stockholm, Iceland, Riga, Tallinn and Vilnius'
+€fibo_exmp_le_finst[NatWestMarkets].€rdf[type].{€owl[NamedIndividual], €fibo_der_drc_bsc[IntroducingBroker], €fibo_der_drc_swp[SwapDealer], €fibo_fbc_fct_fse[BrokerageFirm], €fibo_fbc_fct_fse[CommodityTradingAdvisor], €fibo_fbc_fct_fse[InvestmentBank]}
+-[-].€owl[sameAs].€fibo_fbc_fct_mkti['ServiceProvider-L-RR3QWICWWIPCS8A4S074'~T]
+-[-].€rdfs[label].'NatWest Markets'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'NatWest Markets functional entity that is the investment banking arm of the Royal Bank of Scotland, offering financing, risk management and trading solutions to UK and Western Europe customers and financial institutions'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst[NatWestMarketsPlc]
+-[-].€cmns_rga[isRegulatedBy].{€fibo_fbc_fct_eurga[FinancialConductAuthority], €fibo_fbc_fct_eurga[PrudentialRegulatoryAuthority]}
+€fibo_exmp_le_finst[NatWestMarketsPlc].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'NatWest Markets Plc'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'NatWest Markets Plc legal entity that is a public limited company in the United Kingdom'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[NatWestMarketsPlcHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_finst[NatWestMarketsPlcLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].'Public Limited Company (en), Cwmni Cyfyngedig Cyhoeddus (cy), B6ES'
+-[-].€fibo_fnd_rel_rel[hasLegalName].'NatWest Markets Plc'
+€fibo_exmp_le_finst[NatWestMarketsPlcHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'NatWest Markets Plc headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'headquarters address for NatWest Markets Plc'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'36 St Andrew Square'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'EH2 2YB'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedKingdomOfGreatBritainAndNorthernIreland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Edinburgh]
+€fibo_exmp_le_finst[NatWestMarketsPlcLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'NatWest Markets Plc legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal address for NatWest Markets Plc'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'36 St Andrew Square'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'EH2 2YB'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedKingdomOfGreatBritainAndNorthernIreland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Edinburgh]
+€fibo_exmp_le_finst[NatWestMarketsPlcLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'NatWest Markets Plc legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier Global LEI Index registry entry for NatWest Markets Plc'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T08:52:28-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-09-10T08:02:10-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-10-26T17:00:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-RR3QWICWWIPCS8A4S074-LEI'~T]
+€fibo_exmp_le_finst[PinnacleBank].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usfse[StateCharteredBank]}
+-[-].€rdfs[label].'Pinnacle Bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'state-chartered bank functional entity for Pinnacle Bank'
+-[-].€fibo_fbc_fct_usjrga[hasPrimaryFederalRegulator].€fibo_fbc_fct_usjrga[FederalDepositInsurerAndRegulator]
+-[-].€cmns_rga[isRegulatedBy].€fibo_fbc_fct_usjrga[CaliforniaBankingRegulator]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst['PinnacleBank-US-CA'~T]
+€fibo_exmp_le_finst['PinnacleBank-US-CA'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[StockCorporation]}
+-[-].€rdfs[label].'Pinnacle Bank US-CA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'stock corporation legal entity for Pinnacle Bank, a California Corporation'
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfCaliforniaJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[PinnacleBankHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_finst[PinnacleBankLegalAddress]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Pinnacle Bank'
+-[-].€cmns_org[hasWebsite].'https://pinnacle.bank/'~V
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_finst[PinnacleBankBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier], €cmns_ra[RegisteredIdentifier]}
+-[-].€rdfs[label].'Pinnacle Bank business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration identifier assigned by the California Division of Corporations for Pinnacle Bank'
+-[-].€fibo_fbc_fct_breg[hasEntityStatus].€fibo_fbc_fct_breg[ActiveStatus]
+-[-].€fibo_fnd_rel_rel[hasTag].'C2859719'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[CaliforniaBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['PinnacleBank-US-CA'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[CaliforniaBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfCaliforniaJurisdiction]
+€fibo_exmp_le_finst[PinnacleBankCaliforniaCertificateOfAuthority].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_rga[GovernmentIssuedLicense]}
+-[-].€rdfs[label].'Pinnacle Bank California Certificate of Authority'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition]."certificate issued by the California Department of Business Oversight, California's primary regulator of financial service providers and products, for Pinnacle Bank"
+-[-].€fibo_fnd_rel_rel[isIssuedBy].€fibo_fbc_fct_usjrga[CaliforniaBankingRegulator]
+-[-].€cmns_cxtdsg[appliesTo].€fibo_exmp_le_finst[PinnacleBank]
+€fibo_exmp_le_finst[PinnacleBankCaliforniaCertificateOfAuthorityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_law_lcap[LicenseIdentifier]}
+-[-].€rdfs[label].'Pinnacle Bank California Certificate of Authority identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration identifier assigned by the California Department of Business Oversight for the California Certificate of Authority (banking license) for Pinnacle Bank'
+-[-].€fibo_fnd_rel_rel[hasTag].'2261'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[PinnacleBankCaliforniaCertificateOfAuthority]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_usjrga[CaliforniaBankingRegulator]
+€fibo_exmp_le_finst[PinnacleBankDateOfRegistration].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Pinnacle Bank date of registration'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that Pinnacle Bank was first registered as a stock corporation in the State of California'
+-[-].€cmns_dt[hasDateValue].'2006-03-20'~D
+€fibo_exmp_le_finst[PinnacleBankFDICCertificateNumber].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FDICCertificateNumber]}
+-[-].€rdfs[label].'Pinnacle Bank FDIC Certificate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'FDIC Certificate number for Pinnacle Bank'
+-[-].€fibo_fnd_rel_rel[hasTag].'58297'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[PinnacleBank]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[FDICInstitutionDirectory]
+€fibo_exmp_le_finst[PinnacleBankHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'Pinnacle Bank headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration address identified as the headquarters address for Pinnacle Bank'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'7597 Monterey Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'95020'
+-[-].€cmns_loc[hasCityName].'Gilroy'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[California]
+€fibo_exmp_le_finst[PinnacleBankLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'Pinnacle Bank legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration address identified as the legal address for Pinnacle Bank'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'18181 Butterfield Blvd. STE 135'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'95037-8101'
+-[-].€cmns_loc[hasCityName].'Morgan Hill'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[California]
+€fibo_exmp_le_finst[PinnacleBankRSSDIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier]}
+-[-].€rdfs[label].'Pinnacle Bank RSSD identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'research statistics supervision discount identifier (RSSD ID), assigned by the Federal Reserve to Pinnacle Bank'
+-[-].€fibo_fnd_rel_rel[hasTag].'3455227'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[PinnacleBank]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NationalInformationCenterRepository]
+€fibo_exmp_le_finst[PinnacleBankRTN].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[RoutingTransitNumber]}
+-[-].€rdfs[label].'Pinnacle Bank RTN'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'routing transit number (RTN) for Pinnacle Bank'
+-[-].€fibo_fnd_rel_rel[hasTag].'121144340'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[PinnacleBank]
+€fibo_exmp_le_finst[SocieteGenerale].€rdf[type].{€owl[NamedIndividual], €fibo_der_drc_bsc[IntroducingBroker], €fibo_der_drc_swp[SwapDealer], €fibo_fbc_fct_fse[BrokerageFirm], €fibo_fbc_fct_fse[CommercialBank], €fibo_fbc_fct_fse[CommodityTradingAdvisor], €fibo_fbc_fct_fse[InsuranceCompany], €fibo_fbc_fct_fse[InvestmentBank]}
+-[-].€rdfs[label].('Société Générale'.Langue.fr)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'Société Générale functional entity, a French multinational universal bank and financial services company'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst[SocieteGeneraleEntity]
+-[-].€cmns_rga[isRegulatedBy].{€fibo_fbc_fct_eurga[EuropeanBankingAuthorityRegulator], €fibo_fbc_fct_eurga[EuropeanBankingRegulatoryAgencyAndCentralBank], €fibo_fbc_fct_eurga[FinancialConductAuthority], €fibo_fbc_fct_eurga[PrudentialRegulatoryAuthority]}
+€fibo_exmp_le_finst[SocieteGeneraleEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].('Société Générale entité'.Langue.fr)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'Société Générale legal entity that is a public limited company with a board of directors'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[SocieteGeneraleHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_finst[SocieteGeneraleLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].("SA à conseil d'administration (s.a.i.) (fr), K65D".Langue.fr)
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Société Générale'
+€fibo_exmp_le_finst[SocieteGeneraleHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Société Générale headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'headquarters address for Société Générale'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].('29 Boulevard Haussmann'.Langue.fr)
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'75009'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[France]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Paris]
+€fibo_exmp_le_finst[SocieteGeneraleLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Société Générale legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal address for Société Générale'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'One Bank Street, Canary Wharf'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'E14 4SG'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedKingdomOfGreatBritainAndNorthernIreland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[London]
+€fibo_exmp_le_finst[SocieteGeneraleLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Société Générale legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier Global LEI Index registry entry for Société Générale'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2022-03-09T16:00:00-08:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2026-01-09T05:47:59-08:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2027-03-09T16:00:00-08:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-213800O66553ESU7RD35-LEI'~T]
+€fibo_exmp_le_finst[StandardCharteredBank].€rdf[type].{€owl[NamedIndividual], €fibo_der_drc_bsc[IntroducingBroker], €fibo_der_drc_swp[SwapDealer], €fibo_fbc_fct_fse[BrokerageFirm], €fibo_fbc_fct_fse[CommercialBank], €fibo_fbc_fct_fse[CommodityTradingAdvisor], €fibo_fbc_fct_fse[InsuranceCompany], €fibo_fbc_fct_fse[InvestmentBank]}
+-[-].€rdfs[label].'Standard Chartered Bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'Standard Chartered Bank functional entity, a global bank connecting corporate, institutional and affluent clients to sustainable growth opportunities across Asia, Africa and the Middle East'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst[StandardCharteredBankEntity]
+-[-].€cmns_rga[isRegulatedBy].{€fibo_fbc_fct_eurga[FinancialConductAuthority], €fibo_fbc_fct_eurga[PrudentialRegulatoryAuthority]}
+€fibo_exmp_le_finst[StandardCharteredBankEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'Standard Chartered Bank entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'Standard Chartered Bank legal entity that is an unregistered company in the United Kingdom'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[StandardCharteredBankHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_finst[StandardCharteredBankLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].'Unregistered Company (en), Q0M5'
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Standard Chartered Bank'
+€fibo_exmp_le_finst[StandardCharteredBankHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Standard Chartered Bank headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'headquarters address for Standard Chartered Bank'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'1 Basinghall Avenue'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'EC2V 5DD'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedKingdomOfGreatBritainAndNorthernIreland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[London]
+€fibo_exmp_le_finst[StandardCharteredBankLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Standard Chartered Bank legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal address for Standard Chartered Bank'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'1 Basinghall Avenue'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'EC2V 5DD'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedKingdomOfGreatBritainAndNorthernIreland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[London]
+€fibo_exmp_le_finst[StandardCharteredBankLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Standard Chartered Bank legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier Global LEI Index registry entry for Standard Chartered Bank'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T08:53:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-09-01T05:24:07-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-10-26T17:00:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-RILFO74KP1CM8P6PCT96-LEI'~T]
+€fibo_exmp_le_finst['StandardCharteredSecuritiesNorthAmericaLLC-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_plc_plc[LimitedLiabilityCompany]}
+-[-].€rdfs[label].'Standard Chartered Securities (North America) LLC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'Delaware limited liability company that is Standard Chartered Securities (North America)'
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Standard Chartered Securities (North America) LLC'
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_finst[StateStreetBankAndTrustCompany].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[StateMemberBank]}
+-[-].€rdfs[label].'State Street Bank and Trust'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'Federal Reserve state-chartered member bank functional entity for the State Street Bank and Trust, based in Boston, Massachusetts'
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_exmp_le_finst[StateStreetBankAndTrustCompanyDateEstablished]
+-[-].€fibo_fbc_fct_fse[hasDateInsured].€fibo_exmp_le_finst[StateStreetBankAndTrustCompanyDateInsured]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst['StateStreetBankAndTrustCompany-US-MA'~T]
+€fibo_exmp_le_finst['StateStreetBankAndTrustCompany-US-MA'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_tr_tr[Trust]}
+-[-].€rdfs[label].'State Street Bank and Trust Company US-MA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'trust legal entity for the State Street Bank and Trust Company, a Massachusetts Trust Company headquartered in Boston'
+-[-].€fibo_be_le_cb[hasDateOfRegistration].€fibo_exmp_le_finst[StateStreetBankAndTrustCompanyRegistrationDate]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[StateStreetCorporationHeadquartersAddress]
+-[-].€fibo_be_oac_cctl[hasDomesticUltimateParent].€fibo_exmp_le_finst[StateStreetCorporation]
+-[-].€fibo_fbc_fct_breg[hasPriorLegalName].{'Second Bank - State Street Trust Company', 'State Street Trust Company'}
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationTrustCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'State Street Bank And Trust Company'
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_rga[isOrganizedIn].€fibo_be_ge_usj[StateOfMassachusettsJurisdiction]
+€fibo_exmp_le_finst[StateStreetBankAndTrustCompanyBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'State Street Bank and Trust Company business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration identifier assigned by the Massachusetts Corporations Division for State Street Bank and Trust Company'
+-[-].€fibo_fbc_fct_breg[hasEntityStatus].€fibo_fbc_fct_breg[ActiveStatus]
+-[-].€fibo_fnd_rel_rel[hasTag].'00011313'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[MassachusettsBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['StateStreetBankAndTrustCompany-US-MA'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[MassachusettsCorporationRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfMassachusettsJurisdiction]
+€fibo_exmp_le_finst[StateStreetBankAndTrustCompanyBusinessIdentifierCode].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessIdentifierCode]}
+-[-].€rdfs[label].'State Street Bank and Trust Company - business identifier code (BIC)'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'business identifier code (BIC) for State Street Bank and Trust Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'SBOSUS33XXX'
+-[-].€cmns_col[comprises].{€fibo_exmp_le_finst[StateStreetBankAndTrustCompanyBusinessPartyPrefix], €fibo_exmp_le_finst[StateStreetBankAndTrustCompanyBusinessPartySuffix], €lcc_3166_1[US]}
+-[-].€cmns_cxtdsg[appliesTo].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['StateStreetBankAndTrustCompany-US-MA'~T]
+€fibo_exmp_le_finst[StateStreetBankAndTrustCompanyBusinessPartyPrefix].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessPartyPrefix]}
+-[-].€rdfs[label].'State Street Bank and Trust Company business party prefix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'business party prefix for State Street Bank and Trust Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'SBOS'
+-[-].€cmns_col[isIncludedIn].€fibo_exmp_le_finst[StateStreetBankAndTrustCompanyBusinessIdentifierCode]
+€fibo_exmp_le_finst[StateStreetBankAndTrustCompanyBusinessPartySuffix].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessPartySuffix]}
+-[-].€rdfs[label].'State Street Bank and Trust Company business party suffix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'business party suffix for State Street Bank and Trust Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'33'
+-[-].€cmns_col[isIncludedIn].€fibo_exmp_le_finst[StateStreetBankAndTrustCompanyBusinessIdentifierCode]
+€fibo_exmp_le_finst[StateStreetBankAndTrustCompanyDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'State Street Bank and Trust Company date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that State Street Bank and Trust (originally Second Bank - State Street Trust Company) was established as a state member bank with the FRS'
+-[-].€cmns_dt[hasDateValue].'1892-12-31'~D
+€fibo_exmp_le_finst[StateStreetBankAndTrustCompanyDateInsured].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'State Street Bank and Trust Company date insured'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that State Street Bank and Trust Company was initially insured with respect to deposit insurance by the FDIC'
+-[-].€cmns_dt[hasDateValue].'1934-01-01'~D
+€fibo_exmp_le_finst[StateStreetBankAndTrustCompanyFDICCertificateNumber].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FDICCertificateNumber]}
+-[-].€rdfs[label].'State Street Bank and Trust Company FDIC Certificate number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'FDIC Certificate number for State Street Bank and Trust Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'14'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[StateStreetBankAndTrustCompany]
+€fibo_exmp_le_finst[StateStreetBankAndTrustCompanyLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'State Street Bank and Trust Company legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier registry entry for State Street Bank and Trust Company'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T15:51:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2021-10-22T15:33:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2022-08-26T18:01:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-571474TGEMMWANRLN572-LEI'~T]
+€fibo_exmp_le_finst[StateStreetBankAndTrustCompanyRSSDIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier]}
+-[-].€rdfs[label].'State Street Bank and Trust Company RSSD identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'research statistics supervision discount identifier (RSSD ID), assigned by the Federal Reserve to State Street Bank and Trust Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'35301'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[StateStreetBankAndTrustCompany]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NationalInformationCenterRepository]
+€fibo_exmp_le_finst[StateStreetBankAndTrustCompanyRTN].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[RoutingTransitNumber]}
+-[-].€rdfs[label].'State Street Bank and Trust Company RTN'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'routing transit number (RTN) for State Street Bank and Trust Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'011000028'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[StateStreetBankAndTrustCompany]
+€fibo_exmp_le_finst[StateStreetBankAndTrustCompanyRegistrationDate].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'State Street Bank and Trust Company registration date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that State Street Bank and Trust Company was first registered as a trust company in the State of Massachusetts'
+-[-].€cmns_dt[hasDateValue].'1891-04-14'~D
+€fibo_exmp_le_finst[StateStreetCorporation].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usfse[FinancialHoldingCompany]}
+-[-].€rdfs[label].'State Street Corporation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'financial holding company functional entity for the State Street Corporation'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst['StateStreetCorporation-US-MA'~T]
+€fibo_exmp_le_finst['StateStreetCorporation-US-MA'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[ForProfitCorporation], €fibo_be_le_cb[PubliclyHeldCompany]}
+-[-].€rdfs[label].'State Street Corporation US-MA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'publicly held company and for profit corporation legal entity for State Street Corporation'
+-[-].€fibo_be_le_cb[hasDateOfRegistration].€fibo_exmp_le_finst[StateStreetCorporationIncorporationDate]
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfMassachusettsJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[StateStreetCorporationHeadquartersAddress]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationTrustCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'State Street Corporation'
+-[-].€cmns_org[hasWebsite].'http://www.statestreet.com/home.html'~V
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_finst[StateStreetCorporationBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'State Street Corporation business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration identifier assigned by the Massachusetts Corporations Division for State Street Corporation'
+-[-].€fibo_fbc_fct_breg[hasEntityStatus].€fibo_fbc_fct_breg[ActiveStatus]
+-[-].€fibo_fnd_rel_rel[hasTag].'042456637'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[MassachusettsBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['StateStreetCorporation-US-MA'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[MassachusettsCorporationRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfMassachusettsJurisdiction]
+€fibo_exmp_le_finst[StateStreetCorporationHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'State Street Corporation headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration address identified as the headquarters address for State Street Corporation'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'One Lincoln Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'02111'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Boston]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Massachusetts]
+€fibo_exmp_le_finst[StateStreetCorporationIncorporationDate].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'State Street Corporation incorporation date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that State Street Corporation was first registered as a corporation in the State of Delaware'
+-[-].€cmns_dt[hasDateValue].'1969-10-16'~D
+€fibo_exmp_le_finst[StateStreetCorporationLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'State Street Corporation legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier registry entry for State Street Corporation'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-12-11T21:45:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2021-09-06T15:31:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2022-08-26T18:01:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-549300ZFEEJ2IP5VME73-LEI'~T]
+€fibo_exmp_le_finst[StateStreetCorporationRSSDIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier]}
+-[-].€rdfs[label].'State Street Corporation RSSD identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'research statistics supervision discount identifier (RSSD ID), assigned by the Federal Reserve to State Street Corporation'
+-[-].€fibo_fnd_rel_rel[hasTag].'1111435'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[StateStreetCorporation]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NationalInformationCenterRepository]
+€fibo_exmp_le_finst[WFCHoldingsLLC].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usfse[FinancialHoldingCompany]}
+-[-].€rdfs[label].'WFC Holdings, LLC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'financial holding company functional entity for WFC Holdings, LLC'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst['WFCHoldingsLLC-US-DE'~T]
+€fibo_exmp_le_finst['WFCHoldingsLLC-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_plc_plc[PrivateCompanyWithLimitedLiability]}
+-[-].€rdfs[label].'WFC Holdings, LLC US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'private company with limited liability legal entity for WFC Holdings, LLC legal entity, a Delaware Limited Liability Corporation'
+-[-].€fibo_be_le_cb[hasDateOfIncorporation].€fibo_exmp_le_finst[WFCHoldingsLLCIncorporationDate]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[WFCHoldingsLLCHeadquartersAddress]
+-[-].€fibo_be_oac_cctl[hasDomesticUltimateParent].€fibo_exmp_le_finst[WellsFargoAndCompany]
+-[-].€fibo_be_oac_cctl[hasSubsidiary].€fibo_exmp_le_finst[WellsFargoBankNationalAssociation]
+-[-].€fibo_fbc_fct_breg[hasPriorLegalName].'WFC Holdings Corporation'
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationServiceCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'WFC Holdings, LLC'
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_rga[isOrganizedIn].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_exmp_le_finst[WFCHoldingsLLCBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'WFC Holdings, LLC business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration identifier assigned by the Delaware Department of Corporations for WFC Holdings, LLC'
+-[-].€fibo_fbc_fct_breg[hasEntityStatus].€fibo_fbc_fct_breg[ActiveStatus]
+-[-].€fibo_fnd_rel_rel[hasTag].'2939552'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['WFCHoldingsLLC-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_exmp_le_finst[WFCHoldingsLLCHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'WFC Holdings, LLC headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration address identified as the headquarters address for WFC Holdings, LLC'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'45 Fremont Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'94105'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[San_Francisco]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[California]
+€fibo_exmp_le_finst[WFCHoldingsLLCIncorporationDate].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'WFC Holdings, LLC incorporation date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that WFC Holdings, LLC was first registered as a corporation in the State of Delaware'
+-[-].€cmns_dt[hasDateValue].'1998-09-09'~D
+€fibo_exmp_le_finst[WFCHoldingsLLCLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'WFC Holdings, LLC legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier registry entry for WFC Holdings, LLC'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T15:51:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2021-10-06T19:01:53.589000'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2022-10-24T00:30:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelPartiallyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-OT19FZZ6Z7A27CCLDY33-LEI'~T]
+€fibo_exmp_le_finst[WFCHoldingsLLCOwnership].€rdf[type].{€owl[NamedIndividual], €fibo_be_oac_opty[DirectConsolidation]}
+-[-].€rdfs[label].'WFC Holdings, LLC ownership'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'entity ownership context for WFC Holdings, LLC, a wholly-owned subsidiary of Wells Fargo & Company'
+-[-].€fibo_be_le_lei[hasOwnershipPercentage].'100.0'~A
+-[-].€fibo_be_oac_opty[hasOwnedEntity].€fibo_exmp_le_finst['WFCHoldingsLLC-US-DE'~T]
+-[-].€fibo_be_oac_opty[hasOwningEntity].€fibo_exmp_le_finst['WellsFargoAndCompany-US-DE'~T]
+-[-].€fibo_fnd_agr_ctr[isQualifiedBy].€fibo_be_le_lei[GenerallyAcceptedAccountingPrinciples]
+€fibo_exmp_le_finst[WellsFargoAndCompany].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usfse[FinancialHoldingCompany]}
+-[-].€rdfs[label].'Wells Fargo & Company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'financial holding company functional entity for Wells Fargo & Company'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst['WellsFargoAndCompany-US-DE'~T]
+€fibo_exmp_le_finst['WellsFargoAndCompany-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[ForProfitCorporation], €fibo_be_le_cb[PubliclyHeldCompany]}
+-[-].€rdfs[label].'Wells Fargo & Company US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'publicly held company and for profit corporation legal entity for Wells Fargo & Company, a Delaware Corporation'
+-[-].€fibo_be_le_cb[hasDateOfIncorporation].€fibo_exmp_le_finst[WellsFargoAndCompanyIncorporationDate]
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[WellsFargoAndCompanyHeadquartersAddress]
+-[-].€fibo_be_oac_cctl[hasSubsidiary].€fibo_exmp_le_finst[WFCHoldingsLLC]
+-[-].€fibo_fbc_fct_breg[hasPriorLegalName].{'Northwest Bancorporation', 'Norwest Corporation'}
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationTrustCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Wells Fargo & Company'
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+€fibo_exmp_le_finst[WellsFargoAndCompanyBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'Wells Fargo & Company business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration identifier assigned by the Delaware Department of Corporations for Wells Fargo & Company'
+-[-].€fibo_fbc_fct_breg[hasEntityStatus].€fibo_fbc_fct_breg[ActiveStatus]
+-[-].€fibo_fnd_rel_rel[hasTag].'637901'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['WellsFargoAndCompany-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_exmp_le_finst[WellsFargoAndCompanyHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'Wells Fargo & Company headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration address identified as the headquarters address for Wells Fargo & Company'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'420 Montgomery Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'94104'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[San_Francisco]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[California]
+€fibo_exmp_le_finst[WellsFargoAndCompanyIncorporationDate].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Wells Fargo & Company incorporation date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that Wells Fargo & Company was first registered as a corporation in the State of Delaware'
+-[-].€cmns_av[explanatoryNote].'Note that one of its predecessor companies was registered was first registered in Delaware in 1929, and the bank itself was founded in 1870.'
+-[-].€cmns_dt[hasDateValue].'1966-03-02'~D
+€fibo_exmp_le_finst[WellsFargoAndCompanyLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Wells Fargo & Company legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier registry entry for Wells Fargo & Company'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T15:52:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2021-10-06T19:01:52.884000'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2022-10-11T00:31:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelPartiallyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-PBLD0EJDB5FWOLXP3B76-LEI'~T]
+€fibo_exmp_le_finst[WellsFargoAndCompanyRSSDIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier]}
+-[-].€rdfs[label].'Wells Fargo & Company RSSD identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'research statistics supervision discount identifier (RSSD ID), assigned by the Federal Reserve to Wells Fargo & Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'1120754'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[WellsFargoAndCompany]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NationalInformationCenterRepository]
+€fibo_exmp_le_finst[WellsFargoBankNationalAssociation].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usfse[NationalBank]}
+-[-].€rdfs[label].'Wells Fargo Bank, National Association'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'national bank functional entity for Wells Fargo Bank, National Association'
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_exmp_le_finst[WellsFargoBankNationalAssociationDateEstablished]
+-[-].€fibo_fbc_fct_fse[hasDateInsured].€fibo_exmp_le_finst[WellsFargoBankNationalAssociationDateInsured]
+-[-].€fibo_fbc_fct_usjrga[hasSecondaryFederalRegulator].€fibo_fbc_fct_usjrga[ConsumerFinanceRegulator]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_finst['WellsFargoBankNationalAssociation-US'~T]
+€fibo_exmp_le_finst['WellsFargoBankNationalAssociation-US'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lp[BusinessEntity]}
+-[-].€rdfs[label].'Wells Fargo Bank, National Association, US'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'business entity for the Wells Fargo Bank, National Association, a national banking entity established under the National Banking Act of 1864'
+-[-].€fibo_be_le_cb[hasDateOfRegistration].€fibo_exmp_le_finst[WellsFargoBankNationalAssociationDateEstablished]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_finst[WellsFargoBankNationalAssociationHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_exmp_le_finst[WellsFargoBankNationalAssociationLegalAddress]
+-[-].€fibo_be_oac_cctl[hasDomesticUltimateParent].€fibo_exmp_le_finst[WellsFargoAndCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Wells Fargo Bank, National Association'
+-[-].€cmns_org[isDomiciledIn].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_rga[isOrganizedIn].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+€fibo_exmp_le_finst[WellsFargoBankNationalAssociationBusinessIdentifierCode].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessIdentifierCode]}
+-[-].€rdfs[label].'Wells Fargo Bank, National Association - business identifier code (BIC)'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'business identifier code (BIC) for Wells Fargo Bank, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'WFBIUS6SXXX'
+-[-].€cmns_col[comprises].{€fibo_exmp_le_finst[WellsFargoBankNationalAssociationBusinessPartyPrefix], €fibo_exmp_le_finst[WellsFargoBankNationalAssociationBusinessPartySuffix], €lcc_3166_1[US]}
+-[-].€cmns_cxtdsg[appliesTo].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst['WellsFargoBankNationalAssociation-US'~T]
+€fibo_exmp_le_finst[WellsFargoBankNationalAssociationBusinessPartyPrefix].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessPartyPrefix]}
+-[-].€rdfs[label].'Wells Fargo Bank, National Association business party prefix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'business party prefix for Wells Fargo Bank, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'WFBI'
+-[-].€cmns_col[isIncludedIn].€fibo_exmp_le_finst[WellsFargoBankNationalAssociationBusinessIdentifierCode]
+€fibo_exmp_le_finst[WellsFargoBankNationalAssociationBusinessPartySuffix].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[BusinessPartySuffix]}
+-[-].€rdfs[label].'Wells Fargo Bank, National Association business party suffix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'business party suffix for Wells Fargo Bank, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'6S'
+-[-].€cmns_col[isIncludedIn].€fibo_exmp_le_finst[WellsFargoBankNationalAssociationBusinessIdentifierCode]
+€fibo_exmp_le_finst[WellsFargoBankNationalAssociationDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Wells Fargo Bank, National Association date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that Wells Fargo Bank, National Association was established under the National Banking Act of 1863'
+-[-].€cmns_dt[hasDateValue].'1870-01-01'~D
+€fibo_exmp_le_finst[WellsFargoBankNationalAssociationDateInsured].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Wells Fargo Bank, National Association date insured'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'date that Wells Fargo Bank, National Association was initially insured with respect to deposit insurance by the FDIC'
+-[-].€cmns_dt[hasDateValue].'1934-01-01'~D
+€fibo_exmp_le_finst[WellsFargoBankNationalAssociationFDICCertificateNumber].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FDICCertificateNumber]}
+-[-].€rdfs[label].'Wells Fargo Bank, National Association FDIC Certificate number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'FDIC Certificate number for Wells Fargo Bank, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'3511'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[WellsFargoBankNationalAssociation]
+€fibo_exmp_le_finst[WellsFargoBankNationalAssociationHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'Wells Fargo Bank, National Association headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration address identified as the headquarters address for Wells Fargo Bank, National Association'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'301 South College Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'28202'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Charlotte]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NorthCarolina]
+€fibo_exmp_le_finst[WellsFargoBankNationalAssociationLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'Wells Fargo Bank, National Association legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'registration address identified as the legal address for Wells Fargo Bank, National Association'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'101 North Phillips Avenue'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'57104'
+-[-].€cmns_loc[hasCityName].'Sioux Falls'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[SouthDakota]
+€fibo_exmp_le_finst[WellsFargoBankNationalAssociationLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Wells Fargo Bank, National Association legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'legal entity identifier registry entry for Wells Fargo Bank, National Association'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T15:53:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2021-08-18T14:04:54.256000'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2022-08-27T20:07:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-KB1H1DSPRFMYMCUFXT09-LEI'~T]
+€fibo_exmp_le_finst[WellsFargoBankNationalAssociationOwnership].€rdf[type].{€owl[NamedIndividual], €fibo_be_oac_opty[DirectConsolidation]}
+-[-].€rdfs[label].'Wells Fargo Bank, National Association ownership'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'entity ownership context for Wells Fargo Bank, National Association, a subsidiary of WFC Holdings, LLC'
+-[-].€fibo_be_le_lei[hasOwnershipPercentage].'97.90'~A
+-[-].€fibo_be_oac_opty[hasOwnedEntity].€fibo_exmp_le_finst['WellsFargoBankNationalAssociation-US'~T]
+-[-].€fibo_be_oac_opty[hasOwningEntity].€fibo_exmp_le_finst['WFCHoldingsLLC-US-DE'~T]
+-[-].€fibo_fnd_agr_ctr[isQualifiedBy].€fibo_be_le_lei[GenerallyAcceptedAccountingPrinciples]
+€fibo_exmp_le_finst[WellsFargoBankNationalAssociationRSSDIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier]}
+-[-].€rdfs[label].'Wells Fargo Bank, National Association RSSD identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'research statistics supervision discount identifier (RSSD ID), assigned by the Federal Reserve to Wells Fargo Bank, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'451965'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[WellsFargoBankNationalAssociation]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NationalInformationCenterRepository]
+€fibo_exmp_le_finst[WellsFargoBankNationalAssociationRTN].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[RoutingTransitNumber]}
+-[-].€rdfs[label].'Wells Fargo Bank, National Association RTN'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/'~V
+-[-].€skos[definition].'routing transit number (RTN) for Wells Fargo Bank, National Association'
+-[-].€fibo_fnd_rel_rel[hasTag].'121000248'
+-[-].€cmns_id[identifies].€fibo_exmp_le_finst[WellsFargoBankNationalAssociation]

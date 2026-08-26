@@ -1,0 +1,302 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/
+
+$fibo_fnd_arr_asmt[€_Lie]=Site.Ontology.'fibo-fnd-arr-asmt'~T
+$fibo_fnd_arr_asmt[€_Lie]='fibo-fnd-arr-asmt'~T.Class.{Appraisal, AppraisedValue, Appraiser, AssessmentActivity, AssessmentEvent, AssessmentReport, ExpectedValue, FairValue, MarketValue, ObservedValue, Opinion, PresentValue, QualitativeValue, QuantitativeValue, ReferenceValue, ValuationMethod, Value, ValueAssessment}
+$fibo_fnd_arr_asmt[€_Lie]='fibo-fnd-arr-asmt'~T.Property.{appliesMethodology, estimatesValueAt, hasAppraiser, hasDateOfAssessment, hasEstimatedValue, isEstimatedValueOf}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='fibo-fnd-oac-own'~T.$type~T.$nom~T, $fibo_fnd_oac_own[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-fnd-dt-oc'~T.$type~T.$nom~T, $fibo_fnd_dt_oc[€nom]=€id}
+{$id='fibo-fnd-arr-rep'~T.$type~T.$nom~T, $fibo_fnd_arr_rep[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='fibo-fnd-gao-obj'~T.$type~T.$nom~T, $fibo_fnd_gao_obj[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-arr-asmt'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Assessments Ontology'
+-.€dcterms[abstract].'This ontology defines abstract concepts for assessments, evaluations, and outcomes, as the basis for various analysis, such as for business performance, compliance and risk.'
+-.€dcterms[license]."Copyright (c) 2019-2025 EDM Council, Inc.
+Copyright (c) 2019-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Reporting/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/Occurrences/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/GoalsAndObjectives/Objectives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Ownership/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Assessments/'~V
+-.€skos[changeNote].{"The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments.rdf version of this ontology was modified to generalize the notion of value and observable value required for valuation of various instruments and their underliers (DER-112).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments.rdf version of this ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments.rdf version of this ontology was revised to add the concept of a valuation method, which is then applied in the context of a value assessment.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments.rdf version of this ontology was revised to augment the definition of appraisal with an estimated value and correct a bug in the definition of hasAppraiser.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments.rdf version of this ontology was revised to integrate concepts related to value assessments / appraisals.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2019-2024 EDM Council, Inc.', 'Copyright (c) 2019-2024 Object Management Group, Inc.'}
+€fibo_fnd_arr_asmt[Appraisal].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_asmt[AssessmentReport]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isGeneratedBy],
+	€owl[onClass].€fibo_fnd_arr_asmt[Appraiser],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_arr_asmt[Appraisal].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[evaluates],
+	€owl[onClass].€fibo_fnd_oac_own[Asset],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_arr_asmt[Appraisal].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_asmt[estimatesValueAt],
+	€owl[someValuesFrom].€fibo_fnd_arr_asmt[AppraisedValue]
+	})
+€fibo_fnd_arr_asmt[Appraisal].€rdfs[label].'appraisal'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€skos[definition].'written estimate of the market value of something as of some point in time, typically provided by a qualified appraiser'
+€fibo_fnd_arr_asmt[AppraisedValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_asmt[MarketValue]
+-[-].€rdfs[label].'appraised value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€skos[definition].'estimated value of some asset as of a given point in time'
+€fibo_fnd_arr_asmt[Appraiser].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[evaluates],
+	€owl[minCardinality].'0'~E
+	})
+€fibo_fnd_arr_asmt[Appraiser].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[provides],
+	€owl[someValuesFrom].€fibo_fnd_arr_asmt[Appraisal]
+	})
+€fibo_fnd_arr_asmt[Appraiser].€rdfs[label].'appraiser'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€skos[definition].'party that evaluates or estimates the nature, quality, ability, or value of someone or something'
+€fibo_fnd_arr_asmt[AssessmentActivity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[OccurrenceKind]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[evaluates],
+	€owl[minCardinality].'0'~E
+	})
+€fibo_fnd_arr_asmt[AssessmentActivity].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isProvidedBy],
+	€owl[someValuesFrom].€cmns_pts[AgentRole]
+	})
+€fibo_fnd_arr_asmt[AssessmentActivity].€rdfs[label].'assessment activity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€skos[definition].'activity involving the evaluation or estimation of the nature, quality, ability, or value of someone or something'
+€fibo_fnd_arr_asmt[AssessmentEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[Occurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[evaluates],
+	€owl[minCardinality].'0'~E
+	})
+€fibo_fnd_arr_asmt[AssessmentEvent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_oc[hasOutput],
+	€owl[onClass].€fibo_fnd_arr_asmt[AssessmentReport],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_arr_asmt[AssessmentEvent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[onClass].€fibo_fnd_arr_asmt[AssessmentActivity],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_arr_asmt[AssessmentEvent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_oc[hasOutput],
+	€owl[someValuesFrom].€fibo_fnd_arr_asmt[Opinion]
+	})
+€fibo_fnd_arr_asmt[AssessmentEvent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isProvidedBy],
+	€owl[someValuesFrom].€cmns_pts[AgentRole]
+	})
+€fibo_fnd_arr_asmt[AssessmentEvent].€rdfs[label].'assessment event'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€skos[definition].'event involving the evaluation or estimation of the nature, quality, or ability of someone or something'
+€fibo_fnd_arr_asmt[AssessmentReport].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_rep[Report]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rep[reportsOn],
+	€owl[onClass].€fibo_fnd_arr_asmt[Opinion],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_arr_asmt[AssessmentReport].€rdfs[label].'assessment report'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€skos[definition].'report that includes an opinion, judgement, appraisal, or view about something and typically the methodology and raw inputs used to arrive at that opinion'
+€fibo_fnd_arr_asmt[ExpectedValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_asmt[Value]
+-[-].€rdfs[label].'expected value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€owl[disjointWith].€fibo_fnd_arr_asmt[ObservedValue]
+-[-].€skos[definition].'theoretical value that is anticipated based on a model or hypothesis'
+-[-].€cmns_av[explanatoryNote].'Expected values are often calculated using probability distributions. Note that they can be qualitative, however, such as certain ratings.'
+€fibo_fnd_arr_asmt[FairValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_acc_cur[MonetaryAmount], €fibo_fnd_arr_asmt[QuantitativeValue]}
+-[-].€rdfs[label].'fair value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€rdfs[seeAlso].'https://en.wikipedia.org/wiki/Fair_value'~V
+-[-].€skos[definition].'price that would be received to sell an asset, or paid to transfer a liability, in an orderly transaction between market participants at the measurement date'
+-[-].€cmns_av[adaptedFrom].'ISO/TS 55010:2024(en), Asset management - Guidance on the alignment of financial and non-financial functions in asset management'
+€fibo_fnd_arr_asmt[MarketValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_acc_cur[MonetaryAmount], €fibo_fnd_arr_asmt[QuantitativeValue]}
+-[-].€rdfs[label].'market value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€skos[definition].'price an asset would sell for in the market'
+€fibo_fnd_arr_asmt[ObservedValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_asmt[Value]
+-[-].€rdfs[label].'observed value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€skos[definition].'value that is an actual data point collected from an experiment, survey, or observation'
+€fibo_fnd_arr_asmt[Opinion].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_oc[isOutputFrom],
+	€owl[someValuesFrom].€fibo_fnd_arr_asmt[AssessmentEvent]
+	})
+€fibo_fnd_arr_asmt[Opinion].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isGeneratedBy],
+	€owl[someValuesFrom].€cmns_pts[AgentRole]
+	})
+€fibo_fnd_arr_asmt[Opinion].€rdfs[label].'opinion'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€skos[definition].'judgement, appraisal, or view about something'
+€fibo_fnd_arr_asmt[PresentValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_asmt[QuantitativeValue]
+-[-].€rdfs[label].'present value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€skos[definition].'value of an asset today, which may be calculated from reference data and may based on its expected future value'
+€fibo_fnd_arr_asmt[QualitativeValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_asmt[Value]
+-[-].€rdfs[label].'qualitative value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€owl[disjointWith].€fibo_fnd_arr_asmt[QuantitativeValue]
+-[-].€skos[definition].'value that has less precision or accuracy than a value determined via quantitative methods and which is usually expressed in codes rather than actual numbers'
+-[-].€cmns_av[adaptedFrom].'ISO/IEC 5207:2024(en), Information technology - Data usage - Terminology and use cases'
+-[-].€cmns_av[explanatoryNote].'Qualitative values may follow nominal or ordinal scales, and may be expressed as enumerations.'
+€fibo_fnd_arr_asmt[QuantitativeValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_arr_asmt[Value], €cmns_qtu[ScalarQuantityValue]}
+-[-].€rdfs[label].'quantitative value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€skos[definition].'value determined via quantitative methods, expressed as a numerical value in appropriate units'
+€fibo_fnd_arr_asmt[ReferenceValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_arr_asmt[QuantitativeValue], €cmns_doc[Reference]}
+-[-].€rdfs[label].'reference value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€skos[definition].'value for something discernible for which evidence can be obtained'
+-[-].€cmns_av[explanatoryNote].'Derivatives, such as certain exotics, can be based on values ascribed to virtually anything, including weather. Typically, however, a reference value refers to something that can be readily observed in the marketplace, such as a quoted rate (e.g., interest rate, exchange rate), index value, commodity price, stock price, economic indicator, or something similar as of some point in time.'~X
+€fibo_fnd_arr_asmt[ValuationMethod].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_gao_obj[Strategy]
+-[-].€rdfs[label].('valuation method'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€skos[definition].('method used to determine the present or expected worth of an asset'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Asset valuation is the process of determining the fair market or present value of assets, using book values, absolute valuation models like discounted cash flow analysis, option pricing models or comparables. Such assets include investments in marketable securities such as stocks, bonds and options; tangible assets like buildings and equipment; or intangible assets such as brands, patents and trademarks.'~X.Langue.en)
+€fibo_fnd_arr_asmt[Value].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Aspect]
+-[-].€rdfs[label].'value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€skos[definition].'perceived worth of something, such as a product, service, or asset to a company, customer, or stakeholder'
+-[-].€cmns_av[explanatoryNote]."The concept of business value encompasses several dimensions, including:
+- Customer Value: The benefits that a customer derives from a product or service, measured against the cost of obtaining it. This includes factors like quality, performance, convenience, and price.
+- Economic Value: The financial benefits that a company gains from its assets, investments, or operations. This can be calculated through metrics like revenue, profit, return on investment (ROI), and cost savings.
+- Market Value: The price at which an asset or company can be bought or sold in the open market. This reflects the collective assessment of investors and market participants.
+- Shareholder Value: The financial returns that shareholders receive from owning a company's stock, including dividends and capital gains.
+- Brand Value: The premium that customers are willing to pay for a product or service due to the brand's reputation, recognition, and loyalty.
+
+Overall, value in business is about creating and capturing benefits that meet the needs and expectations of various stakeholders, from customers to investors."~X
+-[-].€cmns_av[synonym].'business value'
+€fibo_fnd_arr_asmt[ValueAssessment].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_asmt[AssessmentEvent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_oc[hasOutput],
+	€owl[onClass].€fibo_fnd_arr_asmt[Appraisal],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_arr_asmt[ValueAssessment].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_asmt[appliesMethodology],
+	€owl[onClass].€fibo_fnd_arr_asmt[ValuationMethod],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_arr_asmt[ValueAssessment].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_asmt[hasAppraiser],
+	€owl[someValuesFrom].€cmns_pts[AgentRole]
+	})
+€fibo_fnd_arr_asmt[ValueAssessment].€rdfs[label].'value assessment'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€skos[definition].'assessment event to estimate the value of something'
+-[-].€cmns_av[explanatoryNote].'Note that an appraiser in this context may be a licensed appraiser, such as a real estate appraiser or auction house, or a calculation agent, depending on the circumstances.'
+€fibo_fnd_arr_asmt[appliesMethodology].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_gao_obj[hasStrategy]
+-[-].€rdfs[label].'applies methodology'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€rdfs[range].€fibo_fnd_arr_asmt[ValuationMethod]
+-[-].€skos[definition].'indicates the strategy used for the purposes of determining the fair market or present value of something'
+€fibo_fnd_arr_asmt[estimatesValueAt].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].'estimates value at'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€rdfs[range].€fibo_fnd_arr_asmt[AppraisedValue]
+-[-].€skos[definition].'provides an approximate value of some asset as of some point in time'
+€fibo_fnd_arr_asmt[hasAppraiser].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_org[isProvidedBy]
+-[-].€rdfs[label].'has appraiser'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€skos[definition].'relates an assessment or report to an agent that conducts the assessment'
+€fibo_fnd_arr_asmt[hasDateOfAssessment].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasExplicitDate]
+-[-].€rdfs[label].('has date of assessment'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].('date on which an assessment process was completed'.Langue.en)
+€fibo_fnd_arr_asmt[hasEstimatedValue].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].'has estimated value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€rdfs[range].€fibo_fnd_arr_asmt[AppraisedValue]
+-[-].€skos[definition].'relates something to its estimated value'
+€fibo_fnd_arr_asmt[isEstimatedValueOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[isValueOf]
+-[-].€rdfs[label].'is estimated value of'
+-[-].€rdfs[domain].€fibo_fnd_arr_asmt[AppraisedValue]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/'~V
+-[-].€owl[inverseOf].€fibo_fnd_arr_asmt[hasEstimatedValue]
+-[-].€skos[definition].'relates an appraised value to the asset of interest as of the date of the assessment'

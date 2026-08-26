@@ -1,0 +1,76 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/IND/MetadataIND/
+
+$fibo_ind_mod[€_Lie]=Site.Ontology.'fibo-ind-mod'~T
+$fibo_ind_mod[€_Lie]='fibo-ind-mod'~T.Individual.{INDDomain}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='fibo-ind-ei-mod'~T.$type~T.$nom~T, $fibo_ind_ei_mod[€nom]=€id}
+{$id='fibo-ind-fx-mod'~T.$type~T.$nom~T, $fibo_ind_fx_mod[€nom]=€id}
+{$id='fibo-ind-ind-mod'~T.$type~T.$nom~T, $fibo_ind_ind_mod[€nom]=€id}
+{$id='fibo-ind-ir-mod'~T.$type~T.$nom~T, $fibo_ind_ir_mod[€nom]=€id}
+{$id='fibo-ind-mkt-mod'~T.$type~T.$nom~T, $fibo_ind_mkt_mod[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-ind-mod'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Metadata about the FIBO Indices and Indicators (IND) Domain'
+-.€dcterms[abstract].'This ontology provides metadata about the FIBO Indices and Indicators (IND) Domain, which covers market indices and reference rates including economic indicators, foreign exchange, interest rates, and other benchmarks.'
+-.€dcterms[issued].'2018-08-27T18:00:00'~S
+-.€dcterms[license]."Copyright (c) 2014-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2014-2026 Object Management Group
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€dcterms[modified].'2026-04-15T18:00:00'~S
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/EconomicIndicators/MetadataINDEconomicIndicators/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/ForeignExchange/MetadataINDForeignExchange/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/Indicators/MetadataINDIndicators/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/InterestRates/MetadataINDInterestRates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/MarketIndices/MetadataINDMarketIndices/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/MetadataIND/'~V
+-.€cmns_av[copyright].{'Copyright (c) 2014-2026 EDM Association dba EDM Council, Inc.', 'Copyright (c) 2014-2026 Object Management Group'}
+€fibo_ind_mod[INDDomain].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_utl_av[Module]}
+-[-].€rdfs[label].'indices and indicators module'
+-[-].€dcterms[abstract].'The FIBO Indices and Indicators (IND) Domain covers market indices and reference rates including economic indicators, foreign exchange, interest rates, and other benchmarks. The ontologies cover quoted interest rates, economic measures such as employment rates, and quoted indices required to support baskets of securities, including specific kinds of securities in share indices or bond indices, as well as credit indices.'~X
+-[-].€dcterms[contributor].{'88 Solutions', 'Adaptive Analytics, Inc.', 'Bank of New York Mellon', 'Bloomberg LP', 'Bureau of Economic Analysis (BEA, US Department of Commerce)', 'Bureau of Labor Statistics (BLS, US Department of Commerce)', 'Census Bureau (US Department of Commerce)', 'Citigroup', 'Dassault Systemes/No Magic', 'Deutsche Bank', 'Federal Reserve Bank of Kansas City', 'Federated Knowledge, LLC', 'HP Enterprise / Mphasis', 'Intuitive Technology Partners, Inc.', 'John F. Gemski', 'John F. Tierney', 'Nordea Bank AB', 'Office of Financial Research (OFR), U.S. Department of the Treasury', 'Pinnacle Bank (Morgan Hill, California)', 'State Street Bank and Trust', 'Statistics Canada', 'Tahoe Blue Ltd', 'Thematix Partners, LLC', 'Wells Fargo Bank, N. A.', 'agnos.ai UK Ltd'}
+-[-].€dcterms[creator].'https://wiki.edmcouncil.org/display/IND/FIBO+-+FCT+-+Indices+and+Indicators+Home'~V
+-[-].€dcterms[hasPart].{€fibo_ind_ei_mod[EconomicIndicatorsModule], €fibo_ind_fx_mod[ForeignExchangeModule], €fibo_ind_ind_mod[IndicatorsModule], €fibo_ind_ir_mod[InterestRatesModule], €fibo_ind_mkt_mod[MarketIndicesModule]}
+-[-].€dcterms[issued].'2018-08-27T18:00:00'~S
+-[-].€dcterms[license]."Copyright (c) 2014-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2014-2026 Object Management Group
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-[-].€dcterms[modified].'2026-04-15T18:00:00'~S
+-[-].€dcterms[title].{'FIBO IND Domain', 'Financial Industry Business Ontology (FIBO) Indices and Indicators (IND) Domain'}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/MetadataIND/'~V
+-[-].€rdfs[seeAlso].'https://www.edmcouncil.org/fibo/'~V
+-[-].€skos[altLabel].'Indices and Indicators (IND)'
+-[-].€cmns_av[copyright].{'Copyright (c) 2014-2026 EDM Association dba EDM Council, Inc.', 'Copyright (c) 2014-2026 Object Management Group'}

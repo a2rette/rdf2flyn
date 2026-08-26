@@ -1,0 +1,263 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/
+
+$fibo_cae_ce_act[€_Lie]=Site.Ontology.'fibo-cae-ce-act'~T
+$fibo_cae_ce_act[€_Lie]='fibo-cae-ce-act'~T.Class.{Action, ActionClassificationScheme, ActionClassifier, ActionStatus, BusinessStrategyClassifier, ChangeAction, ClassAction, ConsentSolicitation, CorporateAction, DisclosureAction, Divestiture, IncomeOrientedClassifier, LegalFormChange, Liquidation, MandatoryCorporateAction, MandatoryWithChoiceCorporateAction, MarketAction, MergerAcquisition, Notification, OrganizationAddressChange, OrganizationNameChange, PriorityIssue, RegulatoryAction, SpinOff, VoluntaryCorporateAction}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-dt-oc'~T.$type~T.$nom~T, $fibo_fnd_dt_oc[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+{$id='cmns-cds'~T.$type~T.$nom~T, $cmns_cds[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-fnd-arr-lif'~T.$type~T.$nom~T, $fibo_fnd_arr_lif[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-cae-ce-act'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].('Corporate Actions Ontology'.Langue.en)
+-.€dcterms[abstract].'This ontology provides a high level overview of actions including corporate, market, and regulatory actions, ranging from business oriented events such as address and name changes, to those that are more specific to securities.'
+-.€dcterms[license]."Copyright (c) 2016-2025 EDM Council, Inc.
+Copyright (c) 2016-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Lifecycles/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/Occurrences/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/CodesAndCodeSets/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/CAE/CorporateEvents/CorporateActions/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', "The https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", "The https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2016-2025 EDM Council, Inc.', 'Copyright (c) 2016-2025 Object Management Group, Inc.'}
+€fibo_cae_ce_act[Action].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[Occurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[someValuesFrom].€fibo_cae_ce_act[ActionClassifier]
+	})
+€fibo_cae_ce_act[Action].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€cmns_org[LegalEntity], €fibo_fbc_fi_fi[Security]}
+		})
+	})
+€fibo_cae_ce_act[Action].€rdfs[label].('action'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].("event announced, initiated or carried out by an organization that affects a legal entity or the securities it issues and may have a material impact on that entity's stakeholders, such as shareholders and creditors".Langue.en)
+-[-].€skos[example].('Actions that impact an entity may be initiated by an issuer, exchange, regulator, creditor, or other third party.'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("Actions initiated by an issuer are typically approved by that company's board of directors and authorized by their shareholders.".Langue.en)
+€fibo_cae_ce_act[ActionClassificationScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_cls[ClassificationScheme], €cmns_cds[CodeSet]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[allValuesFrom].€fibo_cae_ce_act[ActionClassifier]
+	})
+€fibo_cae_ce_act[ActionClassificationScheme].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[someValuesFrom].€fibo_cae_ce_act[ActionClassifier]
+	})
+€fibo_cae_ce_act[ActionClassificationScheme].€rdfs[label].'action classification scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].'scheme for classifying the kinds of actions and events that may be announced, initiated or carried out by an organization that affects a legal entity or the securities it issues'
+-[-].€cmns_av[usageNote].'The set of corporate actions and income events included herein are a subset of those specified in a combination of ISO 15022 Securities - Scheme for Messages (Data Field Dictionary) and the GLEIF LEI-related corporate actions. Other schemes that are specific to a custodian, depository, or regulatory agency may also be important, and should take a similar approach with respect to classification.'~X
+€fibo_cae_ce_act[ActionClassifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_dt_oc[OccurrenceKind], €cmns_cls[Classifier]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isMemberOf],
+	€owl[onClass].€fibo_cae_ce_act[ActionClassificationScheme],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_cae_ce_act[ActionClassifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[onClass].€fibo_cae_ce_act[ActionClassificationScheme],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_cae_ce_act[ActionClassifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[hasTag],
+	€owl[someValuesFrom].€xsd[string]
+	})
+€fibo_cae_ce_act[ActionClassifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_cae_ce_act[Action]
+	})
+€fibo_cae_ce_act[ActionClassifier].€rdfs[label].('action classifier'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('classifier that distinguishes the kinds of actions and events that may be announced, initiated or carried out by an organization that affects a legal entity or the securities it issues, such as income-oriented events'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('ISO 15022 classifies events as impacting income vs. others. Other classification schemes distinguish between actions that return profits to shareholders, actions that are designed to influence the share price, and actions involving a change in structure to the issuer organization.'~X.Langue.en)
+€fibo_cae_ce_act[ActionStatus].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[LifecycleStatus]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[hasTag],
+	€owl[someValuesFrom].€xsd[string]
+	})
+€fibo_cae_ce_act[ActionStatus].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_cae_ce_act[Action]
+	})
+€fibo_cae_ce_act[ActionStatus].€rdfs[label].('action status'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('state of some action at some point in time'.Langue.en)
+€fibo_cae_ce_act[BusinessStrategyClassifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[ActionClassifier]
+-[-].€rdfs[label].('business strategy classifier'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('classifier of corporate actions that involve improving liquidity or changing the overall structure of the organization through diversification, combining and closing parts of the business, etc, to increase long-term profitability'.Langue.en)
+€fibo_cae_ce_act[ChangeAction].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[MandatoryCorporateAction]
+-[-].€rdfs[label].('change action'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('corporate action to disseminate information regarding a change further described in the corporate action details'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Generic changes may include a change in the terms of an issue, change in the identification of a security, change of board lot, change from global to definitive, etc.'.Langue.en)
+€fibo_cae_ce_act[ClassAction].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[VoluntaryCorporateAction]
+-[-].€rdfs[label].('class action'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('corporate action involving a situation where interested parties seek restitution for financial loss'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The security holder may be offered the opportunity to join a class action proceeding and would need to respond with an instruction.'.Langue.en)
+-[-].€cmns_av[synonym].('proposed settlement'.Langue.en)
+€fibo_cae_ce_act[ConsentSolicitation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[VoluntaryCorporateAction]
+-[-].€rdfs[label].('consent solicitation'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('corporate action that is a procedure that aims to obtain consent of holder to a proposal by the issuer or a third party without convening a meeting'.Langue.en)
+-[-].€skos[example].('For example, consent to change the terms of a bond.'.Langue.en)
+€fibo_cae_ce_act[CorporateAction].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[Action]
+-[-].€rdfs[label].('corporate action'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('action carried out by or specifically relating to a legal entity that may affect the securities it issues and may have a material impact on its stakeholders, such as shareholders and creditors'.Langue.en)
+-[-].€skos[example].('Examples of corporate actions include share issues, stock splits, consolidation, dividends, mergers and acquisitions, rights issues, spin-offs, and the inception of court actions.'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("Corporate actions are typically approved by a company's board of directors and authorized by the shareholders.".Langue.en)
+€fibo_cae_ce_act[DisclosureAction].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[VoluntaryCorporateAction]
+-[-].€rdfs[label].('disclosure action'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('corporate action involving a request for holders or beneficial owners to disclose their name, location and holdings of any issue to the issuer'.Langue.en)
+€fibo_cae_ce_act[Divestiture].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[MandatoryCorporateAction]
+-[-].€rdfs[label].('divestiture'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('corporate action involving the sales of subsidiary business interests or investments'.Langue.en)
+-[-].€skos[note].('Divestiture is an action or process involving the sale, spinoff, or liquidation of business assets, including product lines, services, subsidiaries, business property, or even an entire business. Companies may pursue a divestment strategy to refocus on their core business, in response to the operating environment in their industry, to raise capital, or to release underperforming assets.'~X.Langue.en)
+€fibo_cae_ce_act[IncomeOrientedClassifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[ActionClassifier]
+-[-].€rdfs[label].('income-oriented classifier'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('classifier of corporate actions that impacts income to shareholders'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Cash dividends are a classic example where a public company declares a dividend to be paid on each outstanding share. Bonus is another case where the shareholder is rewarded. In a stricter sense, the bonus issue should not impact the share price but in reality, in rare cases, it does and results in an overall increase in value.'~X.Langue.en)
+€fibo_cae_ce_act[LegalFormChange].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[MandatoryCorporateAction]
+-[-].€rdfs[label].('legal form change'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('corporate action indicating a modification of the legal form of the organization'.Langue.en)
+-[-].€skos[example].('In the United States it is common for companies established as Subchapter S Corporations (S-Corp), typically early stage companies, to modify their structure to become full-fledged Subchapter C Corporations (C-Corp) to facilitate outside fundraising, mergers, acquisitions, and public offerings. Other common form changes include migration from sole proprietorships to more formally registered organizations (e.g., LLC, S-Corp, C-Corp, etc.)'~X.Langue.en)
+€fibo_cae_ce_act[Liquidation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[Divestiture]
+-[-].€rdfs[label].('liquidation'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('corporate action related to winding up a business, including but not limited to distribution of cash, assets, or both'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Debt may be paid in order of priority based on preferred claims to assets specified by a security, for example.'.Langue.en)
+€fibo_cae_ce_act[MandatoryCorporateAction].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[CorporateAction]
+-[-].€rdfs[label].('mandatory corporate action'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('action initiated by the board of directors of a corporation that affects all shareholders'.Langue.en)
+-[-].€skos[example].('Examples of mandatory corporate actions include cash dividends, stock splits, mergers, pre-refunding, return of capital, bonus issue, asset ID change, and spin-offs.'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Mandatory means mandatory participation by all shareholders, however the shareholder is not required to do anything.'.Langue.en)
+€fibo_cae_ce_act[MandatoryWithChoiceCorporateAction].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[MandatoryCorporateAction]
+-[-].€rdfs[label].('mandatory with choice corporate action'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('mandatory corporate action where shareholders are given an opportunity to choose among several options'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('In case a shareholder does not submit the election, the default option will be applied.'.Langue.en)
+€fibo_cae_ce_act[MarketAction].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[Action]
+-[-].€rdfs[label].('market action'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].("action that is initiated by a market, such as a securities exchange, that affects a legal entity or the securities it issues and may have a material impact on that entity's stakeholders, such as shareholders and creditors".Langue.en)
+€fibo_cae_ce_act[MergerAcquisition].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[MandatoryCorporateAction]
+-[-].€rdfs[label].('merger / acquisition'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('corporate action involving the consolidation of legal entities or assets'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Such consolidation may be accomplished via financial transactions such as mergers, acquisitions, consolidations, tender offers, purchase of assets, and management acquisitions.'.Langue.en)
+€fibo_cae_ce_act[Notification].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[MandatoryCorporateAction]
+-[-].€rdfs[label].('notification'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('corporate action involving information provided by the issuer having no accounting/financial impact on the holder'.Langue.en)
+€fibo_cae_ce_act[OrganizationAddressChange].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[Notification]
+-[-].€rdfs[label].('organization address change'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('information action that provides details of address changes for a legal entity'.Langue.en)
+-[-].€skos[note].('Address changes may impact securities master data management, including but not limited to where shares are registered and by whom.'.Langue.en)
+€fibo_cae_ce_act[OrganizationNameChange].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[Notification]
+-[-].€rdfs[label].('organization name change'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('information action that provides details of name changes for a legal entity'.Langue.en)
+-[-].€skos[note].("Name changes may include legal name changes as well as 'doing business as', and other operational names for an organization.".Langue.en)
+€fibo_cae_ce_act[PriorityIssue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[VoluntaryCorporateAction]
+-[-].€rdfs[label].('priority issue'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('corporate action that is a public offer where, due to a limited amount of securities available, priority is given to existing shareholders'.Langue.en)
+€fibo_cae_ce_act[RegulatoryAction].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[Action]
+-[-].€rdfs[label].('regulatory action'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].("action initiated by a regulatory agency that affects a legal entity or the securities it issues and may have a material impact on that entity's stakeholders, such as shareholders and creditors".Langue.en)
+€fibo_cae_ce_act[SpinOff].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[Divestiture]
+-[-].€rdfs[label].('spin off'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€skos[definition].('corporate action involving the distribution of subsidiary stock to the shareholders of the parent company without a surrender of shares'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Spin-off represents a form of divestiture usually resulting in an independent company or in an existing company. Examples include demerger, distribution, and unbundling.'.Langue.en)
+€fibo_cae_ce_act[VoluntaryCorporateAction].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_cae_ce_act[CorporateAction]
+-[-].€rdfs[label].('voluntary corporate action'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/'~V
+-[-].€owl[disjointWith].€fibo_cae_ce_act[MandatoryCorporateAction]
+-[-].€skos[definition].('event in which the shareholders elect to participate and must respond in order for the issuer to process the action'.Langue.en)
+-[-].€skos[example].('An example of a voluntary corporate action is a tender offer, in which the issuer may request shareholders to tender their shares at a predetermined price.'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("Shareholders send responses to the issuer's agents, and the issuer will send the proceeds of the action to those shareholders who elect to participate.".Langue.en)

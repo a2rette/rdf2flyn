@@ -1,0 +1,38 @@
+// genaitrix 0.72 Copyright Arnaud De Rette 2019-2026. Tous droits réservés
+
+// Peuplement de la PTable OntologiePrefixe avec les préfixes (namespaces) des fichiers RDF standard, OWL et BFO
+// Cette table est utilisée par le Convertisseur Ontologie-Rdf2flyn pour résoudre les IRI préfixées lors de la conversion RDF -> flyn.
+
+(UserAction.Maj.ajoute)%ajouteAction{IdLien_Action, IdTache, IdUser, DonneeJson}
+$IdUserAction=^ajouteAction{Site.Inst.peuple, Site, admin, '{"Fichier": "peuple OntologiePrefixe BFO.flyn"}'} 	// déclare l'action courante à laquelle tous les historiques vont se rattacher
+
+(PTable.Srv.recherche)%PTable{MotCle}
+$tableOntologiePrefixe=^PTable{'OntologiePrefixe'}
+
+// prefixes couramment utilisés. Les autres sont dans des fichiers dédiés (ex: FIBO, LCC...)
+// le prefixe dans les fichiers RDF devient le Terminal Noeud des liens. Ex: dcterms.Property.title
+// il ne doit pas y avoir de doublons sur l'URL => on ne peut pas utiliser "dct" en plus de "dcterms"
+
+(PTableLigne.Maj.ajoute)%{IdBocal, 	ValeurColonne[]}					// Code, Url, Fournisseur, Description
+^{€tableOntologiePrefixe, {dc, 'http://purl.org/dc/elements/1.1/', 	'Dublin Core', 'Dublin Core Metadata Element Set (DCMES)'}}
+^{-, {dcterms,	'http://purl.org/dc/terms/',  			'Dublin Core', 'Dublin Core Terms (DCTERMS)'}}
+^{-, {dcam,		'http://purl.org/dc/dcam/',				'Dublin Core', 'Dublin Core Metadata Initiative Abstract Model (DCAM)'}}
+^{-, {rdf,		'http://www.w3.org/1999/02/22-rdf-syntax-ns#', 'W3C', 'Resource Description Framework'}}
+^{-, {rdfs,		'http://www.w3.org/2000/01/rdf-schema#', 'W3C', 'RDF Schema'}}
+^{-, {xsd,		'http://www.w3.org/2001/XMLSchema#', 	'W3C', 'XML Schema Definition (XSD)'}}
+^{-, {bfo,		'http://www.ifomis.org/bfo/1.1#', 		'Institute for Formal Ontology and Medical Information Science', 'Basic Formal Ontology 1.1 - Ontology'}}
+^{-, {span,		'http://www.ifomis.org/bfo/1.1/span#',	'Institute for Formal Ontology and Medical Information Science', 'BFO 1.1 span : Occurent'}}
+^{-, {snap,		'http://www.ifomis.org/bfo/1.1/snap#',	'Institute for Formal Ontology and Medical Information Science', 'BFO 1.1 snap : Continuant'}}
+^{-, {owl,		'http://www.w3.org/2002/07/owl#', 		'W3C', 'Web Ontology Language'}}
+^{-, {skos,		'http://www.w3.org/2004/02/skos/core#', 'W3C', 'Simple Knowledge Organization System'}}
+^{-, {foaf,		'http://xmlns.com/foaf/0.1/',			'xmlns.com', 'Friend of a Friend - Vocabulary Specification 0.99'}}
+^{-, {wot,		'http://xmlns.com/wot/0.1/',			'xmlns.com', 'Web of Trust RDF Ontology'}}
+^{-, {vs,		'http://www.w3.org/2003/06/sw-vocab-status/ns#',	'W3C', 'Semantic Web Vocabulary Status Ontology'}}
+^{-, {schema,	'http://schema.org/',					'schema.org', 'Schema.org is a collaborative, community activity with a mission to create, maintain, and promote schemas for structured data on the Internet, on web pages, in email messages, and beyond.'}}
+^{-, {pim,		'http://www.w3.org/2000/10/swap/pim/',	'W3C', 'Personal Information Model. HISTORICAL'}}
+^{-, {geo,		'http://www.w3.org/2003/01/geo/wgs84_pos#', 'W3C', 'WGS84 (World Geodetic System 1984)'}}
+^{-, {gn,		'http://www.geonames.org/ontology#', 'Unxos GmbH', 'GeoNames'}}
+
+// tout OMG (y compris sm) dans "peuple Prefixes FIBO.flyn"
+
+

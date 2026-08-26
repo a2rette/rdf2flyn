@@ -1,0 +1,229 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/
+
+$fibo_be_ge_weuj[€_Lie]=Site.Ontology.'fibo-be-ge-weuj'~T
+$fibo_be_ge_weuj[€_Lie]='fibo-be-ge-weuj'~T.Individual.{AustrianEntity, BelgianEntity, FrenchEntity, GermanEntity, GovernmentOfTheFederalRepublicOfGermany, GovernmentOfTheFrenchRepublic, GovernmentOfTheGrandDuchyOfLuxembourg, GovernmentOfTheKingdomOfBelgium, GovernmentOfTheNetherlands, GovernmentOfThePrincipalityOfLiechtenstein, GovernmentOfThePrincipalityOfMonaco, GovernmentOfTheRepublicOfAustria, GovernmentOfTheSwissConfederation, JurisdictionOfAustria, JurisdictionOfBelgium, JurisdictionOfFrance, JurisdictionOfGermany, JurisdictionOfLiechtenstein, JurisdictionOfLuxembourg, JurisdictionOfMonaco, JurisdictionOfSwitzerland, JurisdictionOfTheNetherlands, LiechtensteinerEntity, LuxembourgerEntity, MonegasqueEntity, NetherlandsEntity, SwissEntity}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-ge-weuj'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Western Europe Government Entities and Jurisdictions Ontology'
+-.€dcterms[abstract].'This ontology provides government entities and jurisdictions for countries that are defined as being part of Western Europe in the U.N. M49 codes, primarily those that are considered independent countries in ISO 3166, or are important from a banking perspective.'~X
+-.€dcterms[license]."Copyright (c) 2020-2025 EDM Council, Inc.
+Copyright (c) 2020-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X}
+-.€skos[scopeNote].'The initial version of this ontology reflects the national level only.'
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 EDM Council, Inc.', 'Copyright (c) 2020-2025 Object Management Group, Inc.'}
+€fibo_be_ge_weuj[AustrianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederatedSovereignty]}
+-[-].€rdfs[label].'Austrian entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'federated sovereignty and polity that is Austria'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Austria]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_weuj[GovernmentOfTheRepublicOfAustria]
+€fibo_be_ge_weuj[BelgianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederatedSovereignty]}
+-[-].€rdfs[label].'Belgian entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'federated sovereignty and polity that is Belgium'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Belgium]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_weuj[GovernmentOfTheKingdomOfBelgium]
+€fibo_be_ge_weuj[FrenchEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'French entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is France'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].{€lcc_3166_1[France], €lcc_3166_1[FrenchSouthernTerritories]}
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].{€lcc_3166_1[FrenchGuiana], €lcc_3166_1[FrenchPolynesia], €lcc_3166_1[Guadeloupe], €lcc_3166_1[Martinique], €lcc_3166_1[Mayotte], €lcc_3166_1[NewCaledonia], €lcc_3166_1[Reunion], €lcc_3166_1[SaintBarthelemy], €lcc_3166_1[SaintMartin], €lcc_3166_1[SaintPierreAndMiquelon], €lcc_3166_1[WallisAndFutuna]}
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_weuj[GovernmentOfTheFrenchRepublic]
+€fibo_be_ge_weuj[GermanEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederatedSovereignty]}
+-[-].€rdfs[label].'German entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'federated sovereignty and polity that is Germany'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Germany]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_weuj[GovernmentOfTheFederalRepublicOfGermany]
+€fibo_be_ge_weuj[GovernmentOfTheFederalRepublicOfGermany].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederalGovernment]}
+-[-].€rdfs[label].{('Bundesrepublik Deutschland'.Langue.de), ('Government of the Federal Republic of Germany'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.bundesregierung.de/breg-en'~V
+-[-].€skos[definition].'democratic, federal parliamentary republic led by a chancellor, where federal legislative power is vested in the parliament, consisting of the Bundestag and the Bundesrat'
+-[-].€cmns_rga[governs].€lcc_3166_1[Germany]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_weuj[JurisdictionOfGermany]
+€fibo_be_ge_weuj[GovernmentOfTheFrenchRepublic].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Gouvernement de la République française'.Langue.fr), ('Government of the French Republic'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.gouvernement.fr/en/news'~V
+-[-].€skos[definition].'unitary semi-presidential constitutional republic, built on strong representative democratic roots, based on the Constitution of the Fifth Republic which was approved in 1958'
+-[-].€cmns_rga[governs].€lcc_3166_1[France]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_weuj[JurisdictionOfFrance]
+€fibo_be_ge_weuj[GovernmentOfTheGrandDuchyOfLuxembourg].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].'Government of the Grand Duchy of Luxembourg'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://gouvernement.lu/en.html'~V
+-[-].€skos[definition]."representative democracy that is a unitary, parliamentary constitutional monarchy, headed by the Grand Duke, which is the world's only remaining sovereign grand duchy"
+-[-].€cmns_rga[governs].€lcc_3166_1[Luxembourg]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_weuj[JurisdictionOfLuxembourg]
+€fibo_be_ge_weuj[GovernmentOfTheKingdomOfBelgium].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederalGovernment]}
+-[-].€rdfs[label].('Government of the Kingdom of Belgium'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.belgium.be/en/about_belgium/government'~V
+-[-].€skos[definition].'federal parliamentary constitutional monarchy, whose head of state is the king, though with limited prerogatives'
+-[-].€cmns_rga[governs].€lcc_3166_1[Belgium]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_weuj[JurisdictionOfBelgium]
+€fibo_be_ge_weuj[GovernmentOfTheNetherlands].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Netherlands'.Langue.en), ('Rijksoverheid'.Langue.nl)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.government.nl/'~V
+-[-].€skos[definition].'parliamentary constitutional monarchy with a unitary structure, with its monarch as head of state'
+-[-].€cmns_rga[governs].€lcc_3166_1[Netherlands]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_weuj[JurisdictionOfTheNetherlands]
+€fibo_be_ge_weuj[GovernmentOfThePrincipalityOfLiechtenstein].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].'Government of the Principality of Liechtenstein'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.liechtenstein.li/en/country-and-people/state/government/'~V
+-[-].€skos[definition].'semi-constitutional monarchy headed by the Prince of Liechtenstein, with an elected parliament that enacts the law, as well as being a direct democracy, where voters can propose and enact constitutional amendments and legislation independently of the legislature'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Liechtenstein]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_weuj[JurisdictionOfLiechtenstein]
+€fibo_be_ge_weuj[GovernmentOfThePrincipalityOfMonaco].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].'Government of the Principality of Monaco'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://en.gouv.mc/'~V
+-[-].€skos[definition].'constitutional monarchy with the Sovereign Prince of Monaco as head of state, and a Minister of State as the head of government, who presides over a five-member Council of Government'
+-[-].€cmns_rga[governs].€lcc_3166_1[Monaco]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_weuj[JurisdictionOfMonaco]
+€fibo_be_ge_weuj[GovernmentOfTheRepublicOfAustria].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederalGovernment]}
+-[-].€rdfs[label].('Government of the Republic of Austria'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.bundeskanzleramt.gv.at/en.html'~V
+-[-].€skos[definition].'federal, representative democratic republic, with nine states, whose head of state is the Federal President (Bundespräsident), and head of the federal government is the Federal Chancellor (Bundeskanzler)'
+-[-].€cmns_rga[governs].€lcc_3166_1[Austria]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_weuj[JurisdictionOfAustria]
+€fibo_be_ge_weuj[GovernmentOfTheSwissConfederation].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederalGovernment]}
+-[-].€rdfs[label].'Government of the Swiss Confederation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.admin.ch/gov/en/start.html/'~V
+-[-].€skos[definition].'federal semi-direct democracy under a multi-party presidential directorial republic, which represents a confederation of 26 cantons and communes with executive, legislative and judiciary branches'
+-[-].€cmns_rga[governs].€lcc_3166_1[Switzerland]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_weuj[JurisdictionOfSwitzerland]
+€fibo_be_ge_weuj[JurisdictionOfAustria].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Austria'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Austria (österreichische Justiz), consisting of general courts (ordentliche Gerichte) and courts of public law (Gerichte öffentlichen Rechts)'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Austria]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_weuj[GovernmentOfTheRepublicOfAustria]
+€fibo_be_ge_weuj[JurisdictionOfBelgium].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Belgium'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Belgium, which is based on civil law and originates from the Napoleonic code, including the Court of Cassation and the courts of appeal, one level below'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Belgium]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_weuj[GovernmentOfTheKingdomOfBelgium]
+€fibo_be_ge_weuj[JurisdictionOfFrance].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of France'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of France, which is part of the Ministry of Justice based on a civil legal system, headed by the Court of Cassation and Council of State'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[France]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_weuj[GovernmentOfTheFrenchRepublic]
+€fibo_be_ge_weuj[JurisdictionOfGermany].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'German jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://en.wikipedia.org/wiki/Judiciary_of_Germany/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Germany, whose civil law system is based on Roman law with some references to early Germanic law, headed by the Bundesverfassungsgericht (German supreme court) responsible for constitutional matters'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Germany]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_weuj[GovernmentOfTheFederalRepublicOfGermany]
+€fibo_be_ge_weuj[JurisdictionOfLiechtenstein].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Liechtenstein'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Liechtenstein, the system of courts and tribunals which interpret and apply the law in Liechtenstein, including the Regional Court at Vaduz, the Princely High Court of Appeal at Vaduz, the Princely Supreme Court, the Administrative Court, and the State Court'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Liechtenstein]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_weuj[GovernmentOfThePrincipalityOfLiechtenstein]
+€fibo_be_ge_weuj[JurisdictionOfLuxembourg].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Luxembourg'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://gouvernement.lu/en/systeme-politique/cours-tribunaux.html'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Luxembourg, the system of courts and tribunals which interpret and apply the law in Luxembourg, including three lower tribunals (justices de paix; in Esch-sur-Alzette, the city of Luxembourg, and Diekirch), two district tribunals (Luxembourg and Diekirch), and a Superior Court of Justice (Luxembourg), which includes the Court of Appeal and the Court of Cassation'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Luxembourg]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_weuj[GovernmentOfTheGrandDuchyOfLuxembourg]
+€fibo_be_ge_weuj[JurisdictionOfMonaco].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Monaco'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Monaco, the system of courts and tribunals which interpret and apply the law in Monaco, including the Monegasque Supreme Court, one of the highest courts of law in the city-state of Monaco for judicial appeals as well as ensuring the constitution of Monaco is upheld'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Monaco]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_weuj[GovernmentOfThePrincipalityOfMonaco]
+€fibo_be_ge_weuj[JurisdictionOfSwitzerland].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Switzerland'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.ch.ch/en/demokratie/federalism/separation-of-powers/switzerlands-courts/'~V
+-[-].€skos[definition].'jurisdiction of the Federal Supreme Court, Federal Criminal Court, Federal Administrative Court, and the Federal Patent Court representing the judiciary branch at the federal level in Switzerland'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Switzerland]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_weuj[GovernmentOfTheSwissConfederation]
+€fibo_be_ge_weuj[JurisdictionOfTheNetherlands].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Netherlands'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://en.wikipedia.org/wiki/Judiciary_of_the_Netherlands'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of the Netherlands, the system of courts which interprets and applies the law in the Netherlands'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Netherlands]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_weuj[GovernmentOfTheNetherlands]
+€fibo_be_ge_weuj[LiechtensteinerEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Liechtensteiner entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Liechtenstein'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Liechtenstein]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_weuj[GovernmentOfThePrincipalityOfLiechtenstein]
+€fibo_be_ge_weuj[LuxembourgerEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Luxembourger entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Luxembourg'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Luxembourg]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_weuj[GovernmentOfTheGrandDuchyOfLuxembourg]
+€fibo_be_ge_weuj[MonegasqueEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Monegasque entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Monaco'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Monaco]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_weuj[GovernmentOfThePrincipalityOfMonaco]
+€fibo_be_ge_weuj[NetherlandsEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Netherlands entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is the Netherlands'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Netherlands]
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].{€lcc_3166_1[Bonaire], €lcc_3166_1[SintMaarten]}
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_weuj[GovernmentOfTheNetherlands]
+€fibo_be_ge_weuj[SwissEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederatedSovereignty]}
+-[-].€rdfs[label].'Swiss entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'federated sovereignty and polity that is Switzerland'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Switzerland]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_weuj[GovernmentOfTheSwissConfederation]

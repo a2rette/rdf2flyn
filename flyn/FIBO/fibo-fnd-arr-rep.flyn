@@ -1,0 +1,241 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/
+
+$fibo_fnd_arr_rep[€_Lie]=Site.Ontology.'fibo-fnd-arr-rep'~T
+$fibo_fnd_arr_rep[€_Lie]='fibo-fnd-arr-rep'~T.Class.{Report, ReportingParty, Request, RequestActivity, Requester, Submitter}
+$fibo_fnd_arr_rep[€_Lie]='fibo-fnd-arr-rep'~T.Property.{hasReportDate, hasReportDateTime, hasRequestDate, hasRequestDateTime, isReportedTo, isRequestedBy, isRequestedOf, isSubmittedBy, isSubmittedTo, reportsOn, requests, submits}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='fibo-fnd-arr-doc'~T.$type~T.$nom~T, $fibo_fnd_arr_doc[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-fnd-dt-oc'~T.$type~T.$nom~T, $fibo_fnd_dt_oc[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-arr-rep'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Reporting Ontology'
+-.€dcterms[abstract].'This ontology defines the notion of a Report and related party concepts.'
+-.€dcterms[license]."Copyright (c) 2018-2025 EDM Council, Inc.
+Copyright (c) 2018-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Documents/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/Occurrences/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Reporting/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/Arrangements/Reporting.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting.rdf version of the ontology was modified to replace additional concepts from several FIBO FND ontologies with their counterparts added to the Commons Ontology Library (Commons) v1.1.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting.rdf version of the ontology was modified to replace an additional property with its counterpart from the Commons Ontology Library (Commons) v1.1 (FBC-322).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting.rdf version of the ontology was modified to replace concepts from several FIBO FND ontologies with their counterparts added to the Commons Ontology Library (Commons) v1.1.', "The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting.rdf version of this ontology was modified to eliminate references to deprecated elements and to external dictionary sites that no longer resolve, and to integrate concepts related to making a request for something.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting.rdf version of this ontology was modified to incorporate evaluates and isEvaluatedBy.', "The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2018-2025 EDM Council, Inc.', 'Copyright (c) 2018-2025 Object Management Group, Inc.'}
+€fibo_fnd_arr_rep[Report].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_doc[Document]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rep[isSubmittedBy],
+	€owl[onClass].€fibo_fnd_arr_rep[Submitter],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_arr_rep[Report].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_doc[hasReportingPeriod],
+	€owl[onClass].€cmns_dt[DatePeriod],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_arr_rep[Report].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rep[hasReportDateTime],
+	€owl[onClass].€cmns_dt[DateTime],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_arr_rep[Report].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rep[hasReportDate],
+	€owl[onClass].€cmns_dt[ExplicitDate],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_arr_rep[Report].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rep[isSubmittedTo],
+	€owl[onClass].€cmns_pts[PartyRole],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_arr_rep[Report].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rep[isReportedTo],
+	€owl[someValuesFrom].€cmns_pts[PartyRole]
+	})
+€fibo_fnd_arr_rep[Report].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isProvidedBy],
+	€owl[someValuesFrom].€fibo_fnd_arr_rep[ReportingParty]
+	})
+€fibo_fnd_arr_rep[Report].€rdfs[label].'report'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/'~V
+-[-].€skos[definition].'document that provides a structured description of something, prepared on ad hoc, periodic, recurring, regular, or as required basis'
+-[-].€cmns_av[explanatoryNote].'Reports may refer to specific periods, events, occurrences, or subjects, and may be communicated or presented in oral, electronic, or written form.'
+€fibo_fnd_arr_rep[ReportingParty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[provides],
+	€owl[someValuesFrom].€fibo_fnd_arr_rep[Report]
+	})
+€fibo_fnd_arr_rep[ReportingParty].€rdfs[label].'reporting party'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/'~V
+-[-].€skos[definition].'party providing a report, typically in response to some contractual, legal, regulatory or other business requirement'
+€fibo_fnd_arr_rep[Request].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[Occurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rep[hasRequestDateTime],
+	€owl[onClass].€cmns_dt[DateTime],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_arr_rep[Request].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rep[hasRequestDate],
+	€owl[onClass].€cmns_dt[ExplicitDate],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_arr_rep[Request].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rep[isRequestedBy],
+	€owl[someValuesFrom].€fibo_fnd_arr_rep[Requester]
+	})
+€fibo_fnd_arr_rep[Request].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rep[isRequestedOf],
+	€owl[someValuesFrom].€cmns_pts[PartyRole]
+	})
+€fibo_fnd_arr_rep[Request].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[someValuesFrom].€fibo_fnd_arr_rep[RequestActivity]
+	})
+€fibo_fnd_arr_rep[Request].€rdfs[label].'request'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/'~V
+-[-].€skos[definition].'event in which some party asks another party for something at some point in time'
+€fibo_fnd_arr_rep[RequestActivity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[OccurrenceKind]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rep[requests],
+	€owl[someValuesFrom].€owl[Thing]
+	})
+€fibo_fnd_arr_rep[RequestActivity].€rdfs[label].'request activity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/'~V
+-[-].€skos[definition].'activity in which some party asks another party for something or to do something'
+€fibo_fnd_arr_rep[Requester].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[label].('requester'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/'~V
+-[-].€skos[definition].('party that asks for something'.Langue.en)
+€fibo_fnd_arr_rep[Submitter].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rep[submits],
+	€owl[someValuesFrom].€fibo_fnd_arr_rep[Report]
+	})
+€fibo_fnd_arr_rep[Submitter].€rdfs[label].'submitter'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/'~V
+-[-].€skos[definition].'party presenting something, such as a regulatory report'
+€fibo_fnd_arr_rep[hasReportDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€cmns_dt[hasDateOfIssuance], €cmns_dt[hasExplicitDate]}
+-[-].€rdfs[label].('has report date'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].('date on which a report was issued'.Langue.en)
+€fibo_fnd_arr_rep[hasReportDateTime].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDateTime]
+-[-].€rdfs[label].('has report date time'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/'~V
+-[-].€rdfs[range].€cmns_dt[DateTime]
+-[-].€skos[definition].('date and time at which a report was issued'.Langue.en)
+€fibo_fnd_arr_rep[hasRequestDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasExplicitDate]
+-[-].€rdfs[label].('has request date'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].('date on which a request was made'.Langue.en)
+€fibo_fnd_arr_rep[hasRequestDateTime].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDateTime]
+-[-].€rdfs[label].('has request date time'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/'~V
+-[-].€rdfs[range].€cmns_dt[DateTime]
+-[-].€skos[definition].('date and time at which a request was made'.Langue.en)
+€fibo_fnd_arr_rep[isReportedTo].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasPartyRole]
+-[-].€rdfs[label].'is reported to'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/'~V
+-[-].€rdfs[range].€cmns_pts[PartyRole]
+-[-].€skos[definition].'indicates the party to which something is reported'
+€fibo_fnd_arr_rep[isRequestedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasPartyRole]
+-[-].€rdfs[label].'is requested by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/'~V
+-[-].€rdfs[range].€fibo_fnd_arr_rep[Requester]
+-[-].€skos[definition].'indicates the party that asks for something'
+€fibo_fnd_arr_rep[isRequestedOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasPartyRole]
+-[-].€rdfs[label].'is requested of'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/'~V
+-[-].€rdfs[range].€cmns_pts[PartyRole]
+-[-].€skos[definition].'indicates the party that is asked for something'
+€fibo_fnd_arr_rep[isSubmittedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_org[isProvidedBy]
+-[-].€rdfs[label].'is submitted by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/'~V
+-[-].€rdfs[range].€fibo_fnd_arr_rep[Submitter]
+-[-].€owl[inverseOf].€fibo_fnd_arr_rep[submits]
+-[-].€skos[definition].'indicates the party that submits something'
+€fibo_fnd_arr_rep[isSubmittedTo].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasPartyRole]
+-[-].€rdfs[label].'is submitted to'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/'~V
+-[-].€rdfs[range].€cmns_pts[PartyRole]
+-[-].€skos[definition].'indicates the party to which something is submitted'
+€fibo_fnd_arr_rep[reportsOn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_doc[isAbout]
+-[-].€rdfs[label].'reports on'
+-[-].€rdfs[domain].€fibo_fnd_arr_rep[Report]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/'~V
+-[-].€skos[definition].'indicates a subject matter, observation(s), assessment(s), focus or other topic of a report'
+€fibo_fnd_arr_rep[requests].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_doc[isAbout]
+-[-].€rdfs[label].'requests'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/'~V
+-[-].€skos[definition].'asks for something'
+€fibo_fnd_arr_rep[submits].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_org[provides]
+-[-].€rdfs[label].'submits'
+-[-].€rdfs[domain].€fibo_fnd_arr_rep[Submitter]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/'~V
+-[-].€skos[definition].'presents something (a proposal, application, report, or other document) for consideration or review'

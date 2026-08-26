@@ -1,0 +1,257 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/
+
+$fibo_be_oac_cpty[€_Lie]=Site.Ontology.'fibo-be-oac-cpty'~T
+$fibo_be_oac_cpty[€_Lie]='fibo-be-oac-cpty'~T.Class.{ContractualControl, ControlledParty, ControllingAlliance, CourtAppointedControl, DeFactoControllingInterestParty, DeJureControllingInterestParty, EntityControllingParty, InfluenceBasedDeFactoControl, InfluenceBasedDeFactoControllingParty, InvestmentBasedDeFactoControl, InvestmentBasedDeFactoControllingInterestParty, JointControllingParty, MajorityControllingParty, Receiver, SoleControllingParty, TotalOwner}
+$fibo_be_oac_cpty[€_Lie]='fibo-be-oac-cpty'~T.Property.{advises, hasControllingOrganizationMember, hasMajorityControllingParty, isAdvisedBy, isBasedOnInvestmentEquity, isControllingMemberOf}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-oac-ctl'~T.$type~T.$nom~T, $fibo_fnd_oac_ctl[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='fibo-fnd-org-fm'~T.$type~T.$nom~T, $fibo_fnd_org_fm[€nom]=€id}
+{$id='fibo-fnd-law-cor'~T.$type~T.$nom~T, $fibo_fnd_law_cor[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-be-oac-opty'~T.$type~T.$nom~T, $fibo_be_oac_opty[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-oac-cpty'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Control Parties Ontology'
+-.€dcterms[abstract].'This ontology defines concepts relating to types of controlling parties. The concepts defined here are party in role concepts, which define the nature of some entity such as an organization or a legal person, in some role such as that of owning a controlling interest in the entity or of controlling that entity. These roles are defined in terms of the types of control enjoyed by the party, for example de facto or de jure control. An important feature of this ontology is the distinction between the holding of a controlling interest (such as voting shares), and the de facto existence of control of one body by another as asserted in company filings or as a conclusion drawn from computational analysis of controlling interests.'~X
+-.€dcterms[license]."Copyright (c) 2013-2025 EDM Council, Inc.
+		Copyright (c) 2013-2025 Object Management Group, Inc.
+		
+		Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/OwnershipParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Law/LegalCore/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Organizations/FormalOrganizations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Control/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/ControlParties/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties.rdf version of the ontology was modified to correct the label on hasControllingOrganizationMember and reflect the move of OrganizationMember from Parties to Organizations in FND, and to incorporate the latest insights into how control relations should integrate with the control situation.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties.rdf version of the ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties.rdf version of the ontology was modified to simplify control concepts and relations, eliminate ambiguity in definitions, restate definitions to be ISO 704 compliant, and add properties relating control parties to control situations.'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties.rdf version of this ontology was modified as a part of a simplification strategy for the organizational class hierarchy and to correct reasoning anomalies.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties.rdf version of this ontology was modified per the FIBO 2.0 RFC to add missing labels and definitions, eliminate references to BusinessFacingTypes, etc.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties.rdf version of this ontology was modified per the issue resolutions identified in the FIBO BE 1.0 FTF report.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties.rdf version of this ontology was modified to eliminate duplication of concepts with LCC.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties.rdf version of this ontology was modified to integrate the concept of a situation, situational roles, and corresponding relations with the definition of control and eliminate an unused and logically inconsistent property.'~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2013-2025 EDM Council, Inc.', 'Copyright (c) 2013-2025 Object Management Group, Inc.'}
+€fibo_be_oac_cpty[ContractualControl].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_ctl[DeJureControl]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isConferredBy],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[Contract]
+	})
+€fibo_be_oac_cpty[ContractualControl].€rdfs[label].'contractual control'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€skos[definition].'control established through the terms of some contract'
+€fibo_be_oac_cpty[ControlledParty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_ctl[ControlledThing]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].€cmns_pts[Party],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_be_oac_cpty[ControlledParty].€rdfs[label].'controlled party'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€skos[definition].'person or organization over which some party exercises some form of authority or influence with respect to some situation'
+€fibo_be_oac_cpty[ControllingAlliance].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_org_fm[Group]
+-[-].€rdfs[label].'controlling alliance'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€skos[definition].'group that has formed some alliance to jointly exercise control over some entity'
+-[-].€skos[editorialNote].'The types of entity which may enter into such an alliance are the same types of entity as may exercise control in their own right, i.e. independent parties (that is a logical union of natural persons, legal persons and formal organizations).'
+€fibo_be_oac_cpty[CourtAppointedControl].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_ctl[DeJureControl]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isConferredBy],
+	€owl[allValuesFrom].€fibo_fnd_law_cor[CourtOfLaw]
+	})
+€fibo_be_oac_cpty[CourtAppointedControl].€rdfs[label].'court appointed control'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€skos[definition].'control conferred by the actions of some court, for example in the context of receivership'
+€fibo_be_oac_cpty[DeFactoControllingInterestParty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_ctl[ControllingParty]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_ctl[isControllingPartyIn],
+	€owl[someValuesFrom].€fibo_fnd_oac_ctl[DeFactoControl]
+	})
+€fibo_be_oac_cpty[DeFactoControllingInterestParty].€rdfs[label].'de facto controlling interest party'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€skos[definition].'party that exercises some control over an entity other than via explicit, legal means'
+-[-].€skos[example].'a silent partner, i.e. where someone has made a large investment, which is bilateral (not part of the constitutional framework of the company)'
+-[-].€skos[scopeNote].'divides further into financial leverage via loans; non fiscal types of leverage (influence)'
+€fibo_be_oac_cpty[DeJureControllingInterestParty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_ctl[ControllingParty]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_ctl[isControllingPartyIn],
+	€owl[someValuesFrom].€fibo_fnd_oac_ctl[DeJureControl]
+	})
+€fibo_be_oac_cpty[DeJureControllingInterestParty].€rdfs[label].'de jure controlling interest party'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€skos[definition].'party that has the legal authority to exercise control'
+€fibo_be_oac_cpty[EntityControllingParty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_ctl[ControllingParty]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_ctl[isControllingPartyOf],
+	€owl[someValuesFrom].€cmns_org[LegalEntity]
+	})
+€fibo_be_oac_cpty[EntityControllingParty].€rdfs[label].'entity controlling party'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€skos[definition].'party that has the authority to control some legal entity'
+-[-].€skos[editorialNote].'This type of party is either asserted to be the case by the entity itself or some other party, or is determined through some analysis or calculation based on the available information about controlling interests.'
+-[-].€skos[scopeNote].'It is assumed that since control follows from some form of ownership or contractual instrument, that the range of entities which may fulfil this party role is the same as that for entity ownership, namely a logical union of natural persons, legal persons and formal organizations.'~X
+€fibo_be_oac_cpty[InfluenceBasedDeFactoControl].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_ctl[DeFactoControl]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_ctl[hasPartyInControl],
+	€owl[someValuesFrom].€fibo_be_oac_cpty[InfluenceBasedDeFactoControllingParty]
+	})
+€fibo_be_oac_cpty[InfluenceBasedDeFactoControl].€rdfs[label].'influence-based de facto control'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€skos[definition].'informal control that involves influence over some party'
+€fibo_be_oac_cpty[InfluenceBasedDeFactoControllingParty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_oac_cpty[DeFactoControllingInterestParty]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_ctl[isControllingPartyIn],
+	€owl[someValuesFrom].€fibo_be_oac_cpty[InfluenceBasedDeFactoControl]
+	})
+€fibo_be_oac_cpty[InfluenceBasedDeFactoControllingParty].€rdfs[label].'influence-based de facto controlling party'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€skos[definition].'party that holds influence-based control over some other party'
+-[-].€skos[editorialNote].'Regulatory or jurisdictional control would fall under this control. Court appointed control is de jure control BUT the scenario in which a government takes over something and then hands it over to some new de jure controller i.e. administrator - in the meantime this is de facto control by e.g. the government.'~X
+€fibo_be_oac_cpty[InvestmentBasedDeFactoControl].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_ctl[DeFactoControl]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isConferredBy],
+	€owl[allValuesFrom].€fibo_be_oac_opty[InvestmentEquity]
+	})
+€fibo_be_oac_cpty[InvestmentBasedDeFactoControl].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_ctl[hasPartyInControl],
+	€owl[someValuesFrom].€fibo_be_oac_cpty[InvestmentBasedDeFactoControllingInterestParty]
+	})
+€fibo_be_oac_cpty[InvestmentBasedDeFactoControl].€rdfs[label].'investment-based de facto control'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€skos[definition].'control that arises through some investment in some entity, other than via the holding of constitutional equity (shares etc.) in that entity'
+€fibo_be_oac_cpty[InvestmentBasedDeFactoControllingInterestParty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_oac_cpty[DeFactoControllingInterestParty], €fibo_be_oac_opty[Investor]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_ctl[isControllingPartyIn],
+	€owl[allValuesFrom].€fibo_be_oac_cpty[InvestmentBasedDeFactoControl]
+	})
+€fibo_be_oac_cpty[InvestmentBasedDeFactoControllingInterestParty].€rdfs[label].'investment-based de facto controlling interest party'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€skos[definition].'party that holds investment-based control over some other party'
+€fibo_be_oac_cpty[JointControllingParty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_oac_cpty[EntityControllingParty]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[allValuesFrom].€fibo_be_oac_cpty[ControllingAlliance]
+	})
+€fibo_be_oac_cpty[JointControllingParty].€rdfs[label].'joint controlling party'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€owl[disjointWith].€fibo_be_oac_cpty[SoleControllingParty]
+-[-].€skos[definition].'party that collectively has the authority to control the affairs of some business organization'
+€fibo_be_oac_cpty[MajorityControllingParty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_oac_cpty[EntityControllingParty]
+-[-].€rdfs[label].'majority controlling party'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€skos[definition].'controlling party that possesses, either directly or indirectly, the power to direct or cause the direction of the management and policies of a legal person, whether through the ownership of a majority of voting securities, by contract, or otherwise'
+-[-].€cmns_av[adaptedFrom].'Electronic Code of Federal Regulations, Title 17, Chapter 1, Section 49.2'
+€fibo_be_oac_cpty[Receiver].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_oac_cpty[DeJureControllingInterestParty]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_ctl[isControllingPartyIn],
+	€owl[someValuesFrom].€fibo_be_oac_cpty[CourtAppointedControl]
+	})
+€fibo_be_oac_cpty[Receiver].€rdfs[label].'receiver'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€skos[definition].'party appointed by some court for the purposes of winding up the affairs of some entity which is no longer solvent'
+€fibo_be_oac_cpty[SoleControllingParty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_oac_cpty[EntityControllingParty]
+-[-].€rdfs[label].'sole controlling party'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€skos[definition].'party that has sole control over and directs the affairs of some legal entity'
+€fibo_be_oac_cpty[TotalOwner].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_oac_opty[ConstitutionalOwner]
+-[-].€rdfs[label].'total owner'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€skos[definition].'party that has 100 percent ownership some legal entity'
+-[-].€skos[editorialNote].'By virtue of holding 100 percent of the equity ownership, the Total Owner also holds 100 percent of the controlling equity, if there is a difference. Therefore it is both a total owner and a total controlling party.'
+€fibo_be_oac_cpty[advises].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_oac_ctl[isPartyControlling]
+-[-].€rdfs[label].'advises'
+-[-].€rdfs[domain].€fibo_fnd_oac_ctl[ControllingParty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€rdfs[range].€fibo_be_oac_cpty[ControlledParty]
+-[-].€owl[inverseOf].€fibo_be_oac_cpty[isAdvisedBy]
+-[-].€skos[definition].'provides counsel or guidance to'
+€fibo_be_oac_cpty[hasControllingOrganizationMember].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_oac_ctl[hasControllingParty]
+-[-].€rdfs[label].'has controlling organization member'
+-[-].€rdfs[domain].€fibo_be_oac_cpty[ControlledParty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€rdfs[range].€cmns_org[OrganizationMember]
+-[-].€owl[inverseOf].€fibo_be_oac_cpty[isControllingMemberOf]
+-[-].€skos[definition].'relates a controlled party to a controlling member of the organization'
+€fibo_be_oac_cpty[hasMajorityControllingParty].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_oac_ctl[isControlledPartyOf]
+-[-].€rdfs[label].'has majority controlling party'
+-[-].€rdfs[domain].€cmns_org[LegalEntity]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€rdfs[range].€fibo_be_oac_cpty[MajorityControllingParty]
+-[-].€skos[definition].'indicates a party that owns a controlling stake (over 50 percent) in the entity'
+€fibo_be_oac_cpty[isAdvisedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_oac_ctl[hasControllingParty]
+-[-].€rdfs[label].'has advisor'
+-[-].€rdfs[domain].€fibo_be_oac_cpty[ControlledParty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€rdfs[range].€fibo_fnd_oac_ctl[ControllingParty]
+-[-].€skos[definition].'indicates the party that acts in an advisory capacity to the controlled party'
+€fibo_be_oac_cpty[isBasedOnInvestmentEquity].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_rel_rel[isConferredBy]
+-[-].€rdfs[label].'is based on investment equity'
+-[-].€rdfs[domain].€fibo_be_oac_cpty[InvestmentBasedDeFactoControl]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€rdfs[range].€fibo_be_oac_opty[InvestmentEquity]
+-[-].€skos[definition].'indicates investment-based de facto control, which is is based on the holding of some investment equity by some party'
+€fibo_be_oac_cpty[isControllingMemberOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_oac_ctl[isPartyControlling]
+-[-].€rdfs[label].'is controlling member of'
+-[-].€rdfs[domain].€cmns_org[OrganizationMember]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/'~V
+-[-].€rdfs[range].€fibo_be_oac_cpty[ControlledParty]
+-[-].€skos[definition].'identifies a controlled organization over which the member has some measure of control'

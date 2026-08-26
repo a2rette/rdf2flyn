@@ -1,0 +1,520 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/
+
+$fibo_sec_sec_iss[€_Lie]=Site.Ontology.'fibo-sec-sec-iss'~T
+$fibo_sec_sec_iss[€_Lie]='fibo-sec-sec-iss'~T.Individual.{BearerAndRegisteredForm, BearerForm, BookEntryForm, MiscellaneousForm, RegisteredForm}
+$fibo_sec_sec_iss[€_Lie]='fibo-sec-sec-iss'~T.Class.{BestEffortsOffering, ConversionTerms, ConvertibleSecurity, ExemptIssuer, ExemptOffering, ExemptTransaction, FinancialInstrumentShortName, FirmCommitmentOffering, OfferingDocument, OfferingStatement, PrivateOffering, PrivatePlacementMemorandum, Prospectus, PublicOffering, SecuritiesOffering, SecurityForm, SecurityUnderwriter, SecurityUnderwritingArrangement}
+$fibo_sec_sec_iss[€_Lie]='fibo-sec-sec-iss'~T.Datatype.{SecurityOfferingDistributionType}
+$fibo_sec_sec_iss[€_Lie]='fibo-sec-sec-iss'~T.Property.{hasActualClosingDate, hasAnnouncementDate, hasFinancialInstrumentShortName, hasFirstTradeDate, hasFirstTradeSettlementDate, hasInstrumentDescription, hasIssuerShortName, hasSeries, hasSubscriptionAmount, hasSubscriptionPeriod, isIssuedInForm, isOverAllotted, isRegisteredWith, isUnderwrittenBy, specifiesConversionInto, underwrites}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='cmns-ra'~T.$type~T.$nom~T, $cmns_ra[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='fibo-be-fct-pub'~T.$type~T.$nom~T, $fibo_be_fct_pub[€nom]=€id}
+{$id='fibo-fnd-arr-doc'~T.$type~T.$nom~T, $fibo_fnd_arr_doc[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-fnd-agr-agr'~T.$type~T.$nom~T, $fibo_fnd_agr_agr[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='fibo-fnd-oac-own'~T.$type~T.$nom~T, $fibo_fnd_oac_own[€nom]=€id}
+{$id='fibo-fbc-fct-fse'~T.$type~T.$nom~T, $fibo_fbc_fct_fse[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-sec-sec-iss'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Securities Issuance Ontology'
+-.€dcterms[abstract].'This ontology defines the fundamental concepts for issuing securities, including securities offering, offering document, offering statement, securities underwriter, prospectus, and so forth.'
+-.€dcterms[license]."Copyright (c) 2016-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2016-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/Publishers/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/Executives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/FinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Agreements/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Documents/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Ownership/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/ProductsAndServices/ProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/SecuritiesIssuance/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance.rdf version of the ontology was modified to reflect migration of concepts from accounting equity to ownership in FND (FND-409).', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance.rdf version of the ontology was modified to replace additional concepts from several FIBO FND ontologies with their counterparts added to the Commons Ontology Library (Commons) v1.1.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance.rdf version of the ontology was modified to replace an additional property with its counterpart from the Commons Ontology Library (Commons) v1.1.', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance.rdf version of the ontology was modified to replace concepts from several FIBO FND ontologies with their counterparts added to the Commons Ontology Library (Commons) v1.1.', "The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance.rdf version of this ontology was modified to normalize the representation of security forms (all individuals rather than a mixed representation).', "The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, "The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/ version of this ontology was modified to add book entry form as a kind of registered security, make registered security a class with two individuals, namely book entry and 'bearer and registered', and clean up definitions to eliminate ambiguity where possible and conform to ISO 704."~X, 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/ version of this ontology was modified to add the concept of the form the security is issued in, namely bearer or registered.', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/ version of this ontology was modified to address text formatting hygiene issues and eliminate dead links.', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/ version of this ontology was modified to clarify the definition of isIssuedInForm.', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/ version of this ontology was modified to eliminate duplication of concepts in LCC.', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/ version of this ontology was modified to refactor conversion terms as a child of redemption provision, move redemption provision to financial instruments, and eliminate the unnecessary securities contract terms class.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/ version of this ontology was modified to refine the concept of a securities underwriter.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2016-2025 Object Management Group, Inc.', 'Copyright (c) 2016-2026 EDM Association dba EDM Council, Inc.'}
+€fibo_fbc_fi_fi[FinancialInstrument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_sec_iss[hasFinancialInstrumentShortName],
+	€owl[onClass].€fibo_sec_sec_iss[FinancialInstrumentShortName],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[Issuer].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_sec_iss[hasIssuerShortName],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€xsd[string]
+	})
+€fibo_fbc_fi_fi[Security].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_sec_iss[isIssuedInForm],
+	€owl[onClass].€fibo_sec_sec_iss[SecurityForm],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[Security].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_sec_iss[isRegisteredWith],
+	€owl[onClass].€cmns_ra[RegistrationAuthority],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_sec_sec_iss[BearerAndRegisteredForm].€rdf[type].{€owl[NamedIndividual], €fibo_sec_sec_iss[SecurityForm], €cmns_doc[Certificate]}
+-[-].€rdfs[label].'bearer and registered form'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'form of a security that may be issued in both bearer and registered form but with the same identification number'
+-[-].€cmns_av[adaptedFrom].'ISO 10962:2019(E), Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth edition, 2019-10, clause 6.2.2'
+€fibo_sec_sec_iss[BearerForm].€rdf[type].{€owl[NamedIndividual], €fibo_sec_sec_iss[SecurityForm], €cmns_doc[Certificate]}
+-[-].€rdfs[label].'bearer form'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'form of a security that is not registered in the books of the issuer or of the registrar and is payable to the person possessing the stock or bond certificate'
+-[-].€cmns_av[adaptedFrom].'ISO 10962:2019(E), Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth edition, 2019-10, clause 6.2.2'
+-[-].€cmns_av[explanatoryNote].'Unlike normal registered instruments, no record is kept of who owns bearer instruments or of transactions involving the transfer of ownership.'
+€fibo_sec_sec_iss[BestEffortsOffering].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_iss[SecuritiesOffering]
+-[-].€rdfs[label].'best efforts offering'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'securities offering whereby investment bankers commit to doing their best to sell the securities offered, but do not assume the full risk of an underwriter'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Finance and Investment Terms, Ninth Edition, 2014."
+-[-].€cmns_av[explanatoryNote].'In a best efforts offering, the agreement is strictly an agency arrangement, with no obligation on the part of the agent to purchase the securities. They act as a broker, in other words.'
+€fibo_sec_sec_iss[BookEntryForm].€rdf[type].{€owl[NamedIndividual], €fibo_sec_sec_iss[SecurityForm]}
+-[-].€rdfs[label].'book entry form'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'form of a security in which ownership is recorded electronically by a central depository'
+-[-].€cmns_av[synonym].'registered form'
+€fibo_sec_sec_iss[ConversionTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[RedemptionProvision]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_sec_iss[specifiesConversionInto],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[Security]
+	})
+€fibo_sec_sec_iss[ConversionTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[Security]
+	})
+€fibo_sec_sec_iss[ConversionTerms].€rdfs[label].'conversion terms'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'contract terms specifying when and how a security may be converted to another security (usually of the same issuer)'
+€fibo_sec_sec_iss[ConvertibleSecurity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[Security]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractualElement],
+	€owl[someValuesFrom].€fibo_sec_sec_iss[ConversionTerms]
+	})
+€fibo_sec_sec_iss[ConvertibleSecurity].€rdfs[label].'convertible security'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'security that can be converted into another security'
+-[-].€skos[example].{'Convertible securities may be convertible bonds or preferred stocks that pay regular interest and can be converted into shares of common stock (sometimes conditioned on the stock price appreciating to a predetermined level).', 'Warrants are equity convertible securities. They give the owner the option to buy newly issued shares at a determined exercise price and date.'}
+€fibo_sec_sec_iss[ExemptIssuer].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[Issuer]
+-[-].€rdfs[label].'exempt issuer'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'issuer that issues securities that are excused from certain regulatory reporting requirements'
+-[-].€skos[example].'In general, these include governments and issuers of tax exempt securities such as municipalities, banks and depository institutions, and authorized insurance companies, railroads and public utilities, and certain non-profit organizations.'
+-[-].€cmns_av[adaptedFrom].'http://www.investopedia.com/exam-guide/series-66/regulation-of-securities/exempt-securities.asp'~V
+€fibo_sec_sec_iss[ExemptOffering].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_iss[PublicOffering]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_fnd_rel_rel[isIssuedBy],
+		€owl[someValuesFrom].€fibo_sec_sec_iss[ExemptIssuer]
+		}),
+	€owl[unionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_fnd_rel_rel[embodies],
+		€owl[someValuesFrom].€fibo_sec_sec_iss[ExemptTransaction]
+		})
+	})
+€fibo_sec_sec_iss[ExemptOffering].€rdfs[label].'exempt offering'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'public offering involving securities that are excused from certain regulatory reporting requirements'
+-[-].€cmns_av[adaptedFrom].{"Barron's Dictionary of Finance and Investment Terms, Ninth Edition, 2014.", 'http://www.investopedia.com/exam-guide/series-66/regulation-of-securities/exempt-securities.asp'~V}
+-[-].€cmns_av[explanatoryNote].'Such an offering may be considered exempt either because the issuer is exempt or the transaction specific to the offering is exempt.'
+€fibo_sec_sec_iss[ExemptTransaction].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[SecuritiesTransaction]
+-[-].€rdfs[label].'exempt transaction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'securities transaction for which there is no requirement to register the transaction with a regulatory agency'
+-[-].€skos[example].'Examples include non-issuer transactions in outstanding securities, other isolated non-issuer transactions, certain unsolicited / de minimis transactions, fiduciary transactions, transactions with financial institutions, private placement transactions that meet certain conditions, and so forth.'~X
+-[-].€cmns_av[adaptedFrom].'http://www.investopedia.com/terms/e/exempttransaction.asp'~V
+€fibo_sec_sec_iss[FinancialInstrumentShortName].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[Identifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_sec_iss[hasInstrumentDescription],
+	€owl[onDataRange].€xsd[string],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_sec_sec_iss[FinancialInstrumentShortName].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_sec_iss[hasIssuerShortName],
+	€owl[onDataRange].€xsd[string],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_sec_sec_iss[FinancialInstrumentShortName].€rdfs[label].'financial instrument short name'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'abbreviated name for a financial instrument within a defined structure as specified in ISO 18774'
+-[-].€cmns_av[abbreviation].'FISN'
+-[-].€cmns_av[adaptedFrom].'ISO 18774:2015(E), Securities and related financial instruments - Financial Instrument Short Name (FISN)'
+€fibo_sec_sec_iss[FirmCommitmentOffering].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_iss[SecuritiesOffering]
+-[-].€rdfs[label].'firm commitment offering'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€owl[disjointWith].€fibo_sec_sec_iss[BestEffortsOffering]
+-[-].€skos[definition].'securities offering whereby the underwriter purchases the securities outright for their own account'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Finance and Investment Terms, Ninth Edition, 2014."
+€fibo_sec_sec_iss[MiscellaneousForm].€rdf[type].{€owl[NamedIndividual], €fibo_sec_sec_iss[SecurityForm]}
+-[-].€rdfs[label].'miscellaneous form'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'form of a security that is not categorized'
+-[-].€cmns_av[adaptedFrom].'ISO 10962:2019(E), Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth edition, 2019-10, clause 6.2.2'
+-[-].€cmns_av[explanatoryNote].'Miscellaneous form is used to describe securities wherein the form is not stated as being bearer or registered.'
+€fibo_sec_sec_iss[OfferingDocument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_fct_pub[Publication], €cmns_doc[LegalDocument]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isEvidenceFor],
+	€owl[onClass].€fibo_sec_sec_iss[SecuritiesOffering],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_sec_sec_iss[OfferingDocument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_doc[hasExpirationDate],
+	€owl[onClass].€cmns_dt[Date],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_sec_sec_iss[OfferingDocument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[hasDateOfIssuance],
+	€owl[onClass].€cmns_dt[Date],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_sec_sec_iss[OfferingDocument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[Security]
+	})
+€fibo_sec_sec_iss[OfferingDocument].€rdfs[label].'offering document'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'legal document that states the objectives, risks and terms of an investment'
+-[-].€cmns_av[adaptedFrom].'EDM Council'
+-[-].€cmns_av[explanatoryNote].'There are many variations, including offering memorandum, which is typically used in the context of a private placement, offering statement, which has slightly different meanings depending on the context (for securities, for bonds, etc.) and so forth. This concept is intended to act as a more abstract parent for these more nuanced concepts.'~X
+€fibo_sec_sec_iss[OfferingStatement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_iss[OfferingDocument]
+-[-].€rdfs[label].'offering statement'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'offering memorandum that conforms to Regulation A, Offering Statement, of the Securities Act of 1933'
+-[-].€cmns_av[explanatoryNote].'See https://www.sec.gov/about/forms/form1-a.pdf for the actual form detail'
+€fibo_sec_sec_iss[PrivateOffering].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_iss[SecuritiesOffering]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isEvidencedBy],
+	€owl[someValuesFrom].€fibo_sec_sec_iss[PrivatePlacementMemorandum]
+	})
+€fibo_sec_sec_iss[PrivateOffering].€rdfs[label].'private offering'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'offering of securities made privately to a limited number of qualified potential investors'
+-[-].€cmns_av[adaptedFrom].'EDM Council / Quarule'
+-[-].€cmns_av[explanatoryNote].'Unlike a public offering, a private placement does not have to be registered with a regulatory agency if the securities are purchased for investment rather than resale.'
+-[-].€cmns_av[synonym].'private placement'
+€fibo_sec_sec_iss[PrivatePlacementMemorandum].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_iss[OfferingDocument]
+-[-].€rdfs[label].'private placement memorandum'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'legal document stating the objectives, risks and terms of investment involved with a private placement'
+-[-].€cmns_av[abbreviation].'PPM'
+-[-].€cmns_av[adaptedFrom].{"Barron's Dictionary of Finance and Investment Terms, Ninth Edition, 2014.", 'http://www.investopedia.com/terms/o/offeringmemorandum.asp'~V}
+-[-].€cmns_av[explanatoryNote].'An offering memorandum serves to provide buyers with information on the offering and to protect the sellers from the liability associated with selling unregistered securities. It includes information such as the financial statements, management biographies, a detailed description of the business, etc.'~X
+-[-].€cmns_av[synonym].'offering memorandum'
+€fibo_sec_sec_iss[Prospectus].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_iss[OfferingDocument]
+-[-].€rdfs[label].'prospectus'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€rdfs[seeAlso].'http://www.investopedia.com/terms/p/prospectus.asp'~V
+-[-].€skos[definition].'formal, written offering document to sell securities that provides the facts an investor needs to make an informed investment decision'
+-[-].€cmns_av[adaptedFrom].{"Barron's Dictionary of Finance and Investment Terms, Ninth Edition, 2014.", 'The Securities Act of 1933, as amended 5 April 2012, see http://www.sec.gov/about/laws/sa33.pdf'}
+-[-].€cmns_av[explanatoryNote].{'A prospectus may specify the facts about an offering of securities, mutual funds, or limited partnerships for investments in oil, gas, equipment leasing, or other kinds of limited partnerships.', 'In the United States, a prospectus may be a formal legal document, required by and filed with the Securities and Exchange Commission, if it provides details about an investment offering for sale to the public.'}
+€fibo_sec_sec_iss[PublicOffering].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_iss[SecuritiesOffering]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isEvidencedBy],
+	€owl[someValuesFrom].€fibo_sec_sec_iss[Prospectus]
+	})
+€fibo_sec_sec_iss[PublicOffering].€rdfs[label].'public offering'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'offering of securities for sale to the investment public, after compliance with registration requirements of the relevant regulatory authorities'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Finance and Investment Terms, Ninth Edition, 2014."
+-[-].€cmns_av[explanatoryNote].'In the US, public offerings generally require approval of the Securities Exchange Commission and/or relevant state regulators, unless the issuer is an exempt issuer, and are usually conducted by an investment banker or a syndicate made up of several investment bankers, at a price agreed upon between the issuer and the investment bankers.'~X
+€fibo_sec_sec_iss[RegisteredForm].€rdf[type].{€owl[NamedIndividual], €fibo_sec_sec_iss[SecurityForm]}
+-[-].€rdfs[label].'registered form'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition]."form of a security whereby ownership is recorded in the name of the owner on the books of the issuer or the issuer's registrar and can only be transferred to another owner when endorsed by the registered owner"
+-[-].€cmns_av[adaptedFrom].'ISO 10962:2019(E), Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth edition, 2019-10, clause 6.2.2'
+-[-].€cmns_av[explanatoryNote].'With registered securities, a ledger is kept by the issuing company or agent which records the owners of all the securities. Transfer of ownership can only occur when names are changed in the ledger.'
+€fibo_sec_sec_iss[SecuritiesOffering].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[Offering], €fibo_fnd_agr_agr[Agreement]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[hasPartyRole],
+	€owl[onClass].€fibo_fbc_pas_fpas[ThirdPartyAgent],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_sec_sec_iss[SecuritiesOffering].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_sec_iss[isUnderwrittenBy],
+	€owl[onClass].€fibo_sec_sec_iss[SecurityUnderwriter],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_sec_sec_iss[SecuritiesOffering].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_fpas[hasOfferingPrice],
+	€owl[onClass].€fibo_fnd_acc_cur[MonetaryPrice],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_sec_sec_iss[SecuritiesOffering].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasGoverningJurisdiction],
+	€owl[someValuesFrom].€cmns_rga[Jurisdiction]
+	})
+€fibo_sec_sec_iss[SecuritiesOffering].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isEvidencedBy],
+	€owl[someValuesFrom].€fibo_sec_sec_iss[OfferingDocument]
+	})
+€fibo_sec_sec_iss[SecuritiesOffering].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isIssuedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fbc_fi_fi[Issuer], €fibo_fbc_pas_fpas[Offeror]}
+		})
+	})
+€fibo_sec_sec_iss[SecuritiesOffering].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[Security]
+	})
+€fibo_sec_sec_iss[SecuritiesOffering].€rdfs[label].'securities offering'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'offering of a security (or securities) for sale'
+-[-].€cmns_av[adaptedFrom].{"Barron's Dictionary of Finance and Investment Terms, Ninth Edition, 2014.", 'http://www.investopedia.com/'~V}
+-[-].€cmns_av[explanatoryNote].'If the offering is public, then it can only be made after regulatory registration requirements have been met. The securities may be new or a secondary offering of a previously issued security, and may include stock, multiple classes of equity shares, municipal or other government bonds, and so forth. Offerings, especially to the investment public, are typically made by an investment banker, or syndicate of investment bankers.'~X
+€fibo_sec_sec_iss[SecurityForm].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractDocument]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[someValuesFrom].€fibo_fnd_oac_own[FinancialAsset]
+	})
+€fibo_sec_sec_iss[SecurityForm].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[Security]
+	})
+€fibo_sec_sec_iss[SecurityForm].€rdfs[label].'security form'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'nature of the proof of ownership of a security'
+-[-].€cmns_av[explanatoryNote]."Securities are typically issued in one of two forms, registered or bearer. Most securities issued today are in registered form, which enables the issuing firm or registrar to keep records of a security's owner and mail them any dividend, coupon, or other payments. Registered securities may be issued in book entry (digital only) or certificate (physical) form, but most today are entirely digital."~X
+€fibo_sec_sec_iss[SecurityOfferingDistributionType].€rdf[type].€rdfs[Datatype]
+-[-].€rdfs[label].'security offering distribution type'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€rdfs[Datatype],
+	€owl[oneOf].(^;{
+		€rdf[first].'primary',
+		€rdf[rest].(^;{
+			€rdf[first].'secondary',
+			€rdf[rest].€rdf[nil]
+			})
+		})
+	})
+€fibo_sec_sec_iss[SecurityOfferingDistributionType].€skos[definition]."the type of distribution for a securities offering, including (1) primary offering - the original sale of a company's securities, in which the proceeds from the sale are received directly by the company, and (2) secondary offering - an offering of a security that has been issued previously"~X
+€fibo_sec_sec_iss[SecurityUnderwriter].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[Underwriter], €fibo_fbc_pas_fpas[ThirdPartyAgent], €fibo_fnd_agr_ctr[ContractThirdParty]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[someValuesFrom].€fibo_sec_sec_iss[SecuritiesOffering]
+		})
+	})
+€fibo_sec_sec_iss[SecurityUnderwriter].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[someValuesFrom].€fibo_sec_sec_iss[SecurityUnderwritingArrangement]
+		})
+	})
+€fibo_sec_sec_iss[SecurityUnderwriter].€rdfs[label].'security underwriter'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'party that has purchased from an issuer with a view to, or sells for an issuer in connection with, the distribution of any security, or participates or has a direct or indirect participation in any such undertaking, or participates or has a participation in the direct or indirect underwriting of any such undertaking'~X
+-[-].€cmns_av[adaptedFrom].'Section 3a of the Investment Company Act of 1940 as amended in January, 2012, https://www.sec.gov/about/laws/ica40.pdf'
+€fibo_sec_sec_iss[SecurityUnderwritingArrangement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[UnderwritingArrangement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[hasPartyRole],
+	€owl[someValuesFrom].€fibo_sec_sec_iss[SecurityUnderwriter]
+	})
+€fibo_sec_sec_iss[SecurityUnderwritingArrangement].€rdfs[label].'security underwriting arrangement'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€skos[definition].'underwriting agreement between an organization (typically an investment bank) and a securities issuer that commits the underwriter to assuming risk involved in buying a new issue of securities and reselling it to the public'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Business and Economics Terms, Fifth Edition, 2012"
+-[-].€cmns_av[explanatoryNote].'Sales may be made either directly or through third-party dealers.'
+€fibo_sec_sec_iss[hasActualClosingDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDate]
+-[-].€rdfs[label].'has actual closing date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].'indicates the date on which an offering or transaction officially closes, in contrast with an intended closing date'
+€fibo_sec_sec_iss[hasAnnouncementDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDate]
+-[-].€rdfs[label].'has announcement date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€rdfs[range].€cmns_dt[Date]
+-[-].€skos[definition].'indicates the first day the public will receive information regarding a new security issue'
+-[-].€cmns_av[explanatoryNote].'An announcement date may also refer to the release of a corporate event or new financial news, such as interest rate changes or earnings reports.'
+€fibo_sec_sec_iss[hasFinancialInstrumentShortName].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_id[isIdentifiedBy]
+-[-].€rdfs[label].'has financial instrument short name'
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[FinancialInstrument]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€rdfs[range].€fibo_sec_sec_iss[FinancialInstrumentShortName]
+-[-].€skos[definition].'relates a security to its ISO 18774-compliant short name, which includes an issuer short name, abbreviated instrument characteristics, and abbreviated instrument description per the ISO standard'
+-[-].€cmns_av[adaptedFrom].'ISO 18774:2015(E), Securities and related financial instruments - Financial Instrument Short Name (FISN)'
+€fibo_sec_sec_iss[hasFirstTradeDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDate]
+-[-].€rdfs[label].'has first trade date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].'indicates the date on which a newly issued security starts trading'
+€fibo_sec_sec_iss[hasFirstTradeSettlementDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has first trade settlement date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€rdfs[range].€cmns_dt[Date]
+-[-].€skos[definition].'indicates the date on which the first trade of a newly issued security is settled'
+€fibo_sec_sec_iss[hasInstrumentDescription].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has instrument description'
+-[-].€rdfs[domain].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_fbc_fi_fi[FinancialInstrument], €fibo_sec_sec_iss[FinancialInstrumentShortName]}
+	})
+€fibo_sec_sec_iss[hasInstrumentDescription].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€rdfs[range].€xsd[string]
+-[-].€skos[definition].'relates a financial instrument or FISN to an ISO 18774-compliant instrument description, that is, a collection of characteristics and attributes defining a financial instrument with a maximum length up to 19 alphanumeric characters'
+-[-].€cmns_av[adaptedFrom].'ISO 18774:2015(E), Securities and related financial instruments - Financial Instrument Short Name (FISN)'
+€fibo_sec_sec_iss[hasIssuerShortName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_rel_rel[hasFormalName]
+-[-].€rdfs[label].'has issuer short name'
+-[-].€rdfs[domain].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_fbc_fi_fi[Issuer], €fibo_sec_sec_iss[FinancialInstrumentShortName]}
+	})
+€fibo_sec_sec_iss[hasIssuerShortName].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€rdfs[range].€xsd[string]
+-[-].€skos[definition].'relates a security issuer or FISN to an ISO 18774-compliant issuer short name, that is, an abbreviation of the official issuer name, limited to a maximum of 15 alphanumeric characters'
+-[-].€cmns_av[adaptedFrom].'ISO 18774:2015(E), Securities and related financial instruments - Financial Instrument Short Name (FISN)'
+€fibo_sec_sec_iss[hasSeries].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has series'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€rdfs[range].€xsd[string]
+-[-].€skos[definition].'indicates the series identified by the issuer in the event that the instrument is issued in several series (also known as tranches)'
+€fibo_sec_sec_iss[hasSubscriptionAmount].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasAmount]
+-[-].€rdfs[label].'has subscription amount'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€rdfs[range].€xsd[integer]
+-[-].€skos[definition].'indicates a number of shares or units'
+€fibo_sec_sec_iss[hasSubscriptionPeriod].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDatePeriod]
+-[-].€rdfs[label].'has subscription period'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€rdfs[range].€cmns_dt[DatePeriod]
+-[-].€skos[definition].'indicates a period of time in which investors can commit to purchase shares (or units) to be issued'
+€fibo_sec_sec_iss[isIssuedInForm].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€fibo_fnd_agr_ctr[isEvidencedBy], €fibo_fnd_rel_rel[isExemplifiedBy]}
+-[-].€rdfs[label].'is issued in form'
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[Security]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€rdfs[range].€fibo_sec_sec_iss[SecurityForm]
+-[-].€skos[definition].'indicates the form in which the security is issued, typically in registered form'
+€fibo_sec_sec_iss[isOverAllotted].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'is over-allotted'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates whether or not the subscription is over-subscribed'
+€fibo_sec_sec_iss[isRegisteredWith].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_ra[isRegisteredBy]
+-[-].€rdfs[label].'is registered'
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[Security]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€rdfs[range].€cmns_ra[RegistrationAuthority]
+-[-].€skos[definition]."indicates the registration authority for a given security, i.e., in the name of the owner on the books of the issuer, with the issuer's registrar, with a third-party transfer agent, with a broker-dealer, or other competent party"
+€fibo_sec_sec_iss[isUnderwrittenBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is underwritten by'
+-[-].€rdfs[domain].€fibo_sec_sec_iss[SecuritiesOffering]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€rdfs[range].€fibo_fbc_fct_fse[Underwriter]
+-[-].€skos[definition].'relates an offering to an underwriter involved in raising capital for or distributing the instruments that are the subject of the offering'
+€fibo_sec_sec_iss[specifiesConversionInto].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'specifies conversion into'
+-[-].€rdfs[domain].€fibo_sec_sec_iss[ConversionTerms]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€rdfs[range].€fibo_fbc_fi_fi[Security]
+-[-].€skos[definition].'specifies a security that will replace a convertible security under the terms of the agreement'
+€fibo_sec_sec_iss[underwrites].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'underwrites'
+-[-].€rdfs[domain].€fibo_fbc_fct_fse[Underwriter]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V
+-[-].€rdfs[range].€fibo_sec_sec_iss[SecuritiesOffering]
+-[-].€owl[inverseOf].€fibo_sec_sec_iss[isUnderwrittenBy]
+-[-].€skos[definition].'identifies one or more underwriters involved in raising capital for or distributing the instruments that are the subject of the offering'
+-[-].€cmns_av[adaptedFrom].'http://www.investopedia.com/terms/u/underwriting.asp'~V
+-[-].€cmns_av[explanatoryNote].'Underwriting is the process by which investment bankers raise investment capital from investors on behalf of corporations and governments that are issuing either equity or debt securities.'

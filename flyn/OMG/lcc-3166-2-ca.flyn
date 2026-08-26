@@ -1,0 +1,317 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/
+
+$lcc_3166_2_ca[€_Lie]=Site.Ontology.'lcc-3166-2-ca'~T
+$lcc_3166_2_ca[€_Lie]='lcc-3166-2-ca'~T.Individual.{'CA-233-RegionKind'~T, Territory, 'CA-412-RegionKind'~T, Province, 'CA-NT-Subdivision'~T, NorthwestTerritories, 'CA-NT-RegionIdentifier'~T, 'CA-NT'~T, 'CA-NU-Subdivision'~T, Nunavut, 'CA-NU-RegionIdentifier'~T, 'CA-NU'~T, 'CA-YT-Subdivision'~T, Yukon, 'CA-YT-RegionIdentifier'~T, 'CA-YT'~T, 'CA-AB-Subdivision'~T, Alberta, 'CA-AB-RegionIdentifier'~T, 'CA-AB'~T, 'CA-BC-Subdivision'~T, BritishColumbia, 'CA-BC-RegionIdentifier'~T, 'CA-BC'~T, 'CA-MB-Subdivision'~T, Manitoba, 'CA-MB-RegionIdentifier'~T, 'CA-MB'~T, 'CA-NB-Subdivision'~T, NewBrunswick, 'CA-NB-RegionIdentifier'~T, 'CA-NB'~T, 'CA-NL-Subdivision'~T, NewfoundlandAndLabrador, 'CA-NL-RegionIdentifier'~T, 'CA-NL'~T, 'CA-NS-Subdivision'~T, NovaScotia, 'CA-NS-RegionIdentifier'~T, 'CA-NS'~T, 'CA-ON-Subdivision'~T, Ontario, 'CA-ON-RegionIdentifier'~T, 'CA-ON'~T, 'CA-PE-Subdivision'~T, PrinceEdwardIsland, 'CA-PE-RegionIdentifier'~T, 'CA-PE'~T, 'CA-QC-Subdivision'~T, Quebec, 'CA-QC-RegionIdentifier'~T, 'CA-QC'~T, 'CA-SK-Subdivision'~T, Saskatchewan, 'CA-SK-RegionIdentifier'~T, 'CA-SK'~T}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=sm.$type~T.$nom~T, $sm[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='lcc-cr'~T.$type~T.$nom~T, $lcc_cr[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='lcc-lr'~T.$type~T.$nom~T, $lcc_lr[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'lcc-3166-2-ca'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'ISO 3166-2 Subdivision Codes for Canada Ontology'
+-.€sm[copyright].{'Copyright (c) 2015-2021 Object Management Group, Inc.'~P, 'Copyright (c) 2015-2020 Adaptive Inc.'~P, 'Copyright (c) 2021 agnos.ai UK Ltd.'~P, 'Copyright (c) 2015-2021 Thematix Partners LLC'~P, 'Copyright (c) 2015-2017 Unisys'~P}
+-.€dcterms[license].'http://opensource.org/licenses/MIT'~V
+-.€sm[filename].'ISO3166-2-SubdivisionCodes-CA.rdf'~P
+-.€sm[fileAbbreviation].'lcc-3166-2-ca'~P
+-.€owl[versionIRI].'https://www.omg.org/spec/LCC/20211101/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+-.€sm[fileAbstract].'This ontology represents the subset of the ISO 3166 standard that includes the actual ISO 3166-2 subdivision codes for Canada, with the ontology and codes for the other parts of the standard represented in models that this ontology depends on.'~P
+-.€dcterms[issued].'2021-10-30T01:57:18.464529+02:00'~S
+-.€sm[dependsOn].{'https://www.omg.org/spec/LCC/Languages/LanguageRepresentation/'~V, 'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/'~V}
+-.€sm[contentLanguage].'https://www.w3.org/TR/owl2-quick-reference/'~V
+-.€rdfs[seeAlso].{'https://www.omg.org/spec/LCC/AboutLCC/'~V, 'https://www.omg.org/spec/LCC/Countries/AboutCountries/'~V}
+-.€owl[imports].{'https://www.omg.org/spec/LCC/Languages/LanguageRepresentation/'~V, 'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/'~V}
+€lcc_3166_2_ca['CA-233-RegionKind'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionKind]}
+-[-].€rdfs[label].{('territory'.Langue.en), ('territoire'.Langue.fr)}
+-[-].€skos[definition].'subdivision category territory in the country of Canada'
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca[Territory].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-233-RegionKind'~T]
+€lcc_3166_2_ca['CA-412-RegionKind'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionKind]}
+-[-].€rdfs[label].{('province'.Langue.en), ('province'.Langue.fr)}
+-[-].€skos[definition].'subdivision category province in the country of Canada'
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca[Province].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-412-RegionKind'~T]
+€lcc_3166_2_ca['CA-NT-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].{('Northwest Territories'.Langue.en), ('Territoires du Nord-Ouest'.Langue.fr)}
+-[-].€skos[definition].'the territory of Northwest Territories in the country of Canada'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Canada]
+-[-].€lcc_cr[hasEnglishShortName].('Northwest Territories'.Langue.en)
+-[-].€lcc_cr[hasFrenchShortName].('Territoires du Nord-Ouest'.Langue.fr)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_ca['CA-233-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca[NorthwestTerritories].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-NT-Subdivision'~T]
+€lcc_3166_2_ca['CA-NT-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the territory of Northwest Territories in the country of Canada'
+-[-].€rdfs[label].'CA-NT'
+-[-].€lcc_lr[hasTag].'CA-NT'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_ca['CA-NT-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_ca['CA-NT-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca['CA-NT'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-NT-RegionIdentifier'~T]
+€lcc_3166_2_ca['CA-NU-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].{('Nunavut'.Langue.en), ('Nunavut'.Langue.fr)}
+-[-].€skos[definition].'the territory of Nunavut in the country of Canada'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Canada]
+-[-].€lcc_cr[hasEnglishShortName].('Nunavut'.Langue.en)
+-[-].€lcc_cr[hasFrenchShortName].('Nunavut'.Langue.fr)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_ca['CA-233-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca[Nunavut].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-NU-Subdivision'~T]
+€lcc_3166_2_ca['CA-NU-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the territory of Nunavut in the country of Canada'
+-[-].€rdfs[label].'CA-NU'
+-[-].€lcc_lr[hasTag].'CA-NU'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_ca['CA-NU-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_ca['CA-NU-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca['CA-NU'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-NU-RegionIdentifier'~T]
+€lcc_3166_2_ca['CA-YT-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].{('Yukon'.Langue.en), ('Yukon'.Langue.fr)}
+-[-].€skos[definition].'the territory of Yukon in the country of Canada'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Canada]
+-[-].€lcc_cr[hasEnglishShortName].('Yukon'.Langue.en)
+-[-].€lcc_cr[hasFrenchShortName].('Yukon'.Langue.fr)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_ca['CA-233-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca[Yukon].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-YT-Subdivision'~T]
+€lcc_3166_2_ca['CA-YT-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the territory of Yukon in the country of Canada'
+-[-].€rdfs[label].'CA-YT'
+-[-].€lcc_lr[hasTag].'CA-YT'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_ca['CA-YT-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_ca['CA-YT-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca['CA-YT'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-YT-RegionIdentifier'~T]
+€lcc_3166_2_ca['CA-AB-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].{('Alberta'.Langue.en), ('Alberta'.Langue.fr)}
+-[-].€skos[definition].'the province of Alberta in the country of Canada'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Canada]
+-[-].€lcc_cr[hasEnglishShortName].('Alberta'.Langue.en)
+-[-].€lcc_cr[hasFrenchShortName].('Alberta'.Langue.fr)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_ca['CA-412-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca[Alberta].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-AB-Subdivision'~T]
+€lcc_3166_2_ca['CA-AB-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the province of Alberta in the country of Canada'
+-[-].€rdfs[label].'CA-AB'
+-[-].€lcc_lr[hasTag].'CA-AB'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_ca['CA-AB-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_ca['CA-AB-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca['CA-AB'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-AB-RegionIdentifier'~T]
+€lcc_3166_2_ca['CA-BC-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].{('British Columbia'.Langue.en), ('Colombie-Britannique'.Langue.fr)}
+-[-].€skos[definition].'the province of British Columbia in the country of Canada'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Canada]
+-[-].€lcc_cr[hasEnglishShortName].('British Columbia'.Langue.en)
+-[-].€lcc_cr[hasFrenchShortName].('Colombie-Britannique'.Langue.fr)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_ca['CA-412-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca[BritishColumbia].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-BC-Subdivision'~T]
+€lcc_3166_2_ca['CA-BC-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the province of British Columbia in the country of Canada'
+-[-].€rdfs[label].'CA-BC'
+-[-].€lcc_lr[hasTag].'CA-BC'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_ca['CA-BC-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_ca['CA-BC-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca['CA-BC'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-BC-RegionIdentifier'~T]
+€lcc_3166_2_ca['CA-MB-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].{('Manitoba'.Langue.en), ('Manitoba'.Langue.fr)}
+-[-].€skos[definition].'the province of Manitoba in the country of Canada'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Canada]
+-[-].€lcc_cr[hasEnglishShortName].('Manitoba'.Langue.en)
+-[-].€lcc_cr[hasFrenchShortName].('Manitoba'.Langue.fr)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_ca['CA-412-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca[Manitoba].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-MB-Subdivision'~T]
+€lcc_3166_2_ca['CA-MB-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the province of Manitoba in the country of Canada'
+-[-].€rdfs[label].'CA-MB'
+-[-].€lcc_lr[hasTag].'CA-MB'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_ca['CA-MB-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_ca['CA-MB-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca['CA-MB'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-MB-RegionIdentifier'~T]
+€lcc_3166_2_ca['CA-NB-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].{('New Brunswick'.Langue.en), ('Nouveau-Brunswick'.Langue.fr)}
+-[-].€skos[definition].'the province of New Brunswick in the country of Canada'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Canada]
+-[-].€lcc_cr[hasEnglishShortName].('New Brunswick'.Langue.en)
+-[-].€lcc_cr[hasFrenchShortName].('Nouveau-Brunswick'.Langue.fr)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_ca['CA-412-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca[NewBrunswick].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-NB-Subdivision'~T]
+€lcc_3166_2_ca['CA-NB-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the province of New Brunswick in the country of Canada'
+-[-].€rdfs[label].'CA-NB'
+-[-].€lcc_lr[hasTag].'CA-NB'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_ca['CA-NB-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_ca['CA-NB-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca['CA-NB'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-NB-RegionIdentifier'~T]
+€lcc_3166_2_ca['CA-NL-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].{('Newfoundland and Labrador'.Langue.en), ('Terre-Neuve-et-Labrador'.Langue.fr)}
+-[-].€skos[definition].'the province of Newfoundland and Labrador in the country of Canada'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Canada]
+-[-].€lcc_cr[hasEnglishShortName].('Newfoundland and Labrador'.Langue.en)
+-[-].€lcc_cr[hasFrenchShortName].('Terre-Neuve-et-Labrador'.Langue.fr)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_ca['CA-412-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca[NewfoundlandAndLabrador].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-NL-Subdivision'~T]
+€lcc_3166_2_ca['CA-NL-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the province of Newfoundland and Labrador in the country of Canada'
+-[-].€rdfs[label].'CA-NL'
+-[-].€lcc_lr[hasTag].'CA-NL'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_ca['CA-NL-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_ca['CA-NL-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca['CA-NL'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-NL-RegionIdentifier'~T]
+€lcc_3166_2_ca['CA-NS-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].{('Nova Scotia'.Langue.en), ('Nouvelle-Écosse'.Langue.fr)}
+-[-].€skos[definition].'the province of Nova Scotia in the country of Canada'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Canada]
+-[-].€lcc_cr[hasEnglishShortName].('Nova Scotia'.Langue.en)
+-[-].€lcc_cr[hasFrenchShortName].('Nouvelle-Écosse'.Langue.fr)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_ca['CA-412-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca[NovaScotia].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-NS-Subdivision'~T]
+€lcc_3166_2_ca['CA-NS-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the province of Nova Scotia in the country of Canada'
+-[-].€rdfs[label].'CA-NS'
+-[-].€lcc_lr[hasTag].'CA-NS'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_ca['CA-NS-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_ca['CA-NS-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca['CA-NS'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-NS-RegionIdentifier'~T]
+€lcc_3166_2_ca['CA-ON-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].{('Ontario'.Langue.en), ('Ontario'.Langue.fr)}
+-[-].€skos[definition].'the province of Ontario in the country of Canada'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Canada]
+-[-].€lcc_cr[hasEnglishShortName].('Ontario'.Langue.en)
+-[-].€lcc_cr[hasFrenchShortName].('Ontario'.Langue.fr)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_ca['CA-412-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca[Ontario].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-ON-Subdivision'~T]
+€lcc_3166_2_ca['CA-ON-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the province of Ontario in the country of Canada'
+-[-].€rdfs[label].'CA-ON'
+-[-].€lcc_lr[hasTag].'CA-ON'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_ca['CA-ON-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_ca['CA-ON-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca['CA-ON'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-ON-RegionIdentifier'~T]
+€lcc_3166_2_ca['CA-PE-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].{('Prince Edward Island'.Langue.en), ('Île-du-Prince-Édouard'.Langue.fr)}
+-[-].€skos[definition].'the province of Prince Edward Island in the country of Canada'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Canada]
+-[-].€lcc_cr[hasEnglishShortName].('Prince Edward Island'.Langue.en)
+-[-].€lcc_cr[hasFrenchShortName].('Île-du-Prince-Édouard'.Langue.fr)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_ca['CA-412-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca[PrinceEdwardIsland].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-PE-Subdivision'~T]
+€lcc_3166_2_ca['CA-PE-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the province of Prince Edward Island in the country of Canada'
+-[-].€rdfs[label].'CA-PE'
+-[-].€lcc_lr[hasTag].'CA-PE'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_ca['CA-PE-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_ca['CA-PE-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca['CA-PE'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-PE-RegionIdentifier'~T]
+€lcc_3166_2_ca['CA-QC-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].{('Quebec'.Langue.en), ('Québec'.Langue.fr)}
+-[-].€skos[definition].'the province of Quebec in the country of Canada'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Canada]
+-[-].€lcc_cr[hasEnglishShortName].('Quebec'.Langue.en)
+-[-].€lcc_cr[hasFrenchShortName].('Québec'.Langue.fr)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_ca['CA-412-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca[Quebec].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-QC-Subdivision'~T]
+€lcc_3166_2_ca['CA-QC-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the province of Quebec in the country of Canada'
+-[-].€rdfs[label].'CA-QC'
+-[-].€lcc_lr[hasTag].'CA-QC'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_ca['CA-QC-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_ca['CA-QC-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca['CA-QC'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-QC-RegionIdentifier'~T]
+€lcc_3166_2_ca['CA-SK-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].{('Saskatchewan'.Langue.en), ('Saskatchewan'.Langue.fr)}
+-[-].€skos[definition].'the province of Saskatchewan in the country of Canada'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[Canada]
+-[-].€lcc_cr[hasEnglishShortName].('Saskatchewan'.Langue.en)
+-[-].€lcc_cr[hasFrenchShortName].('Saskatchewan'.Langue.fr)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_ca['CA-412-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca[Saskatchewan].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-SK-Subdivision'~T]
+€lcc_3166_2_ca['CA-SK-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the province of Saskatchewan in the country of Canada'
+-[-].€rdfs[label].'CA-SK'
+-[-].€lcc_lr[hasTag].'CA-SK'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_ca['CA-SK-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_ca['CA-SK-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V
+€lcc_3166_2_ca['CA-SK'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_ca['CA-SK-RegionIdentifier'~T]

@@ -1,0 +1,120 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions/
+
+$fibo_be_ge_euj[€_Lie]=Site.Ontology.'fibo-be-ge-euj'~T
+$fibo_be_ge_euj[€_Lie]='fibo-be-ge-euj'~T.Individual.{CouncilOfEurope, EuropeanCommission, EuropeanCommissionAsRegulatoryAgency, EuropeanEconomicArea, EuropeanFreeTradeAssociation, EuropeanUnionEntity, EuropeanUnionJurisdiction, GovernmentOfTheEuropeanUnion}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-be-ge-wasj'~T.$type~T.$nom~T, $fibo_be_ge_wasj[€nom]=€id}
+{$id='fibo-be-ge-eeuj'~T.$type~T.$nom~T, $fibo_be_ge_eeuj[€nom]=€id}
+{$id='fibo-be-ge-neuj'~T.$type~T.$nom~T, $fibo_be_ge_neuj[€nom]=€id}
+{$id='fibo-be-ge-seuj'~T.$type~T.$nom~T, $fibo_be_ge_seuj[€nom]=€id}
+{$id='fibo-be-ge-ukj'~T.$type~T.$nom~T, $fibo_be_ge_ukj[€nom]=€id}
+{$id='fibo-be-ge-weuj'~T.$type~T.$nom~T, $fibo_be_ge_weuj[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-ge-euj'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'European Government Entities and Jurisdictions Ontology'
+-.€dcterms[abstract].'This ontology provides the set of basic European Union specific government level entities and jurisdictions.'
+-.€dcterms[license]."Copyright (c) 2020-2025 EDM Council, Inc.
+Copyright (c) 2020-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to add EU entities and jurisdictions needed for various initiatives (BE-262).', 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to address text formatting hygiene issues.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to remove the UK from coverage by the EU jurisdiction and replace references to the Czech Republic with Czechia.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to remove the unnecessary imports.', "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 EDM Council, Inc.', 'Copyright (c) 2020-2025 Object Management Group, Inc.'}
+€fibo_be_ge_euj[CouncilOfEurope].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SupranationalEntity]}
+-[-].€rdfs[label].'Council of Europe'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'supranational entity founded in the wake of World War II to uphold human rights, democracy and the rule of law in Europe'
+-[-].€cmns_av[directSource].'https://www.coe.int/en/web/portal/home'~V
+-[-].€cmns_av[explanatoryNote].'Founded in 1949, it has 46 member states, with a population of approximately 675 million; it operates with an annual budget of approximately 500 million euros.'
+-[-].€cmns_col[hasMember].{€fibo_be_ge_wasj[SovereignStateOfGeorgia], €fibo_be_ge_wasj[StateOfArmenia], €fibo_be_ge_wasj[StateOfAzerbaijan], €fibo_be_ge_wasj[StateOfCyprus], €fibo_be_ge_wasj[StateOfTurkey], €fibo_be_ge_eeuj[BulgarianEntity], €fibo_be_ge_eeuj[CzechEntity], €fibo_be_ge_eeuj[HungarianEntity], €fibo_be_ge_eeuj[MoldovanEntity], €fibo_be_ge_eeuj[PolishEntity], €fibo_be_ge_eeuj[RomanianEntity], €fibo_be_ge_eeuj[SlovakEntity], €fibo_be_ge_eeuj[UkranianEntity], €fibo_be_ge_neuj[DanishEntity], €fibo_be_ge_neuj[EstonianEntity], €fibo_be_ge_neuj[FinnishEntity], €fibo_be_ge_neuj[IcelandicEntity], €fibo_be_ge_neuj[IrishEntity], €fibo_be_ge_neuj[LatvianEntity], €fibo_be_ge_neuj[LithuanianEntity], €fibo_be_ge_neuj[NorwegianEntity], €fibo_be_ge_neuj[SwedishEntity], €fibo_be_ge_seuj[AlbanianEntity], €fibo_be_ge_seuj[AndorranEntity], €fibo_be_ge_seuj[BosnianAndHerzegovinianEntity], €fibo_be_ge_seuj[CroatianEntity], €fibo_be_ge_seuj[GreekEntity], €fibo_be_ge_seuj[ItalianEntity], €fibo_be_ge_seuj[MalteseEntity], €fibo_be_ge_seuj[MontenegrinEntity], €fibo_be_ge_seuj[NorthMacedonianEntity], €fibo_be_ge_seuj[PortugueseEntity], €fibo_be_ge_seuj[SammarineseEntity], €fibo_be_ge_seuj[SerbianEntity], €fibo_be_ge_seuj[SloveneEntity], €fibo_be_ge_seuj[SpanishEntity], €fibo_be_ge_ukj[UnitedKingdomEntity], €fibo_be_ge_weuj[AustrianEntity], €fibo_be_ge_weuj[BelgianEntity], €fibo_be_ge_weuj[FrenchEntity], €fibo_be_ge_weuj[GermanEntity], €fibo_be_ge_weuj[LiechtensteinerEntity], €fibo_be_ge_weuj[LuxembourgerEntity], €fibo_be_ge_weuj[MonegasqueEntity], €fibo_be_ge_weuj[NetherlandsEntity], €fibo_be_ge_weuj[SwissEntity]}
+€fibo_be_ge_euj[EuropeanCommission].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SupranationalEntity]}
+-[-].€rdfs[label].'European Commission'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition]."supranational entity that helps to shape the EU's overall strategy, proposes new EU laws and policies, monitors their implementation and manages the EU budget"
+-[-].€skos[note].'The European Commission also plays a significant role in supporting international development and delivering aid.'
+-[-].€cmns_av[abbreviation].'EC'
+-[-].€cmns_av[directSource].'https://ec.europa.eu/info/about-european-commission'~V
+€fibo_be_ge_euj[EuropeanCommissionAsRegulatoryAgency].€rdf[type].{€owl[NamedIndividual], €cmns_rga[RegulatoryAgency]}
+-[-].€rdfs[label].'European Commission as regulatory agency'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'European Commission in its role as a regulator with shared jurisdiction over the European Union'
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_euj[EuropeanUnionJurisdiction]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_be_ge_euj[EuropeanCommission]
+€fibo_be_ge_euj[EuropeanEconomicArea].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'European Economic Area jurisdiction'
+-[-].€dcterms[source].'https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:European_Economic_Area_(EEA)'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction that consists of the member states of the European Union (EU) and three countries of the European Free Trade Association (EFTA) (Iceland, Liechtenstein and Norway; excluding Switzerland)'
+-[-].€cmns_av[abbreviation].'EEA'
+-[-].€cmns_av[explanatoryNote].'The Agreement on the EEA entered into force on 1 January 1994. It seeks to strengthen trade and economic relations between the contracting parties and is principally concerned with the four fundamental pillars of the internal market, namely: the free movement of goods, people, services and capital. The availability of comparable statistical data is considered as relevant to the four freedoms and is therefore included in the agreement.'~X
+-[-].€cmns_rga[hasReach].{€lcc_3166_1[Austria], €lcc_3166_1[Belgium], €lcc_3166_1[Bulgaria], €lcc_3166_1[Croatia], €lcc_3166_1[Cyprus], €lcc_3166_1[Czechia], €lcc_3166_1[Denmark], €lcc_3166_1[Estonia], €lcc_3166_1[Finland], €lcc_3166_1[France], €lcc_3166_1[Germany], €lcc_3166_1[Greece], €lcc_3166_1[Hungary], €lcc_3166_1[Iceland], €lcc_3166_1[Ireland], €lcc_3166_1[Italy], €lcc_3166_1[Latvia], €lcc_3166_1[Liechtenstein], €lcc_3166_1[Lithuania], €lcc_3166_1[Luxembourg], €lcc_3166_1[Malta], €lcc_3166_1[Netherlands], €lcc_3166_1[Norway], €lcc_3166_1[Poland], €lcc_3166_1[Portugal], €lcc_3166_1[Romania], €lcc_3166_1[Slovakia], €lcc_3166_1[Slovenia], €lcc_3166_1[Spain], €lcc_3166_1[Sweden]}
+€fibo_be_ge_euj[EuropeanFreeTradeAssociation].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SupranationalEntity]}
+-[-].€rdfs[label].'European Free Trade Association'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'intergovernmental organization of Iceland, Liechtenstein, Norway and Switzerland set up for the promotion of free trade and economic cooperation between its members, within Europe, and globally'
+-[-].€skos[note].'EFTA was established in 1960 by its then seven Member States for the promotion of free trade and economic integration between its members. The four EFTA States are competitive in several sectors vital to the global economy and score among the highest in the world in competitiveness, wealth creation per inhabitant, life expectancy and quality of life.'~X
+-[-].€cmns_av[abbreviation].'EFTA'
+-[-].€cmns_av[adaptedFrom].'https://www.efta.int/about-efta'~V
+-[-].€cmns_col[hasMember].{€fibo_be_ge_neuj[IcelandicEntity], €fibo_be_ge_neuj[NorwegianEntity], €fibo_be_ge_weuj[LiechtensteinerEntity], €fibo_be_ge_weuj[SwissEntity]}
+€fibo_be_ge_euj[EuropeanUnionEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SupranationalEntity]}
+-[-].€rdfs[label].'European Union entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://europa.eu/european-union/about-eu/countries_en'~V
+-[-].€skos[definition].'individual representing the federated sovereignty and polity that is the European Union'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].{€lcc_3166_1[Austria], €lcc_3166_1[Belgium], €lcc_3166_1[Bulgaria], €lcc_3166_1[Croatia], €lcc_3166_1[Cyprus], €lcc_3166_1[Czechia], €lcc_3166_1[Denmark], €lcc_3166_1[Estonia], €lcc_3166_1[Finland], €lcc_3166_1[France], €lcc_3166_1[Germany], €lcc_3166_1[Greece], €lcc_3166_1[Hungary], €lcc_3166_1[Ireland], €lcc_3166_1[Italy], €lcc_3166_1[Latvia], €lcc_3166_1[Lithuania], €lcc_3166_1[Luxembourg], €lcc_3166_1[Malta], €lcc_3166_1[Netherlands], €lcc_3166_1[Poland], €lcc_3166_1[Portugal], €lcc_3166_1[Romania], €lcc_3166_1[Slovakia], €lcc_3166_1[Slovenia], €lcc_3166_1[Spain], €lcc_3166_1[Sweden]}
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_euj[GovernmentOfTheEuropeanUnion]
+€fibo_be_ge_euj[EuropeanUnionJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'European Union jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the European Union, namely, that of the Court of Justice of the EU and Court of Auditors of the EU'
+-[-].€cmns_av[adaptedFrom].'https://europa.eu/european-union/about-eu/countries_en'~V
+-[-].€cmns_rga[hasReach].{€lcc_3166_1[Austria], €lcc_3166_1[Belgium], €lcc_3166_1[Bulgaria], €lcc_3166_1[Croatia], €lcc_3166_1[Cyprus], €lcc_3166_1[Czechia], €lcc_3166_1[Denmark], €lcc_3166_1[Estonia], €lcc_3166_1[Finland], €lcc_3166_1[France], €lcc_3166_1[Germany], €lcc_3166_1[Greece], €lcc_3166_1[Hungary], €lcc_3166_1[Ireland], €lcc_3166_1[Italy], €lcc_3166_1[Latvia], €lcc_3166_1[Lithuania], €lcc_3166_1[Luxembourg], €lcc_3166_1[Malta], €lcc_3166_1[Netherlands], €lcc_3166_1[Poland], €lcc_3166_1[Portugal], €lcc_3166_1[Romania], €lcc_3166_1[Slovakia], €lcc_3166_1[Slovenia], €lcc_3166_1[Spain], €lcc_3166_1[Sweden]}
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_euj[GovernmentOfTheEuropeanUnion]
+€fibo_be_ge_euj[GovernmentOfTheEuropeanUnion].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[Government]}
+-[-].€rdfs[label].'Government of the European Union'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'individual representing the parliament, council, and other institutions that comprise the government of the European Union'
+-[-].€cmns_av[adaptedFrom].'https://europa.eu/european-union/about-eu/countries_en'~V
+-[-].€cmns_av[explanatoryNote]."In the EU's unique institutional set-up:
+- the EU's broad priorities are set by the European Council, which brings together national and EU-level leaders directly elected MEPs represent European citizens in the European Parliament
+- the interests of the EU as a whole are promoted by the European Commission, whose members are appointed by national governments
+- governments defend their own country's national interests in the Council of the European Union."~X
+-[-].€cmns_rga[governs].{€lcc_3166_1[Austria], €lcc_3166_1[Belgium], €lcc_3166_1[Bulgaria], €lcc_3166_1[Croatia], €lcc_3166_1[Cyprus], €lcc_3166_1[Czechia], €lcc_3166_1[Denmark], €lcc_3166_1[Estonia], €lcc_3166_1[Finland], €lcc_3166_1[France], €lcc_3166_1[Germany], €lcc_3166_1[Greece], €lcc_3166_1[Hungary], €lcc_3166_1[Ireland], €lcc_3166_1[Italy], €lcc_3166_1[Latvia], €lcc_3166_1[Lithuania], €lcc_3166_1[Luxembourg], €lcc_3166_1[Malta], €lcc_3166_1[Netherlands], €lcc_3166_1[Poland], €lcc_3166_1[Portugal], €lcc_3166_1[Romania], €lcc_3166_1[Slovakia], €lcc_3166_1[Slovenia], €lcc_3166_1[Spain], €lcc_3166_1[Sweden]}
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_euj[EuropeanUnionJurisdiction]

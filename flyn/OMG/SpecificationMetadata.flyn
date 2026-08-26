@@ -1,0 +1,463 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// http://www.omg.org/techprocess/ab/SpecificationMetadata/
+
+$sm[€_Lie]=Site.Ontology.sm
+$sm[€_Lie]=sm.Property.{familyTitle, familyAbbreviation, familyURL, familyAbstract, specificationTitle, specificationAbbreviation, shortTitle, specificationURL, formalVersion, specificationAbstract, copyright, submitter, responsibleTaskForce, editor, contributor, revisedBy, relatedSpecification, normativeReference, informativeReference, directSource, dependsOn, keyword, technologyArea, topicArea, thisVersion, priorSpecificationVersion, specificationVersionURL, publicationDate, specificationVersionStatus, affectsModelElement, taskForceReport, addressForComments, moduleName, moduleAbbreviation, moduleVersion, moduleShortTitle, moduleAbstract, filename, fileVersion, fileAbbreviation, fileAbstract, priorVersion, documentNumber, documentURL, isNormative, contentType, contentLanguage, format, author, hasSpecificationVersion, isReflectedIn, isVersionOf, reflects, hasDescription, hasIssueReference, isIdentifiedBy}
+$sm[€_Lie]=sm.Class.{BibliographicCitation, IssueResolution, MediaType, Module, Organization, Specification, SpecificationFamily, SpecificationVersion, TypeOfContent}
+$sm[€_Lie]=sm.Individual.{MITLicense}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+sm.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Specification Metadata (SM) Vocabulary'
+-.€sm[specificationTitle].'Specification Metadata (SM) Ontology'~P
+-.€sm[specificationAbbreviation].'SM'~P
+-.€sm[specificationURL].'http://www.omg.org/techprocess/ab/SpecificationMetadata/'~V
+-.€sm[specificationAbstract].'This ontology provides a set of basic metadata annotations for use in describing Object Management Group (OMG) specifications, standards, and documents.  It was recommended for use by the OMG Architecture Board (AB) in OMG standard ontologies, vocabularies and other models at the March 2013 Reston meeting. 
+
+The annotations defined herein extend properties defined in the Dublin Core Metadata Terms Vocabulary and in the W3C Simple Knowledge Organization System (SKOS) Vocabulary, and have been customized to support the OMG specification development process.  Note that any of the original properties provided in Dublin Core and SKOS can be used in addition to the terms provided herein.  However, any Dublin Core terms that are not explicitly defined as OWL annotation properties below must be so declared in the ontologies that use them.'~X
+-.€sm[relatedSpecification].'http://www.metadata-standards.org/24706/index.html'~V
+-.€dcterms[source].'http://www.omg.org/cgi-bin/doc?pp'~V
+-.€sm[dependsOn].{'http://purl.org/dc/terms/'~V, 'http://www.w3.org/2004/02/skos/core.rdf'~V}
+-.€sm[topicArea].'analysis and design'~P
+-.€sm[keyword].'specification metadata'~P
+-.€sm[publicationDate].'2014-08-18T18:00:00'~S
+-.€sm[specificationVersionURL].'http://www.omg.org/techprocess/ab/20140801/SpecificationMetadata/'~V
+-.€sm[specificationVersionStatus].'OMG Architecture Board Recommendation'~P
+-.€skos[historyNote].'Revisions are managed per the process outlined in the Policies and Procedures for OMG standards, with the intent to maintain backwards compatibility to the degree possible.
+  
+The RDF/XML serialized OWL corresponding to the ODM/OWL model has been checked for syntactic errors and logical consistency with Protege 4 (http://protege.stanford.edu/), HermiT 1.3.8 (http://www.hermit-reasoner.com/) and Pellet 2.2 (http://clarkparsia.com/pellet/).'~X
+-.€skos[changeNote].{'The ontology was revised in August 2014 to:
+(1) clean up the metadata about this ontology to reflect current usage
+(2) add support for OMG issue resolution detail to facilitate change management and automated specification generation
+(3) modify the approach to inclusion of licensing information in model metadata to reference an individual of type dct:LicenseDocument, contained in this metadata ontology, rather than requiring the text to be repeated in any ontology published by the OMG'~X, 'The ontology was revised in July, 2013, as follows:
+   (1) to use slash style URI/IRIss (also called 303 URIs, vs. hash style) as required to support server side processing and specifically for the Financial Industry Business Ontology (FIBO) and other forthcoming OMG ontology specifications  
+   (2) to introduce the use of version-independent IRIs for all definitions internally as opposed to version-specific IRIs
+   (3) to change the file suffix from .owl to .rdf to increase usability in RDF tools
+   (4) to extend the file-level metadata to allow for cases such as FIBO, where the specification includes family, specification, spcification version, module, and ontology level detail that should be documented via annotations (e.g., family level of FIBO, specification level of Foundations, module level such as Utilities, and ontology level including annotation vocabulary, business types, and relations) 
+   (5) to make other minor corrections in the metadata and definitions for clarification purposes'~X}
+-.€sm[addressForComments].'http://www.omg.org/issues/'~V
+-.€sm[copyright].'Copyright (c) 2012-2014 Adaptive
+Copyright (c) 2012-2014 Object Management Group, Inc.
+Copyright (c) 2012-2014 Thematix Partners LLC'~X
+-.€dcterms[license].€sm[MITLicense]
+-.€sm[responsibleTaskForce].'http://www.omg.org/news/about/ab.htm'~V
+-.€sm[filename].'SpecificationMetadata.rdf'~P
+-.€owl[versionIRI].'http://www.omg.org/techprocess/ab/20140801/SpecificationMetadata/'~V
+-.€sm[isNormative].'true'~B
+-.€sm[priorVersion].{'http://www.omg.org/techprocess/ab/20130701/SpecificationMetadata/'~V, 'http://www.omg.org/techprocess/ab/20130301/SpecificationMetadata.owl'~V}
+-.€sm[contentLanguage].'http://www.w3.org/standards/techs/owl#w3c_all'~V
+-.€owl[imports].'http://www.w3.org/2004/02/skos/core'~V
+€dcterms[abstract].€rdf[type].€owl[AnnotationProperty]
+€dcterms[contributor].€rdf[type].€owl[AnnotationProperty]
+€dcterms[creator].€rdf[type].€owl[AnnotationProperty]
+€dcterms[format].€rdf[type].€owl[AnnotationProperty]
+€dcterms[hasVersion].€rdf[type].€owl[AnnotationProperty]
+€dcterms[identifier].€rdf[type].€owl[AnnotationProperty]
+€dcterms[issued].€rdf[type].€owl[AnnotationProperty]
+€dcterms[license].€rdf[type].€owl[AnnotationProperty]
+€dcterms[references].€rdf[type].€owl[AnnotationProperty]
+€dcterms[rights].€rdf[type].€owl[AnnotationProperty]
+€dcterms[source].€rdf[type].€owl[AnnotationProperty]
+€dcterms[subject].€rdf[type].€owl[AnnotationProperty]
+€dcterms[title].€rdf[type].€owl[AnnotationProperty]
+€dcterms[type].€rdf[type].€owl[AnnotationProperty]
+€skos[altLabel].€rdf[type].€owl[AnnotationProperty]
+€skos[changeNote].€rdf[type].€owl[AnnotationProperty]
+€skos[definition].€rdf[type].€owl[AnnotationProperty]
+€skos[editorialNote].€rdf[type].€owl[AnnotationProperty]
+€skos[example].€rdf[type].€owl[AnnotationProperty]
+€skos[historyNote].€rdf[type].€owl[AnnotationProperty]
+€skos[note].€rdf[type].€owl[AnnotationProperty]
+€skos[prefLabel].€rdf[type].€owl[AnnotationProperty]
+€skos[scopeNote].€rdf[type].€owl[AnnotationProperty]
+€sm[familyTitle].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'specification family title'
+-[-].€skos[definition].'specification family title (for example, Financial Industry Business Ontology)'~P
+-[-].€rdfs[subPropertyOf].€dcterms[title]
+-[-].€rdfs[domain].€sm[SpecificationFamily]
+-[-].€rdfs[range].€xsd[string]
+-[-].€rdfs[subPropertyOf].€skos[prefLabel]
+€sm[familyAbbreviation].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'specification family abbreviation or acronym'
+-[-].€skos[definition].'abbreviation or acronym for the specification family'~P
+-[-].€rdfs[domain].€sm[SpecificationFamily]
+-[-].€rdfs[range].€xsd[string]
+-[-].€rdfs[subPropertyOf].€skos[altLabel]
+€sm[familyURL].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'specification family URL'
+-[-].€skos[definition].'URL where the specification family is published'~P
+-[-].€rdfs[domain].€sm[SpecificationFamily]
+-[-].€rdfs[range].€xsd[anyURI]
+€sm[familyAbstract].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'family abstract'
+-[-].€skos[definition].'a short textual description of the family of specifications'~P
+-[-].€rdfs[subPropertyOf].€dcterms[abstract]
+-[-].€rdfs[domain].€sm[SpecificationFamily]
+-[-].€rdfs[range].€xsd[string]
+€sm[specificationTitle].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'specification name or title'
+-[-].€skos[definition].'the full (complete) formal title of the specification, without abbreviations'~P
+-[-].€rdfs[subPropertyOf].€dcterms[title]
+-[-].€rdfs[domain].€sm[Specification]
+-[-].€rdfs[range].€xsd[string]
+€sm[specificationAbbreviation].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'specification abbreviation or acronym'
+-[-].€skos[definition].'official abbreviation or acronym for the specification and related electronic files'~P
+-[-].€rdfs[domain].€sm[Specification]
+-[-].€rdfs[range].€xsd[string]
+-[-].€rdfs[subPropertyOf].€skos[altLabel]
+€sm[shortTitle].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'short name for the specification or module'
+-[-].€skos[definition].'a short, commonly used, or preferred name, for a given specification or module'~P
+-[-].€rdfs[subPropertyOf].€dcterms[title]
+-[-].€rdfs[domain].€sm[Specification]
+-[-].€rdfs[range].€xsd[string]
+-[-].€rdfs[subPropertyOf].€skos[prefLabel]
+€sm[specificationURL].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'specification URL'
+-[-].€skos[definition].'URL for the specification directory on the OMG web site'~P
+-[-].€rdfs[domain].€sm[Specification]
+-[-].€rdfs[range].€xsd[anyURI]
+€sm[formalVersion].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'formal version'
+-[-].€skos[definition].'a link to the latest published formal specification (document)'~P
+-[-].€rdfs[subPropertyOf].€dcterms[hasVersion]
+-[-].€rdfs[domain].€sm[Specification]
+-[-].€rdfs[range].€xsd[anyURI]
+€sm[specificationAbstract].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'specification abstract'
+-[-].€skos[definition].'a short textual description for the specification'~P
+-[-].€rdfs[subPropertyOf].€dcterms[abstract]
+-[-].€rdfs[domain].€sm[Specification]
+-[-].€rdfs[range].€xsd[string]
+€sm[copyright].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'copyright'
+-[-].€skos[definition].'copyright statement for the specification version, content, or model/electronic file'~P
+-[-].€rdfs[subPropertyOf].€dcterms[rights]
+-[-].€rdfs[range].€xsd[string]
+€sm[submitter].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'submitter'
+-[-].€skos[definition].'a contributor that is an OMG member, identified member of the submission team, and filed the requisite LOI, responsible for the content of the specification or model'~P
+-[-].€rdfs[domain].€sm[Specification]
+-[-].€rdfs[subPropertyOf].€sm[contributor]
+€sm[responsibleTaskForce].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'responsible task force'
+-[-].€skos[definition].'task force or working group responsible for the original RFP/RFC and specification adoption'~P
+-[-].€rdfs[domain].€sm[Specification]
+-[-].€rdfs[range].€xsd[anyURI]
+€sm[editor].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'editor'
+-[-].€skos[definition].'an editor of the specification, which may include the primary contact organization, or RTF/FTF co-chair (organization), depending on where the specification is in the process'~P
+-[-].€rdfs[subPropertyOf].€sm[contributor]
+€sm[contributor].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'contributor'
+-[-].€skos[definition].'an organization or individual that has made a significant contribution to the specification'~P
+-[-].€rdfs[subPropertyOf].€dcterms[contributor]
+€sm[revisedBy].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'revised by'
+-[-].€skos[definition].'task force or working group responsible for this revision of the specification'~P
+€sm[relatedSpecification].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'related specification'
+-[-].€skos[definition].'specification or standard (range can be xsd:string, xsd:anyURI, or BibliographicCitation)'~P
+-[-].€rdfs[subPropertyOf].€dcterms[references]
+-[-].€rdfs[domain].€sm[Specification]
+-[-].€rdfs[range].€sm[Specification]
+€sm[normativeReference].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'normative reference'
+-[-].€skos[definition].'a normative reference or standard for the specification'~P
+-[-].€rdfs[subPropertyOf].€dcterms[references]
+-[-].€rdfs[range].€sm[Specification]
+-[-].€rdfs[domain].€sm[Specification]
+€sm[informativeReference].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'informative reference'
+-[-].€skos[definition].'informative reference, standard, or document'~P
+-[-].€rdfs[subPropertyOf].€dcterms[references]
+-[-].€rdfs[domain].€sm[Specification]
+-[-].€rdfs[range].€sm[Specification]
+€sm[directSource].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'direct source'
+-[-].€skos[definition].'reference used as a primary, direct source for content in developing this specification or model (range can be a string, URI, or BibliographicCitation)'~P
+-[-].€rdfs[subPropertyOf].€dcterms[source]
+€sm[dependsOn].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'depends on'
+-[-].€skos[definition].'a bibliographic reference for and/or URL of any electronic files or documents (e.g., document version URL if applicable) on which this specification or model depends; if the model contains multiple modules, then dependencies should reflect those of the model in question'~X
+-[-].€rdfs[subPropertyOf].€rdfs[seeAlso]
+€sm[keyword].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'keyword'
+-[-].€skos[definition].'keyword relevant to the specification'~P
+-[-].€skos[editorialNote].'may appear more than once, as appropriate'~P
+-[-].€rdfs[subPropertyOf].€dcterms[subject]
+-[-].€rdfs[domain].€sm[Specification]
+-[-].€rdfs[range].€xsd[string]
+€sm[technologyArea].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'technology area'
+-[-].€skos[editorialNote].'may appear more than once, as appropriate'~P
+-[-].€skos[definition].'technology area relevant to the specification, for example, analysis and design, business process modeling, information exchange and interoperability, middleware, etc.'~P
+-[-].€rdfs[subPropertyOf].€dcterms[subject]
+-[-].€rdfs[domain].€sm[Specification]
+-[-].€rdfs[range].€xsd[string]
+€sm[topicArea].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'topic area'
+-[-].€skos[editorialNote].'may appear more than once, as appropriate'~P
+-[-].€skos[definition].'topic or area of interest that this particular specification relates to, for example, real time, robotics'~P
+-[-].€rdfs[subPropertyOf].€dcterms[subject]
+-[-].€rdfs[domain].€sm[Specification]
+-[-].€rdfs[range].€xsd[string]
+€sm[thisVersion].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'this version'
+-[-].€skos[definition].'the version identifier for this version of the specification'~P
+-[-].€rdfs[subPropertyOf].€dcterms[hasVersion]
+-[-].€rdfs[domain].€sm[SpecificationVersion]
+-[-].€rdfs[range].€xsd[string]
+€sm[priorSpecificationVersion].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'prior specification version'
+-[-].€skos[definition].'a link to the immediately preceding OMG formal specification version'~P
+-[-].€rdfs[subPropertyOf].€dcterms[hasVersion]
+-[-].€rdfs[domain].€sm[SpecificationVersion]
+-[-].€rdfs[range].€xsd[anyURI]
+€sm[specificationVersionURL].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'specification version URL'
+-[-].€skos[definition].'explicit URI where the specification version is published'~P
+-[-].€rdfs[domain].€sm[SpecificationVersion]
+-[-].€rdfs[range].€xsd[anyURI]
+€sm[publicationDate].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'publication date'
+-[-].€skos[definition].'the date this version of the specification was published'~P
+-[-].€rdfs[subPropertyOf].€dcterms[issued]
+-[-].€rdfs[domain].€sm[SpecificationVersion]
+-[-].€rdfs[range].€xsd[dateTime]
+€sm[specificationVersionStatus].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'specification version status'
+-[-].€skos[definition].'status of this version of the specification from a process perspective, including whether or not it has been formally adopted or superseded by a newer version'~P
+-[-].€rdfs[domain].€sm[SpecificationVersion]
+-[-].€rdfs[range].€xsd[string]
+-[-].€rdfs[subPropertyOf].€skos[note]
+€sm[affectsModelElement].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'affects model element'
+-[-].€rdfs[domain].€sm[IssueResolution]
+€sm[taskForceReport].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'task force report'
+-[-].€skos[definition].'a link to the FTF or RTF report, if applicable'~P
+-[-].€rdfs[domain].€sm[SpecificationVersion]
+-[-].€rdfs[range].€xsd[anyURI]
+€sm[addressForComments].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'addressForComments'
+-[-].€skos[definition].'a link to a mailing list or web page where questions, discussion, and issues can be raised'~P
+-[-].€rdfs[domain].€sm[SpecificationVersion]
+-[-].€rdfs[range].€xsd[anyURI]
+€sm[moduleName].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'module name'
+-[-].€skos[definition].'module name, if distinct from the specification title'~P
+-[-].€rdfs[subPropertyOf].€dcterms[title]
+-[-].€rdfs[domain].€sm[Module]
+-[-].€rdfs[range].€xsd[string]
+€sm[moduleAbbreviation].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'module abbreviation or acronym'
+-[-].€skos[definition].'abbreviation or acronym for the module, if distinct from that of the specification'~P
+-[-].€rdfs[domain].€sm[Module]
+-[-].€rdfs[range].€xsd[string]
+-[-].€rdfs[subPropertyOf].€skos[altLabel]
+€sm[moduleVersion].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'module version'
+-[-].€skos[definition].'module version, if distinct from the specification version'~P
+-[-].€rdfs[subPropertyOf].€dcterms[hasVersion]
+-[-].€rdfs[domain].€sm[Module]
+-[-].€rdfs[range].€xsd[string]
+€sm[moduleShortTitle].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'module short title'
+-[-].€skos[definition].'a short title for the component or module'~P
+-[-].€rdfs[subPropertyOf].€dcterms[title]
+-[-].€rdfs[domain].€sm[Module]
+-[-].€rdfs[range].€xsd[string]
+-[-].€rdfs[subPropertyOf].€skos[prefLabel]
+€sm[moduleAbstract].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'module abstract'
+-[-].€skos[definition].'a short textual description of the module'~P
+-[-].€rdfs[subPropertyOf].€dcterms[abstract]
+-[-].€rdfs[domain].€sm[Module]
+-[-].€rdfs[range].€xsd[string]
+€sm[filename].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'electronic file name'
+-[-].€skos[definition].'name of the electronic document or file this metadata is associated with'~P
+-[-].€rdfs[range].€xsd[string]
+€sm[fileVersion].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'file version'
+-[-].€skos[definition].'file version, if distinct from the specification or module version'~P
+-[-].€rdfs[subPropertyOf].€dcterms[hasVersion]
+-[-].€rdfs[range].€xsd[string]
+€sm[fileAbbreviation].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'file-level abbreviation or acronym'
+-[-].€skos[definition].'abbreviation or acronym for the file, such as a namespace prefix, if distinct from that of the specification'~P
+-[-].€rdfs[range].€xsd[string]
+-[-].€rdfs[subPropertyOf].€skos[altLabel]
+€sm[fileAbstract].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'file-level abstract'
+-[-].€skos[definition].'a short textual description of the model or file'~P
+-[-].€rdfs[subPropertyOf].€dcterms[abstract]
+-[-].€rdfs[range].€xsd[string]
+€sm[priorVersion].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'prior version'
+-[-].€skos[definition].'a link to the immediately preceding version at the file level'~P
+-[-].€rdfs[subPropertyOf].€dcterms[hasVersion]
+-[-].€rdfs[range].€xsd[string]
+€sm[documentNumber].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'document number'
+-[-].€skos[definition].'OMG document number (for the document or file this metadata is associated with); note that a single OMG document number may be associated with many files, for example in the case of an archive containing all of the ontologies associated with a given FIBO specification'~X
+-[-].€rdfs[subPropertyOf].€dcterms[identifier]
+-[-].€rdfs[range].€xsd[string]
+€sm[documentURL].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'URL for the document'
+-[-].€skos[definition].'document URL (for the specific document or model file this metadata is associated with)'~P
+-[-].€rdfs[range].€xsd[anyURI]
+€sm[isNormative].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'is normative'
+-[-].€skos[definition].'boolean value indicating whether or not the file is a normative component of a specification'~P
+-[-].€rdfs[range].€xsd[boolean]
+€sm[contentType].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'content type'
+-[-].€skos[definition].'indicates the content type, for example, MOF metamodel, UML profile, UML model, SBVR or RDF vocabulary, OWL or CL ontology'~P
+-[-].€rdfs[range].€sm[TypeOfContent]
+€sm[contentLanguage].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'content language'
+-[-].€skos[definition].'a link to the core language and/or specification of the model/electronic file, for example, UML, OWL, SysML, BPMN, including linking to the version of the language in question'~P
+-[-].€rdfs[subPropertyOf].€dcterms[type]
+-[-].€rdfs[range].€xsd[anyURI]
+€sm[format].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'format'
+-[-].€skos[definition].'serialization format for the file in terms of its MIME Type, such as xmi, rdf/xml, owl/xml, etc.'~P
+-[-].€rdfs[subPropertyOf].€dcterms[format]
+-[-].€rdfs[range].€sm[MediaType]
+€sm[author].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[label].'author'
+-[-].€skos[definition].'Author identifies an individual or organization that originated the model or specification (range can be a dct:Agent or string).'~P
+-[-].€rdfs[subPropertyOf].€dcterms[creator]
+€sm[hasSpecificationVersion].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has specification version'
+-[-].€skos[definition]."relates a 'master' or umbrella specification to specific versions of that specification, created through a finalization or revision process"~P
+-[-].€rdfs[domain].€sm[Specification]
+-[-].€rdfs[range].€sm[SpecificationVersion]
+€sm[isReflectedIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is reflected in'
+-[-].€rdfs[domain].€sm[IssueResolution]
+-[-].€rdfs[range].€sm[SpecificationVersion]
+-[-].€owl[inverseOf].€sm[reflects]
+€sm[isVersionOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is version of'
+-[-].€skos[definition]."relates a given version of a specification to the 'master' or original specification that it modifies"~P
+-[-].€rdfs[range].€sm[Specification]
+-[-].€rdfs[domain].€sm[SpecificationVersion]
+-[-].€owl[inverseOf].€sm[hasSpecificationVersion]
+€sm[reflects].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'reflects'
+-[-].€rdfs[range].€sm[IssueResolution]
+-[-].€rdfs[domain].€sm[SpecificationVersion]
+€sm[hasDescription].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has description'
+-[-].€rdfs[domain].€sm[IssueResolution]
+-[-].€rdfs[range].€xsd[string]
+€sm[hasIssueReference].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has issue reference'
+-[-].€rdfs[domain].€sm[IssueResolution]
+-[-].€rdfs[range].€xsd[anyURI]
+€sm[isIdentifiedBy].€rdf[type].{€owl[DatatypeProperty], €owl[FunctionalProperty]}
+-[-].€rdfs[label].'is identified by'
+-[-].€rdfs[domain].€sm[IssueResolution]
+-[-].€rdfs[range].€xsd[string]
+€dcterms[LicenseDocument].€rdf[type].€owl[Class]
+€sm[BibliographicCitation].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'bibliographic citation'
+-[-].€rdfs[subClassOf].€skos[Concept]
+-[-].€skos[definition].'a reference to an authoritative source for provenance or substatiation purposes; 
+
+The form of bibliographic citation may be specific to a domain, publication, or community, thus specific properties to define the details are not provided. FRBR, ISO 690, and others provide reasonable approaches if none is explicitly required for a specification.'~X
+€sm[IssueResolution].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'issue resolution'
+-[-].€rdfs[subClassOf].€skos[Concept]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€sm[hasIssueReference],
+	€owl[qualifiedCardinality].'1'~E,
+	€owl[onDataRange].€xsd[anyURI]
+	})
+€sm[IssueResolution].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€sm[isIdentifiedBy],
+	€owl[qualifiedCardinality].'1'~E,
+	€owl[onDataRange].€xsd[string]
+	})
+€sm[IssueResolution].€skos[definition].'An Issue is a report made to OMG of an error in an OMG Specification. An F/RTF Report lists the issues and comments received by the F/RTF against a specification, and the resolution, if any, for each comment (referred to by its Issue Number).  
+
+For resolutions that involve changes to the models (machine readable artifacts) corresponding to the specification, an individual of type IssueResolution should be included in the administrative metadata for the version of the specification to which it applies, for each issue resolved, linking to the appropriate issue page in the OMG JIRA system where further information about the issue and how it was dealt with can be found.'~X
+€sm[MediaType].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'MIME MediaType'
+-[-].€rdfs[subClassOf].€skos[Concept]
+-[-].€skos[definition].'MIME media type as defined by the IANA standard'~P
+-[-].€rdfs[seeAlso].'http://www.iana.org/assignments/media-types/media-types.xhtml'~V
+€sm[Module].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'module'
+-[-].€rdfs[subClassOf].€skos[Concept]
+-[-].€skos[definition].'Modularization of any engineering model involves principles of the model driven architecture methodology (MDA), including but not limited to separation of concerns, coherence, and establishing clear logical boundaries in order to increase reusability and maintainability.  
+
+A module should be designed to reflect these principles, including a small number of models that have well-defined relationships with one another, that form a coherent and cohesive whole for some purpose, and that have clear boundaries or interfaces to other external modules.'~X
+€sm[Organization].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'organization'
+-[-].€rdfs[subClassOf].€skos[Concept]
+-[-].€skos[definition].'an entity, such as an institution or an association, that has a collective goal and is linked to an external environment'~P
+-[-].€dcterms[source].'http://en.wikipedia.org/wiki/Organization'~V
+€sm[Specification].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'specification'
+-[-].€rdfs[subClassOf].€skos[Concept]
+-[-].€skos[definition].'an explicit set of requirements to be satisfied by a material, product, or service'~P
+-[-].€dcterms[source].'http://en.wikipedia.org/wiki/Specification'~V
+-[-].€skos[altLabel].'spec'~P
+€sm[SpecificationFamily].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'specification family'
+-[-].€rdfs[subClassOf].€skos[Concept]
+-[-].€skos[definition]."a family of specifications, such as the OMG's Financial Industry Business Ontology (FIBO) or the Information Exchange Framework (IEF)"~P
+€sm[SpecificationVersion].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'specification version'
+-[-].€rdfs[subClassOf].€skos[Concept]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€sm[isVersionOf],
+	€owl[onClass].€sm[Specification],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€sm[SpecificationVersion].€skos[definition].'a formal revision of a given specification, produced through the efforts of a finalization or revision task force'~P
+€sm[TypeOfContent].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'content type'
+-[-].€rdfs[subClassOf].€skos[Concept]
+-[-].€skos[definition].'the content type for the model or module, for example, MOF metamodel, UML profile, UML model, vocabulary, ontology, ruleset, etc.  
+
+The actual content language for the module (for example, RDF Schema, OWL, or SBVR in the case of a vocabulary) should be specified using the contentLanguage annotation property.  Valid values are specified as individuals.'~X
+€sm[MITLicense].€rdf[type].{€owl[NamedIndividual], €dcterms[LicenseDocument]}
+-[-].€rdfs[label].'The MIT License'
+-[-].€dcterms[rights].{'The MIT License:  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE
+AND NONINFRINGEMENT.  IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.'~X, 'http://opensource.org/licenses/mit-license.php'~V}
+-[-].€skos[definition].'license document representing the actual text of the MIT License'~P

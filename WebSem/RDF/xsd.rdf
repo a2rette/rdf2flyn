@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:dcterms="http://purl.org/dc/terms/">
+    <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#">
+    <dcterms:title xml:lang="en">XML Schema Definition Language (XSD) 1.1 Part 2: Datatypes</dcterms:title>
+    <dcterms:publisher rdf:resource="http://www.w3.org"/>
+    <rdfs:comment>This RDF file has been written from W3C documentation, with the help of AI. Arnaud De Rette</rdfs:comment>
+    </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#anySimpleType">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">anySimpleType</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#anyAtomicType">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">anyAtomicType</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anySimpleType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#duration">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">duration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#yearMonthDuration">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">yearMonthDuration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#duration"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#dayTimeDuration">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">dayTimeDuration</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#duration"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#dateTime">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">dateTime</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#dateTimeStamp">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">dateTimeStamp</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#time">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">time</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#date">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">date</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#gYearMonth">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">gYearMonth</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#gYear">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">gYear</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#gMonthDay">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">gMonthDay</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#gDay">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">gDay</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#gMonth">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">gMonth</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#boolean">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">boolean</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#base64Binary">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">base64Binary</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#hexBinary">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">hexBinary</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#float">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">float</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#decimal">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">decimal</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#double">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">double</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#anyURI">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">anyURI</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#QName">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">QName</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#NOTATION">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">NOTATION</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#string">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">string</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#normalizedString">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">normalizedString</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#token">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">token</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#normalizedString"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#language">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">language</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#token"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#Name">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">Name</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#token"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#NMTOKEN">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">NMTOKEN</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#token"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#NMTOKENS">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">NMTOKENS</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anySimpleType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#NCName">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">NCName</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#Name"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#ID">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">ID</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#NCName"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#IDREF">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">IDREF</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#NCName"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#IDREFS">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">IDREFS</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anySimpleType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#ENTITY">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">ENTITY</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#NCName"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#ENTITIES">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">ENTITIES</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#anySimpleType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#integer">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">integer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#nonPositiveInteger">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">nonPositiveInteger</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#negativeInteger">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">negativeInteger</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#nonPositiveInteger"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#long">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">long</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#int">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">int</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#long"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#short">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">short</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#byte">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">byte</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#short"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">nonNegativeInteger</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#unsignedLong">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">unsignedLong</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#unsignedInt">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">unsignedInt</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#unsignedLong"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#unsignedShort">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">unsignedShort</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#unsignedInt"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#unsignedByte">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">unsignedByte</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#unsignedShort"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#positiveInteger">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <rdfs:label xml:lang="en">positiveInteger</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <!-- Constraining facets (XSD 1.1 Part 2, section 4.3) -->
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#length">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="en">length</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/2001/XMLSchema#anySimpleType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#minLength">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="en">minLength</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/2001/XMLSchema#anySimpleType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#maxLength">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="en">maxLength</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/2001/XMLSchema#anySimpleType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#pattern">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="en">pattern</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/2001/XMLSchema#anySimpleType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#enumeration">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="en">enumeration</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/2001/XMLSchema#anySimpleType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#whiteSpace">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="en">whiteSpace</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/2001/XMLSchema#anySimpleType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#maxInclusive">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="en">maxInclusive</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#maxExclusive">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="en">maxExclusive</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#minExclusive">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="en">minExclusive</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#minInclusive">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="en">minInclusive</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#totalDigits">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="en">totalDigits</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#fractionDigits">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="en">fractionDigits</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#assertions">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="en">assertions</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/2001/XMLSchema#anySimpleType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#explicitTimezone">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="en">explicitTimezone</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/2001/XMLSchema#anyAtomicType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <!-- Fundamental facets (XSD 1.1 Part 2, section 4.2) -->
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#ordered">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="en">ordered</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/2001/XMLSchema#anySimpleType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#bounded">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="en">bounded</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/2001/XMLSchema#anySimpleType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#cardinality">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="en">cardinality</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/2001/XMLSchema#anySimpleType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#numeric">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:label xml:lang="en">numeric</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/2001/XMLSchema#anySimpleType"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2001/XMLSchema"/>
+  </rdf:Description>
+
+</rdf:RDF>

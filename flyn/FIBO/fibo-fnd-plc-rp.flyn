@@ -1,0 +1,177 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/Places/RealProperty/
+
+$fibo_fnd_plc_rp[€_Lie]=Site.Ontology.'fibo-fnd-plc-rp'~T
+$fibo_fnd_plc_rp[€_Lie]='fibo-fnd-plc-rp'~T.Class.{PersonalProperty, PropertyInspection, PropertyInspectionReport, RealEstate, RealProperty, RealPropertyAppraisal, RealPropertyIdentifier, TractIdentifier, TractOfLand}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-oac-own'~T.$type~T.$nom~T, $fibo_fnd_oac_own[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='fibo-fnd-arr-asmt'~T.$type~T.$nom~T, $fibo_fnd_arr_asmt[€nom]=€id}
+{$id='fibo-fnd-dt-oc'~T.$type~T.$nom~T, $fibo_fnd_dt_oc[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='cmns-cxtid'~T.$type~T.$nom~T, $cmns_cxtid[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-sfc'~T.$type~T.$nom~T, $cmns_sfc[€nom]=€id}
+{$id='fibo-fnd-plc-adr'~T.$type~T.$nom~T, $fibo_fnd_plc_adr[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-plc-rp'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].('Real Property Ontology'.Langue.en)
+-.€dcterms[abstract].'This ontology defines concepts including real and personal property from a legal perspective, as well as assessments of those assets, for reference for taxation, lending, and related purposes.'
+-.€dcterms[license]."Copyright (c) 2024-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2024-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Assessments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/Occurrences/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Ownership/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/Addresses/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/ContextualIdentifiers/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/SitesAndFacilities/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/RealProperty/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FND/Places/RealProperty.rdf version of the ontology was modified to reflect migration of concepts from accounting equity to ownership in FND (FND-409).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Places/RealProperty.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Places/RealProperty.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.3 (FND-399).'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2024-2025 Object Management Group, Inc.', 'Copyright (c) 2024-2026 EDM Association dba EDM Council, Inc.'}
+€fibo_fnd_plc_rp[PersonalProperty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_own[Asset]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isEvaluatedBy],
+	€owl[onClass].€fibo_fnd_arr_asmt[Appraisal],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_plc_rp[PersonalProperty].€rdfs[label].('personal property'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/RealProperty/'~V
+-[-].€owl[disjointWith].€fibo_fnd_plc_rp[RealProperty]
+-[-].€skos[definition].('asset that is a movable item or possession not fixed to land'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Personal property may include tangible assets, such as machinery, furniture, vehicles, artwork, and jewelry, regardless of whether such assets are owned by a person or organization, and intangible assets, including but not limited to intellectual property and financial instruments.'~X.Langue.en)
+€fibo_fnd_plc_rp[PropertyInspection].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_asmt[AssessmentEvent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_oc[hasOutput],
+	€owl[onClass].€fibo_fnd_plc_rp[PropertyInspectionReport],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_plc_rp[PropertyInspection].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[evaluates],
+	€owl[someValuesFrom].€fibo_fnd_plc_rp[RealProperty]
+	})
+€fibo_fnd_plc_rp[PropertyInspection].€rdfs[label].'property inspection'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/RealProperty/'~V
+-[-].€skos[definition].'event that involves analyzing one or more aspects of a real property'
+-[-].€cmns_av[explanatoryNote].'The concept of a property inspection is separate from conducting an overarching appraisal. Examples are termite inspections, construction inspections, evaluation for completion of some milestone, improvement, correction, etc.'
+€fibo_fnd_plc_rp[PropertyInspectionReport].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_asmt[AssessmentReport]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[isAbout],
+	€owl[someValuesFrom].€fibo_fnd_plc_rp[RealProperty]
+	})
+€fibo_fnd_plc_rp[PropertyInspectionReport].€rdfs[label].'property inspection report'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/RealProperty/'~V
+-[-].€skos[definition].'report covering the findings of a property inspection'
+€fibo_fnd_plc_rp[RealEstate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_own[Asset]
+-[-].€rdfs[label].('real estate'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/RealProperty/'~V
+-[-].€skos[definition].('real property, interests in mortgages on real property (including interests in mortgages on leaseholds of land or improvements thereon), and shares in qualified real estate investment trusts'.Langue.en)
+-[-].€cmns_av[adaptedFrom].'https://www.law.cornell.edu/cfr/text/26/1.856-3'~V
+-[-].€cmns_av[explanatoryNote].("The term 'mortgages on real property' includes deeds of trust on real property. Note that interpretation of the term 'real estate' is context-dependent - this broader interpretation is used in tax law in the US and elsewhere.".Langue.en)
+-[-].€cmns_av[synonym].('real estate asset'.Langue.en)
+€fibo_fnd_plc_rp[RealProperty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_oac_own[PhysicalAsset], €fibo_fnd_plc_rp[RealEstate]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isEvaluatedBy],
+	€owl[onClass].€fibo_fnd_plc_rp[RealPropertyAppraisal],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_plc_rp[RealProperty].€rdfs[label].('real property'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/RealProperty/'~V
+-[-].€rdfs[seeAlso].'https://www.investopedia.com/terms/r/real-property.asp'~V
+-[-].€skos[definition].('physical asset defined as land together with any structures that are permanently attached to that land, such as houses, trees, fences and improvements'.Langue.en)
+-[-].€cmns_av[adaptedFrom].'https://www.law.cornell.edu/cfr/text/10/600.101'~V
+-[-].€cmns_av[explanatoryNote].{("Real property may be classified according to its general use as residential, commercial, agricultural, industrial, or special purpose. This term is sometimes used synonymously with 'real estate', though not in all circumstances under US law.".Langue.en), ('Real property typically encompasses both the physical land and everything that lies above, below, or on its surface, including any fixed structures, natural resources, and rights or interests (e.g., mineral rights). There are cases, such as condominiums, in which the interior of the structure is owned by a party that may not own the land. There are also cases in which certain long-term leases have similar characteristics to ownership, but are time-bound.'~X.Langue.en)}
+-[-].€cmns_av[synonym].('parcel'.Langue.en)
+€fibo_fnd_plc_rp[RealPropertyAppraisal].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_asmt[Appraisal]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_oc[hasInput],
+	€owl[onClass].€fibo_fnd_plc_rp[PropertyInspectionReport],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_plc_rp[RealPropertyAppraisal].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[evaluates],
+	€owl[someValuesFrom].€fibo_fnd_plc_rp[RealProperty]
+	})
+€fibo_fnd_plc_rp[RealPropertyAppraisal].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isProvidedBy],
+	€owl[someValuesFrom].€fibo_fnd_arr_asmt[Appraiser]
+	})
+€fibo_fnd_plc_rp[RealPropertyAppraisal].€rdfs[label].'real property appraisal'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/RealProperty/'~V
+-[-].€skos[definition].'value assessment that estimates the amount of money some real property is worth'
+-[-].€cmns_av[explanatoryNote].'The valuation uses one or more methodologies and is conducted by an appraiser or technology with a logical model that performs the same function.'
+€fibo_fnd_plc_rp[RealPropertyIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cxtid[ContextualIdentifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[onClass].€cmns_rga[Jurisdiction],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_plc_rp[RealPropertyIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fnd_plc_rp[RealProperty],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_rp[RealPropertyIdentifier].€rdfs[label].'real property identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/RealProperty/'~V
+-[-].€skos[definition].'unique identifier given to identify a specific real property in some jurisidiction'
+€fibo_fnd_plc_rp[TractIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/RealProperty/'~V
+-[-].€owl[deprecated].'true'~B
+-[-].€owl[equivalentClass].€cmns_sfc[TractIdentifier]
+€fibo_fnd_plc_rp[TractOfLand].€rdf[type].€owl[Class]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/RealProperty/'~V
+-[-].€owl[deprecated].'true'~B
+-[-].€owl[equivalentClass].€cmns_sfc[TractOfLand]
+€cmns_sfc[TractOfLand].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_plc_adr[hasAddress],
+	€owl[onClass].€fibo_fnd_plc_adr[PhysicalAddress],
+	€owl[minQualifiedCardinality].'0'~E
+	})

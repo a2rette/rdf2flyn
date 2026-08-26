@@ -1,0 +1,1262 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/
+
+$fibo_be_ge_usj[€_Lie]=Site.Ontology.'fibo-be-ge-usj'~T
+$fibo_be_ge_usj[€_Lie]='fibo-be-ge-usj'~T.Individual.{AmericanSamoaEntity, AmericanSamoaJurisdiction, CommonwealthOfPuertoRicoEntity, CommonwealthOfTheNorthernMarianaIslandsEntity, DistrictOfColumbiaEntity, DistrictOfColumbiaGovernment, DistrictOfColumbiaJurisdiction, GovernmentOfAmericanSamoa, GovernmentOfGuam, GovernmentOfNorthernMarianaIslands, GovernmentOfPuertoRico, GovernmentOfVirginIslands, GuamEntity, GuamJurisdiction, NorthernMarianaIslandsJurisdiction, PuertoRicoJurisdiction, StateOfAlabamaEntity, StateOfAlabamaGovernment, StateOfAlabamaJurisdiction, StateOfAlaskaEntity, StateOfAlaskaGovernment, StateOfAlaskaJurisdiction, StateOfArizonaEntity, StateOfArizonaGovernment, StateOfArizonaJurisdiction, StateOfArkansasEntity, StateOfArkansasGovernment, StateOfArkansasJurisdiction, StateOfCaliforniaEntity, StateOfCaliforniaGovernment, StateOfCaliforniaJurisdiction, StateOfColoradoEntity, StateOfColoradoGovernment, StateOfColoradoJurisdiction, StateOfConnecticutEntity, StateOfConnecticutGovernment, StateOfConnecticutJurisdiction, StateOfDelawareEntity, StateOfDelawareGovernment, StateOfDelawareJurisdiction, StateOfFloridaEntity, StateOfFloridaGovernment, StateOfFloridaJurisdiction, StateOfGeorgiaEntity, StateOfGeorgiaGovernment, StateOfGeorgiaJurisdiction, StateOfHawaiiEntity, StateOfHawaiiGovernment, StateOfHawaiiJurisdiction, StateOfIdahoEntity, StateOfIdahoGovernment, StateOfIdahoJurisdiction, StateOfIllinoisEntity, StateOfIllinoisGovernment, StateOfIllinoisJurisdiction, StateOfIndianaEntity, StateOfIndianaGovernment, StateOfIndianaJurisdiction, StateOfIowaEntity, StateOfIowaGovernment, StateOfIowaJurisdiction, StateOfKansasEntity, StateOfKansasGovernment, StateOfKansasJurisdiction, StateOfKentuckyEntity, StateOfKentuckyGovernment, StateOfKentuckyJurisdiction, StateOfLouisianaEntity, StateOfLouisianaGovernment, StateOfLouisianaJurisdiction, StateOfMaineEntity, StateOfMaineGovernment, StateOfMaineJurisdiction, StateOfMarylandEntity, StateOfMarylandGovernment, StateOfMarylandJurisdiction, StateOfMassachusettsEntity, StateOfMassachusettsGovernment, StateOfMassachusettsJurisdiction, StateOfMichiganEntity, StateOfMichiganGovernment, StateOfMichiganJurisdiction, StateOfMinnesotaEntity, StateOfMinnesotaGovernment, StateOfMinnesotaJurisdiction, StateOfMississippiEntity, StateOfMississippiGovernment, StateOfMississippiJurisdiction, StateOfMissouriEntity, StateOfMissouriGovernment, StateOfMissouriJurisdiction, StateOfMontanaEntity, StateOfMontanaGovernment, StateOfMontanaJurisdiction, StateOfNebraskaEntity, StateOfNebraskaGovernment, StateOfNebraskaJurisdiction, StateOfNevadaEntity, StateOfNevadaGovernment, StateOfNevadaJurisdiction, StateOfNewHampshireEntity, StateOfNewHampshireGovernment, StateOfNewHampshireJurisdiction, StateOfNewJerseyEntity, StateOfNewJerseyGovernment, StateOfNewJerseyJurisdiction, StateOfNewMexicoEntity, StateOfNewMexicoGovernment, StateOfNewMexicoJurisdiction, StateOfNewYorkEntity, StateOfNewYorkGovernment, StateOfNewYorkJurisdiction, StateOfNorthCarolinaEntity, StateOfNorthCarolinaGovernment, StateOfNorthCarolinaJurisdiction, StateOfNorthDakotaEntity, StateOfNorthDakotaGovernment, StateOfNorthDakotaJurisdiction, StateOfOhioEntity, StateOfOhioGovernment, StateOfOhioJurisdiction, StateOfOklahomaEntity, StateOfOklahomaGovernment, StateOfOklahomaJurisdiction, StateOfOregonEntity, StateOfOregonGovernment, StateOfOregonJurisdiction, StateOfPennsylvaniaEntity, StateOfPennsylvaniaGovernment, StateOfPennsylvaniaJurisdiction, StateOfRhodeIslandEntity, StateOfRhodeIslandGovernment, StateOfRhodeIslandJurisdiction, StateOfSouthCarolinaEntity, StateOfSouthCarolinaGovernment, StateOfSouthCarolinaJurisdiction, StateOfSouthDakotaEntity, StateOfSouthDakotaGovernment, StateOfSouthDakotaJurisdiction, StateOfTennesseeEntity, StateOfTennesseeGovernment, StateOfTennesseeJurisdiction, StateOfTexasEntity, StateOfTexasGovernment, StateOfTexasJurisdiction, StateOfUtahEntity, StateOfUtahGovernment, StateOfUtahJurisdiction, StateOfVermontEntity, StateOfVermontGovernment, StateOfVermontJurisdiction, StateOfVirginiaEntity, StateOfVirginiaGovernment, StateOfVirginiaJurisdiction, StateOfWashingtonEntity, StateOfWashingtonGovernment, StateOfWashingtonJurisdiction, StateOfWestVirginiaEntity, StateOfWestVirginiaGovernment, StateOfWestVirginiaJurisdiction, StateOfWisconsinEntity, StateOfWisconsinGovernment, StateOfWisconsinJurisdiction, StateOfWyomingEntity, StateOfWyomingGovernment, StateOfWyomingJurisdiction, UnitedStatesEntity, UnitedStatesGovernment, UnitedStatesJurisdiction, VirginIslandsEntity, VirginIslandsJurisdiction}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='lcc-3166-2-us'~T.$type~T.$nom~T, $lcc_3166_2_us[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-ge-usj'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'US Government Entities and Jurisdictions Ontology'
+-.€dcterms[abstract].'This ontology provides the set of basic US federal government, state, and territory level entities and jurisdictions.'
+-.€dcterms[license]."Copyright (c) 2020-2025 EDM Council, Inc.
+Copyright (c) 2020-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V, 'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to address text formatting hygiene issues.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to replace references to the legacy LCC UnitedStates country representation with UnitedStatesOfAmerica.'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 EDM Council, Inc.', 'Copyright (c) 2020-2025 Object Management Group, Inc.'}
+€fibo_be_ge_usj[AmericanSamoaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'American Samoa entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://americansamoa.gov/'~V, 'https://www.doi.gov/oia/islands/american-samoa'~V}
+-[-].€skos[definition].'individual representing the unincorporated territory and polity of the United States located in the South Pacific Ocean, known as American Samoa'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[AmericanSamoa]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[GovernmentOfAmericanSamoa]
+-[-].€cmns_av[explanatoryNote]."American Samoa consists of five main islands and two coral atolls. The largest and most populous island is Tutuila, with the Manu'a Islands, Rose Atoll, and Swains Island also included in the territory. American Samoa is part of the Samoan Islands chain, located west of the Cook Islands, north of Tonga, and some 300 miles (500 km) south of Tokelau."~X
+€fibo_be_ge_usj[AmericanSamoaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'American Samoa jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://americansamoa.gov/'~V, 'https://www.doi.gov/oia/islands/american-samoa'~V}
+-[-].€skos[definition].'individual representing the jurisdiction of the US territory of American Samoa'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[AmericanSamoa]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[GovernmentOfAmericanSamoa]
+€fibo_be_ge_usj[CommonwealthOfPuertoRicoEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'Commonwealth of Puerto Rico entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://prfaa.pr.gov/'~V, 'https://en.wikipedia.org/wiki/Puerto_Rico'~V}
+-[-].€skos[definition].'individual representing the unincorporated territory and polity for the Commonwealth of Puerto Rico'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[PuertoRico]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[GovernmentOfPuertoRico]
+€fibo_be_ge_usj[CommonwealthOfTheNorthernMarianaIslandsEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'Commonwealth of the Northern Mariana Islands entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://gov.mp/'~V, 'https://www.doi.gov/oia/islands/cnmi'~V}
+-[-].€skos[definition].'individual representing the unincorporated territory and polity for the Commonwealth of the Northern Mariana Islands'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[NorthernMarianaIslands]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[GovernmentOfNorthernMarianaIslands]
+-[-].€cmns_av[abbreviation].'CMNI'
+€fibo_be_ge_usj[DistrictOfColumbiaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'District of Columbia entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://dc.gov/'~V, 'https://en.wikipedia.org/wiki/Washington,_D.C.'}
+-[-].€skos[definition]."individual representing the federal district and polity that is the US District of Columbia, also known as 'Washington, D.C.', 'Washington', 'the District', and 'D.C.', that is, the capital of the United States"
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[DistrictOfColumbia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[DistrictOfColumbiaGovernment]
+-[-].€cmns_av[synonym].'Washington, D.C. entity'
+€fibo_be_ge_usj[DistrictOfColumbiaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'District of Columbia government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://dc.gov/page/government-resource-center'~V
+-[-].€skos[definition].'individual representing the government of the US District of Columbia, also known as Washington, D.C.'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[DistrictOfColumbia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[DistrictOfColumbiaJurisdiction]
+€fibo_be_ge_usj[DistrictOfColumbiaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'District of Columbia jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.dccourts.gov/internet/'~V
+-[-].€skos[definition].'individual representing the jurisdiction of the US District of Columbia, also known as Washington, D.C.'
+-[-].€cmns_av[explanatoryNote]."Article One, Section Eight of the United States Constitution grants the U.S. Congress 'exclusive jurisdiction' over the city. The District did not have an elected local government until the passage of the 1973 Home Rule Act. The Act devolved certain Congressional powers to an elected mayor and the thirteen-member Council of the District of Columbia. However, Congress retains the right to review and overturn laws created by the council and intervene in local affairs. Jurisdiction is shared among numerous federal agencies, the attorney general for the District, and Congress today. Actions requiring litigation in court may be addressed in the District of Columbia Superior Court or Court of Appeals, or in Federal Court, depending on the issue."~X
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[DistrictOfColumbia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[DistrictOfColumbiaGovernment]
+€fibo_be_ge_usj[GovernmentOfAmericanSamoa].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'government of American Samoa'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://americansamoa.gov/'~V, 'https://www.doi.gov/oia/islands/american-samoa'~V}
+-[-].€skos[definition].'individual representing the government of the US territory of American Samoa'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[AmericanSamoa]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[AmericanSamoaJurisdiction]
+€fibo_be_ge_usj[GovernmentOfGuam].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'government of Guam'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://www.guam.gov/'~V, 'https://www.doi.gov/oia/islands/guam'~V}
+-[-].€skos[definition].'individual representing the government of the US territory of Guam'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Guam]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[GuamJurisdiction]
+€fibo_be_ge_usj[GovernmentOfNorthernMarianaIslands].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'government of the Northern Mariana Islands'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://gov.mp/'~V, 'https://www.doi.gov/oia/islands/cnmi'~V}
+-[-].€skos[definition].'individual representing the government of the US territory of the Commonwealth of the Northern Mariana Islands'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[NorthernMarianaIslands]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[NorthernMarianaIslandsJurisdiction]
+€fibo_be_ge_usj[GovernmentOfPuertoRico].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'government of Puerto Rico'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://prfaa.pr.gov/'~V, 'https://en.wikipedia.org/wiki/Puerto_Rico'~V}
+-[-].€skos[definition].'individual representing the government of the US territory of the Commonwealth of Puerto Rico'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[PuertoRico]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[PuertoRicoJurisdiction]
+€fibo_be_ge_usj[GovernmentOfVirginIslands].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'government of the Virgin Islands (USA)'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://www.vi.gov/'~V, 'https://www.doi.gov/oia/islands/virgin-islands'~V}
+-[-].€skos[definition].'individual representing the government of the US territory of the Virgin Islands'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[VirginIslands]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[VirginIslandsJurisdiction]
+€fibo_be_ge_usj[GuamEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'Guam entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://www.guam.gov/'~V, 'https://www.doi.gov/oia/islands/guam'~V}
+-[-].€skos[definition].'individual representing the unincorporated territory and polity for the island of Guam'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Guam]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[GovernmentOfGuam]
+€fibo_be_ge_usj[GuamJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'Guam jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://www.guam.gov/'~V, 'https://www.doi.gov/oia/islands/guam'~V}
+-[-].€skos[definition].'individual representing the jurisdiction of the US territory of Guam'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Guam]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[GovernmentOfGuam]
+€fibo_be_ge_usj[NorthernMarianaIslandsJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'Northern Mariana Islands jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://gov.mp/'~V, 'https://www.doi.gov/oia/islands/cnmi'~V}
+-[-].€skos[definition].'individual representing the jurisdiction of the US territory of the Commonwealth of the Northern Mariana Islands'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[NorthernMarianaIslands]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[GovernmentOfNorthernMarianaIslands]
+€fibo_be_ge_usj[PuertoRicoJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'Puerto Rico jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://prfaa.pr.gov/'~V, 'https://en.wikipedia.org/wiki/Puerto_Rico'~V}
+-[-].€skos[definition].'individual representing the jurisdiction of the US territory of the Commonwealth of Puerto Rico'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[PuertoRico]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[GovernmentOfPuertoRico]
+€fibo_be_ge_usj[StateOfAlabamaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Alabama entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.alabama.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Alabama'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Alabama]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfAlabamaGovernment]
+€fibo_be_ge_usj[StateOfAlabamaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Alabama government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.alabama.gov/#government'~V
+-[-].€skos[definition].'individual representing the regional government of the State of Alabama'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Alabama]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfAlabamaJurisdiction]
+€fibo_be_ge_usj[StateOfAlabamaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Alabama jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://judicial.alabama.gov/'~V
+-[-].€skos[definition]."individual representing the overall jurisdiction for the US State of Alabama, i.e., that of the Supreme Court of Alabama and Alabama's Unified Judicial System"
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Alabama]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfAlabamaGovernment]
+€fibo_be_ge_usj[StateOfAlaskaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Alaska entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://alaska.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Alaska'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Alaska]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfAlaskaGovernment]
+€fibo_be_ge_usj[StateOfAlaskaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Alaska government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://alaska.gov/akdir1.html'~V
+-[-].€skos[definition].'individual representing the regional government of the State of Alaska'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Alaska]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfAlaskaJurisdiction]
+€fibo_be_ge_usj[StateOfAlaskaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Alaska jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.courts.alaska.gov/ctinfo.htm'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Alaska, i.e., that of the Alaska Supreme Court and Alaska Court System'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Alaska]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfAlaskaGovernment]
+€fibo_be_ge_usj[StateOfArizonaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Arizona entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://az.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Arizona'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Arizona]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfArizonaGovernment]
+€fibo_be_ge_usj[StateOfArizonaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Arizona government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://az.gov/government'~V
+-[-].€skos[definition].'individual representing the regional government of the State of Arizona'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Arizona]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfArizonaJurisdiction]
+€fibo_be_ge_usj[StateOfArizonaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Arizona jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.azcourts.gov/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Arizona, i.e., that of the Arizona Supreme Court and Arizona Judicial System'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Arizona]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfArizonaGovernment]
+€fibo_be_ge_usj[StateOfArkansasEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Arkansas entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.arkansas.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Arkansas'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Arkansas]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfArkansasGovernment]
+€fibo_be_ge_usj[StateOfArkansasGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Arkansas government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.arkansas.gov/government/'~V
+-[-].€skos[definition].'individual representing the regional government of the State of Arkansas'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Arkansas]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfArkansasJurisdiction]
+€fibo_be_ge_usj[StateOfArkansasJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Arkansas jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://courts.arkansas.gov/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Arkansas, i.e., that of the Arkansas Supreme Court and Judiciary System'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Arkansas]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfArkansasGovernment]
+€fibo_be_ge_usj[StateOfCaliforniaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of California entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.ca.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of California'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[California]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfCaliforniaGovernment]
+€fibo_be_ge_usj[StateOfCaliforniaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of California government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.ca.gov/Government'~V
+-[-].€skos[definition].'individual representing the regional government of the State of California'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[California]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfCaliforniaJurisdiction]
+€fibo_be_ge_usj[StateOfCaliforniaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of California jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.ca.gov/Agencies/Courts-California'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of California, i.e., that of the California Supreme Court and Judiciary of California'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[California]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfCaliforniaGovernment]
+€fibo_be_ge_usj[StateOfColoradoEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Colorado entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.colorado.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Colorado'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Colorado]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfColoradoGovernment]
+€fibo_be_ge_usj[StateOfColoradoGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Colorado government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.colorado.gov/cogov-now'~V
+-[-].€skos[definition].'individual representing the regional government of the State of Colorado'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Colorado]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfColoradoJurisdiction]
+€fibo_be_ge_usj[StateOfColoradoJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Colorado jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.courts.state.co.us/Courts/Index.cfm'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Colorado, i.e., that of the Colorado Supreme Court and Colorado Judicial System'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Colorado]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfColoradoGovernment]
+€fibo_be_ge_usj[StateOfConnecticutEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Connecticut entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.colorado.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Connecticut'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Connecticut]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfConnecticutGovernment]
+€fibo_be_ge_usj[StateOfConnecticutGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Connecticut government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://portal.ct.gov/government/'~V
+-[-].€skos[definition].'individual representing the regional government of the State of Connecticut'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Connecticut]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfConnecticutJurisdiction]
+€fibo_be_ge_usj[StateOfConnecticutJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Connecticut jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.jud.ct.gov/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Connecticut, i.e., that of the Connecticut Supreme Court and State of Connecticut Judicial System'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Connecticut]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfConnecticutGovernment]
+€fibo_be_ge_usj[StateOfDelawareEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Delaware entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://delaware.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Delaware'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Delaware]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfDelawareGovernment]
+€fibo_be_ge_usj[StateOfDelawareGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Delaware government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://delaware.gov/'~V
+-[-].€skos[definition].'individual representing the regional government of the State of Delaware'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Delaware]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_be_ge_usj[StateOfDelawareJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Delaware jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://courts.delaware.gov/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Delaware, i.e., that of the Delaware Supreme Court, Court of Chancery, and Judiciary System'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Delaware]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfDelawareGovernment]
+€fibo_be_ge_usj[StateOfFloridaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Florida entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.myflorida.com/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Florida'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Florida]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfFloridaGovernment]
+€fibo_be_ge_usj[StateOfFloridaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Florida government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.myflorida.com/taxonomy/government/'~V
+-[-].€skos[definition].'individual representing the regional government of the State of Florida'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Florida]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfFloridaJurisdiction]
+€fibo_be_ge_usj[StateOfFloridaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Florida jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.flcourts.org/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Florida, i.e., that of the Florida Supreme Court and State Courts System of Florida'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Florida]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfFloridaGovernment]
+€fibo_be_ge_usj[StateOfGeorgiaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Georgia entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://georgia.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Georgia'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Georgia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfGeorgiaGovernment]
+€fibo_be_ge_usj[StateOfGeorgiaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Georgia government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://georgia.gov/georgia-government'~V
+-[-].€skos[definition].'individual representing the regional government of the State of Georgia'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Georgia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfGeorgiaJurisdiction]
+€fibo_be_ge_usj[StateOfGeorgiaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Georgia jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.gasupreme.us/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Georgia, i.e., that of the Supreme Court of Georgia and Judiciary System'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Georgia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfGeorgiaGovernment]
+€fibo_be_ge_usj[StateOfHawaiiEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label]."State of Hawai'i entity"
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://portal.ehawaii.gov/'~V
+-[-].€skos[definition]."individual representing the regional sovereignty and polity that is the US State of Hawai'i"
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Hawaii]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfHawaiiGovernment]
+€fibo_be_ge_usj[StateOfHawaiiGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label]."State of Hawai'i government"
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://portal.ehawaii.gov/government/'~V
+-[-].€skos[definition]."individual representing the regional government of the State of Hawai'i"
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Hawaii]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfHawaiiJurisdiction]
+€fibo_be_ge_usj[StateOfHawaiiJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label]."State of Hawai'i jurisdiction"
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.courts.state.hi.us/'~V
+-[-].€skos[definition]."individual representing the overall jurisdiction for the US State of Hawai'i, i.e., that of the Hawai'i Supreme Court and Hawai'i State Judiciary"
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Hawaii]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfHawaiiGovernment]
+€fibo_be_ge_usj[StateOfIdahoEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Idaho entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.idaho.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Idaho'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Idaho]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfIdahoGovernment]
+€fibo_be_ge_usj[StateOfIdahoGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Idaho government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.idaho.gov/government/index.html'~V
+-[-].€skos[definition].'individual representing the regional government of the State of Idaho'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Idaho]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfIdahoJurisdiction]
+€fibo_be_ge_usj[StateOfIdahoJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Idaho jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.idaho.gov/government/judicial.html'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Idaho, i.e., that of the Idaho Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Idaho]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfIdahoGovernment]
+€fibo_be_ge_usj[StateOfIllinoisEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Illinois entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.illinois.gov/Pages/default.aspx'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Illinois'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Illinois]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfIllinoisGovernment]
+€fibo_be_ge_usj[StateOfIllinoisGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Illinois government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.illinois.gov/government/Pages/default.aspx'~V
+-[-].€skos[definition].'individual representing the regional government of the State of Illinois'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Illinois]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfIllinoisJurisdiction]
+€fibo_be_ge_usj[StateOfIllinoisJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Illinois jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.illinois.gov/Government/Pages/JudicialBranch.aspx'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Illinois, i.e., that of the Illinois Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Illinois]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfIllinoisGovernment]
+€fibo_be_ge_usj[StateOfIndianaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Indiana entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.in.gov/core/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Indiana'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Indiana]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfIndianaGovernment]
+€fibo_be_ge_usj[StateOfIndianaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Indiana government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.in.gov/core/'~V
+-[-].€skos[definition].'individual representing the regional government of the State of Indiana'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Indiana]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfIndianaJurisdiction]
+€fibo_be_ge_usj[StateOfIndianaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Indiana jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.in.gov/judiciary/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Indiana, i.e., that of the Indiana Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Indiana]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfIndianaGovernment]
+€fibo_be_ge_usj[StateOfIowaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Iowa entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.iowa.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Iowa'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Iowa]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfIowaGovernment]
+€fibo_be_ge_usj[StateOfIowaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Iowa government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.iowa.gov/'~V
+-[-].€skos[definition].'individual representing the regional government of the State of Iowa'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Iowa]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfIowaJurisdiction]
+€fibo_be_ge_usj[StateOfIowaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Iowa jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.iowacourts.gov/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Iowa, i.e., that of the Iowa Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Iowa]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfIowaGovernment]
+€fibo_be_ge_usj[StateOfKansasEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Kansas entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.kansas.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Kansas'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Kansas]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfKansasGovernment]
+€fibo_be_ge_usj[StateOfKansasGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Kansas government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.kansas.gov/government'~V
+-[-].€skos[definition].'individual representing the regional government of the State of Kansas'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Kansas]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfKansasJurisdiction]
+€fibo_be_ge_usj[StateOfKansasJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Kansas jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.kansas.gov/government/judicial.html'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Kansas, i.e., that of the Kansas Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Kansas]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfKansasGovernment]
+€fibo_be_ge_usj[StateOfKentuckyEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Kentucky entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://kentucky.gov/Pages/home.aspx'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Kentucky'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Kentucky]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfKentuckyGovernment]
+€fibo_be_ge_usj[StateOfKentuckyGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Kentucky government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://kentucky.gov/government/Pages/default.aspx'~V
+-[-].€skos[definition].'individual representing the regional government of the State of Kentucky'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Kentucky]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfKentuckyJurisdiction]
+€fibo_be_ge_usj[StateOfKentuckyJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Kentucky jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://kentucky.gov/government/Pages/default.aspx#courts'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Kansas, i.e., that of the Kentucky Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Kentucky]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfKentuckyGovernment]
+€fibo_be_ge_usj[StateOfLouisianaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Louisiana entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://louisiana.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Louisiana'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Louisiana]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfLouisianaGovernment]
+€fibo_be_ge_usj[StateOfLouisianaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Louisiana government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://louisiana.gov/Government/'~V
+-[-].€skos[definition].'individual representing the regional government of the State of Louisiana'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Louisiana]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfLouisianaJurisdiction]
+€fibo_be_ge_usj[StateOfLouisianaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Louisiana jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://louisiana.gov/Government/Judicial_Branch/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Louisiana, i.e., that of the Louisiana Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Louisiana]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfLouisianaGovernment]
+€fibo_be_ge_usj[StateOfMaineEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Maine entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.maine.gov/portal/index.html'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Maine'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Maine]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfMaineGovernment]
+€fibo_be_ge_usj[StateOfMaineGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Maine government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.maine.gov/portal/government/'~V
+-[-].€skos[definition].'individual representing the regional government of the State of Maine'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Maine]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfMaineJurisdiction]
+€fibo_be_ge_usj[StateOfMaineJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Maine jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.courts.maine.gov/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Maine, i.e., that of the Maine Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Maine]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfMaineGovernment]
+€fibo_be_ge_usj[StateOfMarylandEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Maryland entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.maryland.gov/Pages/default.aspx'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Maryland'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Maryland]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfMarylandGovernment]
+€fibo_be_ge_usj[StateOfMarylandGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Maryland government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.maryland.gov/pages/government.aspx'~V
+-[-].€skos[definition].'individual representing the regional government of the State of Maryland'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Maryland]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfMarylandJurisdiction]
+€fibo_be_ge_usj[StateOfMarylandJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Maryland jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.courts.state.md.us/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Maryland, i.e., that of the Maryland Court of Appeals and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Maryland]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfMarylandGovernment]
+€fibo_be_ge_usj[StateOfMassachusettsEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Massachusetts entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.mass.gov/portal/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of (Commonwealth of) Massachusetts'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Massachusetts]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfMassachusettsGovernment]
+€fibo_be_ge_usj[StateOfMassachusettsGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Massachusetts government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.mass.gov/portal/government/'~V
+-[-].€skos[definition].'individual representing the regional government of the Commonwealth of Massachusetts'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Massachusetts]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfMassachusettsJurisdiction]
+€fibo_be_ge_usj[StateOfMassachusettsJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Massachusetts jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.mass.gov/courts/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of (Commonwealth of) Massachusetts, i.e., that of the Massachusetts Supreme Judicial Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Massachusetts]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfMassachusettsGovernment]
+€fibo_be_ge_usj[StateOfMichiganEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Michigan entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.michigan.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Michigan'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Michigan]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfMichiganGovernment]
+€fibo_be_ge_usj[StateOfMichiganGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Michigan government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.michigan.gov/som/0,4669,7-192-29701---,00.html'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Michigan'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Michigan]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfMichiganJurisdiction]
+€fibo_be_ge_usj[StateOfMichiganJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Michigan jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.michigan.gov/som/0,4669,7-192-29701_29703---,00.html'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Michigan, i.e., that of the Michigan Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Michigan]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfMichiganGovernment]
+€fibo_be_ge_usj[StateOfMinnesotaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Minnesota entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://mn.gov/portal/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Minnesota'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Minnesota]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfMinnesotaGovernment]
+€fibo_be_ge_usj[StateOfMinnesotaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Minnesota government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://mn.gov/portal/government/'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Minnesota'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Minnesota]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfMinnesotaJurisdiction]
+€fibo_be_ge_usj[StateOfMinnesotaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Minnesota jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://mn.gov/portal/government/state/courts/'~V, 'http://www.mncourts.gov/'~V}
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Minnesota, i.e., that of the Minnesota Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Minnesota]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfMinnesotaGovernment]
+€fibo_be_ge_usj[StateOfMississippiEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Mississippi entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.mississippi.gov/Pages/default.aspx'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Mississippi'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Mississippi]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfMississippiGovernment]
+€fibo_be_ge_usj[StateOfMississippiGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Mississippi government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.mississippi.gov/content/pages/government.aspx'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Mississippi'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Mississippi]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfMississippiJurisdiction]
+€fibo_be_ge_usj[StateOfMississippiJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Mississippi jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://courts.ms.gov/'~V, 'http://www.mississippi.gov/content/Pages/Government-Branches.aspx#Judicial'~V}
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Mississippi, i.e., that of the Mississippi Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Mississippi]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfMississippiGovernment]
+€fibo_be_ge_usj[StateOfMissouriEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Missouri entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.mo.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Missouri'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Missouri]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfMissouriGovernment]
+€fibo_be_ge_usj[StateOfMissouriGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Missouri government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.mo.gov/government'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Missouri'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Missouri]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfMissouriJurisdiction]
+€fibo_be_ge_usj[StateOfMissouriJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Missouri jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.mo.gov/government/judicial-branch/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Missouri, i.e., that of the Missouri Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Missouri]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfMissouriGovernment]
+€fibo_be_ge_usj[StateOfMontanaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Montana entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://mt.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Montana'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Montana]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfMontanaGovernment]
+€fibo_be_ge_usj[StateOfMontanaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Montana government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://mt.gov/government/default.aspx'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Montana'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Montana]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfMontanaJurisdiction]
+€fibo_be_ge_usj[StateOfMontanaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Montana jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://courts.mt.gov/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Montana, i.e., that of the Montana Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Montana]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfMontanaGovernment]
+€fibo_be_ge_usj[StateOfNebraskaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Nebraska entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.nebraska.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Nebraska'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Nebraska]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfNebraskaGovernment]
+€fibo_be_ge_usj[StateOfNebraskaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Nebraska government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.nebraska.gov/#government'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Nebraska'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Nebraska]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfNebraskaJurisdiction]
+€fibo_be_ge_usj[StateOfNebraskaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Nebraska jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://www.nebraska.gov/government/judicial/'~V, 'https://supremecourt.nebraska.gov/'~V}
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Nebraska, i.e., that of the Nebraska Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Nebraska]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfNebraskaGovernment]
+€fibo_be_ge_usj[StateOfNevadaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Nevada entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://nv.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Nevada'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Nevada]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfNevadaGovernment]
+€fibo_be_ge_usj[StateOfNevadaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Nevada government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://nv.gov/government/'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Nevada'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Nevada]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfNevadaJurisdiction]
+€fibo_be_ge_usj[StateOfNevadaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Nevada jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://nv.gov/government/judicial/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Nevada, i.e., that of the Nevada Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Nevada]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfNevadaGovernment]
+€fibo_be_ge_usj[StateOfNewHampshireEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of New Hampshire entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.nh.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of New Hampshire'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[NewHampshire]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfNewHampshireGovernment]
+€fibo_be_ge_usj[StateOfNewHampshireGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of New Hampshire government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.nh.gov/government/index.html'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of New Hampshire'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[NewHampshire]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfNewHampshireJurisdiction]
+€fibo_be_ge_usj[StateOfNewHampshireJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of New Hampshire jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.courts.state.nh.us/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of New Hampshire, i.e., that of the New Hampshire Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[NewHampshire]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfNewHampshireGovernment]
+€fibo_be_ge_usj[StateOfNewJerseyEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of New Jersey entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.state.nj.us/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of New Jersey'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[NewJersey]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfNewJerseyGovernment]
+€fibo_be_ge_usj[StateOfNewJerseyGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of New Jersey government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.state.nj.us/nj/gov/'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of New Jersey'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[NewJersey]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfNewJerseyJurisdiction]
+€fibo_be_ge_usj[StateOfNewJerseyJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of New Jersey jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.judiciary.state.nj.us/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of New Jersey, i.e., that of the New Jersey Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[NewJersey]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfNewJerseyGovernment]
+€fibo_be_ge_usj[StateOfNewMexicoEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of New Mexico entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.newmexico.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of New Mexico'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[NewMexico]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfNewMexicoGovernment]
+€fibo_be_ge_usj[StateOfNewMexicoGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of New Mexico government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.newmexico.gov/government/'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of New Mexico'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[NewMexico]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfNewMexicoJurisdiction]
+€fibo_be_ge_usj[StateOfNewMexicoJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of New Mexico jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://supremecourt.nmcourts.gov/'~V, 'http://www.newmexico.gov/government/New_Mexico_Judicial_Branch.aspx'~V}
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of New Mexico, i.e., that of the New Mexico Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[NewMexico]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfNewMexicoGovernment]
+€fibo_be_ge_usj[StateOfNewYorkEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of New York entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.ny.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of New York'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[NewYork]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfNewYorkGovernment]
+€fibo_be_ge_usj[StateOfNewYorkGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of New York government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.ny.gov/agencies'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of New York'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[NewYork]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfNewYorkJurisdiction]
+€fibo_be_ge_usj[StateOfNewYorkJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of New York jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.nycourts.gov/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of New York, i.e., that of the New York Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[NewYork]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfNewYorkGovernment]
+€fibo_be_ge_usj[StateOfNorthCarolinaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of North Carolina entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.nc.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of North Carolina'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[NorthCarolina]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfNorthCarolinaGovernment]
+€fibo_be_ge_usj[StateOfNorthCarolinaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of North Carolina government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.nc.gov/government'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of North Carolina'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[NorthCarolina]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfNorthCarolinaJurisdiction]
+€fibo_be_ge_usj[StateOfNorthCarolinaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of North Carolina jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.nccourts.org/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of North Carolina, i.e., that of the North Carolina Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[NorthCarolina]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfNorthCarolinaGovernment]
+€fibo_be_ge_usj[StateOfNorthDakotaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of North Dakota entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.nd.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of North Dakota'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[NorthDakota]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfNorthDakotaGovernment]
+€fibo_be_ge_usj[StateOfNorthDakotaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of North Dakota government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.nd.gov/category.htm?id=71'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of North Dakota'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[NorthDakota]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfNorthDakotaJurisdiction]
+€fibo_be_ge_usj[StateOfNorthDakotaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of North Dakota jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.ndcourts.gov/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of North Dakota, i.e., that of the North Dakota Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[NorthDakota]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfNorthDakotaGovernment]
+€fibo_be_ge_usj[StateOfOhioEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Ohio entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://ohio.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Ohio'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Ohio]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfOhioGovernment]
+€fibo_be_ge_usj[StateOfOhioGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Ohio government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://ohio.gov/government/'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Ohio'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Ohio]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfOhioJurisdiction]
+€fibo_be_ge_usj[StateOfOhioJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Ohio jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.supremecourt.ohio.gov/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Ohio, i.e., that of the Ohio Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Ohio]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfOhioGovernment]
+€fibo_be_ge_usj[StateOfOklahomaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Oklahoma entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.ok.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Oklahoma'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Oklahoma]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfOklahomaGovernment]
+€fibo_be_ge_usj[StateOfOklahomaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Oklahoma government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.ok.gov/portal/section.php?sec_id=1'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Oklahoma'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Oklahoma]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfOklahomaJurisdiction]
+€fibo_be_ge_usj[StateOfOklahomaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Oklahoma jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.ok.gov/portal/section.php?sec_id=67#skipcontent'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Oklahoma, i.e., that of the Oklahoma Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Oklahoma]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfOklahomaGovernment]
+€fibo_be_ge_usj[StateOfOregonEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Oregon entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.oregon.gov/pages/index.aspx'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Oregon'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Oregon]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfOregonGovernment]
+€fibo_be_ge_usj[StateOfOregonGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Oregon government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://bluebook.state.or.us/state/index.htm'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Oregon'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Oregon]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfOregonJurisdiction]
+€fibo_be_ge_usj[StateOfOregonJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Oregon jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://bluebook.state.or.us/state/judicial/judicial.htm'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Oregon, i.e., that of the Oregon Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Oregon]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfOregonGovernment]
+€fibo_be_ge_usj[StateOfPennsylvaniaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Pennsylvania entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.pa.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Pennsylvania'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Pennsylvania]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfPennsylvaniaGovernment]
+-[-].€cmns_av[synonym].'Commonwealth of Pennsylvania entity'
+€fibo_be_ge_usj[StateOfPennsylvaniaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Pennsylvania government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.pa.gov/#government'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Pennsylvania'
+-[-].€cmns_av[synonym].'Commonwealth of Pennsylvania government'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Pennsylvania]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfPennsylvaniaJurisdiction]
+€fibo_be_ge_usj[StateOfPennsylvaniaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Pennsylvania jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.pacourts.us/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Pennsylvania, i.e., that of the Pennsylvania Supreme Court and Judiciary'
+-[-].€cmns_av[synonym].'Commonwealth of Pennsylvania jurisdiction'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Pennsylvania]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfPennsylvaniaGovernment]
+€fibo_be_ge_usj[StateOfRhodeIslandEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Rhode Island entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.ri.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Rhode Island'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[RhodeIsland]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfRhodeIslandGovernment]
+€fibo_be_ge_usj[StateOfRhodeIslandGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Rhode Island government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.ri.gov/government/submenu.php'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Rhode Island'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[RhodeIsland]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfRhodeIslandJurisdiction]
+€fibo_be_ge_usj[StateOfRhodeIslandJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Rhode Island jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.courts.ri.gov/Pages/default.aspx'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Rhode Island, i.e., that of the Rhode Island Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[RhodeIsland]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfRhodeIslandGovernment]
+€fibo_be_ge_usj[StateOfSouthCarolinaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of South Carolina entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.sc.gov/Pages/default.aspx'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of South Carolina'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[SouthCarolina]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfSouthCarolinaGovernment]
+€fibo_be_ge_usj[StateOfSouthCarolinaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of South Carolina government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.sc.gov/Government/Pages/default.aspx'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of South Carolina'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[SouthCarolina]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfSouthCarolinaJurisdiction]
+€fibo_be_ge_usj[StateOfSouthCarolinaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of South Carolina jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.sc.gov/Government/Pages/courtsAndLegalServices.aspx'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of South Carolina, i.e., that of the South Carolina Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[SouthCarolina]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfSouthCarolinaGovernment]
+€fibo_be_ge_usj[StateOfSouthDakotaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of South Dakota entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://sd.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of South Dakota'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[SouthDakota]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfSouthDakotaGovernment]
+€fibo_be_ge_usj[StateOfSouthDakotaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of South Dakota government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://sd.gov/government.aspx'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of South Dakota'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[SouthDakota]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfSouthDakotaJurisdiction]
+€fibo_be_ge_usj[StateOfSouthDakotaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of South Dakota jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://ujs.sd.gov/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of South Dakota, i.e., that of the South Dakota Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[SouthDakota]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfSouthDakotaGovernment]
+€fibo_be_ge_usj[StateOfTennesseeEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Tennessee entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://tennessee.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Tennessee'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Tennessee]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfTennesseeGovernment]
+€fibo_be_ge_usj[StateOfTennesseeGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Tennessee government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://tennessee.gov/main/section/government'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Tennessee'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Tennessee]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfTennesseeJurisdiction]
+€fibo_be_ge_usj[StateOfTennesseeJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Tennessee jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.tncourts.gov/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Tennessee, i.e., that of the Tennessee Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Tennessee]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfTennesseeGovernment]
+€fibo_be_ge_usj[StateOfTexasEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Texas entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.texas.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Texas'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Texas]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfTexasGovernment]
+€fibo_be_ge_usj[StateOfTexasGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Texas government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.texas.gov/'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Texas'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Texas]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfTexasJurisdiction]
+€fibo_be_ge_usj[StateOfTexasJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Texas jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.txcourts.gov/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Texas, i.e., that of the Texas Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Texas]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfTexasGovernment]
+€fibo_be_ge_usj[StateOfUtahEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Utah entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.utah.gov/index.html'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Utah'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Utah]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfUtahGovernment]
+€fibo_be_ge_usj[StateOfUtahGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Utah government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.utah.gov/index.html'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Utah'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Utah]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfUtahJurisdiction]
+€fibo_be_ge_usj[StateOfUtahJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Utah jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.utah.gov/government/judicial.html'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Utah, i.e., that of the Utah Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Utah]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfUtahGovernment]
+€fibo_be_ge_usj[StateOfVermontEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Vermont entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.vermont.gov/portal/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Vermont'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Vermont]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfVermontGovernment]
+€fibo_be_ge_usj[StateOfVermontGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Vermont government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.vermont.gov/portal/government/'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Vermont'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Vermont]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfVermontJurisdiction]
+€fibo_be_ge_usj[StateOfVermontJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Vermont jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.vermontjudiciary.org/default.aspx'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Vermont, i.e., that of the Vermont Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Vermont]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfVermontGovernment]
+€fibo_be_ge_usj[StateOfVirginiaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Virginia entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.virginia.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Virginia'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Virginia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfVirginiaGovernment]
+-[-].€cmns_av[synonym].'Commonwealth of Virginia entity'
+€fibo_be_ge_usj[StateOfVirginiaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Virginia government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.virginia.gov/government/'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Virginia'
+-[-].€cmns_av[synonym].'Commonwealth of Virginia government'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Virginia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfVirginiaJurisdiction]
+€fibo_be_ge_usj[StateOfVirginiaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Virginia jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.courts.state.va.us/courts/home.html'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Virginia, i.e., that of the Virginia Supreme Court and Judiciary'
+-[-].€cmns_av[synonym].'Commonwealth of Virginia jurisdiction'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Virginia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfVirginiaGovernment]
+€fibo_be_ge_usj[StateOfWashingtonEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Washington entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://access.wa.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Washington'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Washington]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfWashingtonGovernment]
+€fibo_be_ge_usj[StateOfWashingtonGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Washington government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://access.wa.gov/'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Washington'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Washington]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfWashingtonJurisdiction]
+€fibo_be_ge_usj[StateOfWashingtonJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Washington jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.courts.wa.gov/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Washington, i.e., that of the Washington Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Washington]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfWashingtonGovernment]
+€fibo_be_ge_usj[StateOfWestVirginiaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of West Virginia entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.wv.gov/Pages/default.aspx#home'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of West Virginia'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[WestVirginia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfWestVirginiaGovernment]
+€fibo_be_ge_usj[StateOfWestVirginiaGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of West Virginia government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.wv.gov/Pages/default.aspx#government'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of West Virginia'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[WestVirginia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfWestVirginiaJurisdiction]
+€fibo_be_ge_usj[StateOfWestVirginiaJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of West Virginia jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.courtswv.gov/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of West Virginia, i.e., that of the West Virginia Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[WestVirginia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfWestVirginiaGovernment]
+€fibo_be_ge_usj[StateOfWisconsinEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Wisconsin entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.wisconsin.gov/Pages/home.aspx'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Wisconsin'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Wisconsin]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfWisconsinGovernment]
+€fibo_be_ge_usj[StateOfWisconsinGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Wisconsin government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.wisconsin.gov/Pages/government.aspx'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Wisconsin'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Wisconsin]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfWisconsinJurisdiction]
+€fibo_be_ge_usj[StateOfWisconsinJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Wisconsin jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.wisconsin.gov/Pages/courtsAndLaw.aspx'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Wisconsin, i.e., that of the Wisconsin Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Wisconsin]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfWisconsinGovernment]
+€fibo_be_ge_usj[StateOfWyomingEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'State of Wyoming entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.wyo.gov/'~V
+-[-].€skos[definition].'individual representing the regional sovereignty and polity that is the US State of Wyoming'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[Wyoming]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[StateOfWyomingGovernment]
+€fibo_be_ge_usj[StateOfWyomingGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].'State of Wyoming government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.wyo.gov/'~V
+-[-].€skos[definition].'individual representing the regional government of the US State of Wyoming'
+-[-].€cmns_rga[governs].€lcc_3166_2_us[Wyoming]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfWyomingJurisdiction]
+€fibo_be_ge_usj[StateOfWyomingJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'State of Wyoming jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.wyo.gov/'~V
+-[-].€skos[definition].'individual representing the overall jurisdiction for the US State of Wyoming, i.e., that of the Wyoming Supreme Court and Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[Wyoming]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[StateOfWyomingGovernment]
+€fibo_be_ge_usj[UnitedStatesEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederatedSovereignty]}
+-[-].€rdfs[label].'United States entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.usa.gov/'~V
+-[-].€skos[definition].'individual representing the federated sovereignty and polity that is the United States of America'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].{€lcc_3166_2_us[Alabama], €lcc_3166_2_us[Alaska], €lcc_3166_2_us[AmericanSamoa], €lcc_3166_2_us[Arizona], €lcc_3166_2_us[Arkansas], €lcc_3166_2_us[California], €lcc_3166_2_us[Colorado], €lcc_3166_2_us[Connecticut], €lcc_3166_2_us[Delaware], €lcc_3166_2_us[DistrictOfColumbia], €lcc_3166_2_us[Florida], €lcc_3166_2_us[Georgia], €lcc_3166_2_us[Guam], €lcc_3166_2_us[Hawaii], €lcc_3166_2_us[Idaho], €lcc_3166_2_us[Illinois], €lcc_3166_2_us[Indiana], €lcc_3166_2_us[Iowa], €lcc_3166_2_us[Kansas], €lcc_3166_2_us[Kentucky], €lcc_3166_2_us[Louisiana], €lcc_3166_2_us[Maine], €lcc_3166_2_us[Maryland], €lcc_3166_2_us[Massachusetts], €lcc_3166_2_us[Michigan], €lcc_3166_2_us[Minnesota], €lcc_3166_2_us[Mississippi], €lcc_3166_2_us[Missouri], €lcc_3166_2_us[Montana], €lcc_3166_2_us[Nebraska], €lcc_3166_2_us[Nevada], €lcc_3166_2_us[NewHampshire], €lcc_3166_2_us[NewJersey], €lcc_3166_2_us[NewMexico], €lcc_3166_2_us[NewYork], €lcc_3166_2_us[NorthCarolina], €lcc_3166_2_us[NorthDakota], €lcc_3166_2_us[NorthernMarianaIslands], €lcc_3166_2_us[Ohio], €lcc_3166_2_us[Oklahoma], €lcc_3166_2_us[Oregon], €lcc_3166_2_us[Pennsylvania], €lcc_3166_2_us[PuertoRico], €lcc_3166_2_us[RhodeIsland], €lcc_3166_2_us[SouthCarolina], €lcc_3166_2_us[SouthDakota], €lcc_3166_2_us[Tennessee], €lcc_3166_2_us[Texas], €lcc_3166_2_us[UnitedStatesMinorOutlyingIslands], €lcc_3166_2_us[Utah], €lcc_3166_2_us[Vermont], €lcc_3166_2_us[VirginIslands], €lcc_3166_2_us[Virginia], €lcc_3166_2_us[Washington], €lcc_3166_2_us[WestVirginia], €lcc_3166_2_us[Wisconsin], €lcc_3166_2_us[Wyoming]}
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[UnitedStatesGovernment]
+€fibo_be_ge_usj[UnitedStatesGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederalGovernment]}
+-[-].€rdfs[label].'United States federal government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://www.archives.gov/exhibits/charters/constitution.html'~V, 'https://www.usa.gov/agencies'~V, 'https://www.usa.gov/branches-of-government'~V}
+-[-].€skos[definition].'individual representing the federal government of the United States of America'
+-[-].€cmns_rga[governs].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+€fibo_be_ge_usj[UnitedStatesJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'United States jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.uscourts.gov/about-federal-courts'~V
+-[-].€skos[definition].'individual representing the federal jurisdiction of the United States of America'
+-[-].€cmns_av[adaptedFrom].{'http://en.wikipedia.org/wiki/Federal_jurisdiction_(United_States)'~V, 'http://www.uscourts.gov/about-federal-courts'~V}
+-[-].€cmns_av[explanatoryNote]."The United States of America is a federal republic governed by the U.S. Constitution containing fifty states and a federal district which elect the president, and having other territories and possessions in its national jurisdiction. This government is known as the Union, the United States, or the federal government. Federal jurisdiction refers to the legal scope of the government's powers. Under the Constitution and various treaties, the legal jurisdiction of the United States includes territories and territorial waters."~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[UnitedStatesGovernment]
+€fibo_be_ge_usj[VirginIslandsEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'Virgin Islands entity (USA)'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://www.vi.gov/'~V, 'https://en.wikipedia.org/wiki/United_States_Virgin_Islands'~V, 'https://www.doi.gov/oia/islands/virgin-islands'~V}
+-[-].€skos[definition].'individual representing the unincorporated territory and polity for the Virgin Islands (USA)'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_us[VirginIslands]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_usj[GovernmentOfVirginIslands]
+€fibo_be_ge_usj[VirginIslandsJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'Virgin Islands jurisdiction (USA)'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://www.vi.gov/'~V, 'https://www.doi.gov/oia/islands/virgin-islands'~V}
+-[-].€skos[definition].'individual representing the jurisdiction of the US territory of the Virgin Islands'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_us[VirginIslands]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_usj[GovernmentOfVirginIslands]

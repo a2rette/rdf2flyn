@@ -1,0 +1,138 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/EuropeanSecurities/EUSecuritiesRestrictions/
+
+$fibo_sec_sec_eurst[€_Lie]=Site.Ontology.'fibo-sec-sec-eurst'~T
+$fibo_sec_sec_eurst[€_Lie]='fibo-sec-sec-eurst'~T.Individual.{AdditionalTier1Capital, CommonEquityTier1, 'EURegulation236-2012'~T, Tier1Capital, Tier2Capital}
+$fibo_sec_sec_eurst[€_Lie]='fibo-sec-sec-eurst'~T.Class.{BaselIIIDesignation, MiFIDRegulatedSecurity}
+$fibo_sec_sec_eurst[€_Lie]='fibo-sec-sec-eurst'~T.Property.{hasUpperLimitOnFloatingShares, isMiFIDReportingRequired}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-sec-sec-cls'~T.$type~T.$nom~T, $fibo_sec_sec_cls[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+{$id='fibo-sec-sec-rst'~T.$type~T.$nom~T, $fibo_sec_sec_rst[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-sec-sec-eurst'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'EU Securities Restrictions Ontology'
+-.€dcterms[abstract].'This ontology defines the concepts related to restrictions issued by the European Securities and Markets Authority (ESMA) and other EU regulatory agencies on finanicial instruments, securities and listings.'
+-.€dcterms[license]."Copyright (c) 2024-2025 EDM Council, Inc.
+		Copyright (c) 2024-2025 Object Management Group, Inc.
+		
+		Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Equities/EquityInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/SecuritiesClassification/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/SecuritiesRestrictions/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/EuropeanSecurities/EUSecuritiesRestrictions/'~V
+-.€skos[changeNote].'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/EuropeanSecurities/EUSecuritiesRestrictions.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2024-2025 EDM Council, Inc.', 'Copyright (c) 2024-2025 Object Management Group, Inc.'}
+€fibo_sec_sec_eurst[AdditionalTier1Capital].€rdf[type].{€owl[NamedIndividual], €fibo_sec_sec_eurst[BaselIIIDesignation]}
+-[-].€rdfs[label].'additional tier 1 capital'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/EuropeanSecurities/EUSecuritiesRestrictions/'~V
+-[-].€skos[definition].'additional subordinated debt instruments that can absorb losses'
+-[-].€cmns_av[abbreviation].'AT1'
+-[-].€cmns_av[adaptedFrom].'https://www.financestrategists.com/banking/basel-iii/'~V
+-[-].€cmns_av[explanatoryNote].'Additional Tier 1 (AT1) capital provides an additional conservation buffer of a specified percentage.'
+€fibo_sec_sec_eurst[BaselIIIDesignation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_cls[FinancialInstrumentClassifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[hasValue].€cmns_loc[GeographicRegion]
+	})
+€fibo_sec_sec_eurst[BaselIIIDesignation].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[Security]
+	})
+€fibo_sec_sec_eurst[BaselIIIDesignation].€rdfs[label].'Basel III Designation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/EuropeanSecurities/EUSecuritiesRestrictions/'~V
+-[-].€skos[definition].'European Union wide securities designation, defined by the Basel Committee on Banking Supervision (BCBS), that classifies securities based on the quality of capital underlying the instrument'
+-[-].€cmns_av[adaptedFrom].{'https://www.bis.org/bcbs/basel3.htm'~V, 'https://www.bis.org/bcbs/index.htm'~V}
+-[-].€cmns_av[explanatoryNote].{'Basel III is an international regulatory accord designed to improve the regulation, supervision, and risk management of the banking sector. It was developed in response to the global financial crisis of 2007-2008. A consortium of central banks from 28 countries devised Basel III in 2009, mainly to ensure major banks could survive another upheaval. The regulations include minimum capital, leverage, and liquidity requirements.'~X, 'Per Basel III, Tier 1 capital, or core capital, equity shares and retained earnings, is preferred. Tier 2 capital, or supplementary capital, is also usable. Possible values include Tier 1, Additional Tier 1, Tier 2, Not Subject to Regulations, and Not Provided.'~X}
+€fibo_sec_sec_eurst[CommonEquityTier1].€rdf[type].{€owl[NamedIndividual], €fibo_sec_sec_eurst[BaselIIIDesignation]}
+-[-].€rdfs[label].'common equity tier 1'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/EuropeanSecurities/EUSecuritiesRestrictions/'~V
+-[-].€rdfs[seeAlso].{'https://www.investopedia.com/ask/answers/062515/what-minimum-capital-adequacy-ratio-must-be-attained-under-basel-iii.asp'~V, 'https://www.investopedia.com/terms/t/tier1capital.asp'~V}
+-[-].€skos[definition]."core capital held in an institution's reserves, used to fund business activities for clients"
+-[-].€cmns_av[abbreviation].'CET1'
+-[-].€cmns_av[adaptedFrom].'https://www.bis.org/press/p981027.htm'~V
+-[-].€cmns_av[explanatoryNote].{'CET1 capital is the highest quality capital and consists primarily of common shares and retained earnings.', "Positive components of tier 1 regulatory capital are common shareholders' funds, i.e. common stock and disclosed reserves or retained earnings, are the key element of capital. Common shareholders' funds allow a bank to absorb losses on an ongoing basis and are permanently available for this purpose. Further, this element of capital best allows banks to conserve resources when they are under stress because it provides a bank with full discretion as to the amount and timing of distributions. Consequently, common shareholders' funds are the basis on which most market judgements of capital adequacy are made. The voting rights attached to common stock also provide an important source of market discipline over a bank's management. For these reasons, voting common shareholders' equity and the disclosed reserves or retained earnings that accrue to the shareholders' benefit should be the predominant form of a bank's Tier 1 capital.
+		Potential regulatory adjustments (e.g., fees, commissions, valuation adjustments) are defined in paragraphs 66-90 of the Basel III rules text."~X}
+€fibo_sec_sec_eurst['EURegulation236-2012'~T].€rdf[type].{€owl[NamedIndividual], €fibo_sec_sec_rst[SecuritiesRegulation], €fibo_sec_sec_rst[TradingRestriction]}
+-[-].€rdfs[label].'EU Regulation 236/2012'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/EuropeanSecurities/EUSecuritiesRestrictions/'~V
+-[-].€skos[definition].'securities regulation on short selling and certain aspects of credit default swaps'
+-[-].€cmns_av[adaptedFrom].{'https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:086:0001:0024:en:PDF'~V, 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32012R0236'~V, 'https://www.esma.europa.eu/esmas-activities/markets-and-infrastructure/short-selling'~V}
+-[-].€cmns_av[explanatoryNote].{"In the European Union, short selling regulations are primarily governed by the European Securities and Markets Authority (ESMA) under the EU Short Selling Regulation (SSR), which was implemented in 2012. The key aspects of short selling restrictions in the EU include: (1) Temporary Short Selling Bans: ESMA or national competent authorities (NCAs) can impose temporary short selling bans on specific stocks or all stocks in response to significant market declines or to prevent disorderly markets. These bans can last up to three months but can be renewed if necessary. (2) Restrictions During Market Stress: Similar to the SEC's alternative uptick rule, the EU SSR allows for restrictions when a significant price drop occurs. If a stock drops by 10% or more within a single day, NCAs can impose a temporary short selling ban on that stock for the remainder of the day. (3) Notification and Disclosure: Market participants are required to notify NCAs if their net short positions in a company reach or exceed 0.2% of the company's issued share capital. Additional disclosures are required at each 0.1% increment above the initial threshold. (4) Prohibition of Naked Short Selling: The regulation prohibits naked short selling, requiring that short sellers must have either borrowed the securities or have an arrangement in place to borrow them before the sale is executed. These regulations are designed to enhance market transparency, reduce risks associated with short selling, and prevent market abuse during periods of significant market stress. Specific details and updates can be found on the ESMA website or through the relevant NCA for each EU member state."~X, 'Regulation (EU) No 236/2012, also known as the Short Selling Regulation, was adopted by the European Parliament and the Council on March 14, 2012. The EU Regulation on Short Selling and certain aspects of credit default swaps (SSR) aims to increase the transparency of short positions held by investors in certain EU securities, to reduce settlement risks and other risks linked with naked short selling, and to ensure that Member States have clear powers to intervene in exceptional situations to reduce systemic risks and risks to financial stability and market confidence.'~X}
+-[-].€cmns_av[synonym].'Short Selling Regulation'
+€fibo_sec_sec_eurst[MiFIDRegulatedSecurity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[Security]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_sec_eurst[isMiFIDReportingRequired],
+	€owl[hasValue].'true'~B
+	})
+€fibo_sec_sec_eurst[MiFIDRegulatedSecurity].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_sec_eurst[hasUpperLimitOnFloatingShares],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€xsd[decimal]
+	})
+€fibo_sec_sec_eurst[MiFIDRegulatedSecurity].€rdfs[label].('MiFID regulated security'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/EuropeanSecurities/EUSecuritiesRestrictions/'~V
+-[-].€skos[definition].('security for which MiFID reporting is required'.Langue.en)
+-[-].€cmns_av[explanatoryNote]."A MiFID requlated security is one that is traded on a MiFID regulated market and for which certain additional reporting requirements apply. Markets in Financial Instruments Directive (MiFID), which is a European regulation, issued by the European Securities and Markets Authority (ESMA), that aims to increase transparency across the European Union's financial markets and standardize regulatory disclosures required for firms operating within the EU."~X
+€fibo_sec_sec_eurst[Tier1Capital].€rdf[type].{€owl[NamedIndividual], €fibo_sec_sec_eurst[BaselIIIDesignation]}
+-[-].€rdfs[label].'tier 1 capital'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/EuropeanSecurities/EUSecuritiesRestrictions/'~V
+-[-].€skos[definition]."bank's equity capital and disclosed reserves, used to measure the bank's capital adequacy, consisting of common equity capital (CET1) and additional capital instruments (AT1)"
+-[-].€cmns_av[adaptedFrom].{'https://www.financestrategists.com/banking/basel-iii/'~V, 'https://www.investopedia.com/terms/t/tier1capital.asp#toc-what-is-tier-1-capital'~V}
+€fibo_sec_sec_eurst[Tier2Capital].€rdf[type].{€owl[NamedIndividual], €fibo_sec_sec_eurst[BaselIIIDesignation]}
+-[-].€rdfs[label].'tier 2 capital'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/EuropeanSecurities/EUSecuritiesRestrictions/'~V
+-[-].€skos[definition].'supplementary loss-absorbing capital capacity that is considered less secure than Tier 1 capital'
+-[-].€cmns_av[adaptedFrom].'https://www.highradius.com/resources/Blog/basel-iii-compliance-and-capital-requirements/'~V
+€fibo_sec_sec_eurst[hasUpperLimitOnFloatingShares].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasAmount]
+-[-].€rdfs[label].('has upper limit on floating shares'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/EuropeanSecurities/EUSecuritiesRestrictions/'~V
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€skos[definition].('indicates the upper limit on the number of free float shares to be reported, if applicable'.Langue.en)
+€fibo_sec_sec_eurst[isMiFIDReportingRequired].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'is MiFID reporting required'
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[Security]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/EuropeanSecurities/EUSecuritiesRestrictions/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates whether reporting on the security is required by the Markets in Financial Instruments Directive (MiFID)'
+-[-].€cmns_av[explanatoryNote].'This indicator specifies whether the security is eligible for trade reporting within the Markets in Financial Instruments Directive (MiFID) zone.'

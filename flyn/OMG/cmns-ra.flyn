@@ -1,0 +1,201 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/Commons/RegistrationAuthorities/
+
+$cmns_ra[€_Lie]=Site.Ontology.'cmns-ra'~T
+$cmns_ra[€_Lie]='cmns-ra'~T.Class.{RegisteredIdentifier, Registrar, RegistrationAuthority, RegistrationScheme, RegistrationService, Registry, RegistryEntry}
+$cmns_ra[€_Lie]='cmns-ra'~T.Property.{hasRegistrationAuthority, hasRegistrationDate, isRegisteredBy, isRegisteredIn, isRegistrationAuthorityFor, registers}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-cxtid'~T.$type~T.$nom~T, $cmns_cxtid[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='cmns-bauth'~T.$type~T.$nom~T, $cmns_bauth[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'cmns-ra'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Commons Registration Authorities Ontology'
+-.€dcterms[abstract].'This ontology defines concepts for representation of registration authorities, registrars, registration-specific identifiers and related identification schemes. It was derived from the FIBO Registration Authorities Ontology and ISO 11179-3, and adapted for broader use.'~X
+-.€dcterms[license]."Copyright (c) 2015-2025 EDM Council, Inc.
+		Copyright (c) 2015-2025 Object Management Group, Inc.
+		
+		Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/BusinessAuthorizations/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualIdentifiers/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://www.omg.org/spec/Commons/20250801/RegistrationAuthorities/'~V
+-.€skos[changeNote].'The https://www.omg.org/spec/Commons/20240801/RegistrationAuthorities.rdf version of the ontology was modified to clarify the distinction between a registrar and registration authority (COMMONS13-33) and to integrate the authorization pattern (COMMONS13-38).'~X
+-.€cmns_av[copyright].{'Copyright (c) 2015-2025 EDM Council, Inc.', 'Copyright (c) 2015-2025 Object Management Group, Inc.'}
+€cmns_ra[RegisteredIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cxtid[ContextualIdentifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[compliesWith],
+	€owl[onClass].€cmns_ra[RegistrationScheme],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€cmns_ra[RegisteredIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[hasRegistrationDate],
+	€owl[onDataRange].€cmns_dt[CombinedDateTime],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€cmns_ra[RegisteredIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegisteredBy],
+	€owl[someValuesFrom].€cmns_ra[Registrar]
+	})
+€cmns_ra[RegisteredIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegisteredIn],
+	€owl[someValuesFrom].€cmns_ra[Registry]
+	})
+€cmns_ra[RegisteredIdentifier].€rdfs[label].'registered identifier'
+-[-].€skos[definition].'contextual identifier that is registered in a registry by, or on behalf of, a registration authority according to some registration scheme'
+€cmns_ra[Registrar].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_org[ServiceProvider], €cmns_pts[Actor]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[provides],
+	€owl[onClass].€cmns_ra[RegistrationService],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_ra[Registrar].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isDesignatedBy],
+	€owl[someValuesFrom].€cmns_ra[RegistrationAuthority]
+	})
+€cmns_ra[Registrar].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[registers],
+	€owl[someValuesFrom].€owl[Thing]
+	})
+€cmns_ra[Registrar].€rdfs[label].'registrar'
+-[-].€skos[definition].'role of a party that acts as a representative of a registration authority to provide registration services, including official record keeping'
+-[-].€cmns_av[adaptedFrom].{"Barron's Dictionary of Business and Economic Terms, Fifth Edition, 2012", 'ISO/IEC 11179-3:2023, Information technology - Metadata registries (MDR) - Part 3: Metamodel for registry common facilities, Fourth edition, 2023'}
+€cmns_ra[RegistrationAuthority].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_bauth[AuthorizingParty], €cmns_org[ServiceProvider]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegistrationAuthorityFor],
+	€owl[minCardinality].'0'~E
+	})
+€cmns_ra[RegistrationAuthority].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[manages],
+	€owl[onClass].€cmns_ra[Registry],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_ra[RegistrationAuthority].€rdfs[label].'registration authority'
+-[-].€skos[definition].'service provider that is officially responsible for maintaining a registry and providing registration services and/or for delegating of some or all of these roles to a registrar'
+-[-].€cmns_av[abbreviation].'RA'
+-[-].€cmns_av[adaptedFrom].'ISO/IEC 11179-3:2023, Information technology - Metadata registries (MDR) - Part 3: Metamodel for registry common facilities, Fourth edition, 2023'
+€cmns_ra[RegistrationScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[IdentificationScheme]
+-[-].€rdfs[label].'registration scheme'
+-[-].€skos[definition].'scheme for organizing information in a registry and allocating identifiers to registered items'
+-[-].€cmns_av[adaptedFrom].'ISO/IEC 11179-3:2023, Information technology - Metadata registries (MDR) - Part 3: Metamodel for registry common facilities, Fourth edition, 2023'
+€cmns_ra[RegistrationService].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_org[Service]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isProvidedBy],
+	€owl[someValuesFrom].€cmns_ra[Registrar]
+	})
+€cmns_ra[RegistrationService].€rdfs[label].'registration service'
+-[-].€skos[definition].'service provided to individuals and/or organizations for the registration of items in a registry'
+€cmns_ra[Registry].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_col[StructuredCollection], €cmns_doc[Record]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€cmns_ra[RegistryEntry],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_ra[Registry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isManagedBy],
+	€owl[someValuesFrom].€cmns_ra[RegistrationAuthority]
+	})
+€cmns_ra[Registry].€rdfs[label].'registry'
+-[-].€skos[definition].'authoritative record or collection of records relating to something'
+-[-].€cmns_av[adaptedFrom].'ISO/IEC 11179-3:2023, Information technology - Metadata registries (MDR) - Part 3: Metamodel for registry common facilities, Fourth edition, 2023'
+-[-].€cmns_av[explanatoryNote].'Electronic registries typically contain a unique identifier for each entry, so that individual records can be referenced from other documents and registries.'
+€cmns_ra[RegistryEntry].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[Constituent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isIncludedIn],
+	€owl[allValuesFrom].€cmns_ra[Registry]
+	})
+€cmns_ra[RegistryEntry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€cmns_ra[RegisteredIdentifier],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_ra[RegistryEntry].€rdfs[label].'registry entry'
+-[-].€skos[definition].'constituent of a registry that includes the details for something recorded in that registry'
+-[-].€cmns_av[adaptedFrom].'ISO/IEC 11179-3:2023, Information technology - Metadata registries (MDR) - Part 3: Metamodel for registry common facilities, Fourth edition, 2023'
+-[-].€cmns_av[explanatoryNote].'Note: From an ISO 11179 perspective, a registry item (entry) is recorded in the registry, but is not necessarily identified, named, defined, classified, registered or administered. Specific information needs to be provided for each of these categories which can be provided when the item is initially recorded, or later.'~X
+-[-].€cmns_av[synonym].'registry item'
+€cmns_ra[hasRegistrationAuthority].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasPartyRole]
+-[-].€rdfs[label].'has registration authority'
+-[-].€rdfs[range].€cmns_ra[RegistrationAuthority]
+-[-].€owl[inverseOf].€cmns_ra[isRegistrationAuthorityFor]
+-[-].€skos[definition].'indicates the registration authority for something'
+€cmns_ra[hasRegistrationDate].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasObservedDateTime]
+-[-].€rdfs[label].'has registration date'
+-[-].€rdfs[range].€cmns_dt[CombinedDateTime]
+-[-].€skos[definition].'indicates the date or date and time on which something is registered'
+€cmns_ra[isRegisteredBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasPartyRole]
+-[-].€rdfs[label].'is registered by'
+-[-].€rdfs[range].€cmns_ra[Registrar]
+-[-].€skos[definition].'indicates the registration authority or registrar that registers something'
+€cmns_ra[isRegisteredIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_doc[refersTo]
+-[-].€rdfs[label].'is registered in'
+-[-].€rdfs[range].€cmns_ra[Registry]
+-[-].€skos[definition].'indicates the registry that something is registered in'
+€cmns_ra[isRegistrationAuthorityFor].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rlcmp[isRoleIn]
+-[-].€rdfs[label].'is registration authority for'
+-[-].€rdfs[domain].€cmns_ra[RegistrationAuthority]
+-[-].€skos[definition].'indicates something (typically an identifier or code) that the registration authority issues'
+€cmns_ra[registers].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€cmns_doc[records], €cmns_rlcmp[isRoleIn]}
+-[-].€rdfs[label].'registers'
+-[-].€rdfs[domain].€cmns_ra[Registrar]
+-[-].€owl[inverseOf].€cmns_ra[isRegisteredBy]
+-[-].€skos[definition].'records something in a registry or archive'

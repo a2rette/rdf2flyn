@@ -1,0 +1,79 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/
+
+$fibo_loan_spc_stu[€_Lie]=Site.Ontology.'fibo-loan-spc-stu'~T
+$fibo_loan_spc_stu[€_Lie]='fibo-loan-spc-stu'~T.Class.{PrivateStudentLoan, RegulatedStudentLoan, StudentLoan}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-loan-ln-ln'~T.$type~T.$nom~T, $fibo_loan_ln_ln[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-be-le-lp'~T.$type~T.$nom~T, $fibo_be_le_lp[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-loan-spc-stu'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].('Student Loans Ontology'.Langue.en)
+-.€dcterms[abstract].'A loan or series of loans made for the purposes of study at some institution of learning.
+		This ontology and much of the common supporting information on loan applications are based on extensive review and input from Sallie Mae in the US and there may be other variants of student loans that are not covered here. For example in principle a student loan may be framed as a credit facility in some arrangements and as a single loan with separate payment phases in others.'~X
+-.€dcterms[license]."Copyright (c) 2015-2025 EDM Council, Inc.
+Copyright (c) 2015-2025 Object Management Group, Inc.
+		
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/LegalPersons/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/LOAN/LoansGeneral/Loans/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/LOAN/LoansSpecific/StudentLoans/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans.rdf version of the ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2015-2025 EDM Council, Inc.', 'Copyright (c) 2015-2025 Object Management Group, Inc.'}
+€fibo_loan_spc_stu[PrivateStudentLoan].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_loan_spc_stu[RegulatedStudentLoan], €fibo_loan_spc_stu[StudentLoan]}
+-[-].€rdfs[label].('private student loan'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/'~V
+-[-].€skos[definition].('student loan that is not considered a government-backed / regulated loan'.Langue.en)
+€fibo_loan_spc_stu[RegulatedStudentLoan].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_stu[StudentLoan]
+-[-].€rdfs[label].('regulated student loan'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/'~V
+-[-].€skos[definition].('student loan (1) whose lender is a government agency or instrumentality, and/or (2) that is treated uniquely due to tax regulations'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('In the United States, certain student loans survive bankruptcy and are subject to additional tax regulations that do not apply to other kinds of loans.'.Langue.en)
+€fibo_loan_spc_stu[StudentLoan].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_ln_ln[Loan]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasBorrower],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_be_le_lp[LegallyCompetentNaturalPerson]
+		})
+	})
+€fibo_loan_spc_stu[StudentLoan].€rdfs[label].('student loan'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/'~V
+-[-].€skos[definition].('loan provided for the purposes of education, allowing students and parents/guardians to borrow money for college'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Student loans may include loans for graduate and professional education. Student loans may be obtained from government institutions, from private sources such as a bank or financial institution, or from other organizations.'.Langue.en)

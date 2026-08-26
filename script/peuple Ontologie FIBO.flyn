@@ -1,0 +1,317 @@
+// genaitrix V0.73 Copyright Arnaud De Rette 2019-2026. Tous droits réservés
+
+// Module Flynn
+// crée et charge l'ontologie FIBO en batch (trop de log pour un lancement par la console d'Installation)
+// /gntrx/prive/commun/Flynn/ontology est un lien symbolique vers ...\github\rdf2flyn\flyn
+
+// lancement en Batch par la commande 	soumet_flyn.bat "Batch/rdf2flyn/peuple Ontologie FIBO.flyn" "commit" "5"	(ou soumet_flyn.sh sous Unix)
+// ou dans l'interpréteur par :
+// (Interpreteur.Maj.soumet)%{Ontologie, CheminFichier, Commit}
+//		^{Genaitrix, 'Batch/rdf2flyn/peuple Ontologie FIBO.flyn', 1}
+
+// déclarations des formats des actions pour la création
+(Ontologie.Maj.ajoute)%Ontologie{IdBocal, Titre, Description, EtatDefautEntite, Terminal_Racine}
+(PTableLigne.Srv.recherche)	%Domaine{Code_PTable, MotCle[]}
+(Partage.Maj.ajoute)%Partage{IdBocal, Domaine}
+
+
+	(Ontologie.Srv.recherche)%recherche{MotCle}				// recherche de l'ontologie FIBO
+$OntologieFIBO=^recherche{'FIBO'}:$trouve
+
+€trouve!:{														// si ontologie non trouvée, on la crée
+	// ATTENTION : l'action ci-dessous crée les tables de l'ontologie en base, ce qui déclenche un commit.
+	$OntologieFIBO=^Ontologie{admin, 'FIBO', "Financial Information Business Ontology as available online on 2026-07-29.
+All needed dependancies are loaded beforehand.
+[list*][*]Flynn/RDF/rdf-rdfs.flyn[/*]
+[*]Flynn/ontology/RDF/dc.flyn[/*]
+[*]Flynn/ontology/RDF/xsd.flyn[/*]
+[*]Flynn/ontology/RDF/dcterms.flyn[/*]
+[*]Flynn/ontology/RDF/dcam.flyn[/*]
+[*]Flynn/ontology/RDF/owl.flyn[/*]
+[*]Flynn/ontology/RDF/skos.flyn[/*]
+[*]Flynn/ontology/RDF/geo.flyn[/*]
+[*]Flynn/ontology/RDF/foaf.flyn[/*]
+[*]Flynn/ontology/OMG/*.flyn[/*]
+[*]Flynn/ontology/GLEIF/gleif-L1-data.flyn[/*]
+[*]Flynn/ontology/FIBO/*.flyn[/*]
+[/list*]
+", 'V', 'Ontology, Class, Property, Individual, Datatype'},
+
+	$DomaineCompagnie=^Domaine{'Domaine', "Compagnie"},		// partage avec les domaines Compagnie et Public
+	$DomainePublic=^Domaine{'Domaine', "Public"},
+
+	^Partage{€OntologieFIBO, €DomaineCompagnie},
+	^Partage{-, €DomainePublic}
+}
+
+// ATTENTION : rejouer les fichiers .flyn qui contiennent des blank nodes ^;{ entrainent la re-création à tord de ces noeuds
+// les fichiers doivent se trouver dans /prive/commun/Flynn/ontology/RDF 	ou dans /prive/<nomDuSite>/Flynn/ontology/RDF
+(Interpreteur.Maj.execute)%{Ontologie, CheminFichier, Commit}					// CheminFichier nécessite Flynn.Groupe.Administrateur
+						  ^{€OntologieFIBO, 'Flynn/ontology/RDF/rdf-rdfs.flyn', 1}
+						  ^{-, 'Flynn/ontology/RDF/dc.flyn', 1}
+						  ^{-, 'Flynn/ontology/RDF/xsd.flyn', 1}
+						  ^{-, 'Flynn/ontology/RDF/dcterms.flyn', 1}
+						  ^{-, 'Flynn/ontology/RDF/dcam.flyn', 1}
+						  ^{-, 'Flynn/ontology/RDF/owl.flyn', 1}
+						  ^{-, 'Flynn/ontology/RDF/skos.flyn', 1}
+						  ^{-, 'Flynn/ontology/RDF/geo.flyn', 1}
+						  ^{-, 'Flynn/ontology/RDF/foaf.flyn', 1}
+
+// --------------------------------------------- fichiers OMG
+						  ^{-, 'Flynn/ontology/OMG/SpecificationMetadata.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-av.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/LanguageRepresentation.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-abt.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-dt.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-txt.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/CountryRepresentation.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-col.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-dsg.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-mdt.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-cds.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-cls.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-cxtdsg.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-doc.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-id.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/lcc-3166-1.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-cxtid.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-lang.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-qtu.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-rlcmp.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-strcol.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/lcc-3166-2-ca.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/lcc-3166-2-gb.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/lcc-3166-2-mx.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/lcc-3166-2-us.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-loc.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-pts.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-org.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-bauth.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-ra.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-rga.flyn', 1}
+						  ^{-, 'Flynn/ontology/OMG/cmns-sfc.flyn', 1}
+
+// --------------------------------------------- fichier GLEIF
+						  ^{-, 'Flynn/ontology/GLEIF/gleif-L1-data.flyn', 1}		// fabriqué manuellement
+
+// --------------------------------------------- fichiers FIBO
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-utl-av.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-prod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-actus-acv.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-actus-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-fct-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-fct-pub.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-le-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-oac-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-plc-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ptr-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-sps-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-tr-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-bp-iss-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-bp-prc-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-cae-ce-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-cr-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-drc-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-rat-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-sbd-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-exmp-le-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-exmp-sec-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-dae-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fct-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fi-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-pas-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-aap-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-acc-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-agr-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-arr-arr.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-arr-doc.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-arr-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-dt-fd.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-dt-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-gao-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-law-cor.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-law-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-oac-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-org-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-pas-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-plc-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-pty-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-rel-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-rel-rel.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-txn-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-utl-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-ind-ei-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-ind-fx-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-ind-ind-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-ind-ir-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-ind-mkt-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-loan-ln-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-loan-reln-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-loan-spc-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-md-civx-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-md-dbtx-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-md-derx-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-md-temx-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-dbt-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-eq-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-fnd-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-sec-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-actus-act.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-bp-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-cae-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-exmp-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-acc-cur.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-agr-agr.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-arr-cls.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-arr-id.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-dt-bd.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-dt-oc.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-ind-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-loan-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-md-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-mod.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fct-bc.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-acc-4217.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-acc-csf.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-arr-lif.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-arr-rep.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-gao-obj.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-plc-adr.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-sec-sch.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-spec.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fct-bci.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-plc-uspsa.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-plc-uspsai.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-plc-vrt.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-pty-pty.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-utl-alx.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-aap-ppl.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-ind-ind-ind.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-agr-ctr.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-org-fm.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-law-lcap.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-le-lp.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-oac-ctl.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-oac-own.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-le-fbo.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fct-rga.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-arr-asmt.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-oac-oac.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-fct-fct.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-le-cb.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-le-lei.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-tr-tr.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fct-eufseind.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-arr-rt.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-plc-rp.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-oac-opty.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fct-breg.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-pas-pas.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-oac-cown.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-oac-cpty.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-sps-sps.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-pas-fpas.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fnd-pas-psch.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-oac-cctl.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ptr-ptr.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-dae-dbt.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fct-mkt.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-oac-exec.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-drc-ma.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-dae-cre.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fct-mkti.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fi-fi.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-ind-ir-ir.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-ge.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-plc-plc.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-cae-ce-act.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fi-ip.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-dbt-ex.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-sec-cls.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-caj.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-casj.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-cbj.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-ctlaj.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-easj.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-eeuj.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-mxj.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-neuj.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-saj.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-sasj.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-seasj.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-seuj.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-ukj.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-usj.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-wasj.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-weuj.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-dae-gty.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fct-fse.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fi-stl.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-ind-ei-ei.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-be-ge-euj.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fct-cafse.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fct-cra.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fct-eufse.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fct-ireg.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fct-usfse.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-pas-caa.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-ind-ei-caei.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-ind-ei-usei.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-ind-fx-fx.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-sec-bsk.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-sec-iss.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-sec-pls.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fct-cajrga.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fct-eurga.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-fbc-fct-usjrga.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-loan-ln-ln.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-dbt-dbti.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-sec-lst.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-drc-bsc.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-exmp-le-djiac.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-exmp-le-mktex.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-ind-ir-mdp.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-loan-reln-mtg.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-loan-spc-com.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-loan-spc-stu.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-dbt-pbs.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-dbt-tstd.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-eq-eq.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-sec-id.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-sec-rst.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-rtd-rtd.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-exmp-le-djiaex.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-ind-ir-cm.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-ind-mkt-bas.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-loan-spc-cns.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-loan-spc-grn.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-dbt-bnd.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-dbt-dln.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-eq-10962.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-fund-fund.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-sec-eurst.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-sec-idind.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-sec-usrst.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-drc-swp.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-sbd-sbd.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-loan-spc-crd.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-eq-dr.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-cr-cds.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-drc-opt.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-drc-str.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-drc-swpind.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-rtd-irswp.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-sbd-eqs.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-exmp-le-finst.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-sec-dbt-abs.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-actus-actm.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-drc-exo.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-drc-ff.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-drc-comm.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-drc-cur.flyn', 1}
+						  ^{-, 'Flynn/ontology/FIBO/fibo-der-drc-raw.flyn', 1}

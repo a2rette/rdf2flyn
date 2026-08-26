@@ -1,0 +1,163 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules/
+
+$fibo_fnd_pas_psch[€_Lie]=Site.Ontology.'fibo-fnd-pas-psch'~T
+$fibo_fnd_pas_psch[€_Lie]='fibo-fnd-pas-psch'~T.Class.{Payee, Payer, Payment, PaymentEvent, PaymentObligation, PaymentSchedule}
+$fibo_fnd_pas_psch[€_Lie]='fibo-fnd-pas-psch'~T.Property.{fulfillsObligation, hasPaymentAmount, hasPaymentSchedule}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-agr-agr'~T.$type~T.$nom~T, $fibo_fnd_agr_agr[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='fibo-fnd-dt-oc'~T.$type~T.$nom~T, $fibo_fnd_dt_oc[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='fibo-fnd-pas-pas'~T.$type~T.$nom~T, $fibo_fnd_pas_pas[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='fibo-fnd-law-lcap'~T.$type~T.$nom~T, $fibo_fnd_law_lcap[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='fibo-fnd-dt-fd'~T.$type~T.$nom~T, $fibo_fnd_dt_fd[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-pas-psch'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Payments and Schedules Ontology'
+-.€dcterms[abstract].'This ontology defines basic concepts such as payment, payee, payer, and payment schedule, extending the scheduling concepts from the Dates and Times module, among others.'
+-.€dcterms[license]."Copyright (c) 2013-2025 EDM Council, Inc.
+Copyright (c) 2013-2025 Object Management Group, Inc.
+		
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Agreements/Agreements/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/DatesAndTimes/Occurrences/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Law/LegalCapacity/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/ProductsAndServices/ProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/ProductsAndServices/PaymentsAndSchedules/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules.rdf version of the ontology was modified to replace hasConstituent with hasMember for better semantic consistency (FND-396).', "The https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules.rdf version of this ontology was modified per the FIBO 2.0 RFC to make hasPaymentAmount a child of hasMonetaryAmount and move hasObligation and isObligationOf to Agreements.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules.rdf version of this ontology was modified per the issue resolutions identified in the FIBO FND 1.1 RTF report to replace MoneyAmount with MonetaryAmount.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules.rdf version of this ontology was modified to clean up the definition and augment the restrictions on payment obligation to include the payee.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules.rdf version of this ontology was modified to eliminate deprecated elements.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules.rdf version of this ontology was modified to eliminate remaining circular references.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules.rdf version of this ontology was modified to fix spelling errors.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules.rdf version of this ontology was modified to normalize properties related to payment obligations (DER-55).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules.rdf version of this ontology was modified to revise payments to better support loan requirements and eliminate duplication of concepts in LCC.', "The https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2013-2025 EDM Council, Inc.', 'Copyright (c) 2013-2025 Object Management Group, Inc.'}
+€fibo_fnd_pas_psch[Payee].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_agr[Obligee]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[someValuesFrom].€fibo_fnd_pas_psch[PaymentObligation]
+		})
+	})
+€fibo_fnd_pas_psch[Payee].€rdfs[label].'payee'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules/'~V
+-[-].€skos[definition].'a party to whom a debt should be paid, or to whose order a bill of exchange, note, or check is made payable, or who receives or will receive a payment from a payer in partial or complete fulfillment of an obligation'
+€fibo_fnd_pas_psch[Payer].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_agr[Obligor]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_agr[hasObligation],
+	€owl[allValuesFrom].€fibo_fnd_pas_psch[PaymentObligation]
+	})
+€fibo_fnd_pas_psch[Payer].€rdfs[label].'payer'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules/'~V
+-[-].€skos[definition].'a party who pays a bill or fees, or who makes payments to a payee in partial or complete fulfillment of an obligation'
+€fibo_fnd_pas_psch[Payment].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[Occurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_pas_psch[hasPaymentAmount],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[MonetaryAmount]
+	})
+€fibo_fnd_pas_psch[Payment].€rdfs[label].'payment'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules/'~V
+-[-].€skos[definition].'delivery of money in fulfillment of an obligation, such as to satisfy a claim or debt'
+€fibo_fnd_pas_psch[PaymentEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pas_pas[TransactionEvent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[involves],
+	€owl[onClass].€fibo_fnd_pas_psch[Payment],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_pas_psch[PaymentEvent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[onClass].€fibo_fnd_pas_psch[PaymentObligation],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_pas_psch[PaymentEvent].€rdfs[label].'payment event'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules/'~V
+-[-].€skos[definition].'an event that involves delivery of money in fulfillment of an obligation'
+€fibo_fnd_pas_psch[PaymentObligation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_agr_agr[Commitment], €fibo_fnd_law_lcap[Duty]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isConferredBy],
+	€owl[allValuesFrom].€fibo_fnd_agr_ctr[Contract]
+	})
+€fibo_fnd_pas_psch[PaymentObligation].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_agr[isObligationOf],
+	€owl[someValuesFrom].€fibo_fnd_pas_psch[Payer]
+	})
+€fibo_fnd_pas_psch[PaymentObligation].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[hasPartyRole],
+	€owl[someValuesFrom].€fibo_fnd_pas_psch[Payee]
+	})
+€fibo_fnd_pas_psch[PaymentObligation].€rdfs[label].'payment obligation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules/'~V
+-[-].€skos[definition].'legally enforceable duty to pay a sum of money according to the terms stated in a contract'
+-[-].€skos[example].'the duty of a borrower to repay a loan, related to the legal right of a lender to enforce payment'
+€fibo_fnd_pas_psch[PaymentSchedule].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_fd[Schedule]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_fnd_pas_psch[Payment]
+	})
+€fibo_fnd_pas_psch[PaymentSchedule].€rdfs[label].'payment schedule'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules/'~V
+-[-].€skos[definition].'schedule for delivery of money in fulfillment of an obligation'
+-[-].€skos[example].'Examples include coupon payment, loan payment, and interest payment schedules, among others.'
+€fibo_fnd_pas_psch[fulfillsObligation].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'fulfills obligation'
+-[-].€rdfs[domain].€fibo_fnd_pas_psch[Payment]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules/'~V
+-[-].€rdfs[range].€fibo_fnd_pas_psch[PaymentObligation]
+-[-].€skos[definition].'satisfies a requirement for payment of some claim, debt, or other obligation'
+€fibo_fnd_pas_psch[hasPaymentAmount].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].'has payment amount'
+-[-].€rdfs[domain].€fibo_fnd_pas_psch[Payment]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].'specifies the amount of money involved in a payment'
+€fibo_fnd_pas_psch[hasPaymentSchedule].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_dt_fd[hasSchedule]
+-[-].€rdfs[label].'has payment schedule'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules/'~V
+-[-].€rdfs[range].€fibo_fnd_pas_psch[PaymentSchedule]
+-[-].€skos[definition].'specifies the schedule for fulfillment of an obligation'

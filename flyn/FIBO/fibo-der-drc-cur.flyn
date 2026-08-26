@@ -1,0 +1,213 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/
+
+$fibo_der_drc_cur[€_Lie]=Site.Ontology.'fibo-der-drc-cur'~T
+$fibo_der_drc_cur[€_Lie]='fibo-der-drc-cur'~T.Class.{CurrencyDerivative, CurrencyForward, CurrencyForwardOutright, CurrencyOption, CurrencySpotContract, CurrencySpotForwardSwap, CurrencySwap, CurrencyVolatilityOption, ForeignExchangeMasterAgreement, ForeignExchangeSettlementNettingProvision}
+$fibo_der_drc_cur[€_Lie]='fibo-der-drc-cur'~T.Property.{hasForwardExchangeRate, hasSpotExchangeRate}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+{$id='fibo-ind-fx-fx'~T.$type~T.$nom~T, $fibo_ind_fx_fx[€nom]=€id}
+{$id='fibo-be-fct-pub'~T.$type~T.$nom~T, $fibo_be_fct_pub[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-fbc-fct-mkt'~T.$type~T.$nom~T, $fibo_fbc_fct_mkt[€nom]=€id}
+{$id='fibo-der-drc-ff'~T.$type~T.$nom~T, $fibo_der_drc_ff[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-der-drc-opt'~T.$type~T.$nom~T, $fibo_der_drc_opt[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-der-drc-swp'~T.$type~T.$nom~T, $fibo_der_drc_swp[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-der-drc-cur'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].('Currency Contracts Ontology'.Langue.en)
+-.€dcterms[abstract].'This ontology defines concepts common to currency spot contracts and foreign exchange derivatives (forwards, options and swaps).'
+-.€dcterms[license]."Copyright (c) 2015-2025 EDM Council, Inc.
+Copyright (c) 2015-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/Publishers/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/DerivativesBasics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/FuturesAndForwards/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/Options/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/Swaps/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/Markets/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/ForeignExchange/ForeignExchange/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/CurrencyContracts/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts.rdf version of this ontology was modified to add foreign exchange master agreement and the related netting provision (DER-55a).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts.rdf version of this ontology was modified to clean up long time deprecated items (FND-399).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts.rdf version of this ontology was modified to eliminate a reference to a deprecated property.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts.rdf version of this ontology was modified to move properties related to buying and selling currency to a higher level in the ontology, to be available on all currency instruments (DER-143).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts.rdf version of this ontology was modified to simplify and refine definitions related to underliers (DER-112).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts.rdf version of this ontology was modified to simplify the currency derivative class hierarchy (DER-126).', "The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary, to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate, and to move the definition of an underlier and the related property, has underlier, to financial instruments so that these concepts are also available for use in relation to pool-backed securities."~X, 'The https://spec.edmcouncil.org/fibo/ontology/DerivativesContracts/CurrencyContracts/ version of this ontology was modified to reflect the addition of the concept of a rates swap and the corresponding rate-based leg to the Swaps ontology, as well as the concept of a spot forward currency swap, to facilitate mapping to the CFI standard.'~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2015-2025 EDM Council, Inc.', 'Copyright (c) 2015-2025 Object Management Group, Inc.'}
+€fibo_der_drc_cur[CurrencyDerivative].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fi_fi[CurrencyInstrument], €fibo_fbc_fi_fi[DerivativeInstrument]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_ind_fx_fx[hasExchangeRateQuotationSource],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_be_fct_pub[Publisher], €fibo_fbc_pas_fpas[FinancialServiceProvider], €fibo_fbc_fct_mkt[Exchange]}
+		})
+	})
+€fibo_der_drc_cur[CurrencyDerivative].€rdfs[label].('currency derivative'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/'~V
+-[-].€skos[definition].('agreement to deliver and settle a given amount of money in one currency, in exchange for a given amount in another currency at an agreed rate of exchange'.Langue.en)
+-[-].€cmns_av[abbreviation].('FX derivative'.Langue.en)
+-[-].€cmns_av[synonym].{('foreign exchange derivative'.Langue.en), ('forex derivative'.Langue.en)}
+€fibo_der_drc_cur[CurrencyForward].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_cur[CurrencyDerivative], €fibo_der_drc_ff[Forward]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_cur[hasForwardExchangeRate],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[ExchangeRate]
+	})
+€fibo_der_drc_cur[CurrencyForward].€rdfs[label].('currency forward'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/'~V
+-[-].€skos[definition].('agreement to deliver and settle a given amount of money in one currency, in exchange for a given amount in another currency, at an agreed date in the future and at an agreed rate of exchange'.Langue.en)
+-[-].€cmns_av[synonym].{('FX forward'.Langue.en), ('foreign exchange forward'.Langue.en)}
+€fibo_der_drc_cur[CurrencyForwardOutright].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_cur[CurrencyForward]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasPart],
+	€owl[someValuesFrom].€fibo_der_drc_cur[CurrencySpotContract]
+	})
+€fibo_der_drc_cur[CurrencyForwardOutright].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasPart],
+	€owl[someValuesFrom].€fibo_der_drc_cur[CurrencySwap]
+	})
+€fibo_der_drc_cur[CurrencyForwardOutright].€rdfs[label].('currency forward outright'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/'~V
+-[-].€skos[definition].('forward contract in a foreign exchange market that locks in the price at which an entity must buy or sell a currency on a future date'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The holders of a currency forward are obligated to buy or sell the currency at a specified price, at a specified quantity and on a specified future date. These contracts cannot be transferred. Jan 10 Review Notes Outright Forward is the term for the professional markets. Spot + Swap where Swap is 2 simultaneous transactions.'~X.Langue.en)
+-[-].€cmns_av[synonym].{('forward outright'.Langue.en), ('outright forward currency transaction'.Langue.en)}
+€fibo_der_drc_cur[CurrencyOption].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_cur[CurrencyDerivative], €fibo_der_drc_opt[VanillaOption]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_opt[hasStrikeRate],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[ExchangeRate]
+	})
+€fibo_der_drc_cur[CurrencyOption].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[onClass].€fibo_ind_fx_fx[CurrencySpotBuyRate],
+		€owl[minQualifiedCardinality].'0'~E
+		})
+	})
+€fibo_der_drc_cur[CurrencyOption].€rdfs[label].('currency option'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/'~V
+-[-].€skos[definition].('option giving the buyer (holder) the right, but not the obligation, to buy or sell currency at a specified exchange rate during a specified period of time'.Langue.en)
+-[-].€cmns_av[abbreviation].('FX option'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('For this right, a premium is paid to the broker, which will vary depending on the number of contracts purchased. Currency options are one of the best ways for corporations or individuals to hedge against adverse movements in exchange rates. Investors can hedge against foreign currency risk by purchasing a currency option put or call. For example, assume that an investor believes that the USD/EUR rate is going to increase from 0.80 to 0.90 (meaning that it will become more expensive for a European investor to buy U.S dollars). In this case, the investor would want to buy a call option on USD/EUR so that he or she could stand to gain from an increase in the exchange rate (or the USD rise).'~X.Langue.en)
+-[-].€cmns_av[synonym].{('foreign exchange option'.Langue.en), ('forex option'.Langue.en)}
+€fibo_der_drc_cur[CurrencySpotContract].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fi_fi[CurrencyInstrument], €fibo_fbc_fi_fi[SpotContract]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_cur[hasSpotExchangeRate],
+	€owl[someValuesFrom].€fibo_ind_fx_fx[QuotedExchangeRate]
+	})
+€fibo_der_drc_cur[CurrencySpotContract].€rdfs[label].('currency spot contract'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/'~V
+-[-].€skos[definition].('foreign-exchange contract for immediate delivery'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Spot rates represent the price that a buyer expects to pay for a foreign currency in another currency at the time of the quote. Though the spot exchange rate is said to be settled immediately, the globally accepted settlement cycle for foreign-exchange contracts is two days. Foreign-exchange contracts are therefore settled on the second day after the day the deal is made.'~X.Langue.en)
+-[-].€cmns_av[synonym].('foreign exchange spot contract'.Langue.en)
+€fibo_der_drc_cur[CurrencySpotForwardSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_cur[CurrencySwap]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_swp[hasLeg],
+	€owl[someValuesFrom].€fibo_der_drc_cur[CurrencySpotContract]
+	})
+€fibo_der_drc_cur[CurrencySpotForwardSwap].€rdfs[label].('currency spot forward swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/'~V
+-[-].€skos[definition].('foreign exchange agreement between two parties involving an exchange of two currencies at agreed fixed rates: a) on the spot settlement date and b) a reverse exchange on a later specified date'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fifth edition, 2021-06-15'.Langue.en)
+€fibo_der_drc_cur[CurrencySwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_cur[CurrencyDerivative], €fibo_der_drc_swp[Swap]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_swp[hasLeg],
+	€owl[someValuesFrom].€fibo_der_drc_cur[CurrencyForward]
+	})
+€fibo_der_drc_cur[CurrencySwap].€rdfs[label].('currency swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/'~V
+-[-].€skos[definition].('foreign exchange agreement between two parties to exchange a given amount of one currency for another currency for spot delivery or for forward delivery at an agreed rate after a specified period of time'.Langue.en)
+-[-].€skos[note].("In the case of a 'forward-forward' swap, both legs will be of type CurrencyFoward.".Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fifth edition, 2021-06-15'.Langue.en)
+€fibo_der_drc_cur[CurrencyVolatilityOption].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_cur[CurrencyOption]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_ind_fx_fx[CurrencySpotVolatility]
+		})
+	})
+€fibo_der_drc_cur[CurrencyVolatilityOption].€rdfs[label].('currency volatility option'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/'~V
+-[-].€skos[definition].('currency option whose underlying asset is based on the volatility of a foreign exchange rate'.Langue.en)
+€fibo_der_drc_cur[ForeignExchangeMasterAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[MasterAgreement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractualElement],
+	€owl[someValuesFrom].€fibo_der_drc_cur[ForeignExchangeSettlementNettingProvision]
+	})
+€fibo_der_drc_cur[ForeignExchangeMasterAgreement].€rdfs[label].('foreign exchange master agreement'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/'~V
+-[-].€rdfs[seeAlso].'https://www.newyorkfed.org/medialibrary/microsites/fxc/files/guidefx.pdf'~V
+-[-].€skos[definition].('product-specific master agreement intended to reflect best market practice and to provide a standard agreement for participants in the foreign exchange markets'.Langue.en)
+-[-].€cmns_av[explanatoryNote].{('The Foreign Exchange Committee of the Federal Reserve Bank of New York has approved and authorized publication of the Foreign Exchange and Options Master Agreement to cover foreign exchange spot and forward transactions as well as currency options.'.Langue.en), ("The International Foreign Exchange Master Agreement (IFEMA) was published jointly by the British Bankers' Association and The Foreign Exchange Committee of the Federal Reserve Bank of New York in 1993 (an amended version was published in 1995). Foreign exchange settlement netting provisions are specified in such master agreements."~X.Langue.en)}
+-[-].€cmns_av[synonym].'FX master agreement'
+€fibo_der_drc_cur[ForeignExchangeSettlementNettingProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[SettlementNettingProvision]
+-[-].€rdfs[label].('foreign exchange settlement netting provision'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/'~V
+-[-].€rdfs[seeAlso].'https://www.newyorkfed.org/medialibrary/microsites/fxc/files/guidefx.pdf'~V
+-[-].€skos[definition].('settlement netting provision that is specific to foreign exchange contracts'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Foreign exchange settlement netting, if between two counterparties, which is also referred to as bilateral settlement netting in this case, can take one of two forms, payment netting or novation netting. Often, one of these two methods will be found in combination with close-out netting in master agreements between trading counterparties. Close-out netting, as distinct from payment or novation netting, provides for contract liquidation procedures in the event that one of the parties defaults under a contract or become bankrupt. Payment and novation netting describe the day-to-day processes of calculating and paying net amounts.'~X.Langue.en)
+-[-].€cmns_av[synonym].'FX settlement netting provision'
+€fibo_der_drc_cur[hasForwardExchangeRate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[hasQuantityValue]
+-[-].€rdfs[label].('has forward exchange rate'.Langue.en)
+-[-].€rdfs[domain].€fibo_der_drc_cur[CurrencyForward]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[ExchangeRate]
+-[-].€skos[definition].('rate of exchange between two currencies as specified in a forward contract'.Langue.en)
+€fibo_der_drc_cur[hasSpotExchangeRate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_ind_fx_fx[hasQuotedExchangeRate]
+-[-].€rdfs[label].('has spot exchange rate'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/'~V
+-[-].€rdfs[range].€fibo_ind_fx_fx[QuotedExchangeRate]
+-[-].€skos[definition].('rate of exchange between two currencies as specified as of some date and time as quoted by a specific source, typically for a spot contract'.Langue.en)
+€fibo_der_drc_ff[CurrencyFuture].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_cur[CurrencyDerivative]

@@ -1,0 +1,71 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/CAE/MetadataCAE/
+
+$fibo_cae_mod[€_Lie]=Site.Ontology.'fibo-cae-mod'~T
+$fibo_cae_mod[€_Lie]='fibo-cae-mod'~T.Individual.{CAEDomain}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='fibo-cae-ce-mod'~T.$type~T.$nom~T, $fibo_cae_ce_mod[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-cae-mod'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Metadata about the FIBO Corporate Actions and Events (CAE) Domain'
+-.€dcterms[abstract].'The Corporate Actions and Events (CAE) domain covers events and actions that may occur during the life of a security, ranging from announcements regarding stock offerings, splits, dividends and so forth, as well as more general business events that are relevant to investors and regulators alike.'~X
+-.€dcterms[issued].'2018-08-27T18:00:00'~S
+-.€dcterms[license]."Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2018-2026 Object Management Group
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€dcterms[modified].'2026-04-15T18:00:00'~S
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/CAE/CorporateEvents/MetadataCAECorporateEvents/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/CAE/MetadataCAE/'~V
+-.€cmns_av[copyright].{'Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.', 'Copyright (c) 2018-2026 Object Management Group'}
+€fibo_cae_mod[CAEDomain].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_utl_av[Module]}
+-[-].€rdfs[label].'corporate actions and events domain'
+-[-].€dcterms[abstract].'The Corporate Actions and Events (CAE) domain covers events and actions that may occur during the life of a security, ranging from announcements regarding stock offerings, splits, dividends and so forth, as well as more general business events that are relevant to investors and regulators alike.'~X
+-[-].€dcterms[contributor].{'Adaptive Analytics, Inc.', 'Bank of New York Mellon', 'Bloomberg LP', 'Bureau of Economic Analysis (BEA, US Department of Commerce)', 'Bureau of Labor Statistics (BLS, US Department of Commerce)', 'Census Bureau (US Department of Commerce)', 'Citigroup', 'Dassault Systemes/No Magic', 'Deutsche Bank', 'Federal Reserve Bank of Kansas City', 'HP Enterprise / Mphasis', 'Intuitive Technology Partners, Inc.', 'John F. Gemski', 'John F. Tierney', 'Nordea Bank AB', 'Office of Financial Research (OFR), U.S. Department of the Treasury', 'Pinnacle Bank (Morgan Hill, California)', 'State Street Bank and Trust', 'Statistics Canada', 'Tahoe Blue Ltd', 'Thematix Partners, LLC', 'Wells Fargo Bank, N. A.', 'agnos.ai UK Ltd'}
+-[-].€dcterms[hasPart].€fibo_cae_ce_mod[CorporateEventsModule]
+-[-].€dcterms[issued].'2018-08-27T18:00:00'~S
+-[-].€dcterms[license]."Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2018-2026 Object Management Group
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-[-].€dcterms[modified].'2026-04-15T18:00:00'~S
+-[-].€dcterms[title].{'FIBO CAE Domain', 'Financial Industry Business Ontology (FIBO) Corporate Actions and Events (CAE) Domain'}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/CAE/MetadataCAE/'~V
+-[-].€rdfs[seeAlso].'https://spec.edmcouncil.org/fibo/'~V
+-[-].€skos[altLabel].'Corporate Actions and Events (CAE)'
+-[-].€cmns_av[copyright].{'Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.', 'Copyright (c) 2018-2026 Object Management Group'}

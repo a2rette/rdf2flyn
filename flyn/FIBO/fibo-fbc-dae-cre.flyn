@@ -1,0 +1,284 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/
+
+$fibo_fbc_dae_cre[€_Lie]=Site.Ontology.'fibo-fbc-dae-cre'~T
+$fibo_fbc_dae_cre[€_Lie]='fibo-fbc-dae-cre'~T.Class.{Bankruptcy, CreditEvent, CrossDefaultProvision, DefaultEvent, DistressedRatingsDowngrade, Downgrade, EntitySpecificCreditEvent, FailureToPay, FailureToPayInterest, FailureToPayPrincipal, FilingForBankruptcy, HardCreditEvent, InstallmentDefault, InterestObligationInLightOfDefault, MaturityExtension, Moratorium, ObligationAcceleration, ObligationDefault, ObligationRestructuring, ObligationSpecificCreditEvent, Repudiation, SoftCreditEvent, WriteDown}
+$fibo_fbc_dae_cre[€_Lie]='fibo-fbc-dae-cre'~T.Property.{hasDefaultInterestCompoundingBasis, hasDefaultThresholdAmount, hasGracePeriod, involvesMultipleEvents, isDefaultInterestApplicable, isGracePeriodExtendable}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-dt-oc'~T.$type~T.$nom~T, $fibo_fnd_dt_oc[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-fnd-law-lcap'~T.$type~T.$nom~T, $fibo_fnd_law_lcap[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-fnd-pas-psch'~T.$type~T.$nom~T, $fibo_fnd_pas_psch[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fbc-dae-cre'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].('Credit Events Ontology'.Langue.en)
+-.€dcterms[abstract].'This ontology defines a range of credit events, that is events in which some payment or payments are not made. These include credit events relating to a specific debt obligation and events relating to the business entity as a whole. 
+		Note: the events defined herein are primarily business rather than consumer oriented, and are specified fairly generally. Many credit events are jurisdiction-specific, such as Chapter 11 restructuring and Chapter 7 bankruptcy in the United States. This ontology is designed to facilitate jurisdiction and instrument-specific extensions as needed.'~X
+-.€dcterms[license]."Copyright (c) 2013-2025 EDM Council, Inc.
+Copyright (c) 2013-2025 Object Management Group, Inc.
+		
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/Occurrences/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Law/LegalCapacity/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/ProductsAndServices/PaymentsAndSchedules/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/CreditEvents/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', "The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents.rdf version of this ontology was modified to add the currency pertinent to a credit agreement (DER-55).', "The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents.rdf version of this ontology was modified to move the property, 'is conferred on' to the Legal Capacity ontology and to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents.rdf version of this ontology was revised to address text formatting issues uncovered by hygiene testing.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents.rdf version of this ontology was revised to augment the definition of obligation-specific event with an optional default threshold to better support credit default swaps.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents.rdf version of this ontology was revised to move a restriction involving breach of covenant from credit event, since not all credit events involve breaches, to default event, and loosen the constraint since a breach depends on the contract.'~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2018-2025 EDM Council, Inc.', 'Copyright (c) 2020-2025 Object Management Group, Inc.'}
+€fibo_fbc_dae_cre[Bankruptcy].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[EntitySpecificCreditEvent]
+-[-].€rdfs[label].('bankruptcy'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('credit event involving a change in state or condition in which a party becomes insolvent'.Langue.en)
+-[-].€cmns_av[adaptedFrom].{"Barron's Dictionary of Banking Terms, Sixth Edition, 2012", 'https://thelawdictionary.org/bankruptcy/'~V}
+€fibo_fbc_dae_cre[CreditEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[Occurrence]
+-[-].€rdfs[label].('credit event'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].("event signifying a sudden change in credit standing, such as bankruptcy or a violation of a bond indenture or loan agreement, that raises doubts about the party's ability to meet current or future obligations".Langue.en)
+€fibo_fbc_dae_cre[CrossDefaultProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ConditionPrecedent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_cre[hasDefaultThresholdAmount],
+	€owl[onClass].€fibo_fnd_acc_cur[MonetaryAmount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_cre[CrossDefaultProvision].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[CreditAgreement]
+	})
+€fibo_fbc_dae_cre[CrossDefaultProvision].€rdfs[label].('cross default provision'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].'contract provision that triggers a default under one contract if the borrower defaults on another related obligation'
+-[-].€cmns_av[explanatoryNote].'Cross default provisions are commonly found in loans, bond indentures, syndicated loans, and other instruments such as certain master agreements (e.g., derivatives transactions master agreements).'
+€fibo_fbc_dae_cre[DefaultEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[ObligationSpecificCreditEvent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[onClass].€fibo_fnd_agr_ctr[BreachOfCovenant],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_cre[DefaultEvent].€rdfs[label].('default event'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('credit event representing a failure to meet a contractual obligation, such as failure to repay a debt including interest or principal on a loan or security'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("A default can occur when a borrower is unable to make timely payments, misses payments, or avoids or stops making payments, typically with respect to a single transaction. A default has adverse effects on the borrower's credit and ability to borrow in the future, and allows the creditor to demand immediate repayment of the obligation in full."~X.Langue.en)
+€fibo_fbc_dae_cre[DistressedRatingsDowngrade].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[Downgrade]
+-[-].€rdfs[label].('distressed ratings downgrade'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('credit event triggered when the credit rating of an obligation is downgraded to a distressed debt level'.Langue.en)
+€fibo_fbc_dae_cre[Downgrade].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[CreditEvent]
+-[-].€rdfs[label].('downgrade'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('credit event triggered when the credit rating of a party or obligation is lowered'.Langue.en)
+-[-].€skos[example].("On October 17, 2013, Dagong Global Credit Rating downgraded the United States from A to A- and maintained a negative outlook on the country's credit.".Langue.en)
+€fibo_fbc_dae_cre[EntitySpecificCreditEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[CreditEvent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€cmns_org[LegalPerson]
+	})
+€fibo_fbc_dae_cre[EntitySpecificCreditEvent].€rdfs[label].('entity-specific credit event'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('credit event that applies to a given legal person'.Langue.en)
+€fibo_fbc_dae_cre[FailureToPay].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[DefaultEvent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_cre[hasGracePeriod],
+	€owl[onClass].€cmns_dt[DatePeriod],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€fibo_fbc_dae_cre[FailureToPay].€rdfs[label].('failure to pay'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('default event that is triggered following any applicable grace period in which a payment obligation is missed'.Langue.en)
+€fibo_fbc_dae_cre[FailureToPayInterest].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[FailureToPay]
+-[-].€rdfs[label].('failure to pay interest'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('default event that where either an expected interest payment is missed altogether or the amount paid is less than the required amount'.Langue.en)
+€fibo_fbc_dae_cre[FailureToPayPrincipal].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[FailureToPay]
+-[-].€rdfs[label].('failure to pay principal'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('default event that where either an expected principal payment is missed altogether or the amount paid is less than the required amount'.Langue.en)
+€fibo_fbc_dae_cre[FilingForBankruptcy].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[EntitySpecificCreditEvent]
+-[-].€rdfs[label].('filing for bankruptcy'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('credit event that involves a request to a court to be recognized as bankrupt'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("The bankruptcy process is initiated via a petition filed by the debtor or on behalf of creditors. The debtor's assets may be used to repay a portion of outstanding debt as specified by the court or a court-appointed individual.".Langue.en)
+€fibo_fbc_dae_cre[HardCreditEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[DefaultEvent]
+-[-].€rdfs[label].('hard credit event'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('default event that is not repairable'.Langue.en)
+€fibo_fbc_dae_cre[InstallmentDefault].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[DefaultEvent]
+-[-].€rdfs[label].('installment default'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('default event involving non-payment of several installment payments as scheduled in the terms of the agreement, or non-payment of a call by the beneficial owner'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The latter may result in a court action by the issuer or the sale of the securities to recover costs and/or a forfeit of partially paid securities.'.Langue.en)
+€fibo_fbc_dae_cre[InterestObligationInLightOfDefault].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_law_lcap[ContingentObligation], €fibo_fnd_law_lcap[ContractualObligation]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_cre[hasDefaultInterestCompoundingBasis],
+	€owl[onClass].€cmns_dt[DatePeriod],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€fibo_fbc_dae_cre[InterestObligationInLightOfDefault].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_cre[isDefaultInterestApplicable],
+	€owl[maxQualifiedCardinality].'1'~E,
+	€owl[onDataRange].€xsd[boolean]
+	})
+€fibo_fbc_dae_cre[InterestObligationInLightOfDefault].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isMandatedBy],
+	€owl[someValuesFrom].€fibo_fnd_pas_psch[PaymentObligation],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fbc_dae_dbt[CreditAgreement], €fibo_fnd_pas_psch[PaymentObligation]}
+		})
+	})
+€fibo_fbc_dae_cre[InterestObligationInLightOfDefault].€rdfs[label].('interest obligation in light of default'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('obligation in respect of default(s) in the performance of any payment obligation'.Langue.en)
+-[-].€skos[example].('Prior to the occurrence or effective designation of an early termination date in respect of the relevant transaction, a party that defaults in the performance of any payment obligation will, to the extent permitted by law (and in the case of an ISDA Master Agreement is subject to Section 6(c)), be required to pay interest (before as well as after judgment) on the overdue amount to the other party on demand in the same currency as such overdue amount, for the period from (and including) the original due date for payment to (but excluding) the date of actual payment, at the default rate. Such interest will be calculated on the basis of daily compounding and the actual number of days elapsed.'~X.Langue.en)
+€fibo_fbc_dae_cre[MaturityExtension].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[ObligationSpecificCreditEvent]
+-[-].€rdfs[label].('maturity extension'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('credit event involving extension of payments beyond the original maturity date of the obligation'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("As stipulated in the terms and conditions for a bond, for example, the issuer or the bondholder may prolong the maturity date. After extension, the security may differ from original issue (new rate or maturity date). May be subject to bondholder's approval."~X.Langue.en)
+€fibo_fbc_dae_cre[Moratorium].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[EntitySpecificCreditEvent]
+-[-].€rdfs[label].('moratorium'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('entity-specific credit event involving a temporary suspension of payments until related issues are resolved'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('A moratorium may be a legally-mandated hiatus in debt collection as a part of a bankruptcy process.'.Langue.en)
+€fibo_fbc_dae_cre[ObligationAcceleration].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[ObligationSpecificCreditEvent]
+-[-].€rdfs[label].('obligation acceleration'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].("credit event triggered when one or more reference obligations become immediately due and payable as a result of a default or covenant breach on the reference entity's other debt instruments, subject to a materiality threshold".Langue.en)
+€fibo_fbc_dae_cre[ObligationDefault].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_dae_cre[DefaultEvent], €fibo_fbc_dae_cre[ObligationSpecificCreditEvent]}
+-[-].€rdfs[label].('obligation default'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('credit event triggered as a result of an obligation-specific default'.Langue.en)
+€fibo_fbc_dae_cre[ObligationRestructuring].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[ObligationSpecificCreditEvent]
+-[-].€rdfs[label].('obligation restructuring'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('credit event that materially impacts an obligation, such as an interest rate reduction, principal reduction, deferral of interest or principal, change in priority ranking, or change in currency or composition of payment'.Langue.en)
+€fibo_fbc_dae_cre[ObligationSpecificCreditEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[CreditEvent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_cre[hasDefaultThresholdAmount],
+	€owl[onClass].€fibo_fnd_acc_cur[MonetaryAmount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_cre[ObligationSpecificCreditEvent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[CreditAgreement]
+	})
+€fibo_fbc_dae_cre[ObligationSpecificCreditEvent].€rdfs[label].('obligation-specific credit event'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('credit event that relates to an individual credit agreement or debt instrument (reference obligation)'.Langue.en)
+€fibo_fbc_dae_cre[Repudiation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[ObligationSpecificCreditEvent]
+-[-].€rdfs[label].('repudiation'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('credit event involving the refusal to honor the terms of a contract'.Langue.en)
+€fibo_fbc_dae_cre[SoftCreditEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[DefaultEvent]
+-[-].€rdfs[label].('soft credit event'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€owl[disjointWith].€fibo_fbc_dae_cre[HardCreditEvent]
+-[-].€skos[definition].('default event that is repairable'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('If the default is not repaired within a grace period, then a failure to repair (failure to pay) credit event is triggered, potentially as a hard default.'.Langue.en)
+€fibo_fbc_dae_cre[WriteDown].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_cre[ObligationSpecificCreditEvent]
+-[-].€rdfs[label].('write-down'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€skos[definition].('obligation-specific credit event whereby the book value of the obligation, such as the outstanding principal amount, is reduced'.Langue.en)
+€fibo_fbc_dae_cre[hasDefaultInterestCompoundingBasis].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDatePeriod]
+-[-].€rdfs[label].('has default interest compounding basis'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_dae_cre[InterestObligationInLightOfDefault]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€rdfs[range].€cmns_dt[DatePeriod]
+-[-].€skos[definition].('indicates the basis on which default interest is to be calculated, as a period of time'.Langue.en)
+€fibo_fbc_dae_cre[hasDefaultThresholdAmount].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].('has default threshold amount'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].('specifies an amount of money that triggers a failure to pay, repudiation/moratorium or restructuring event'.Langue.en)
+€fibo_fbc_dae_cre[hasGracePeriod].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDatePeriod]
+-[-].€rdfs[label].('has grace period'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€rdfs[range].€cmns_dt[DatePeriod]
+-[-].€skos[definition].('window following any payment due date during which a party must fulfill its obligations before a failure to pay credit event occurs'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Note that this may be a period denominated in business days or calendar days.'.Langue.en)
+€fibo_fbc_dae_cre[involvesMultipleEvents].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].('involves multiple events'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_dae_cre[ObligationRestructuring]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].('indicates that the restructuring spans more than one credit event'.Langue.en)
+€fibo_fbc_dae_cre[isDefaultInterestApplicable].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].('is default interest applicable'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_dae_cre[InterestObligationInLightOfDefault]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].('indicates whether a party that defaults in the performance of any payment obligation is, to the extent permitted by law and the applicable agreement, required to pay interest (before as well as after judgment) on the overdue amount to the other party on demand in the same currency as such overdue amount, for the period from (and including) the original due date for payment to (but excluding) the date of actual payment'~X.Langue.en)
+€fibo_fbc_dae_cre[isGracePeriodExtendable].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].('is grace period extendable'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].('indicates whether or not the grace period may be extended, which may be jurisdiction specific'.Langue.en)

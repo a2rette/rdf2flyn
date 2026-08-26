@@ -1,0 +1,347 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/
+
+$fibo_be_ge_seuj[€_Lie]=Site.Ontology.'fibo-be-ge-seuj'~T
+$fibo_be_ge_seuj[€_Lie]='fibo-be-ge-seuj'~T.Individual.{AlbanianEntity, AndorranEntity, BosnianAndHerzegovinianEntity, CroatianEntity, GovernmentOfMontenegro, GovernmentOfTheFederationOfBosniaAndHerzegovina, GovernmentOfTheHellenicRepublic, GovernmentOfTheHolySee, GovernmentOfTheKingdomOfSpain, GovernmentOfThePortugueseRepublic, GovernmentOfThePrincipalityOfAndorra, GovernmentOfTheRepublicOfAlbania, GovernmentOfTheRepublicOfCroatia, GovernmentOfTheRepublicOfItaly, GovernmentOfTheRepublicOfMalta, GovernmentOfTheRepublicOfNorthMacedonia, GovernmentOfTheRepublicOfSanMarino, GovernmentOfTheRepublicOfSerbia, GovernmentOfTheRepublicOfSlovenia, GreekEntity, HolySeeEntity, ItalianEntity, JurisdictionOfAlbania, JurisdictionOfAndorra, JurisdictionOfBosniaAndHerzegovina, JurisdictionOfCroatia, JurisdictionOfGreece, JurisdictionOfItaly, JurisdictionOfMalta, JurisdictionOfMontenegro, JurisdictionOfNorthMacedonia, JurisdictionOfPortugal, JurisdictionOfSanMarino, JurisdictionOfSerbia, JurisdictionOfSlovenia, JurisdictionOfSpain, JurisdictionOfTheHolySee, MalteseEntity, MontenegrinEntity, NorthMacedonianEntity, PortugueseEntity, SammarineseEntity, SerbianEntity, SloveneEntity, SpanishEntity}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-ge-seuj'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Southern Europe Government Entities and Jurisdictions Ontology'
+-.€dcterms[abstract].'This ontology provides government entities and jurisdictions for countries that are defined as being part of Southern Europe in the U.N. M49 codes, primarily those that are considered independent countries in ISO 3166, or are important from a banking perspective.'~X
+-.€dcterms[license]."Copyright (c) 2020-2025 EDM Council, Inc.
+Copyright (c) 2020-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-.€skos[changeNote].{'The http://www.omg.org/spec/EDMC-FIBO/BE/20200801/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to address hygiene issues with diacritical marks that are language-specific.'~X, 'The http://www.omg.org/spec/EDMC-FIBO/BE/20210201/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to replace references to Macedonia with NorthMacedonia from LCC 1.2.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X}
+-.€skos[scopeNote].'The initial version of this ontology reflects the national level only.'
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 EDM Council, Inc.', 'Copyright (c) 2020-2025 Object Management Group, Inc.'}
+€fibo_be_ge_seuj[AlbanianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Albanian entity'.Langue.en), ('Entiteti shqiptar'.Langue.sq)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Albania'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Albania]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seuj[GovernmentOfTheRepublicOfAlbania]
+€fibo_be_ge_seuj[AndorranEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Andorran entity'.Langue.en), ('Entitat andorrana'.Langue.ca)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Andorra'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Andorra]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seuj[GovernmentOfThePrincipalityOfAndorra]
+€fibo_be_ge_seuj[BosnianAndHerzegovinianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederatedSovereignty]}
+-[-].€rdfs[label].{('Bosanskohercegovački entitet'.Langue.bs), ('Bosanskohercegovački entitet'.Langue.hr), ('Bosnian and Herzegovinian entity'.Langue.en), ('Босанскохерцеговачки ентитет'.Langue.sr)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'federal sovereignty state and polity that is Bosnia and Herzegovina'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[BosniaAndHerzegovina]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seuj[GovernmentOfTheFederationOfBosniaAndHerzegovina]
+€fibo_be_ge_seuj[CroatianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Croatian entity'.Langue.en), ('Hrvatski entitet'.Langue.hr)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Croatia'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Croatia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seuj[GovernmentOfTheRepublicOfCroatia]
+€fibo_be_ge_seuj[GovernmentOfMontenegro].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].('Government of Montenegro'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.gov.me/en/homepage/'~V
+-[-].€skos[definition].'unitary, dominant-party, parliamentary constitutional republic that is located in South and Southeast Europe on the coast of the Balkans'
+-[-].€cmns_rga[governs].€lcc_3166_1[Montenegro]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seuj[JurisdictionOfMontenegro]
+€fibo_be_ge_seuj[GovernmentOfTheFederationOfBosniaAndHerzegovina].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederalGovernment]}
+-[-].€rdfs[label].{('Government of the Federation of Bosnia and Herzegovina'.Langue.en), ('Vlada Federacije Bosne i Hercegovine'.Langue.bs), ('Vlada Federacije Bosne i Hercegovine'.Langue.hr), ('Влада Федерације Босне и Херцеговине'.Langue.sr)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://fbihvlada.gov.ba/english/'~V
+-[-].€skos[definition].'federal parliamentary constitutional republic that is a representative democracy, located in South and Southeast Europe, within the Balkans'
+-[-].€cmns_rga[governs].€lcc_3166_1[BosniaAndHerzegovina]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seuj[JurisdictionOfBosniaAndHerzegovina]
+€fibo_be_ge_seuj[GovernmentOfTheHellenicRepublic].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Hellenic Republic'.Langue.en), ('Κυβέρνηση της Ελληνικής Δημοκρατίας'.Langue.el)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.mfa.gr/missionsabroad/en/about-greece/government-and-politics/'~V
+-[-].€skos[definition].'unitary parliamentary republic, located on the Balkan Peninsula in Southeast Europe'
+-[-].€cmns_rga[governs].€lcc_3166_1[Greece]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seuj[JurisdictionOfGreece]
+€fibo_be_ge_seuj[GovernmentOfTheHolySee].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Holy See'.Langue.en), ('Governo della Santa Sede'.Langue.it), ('Imperium in Consiliis Sanctae Sedis'.Langue.la)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.vatican.va/content/vatican/en.html'~V
+-[-].€skos[definition]."unitary Christian absolute monarchy (under an ecclesiastical and elective theocracy), headquartered in, operates from, and exercises 'exclusive dominion' over the independent Vatican City State enclave in Rome, of which the pope is sovereign, administered by the Roman Curia"~X
+-[-].€cmns_av[synonym].'Government of the See of Rome'
+-[-].€cmns_rga[governs].€lcc_3166_1[HolySee]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seuj[JurisdictionOfTheHolySee]
+€fibo_be_ge_seuj[GovernmentOfTheKingdomOfSpain].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Gobierno del Reino de España'.Langue.es), ('Government of the Kingdom of Spain'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.lamoncloa.gob.es/lang/en/Paginas/index.aspx'~V
+-[-].€skos[definition].'unitary parliamentary constitutional monarchy, whose monarch is the head of state and prime minister is the head of government, located in Southwestern Europe with some pockets of territory across the Strait of Gibraltar and the Atlantic Ocean'
+-[-].€cmns_rga[governs].€lcc_3166_1[Spain]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seuj[JurisdictionOfSpain]
+€fibo_be_ge_seuj[GovernmentOfThePortugueseRepublic].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Portuguese Republic'.Langue.en), ('Governo da República Portuguesa'.Langue.pt)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.portugal.gov.pt/en/gc21'~V
+-[-].€skos[definition].'unitary, semi-presidential, constitutional, representative democratic republic, located mostly on the Iberian Peninsula, in southwestern Europe'
+-[-].€cmns_rga[governs].€lcc_3166_1[Portugal]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seuj[JurisdictionOfPortugal]
+€fibo_be_ge_seuj[GovernmentOfThePrincipalityOfAndorra].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Govern del Principat d’Andorra'.Langue.ca), ('Government of the Principality of Andorra'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.govern.ad/'~V
+-[-].€skos[definition].'unitary parliamentary semi-elective diarchy, a sovereign landlocked microstate on the Iberian Peninsula, in the eastern Pyrenees, bordered by France to the north and Spain to the south'
+-[-].€cmns_rga[governs].€lcc_3166_1[Andorra]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seuj[JurisdictionOfAndorra]
+€fibo_be_ge_seuj[GovernmentOfTheRepublicOfAlbania].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Albania'.Langue.en), ('Qeveria e Republikës së Shqipërisë'.Langue.sq)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://parlament.al/'~V
+-[-].€skos[definition].'unitary parliamentary constitutional republic, located in Southeast Europe on the Adriatic and Ionian Sea within the Mediterranean Sea'
+-[-].€cmns_rga[governs].€lcc_3166_1[Albania]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seuj[JurisdictionOfAlbania]
+€fibo_be_ge_seuj[GovernmentOfTheRepublicOfCroatia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Croatia'.Langue.en), ('Vlada Republike Hrvatske'.Langue.hr)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://vlada.gov.hr/'~V
+-[-].€skos[definition].'unitary parliamentary constitutional republic, located in Southeast Europe, bordering Slovenia to the northwest, Hungary to the northeast, Serbia to the east, Bosnia and Herzegovina, and Montenegro to the southeast, sharing a maritime border with Italy'
+-[-].€cmns_rga[governs].€lcc_3166_1[Croatia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seuj[JurisdictionOfCroatia]
+€fibo_be_ge_seuj[GovernmentOfTheRepublicOfItaly].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Italy'.Langue.en), ('Governo della Repubblica Italiana'.Langue.it)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.governo.it/'~V
+-[-].€skos[definition].'unitary parliamentary, constitutional, democratic republic, consisting of a peninsula bordering the Alps and surrounded by several islands, located in south-central Europe'
+-[-].€cmns_rga[governs].€lcc_3166_1[Italy]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seuj[JurisdictionOfItaly]
+€fibo_be_ge_seuj[GovernmentOfTheRepublicOfMalta].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].('Government of the Republic of Malta'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.gov.mt/'~V
+-[-].€skos[definition].'unitary parliamentary constitutional republic modelled on the Westminster system that is a Southern European island country consisting of an archipelago in the Mediterranean Sea'
+-[-].€cmns_rga[governs].€lcc_3166_1[Malta]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seuj[JurisdictionOfMalta]
+€fibo_be_ge_seuj[GovernmentOfTheRepublicOfNorthMacedonia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of North Macedonia'.Langue.en), ('Влада на Република Северна Македонија'.Langue.mk)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://vlada.mk/'~V
+-[-].€skos[definition].'unitary parliamentary, constitutional, democratic republic, located in the Balkan Peninsula in Southeast Europe'
+-[-].€cmns_rga[governs].€lcc_3166_1[NorthMacedonia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seuj[JurisdictionOfNorthMacedonia]
+€fibo_be_ge_seuj[GovernmentOfTheRepublicOfSanMarino].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of San Marino'.Langue.en), ('Governo della Repubblica di San Marino'.Langue.it)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.sanmarino.sm/on-line/en/home.html'~V
+-[-].€skos[definition].'unitary parliamentary, diarchic, directorial republic that is a microstate in Southern Europe, completely surrounded by Italy, located on the northeastern side of the Apennine Mountains'
+-[-].€cmns_rga[governs].€lcc_3166_1[SanMarino]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seuj[JurisdictionOfSanMarino]
+€fibo_be_ge_seuj[GovernmentOfTheRepublicOfSerbia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Serbia'.Langue.en), ('Влада Републике Србије'.Langue.sr)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.srbija.gov.rs/'~V
+-[-].€skos[definition].'unitary, dominant-party, parliamentary constitutional republic that is situated at the crossroads of Central and Southeast Europe in the southern Pannonian Plain and the central Balkans'
+-[-].€cmns_rga[governs].€lcc_3166_1[Serbia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seuj[JurisdictionOfSerbia]
+€fibo_be_ge_seuj[GovernmentOfTheRepublicOfSlovenia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Slovenia'.Langue.en), ('Vlada Republike Slovenije'.Langue.sl)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.gov.si/'~V
+-[-].€skos[definition].'unitary, parliamentary constitutional republic bordered by Italy to the west, Austria to the north, Hungary to the northeast, Croatia to the southeast, and the Adriatic Sea to the southwest'
+-[-].€cmns_rga[governs].€lcc_3166_1[Slovenia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seuj[JurisdictionOfSlovenia]
+€fibo_be_ge_seuj[GreekEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Greek entity'.Langue.en), ('Ελληνική οντότητα'.Langue.el)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Greece'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Greece]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seuj[GovernmentOfTheHellenicRepublic]
+€fibo_be_ge_seuj[HolySeeEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Entità della Santa Sede'.Langue.it), ('Holy See entity'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is the Holy See'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[HolySee]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seuj[GovernmentOfTheHolySee]
+€fibo_be_ge_seuj[ItalianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Ente italiano'.Langue.it), ('Italian entity'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Italy'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Italy]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seuj[GovernmentOfTheRepublicOfItaly]
+€fibo_be_ge_seuj[JurisdictionOfAlbania].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('juridiksioni i Shqipërisë'.Langue.sq), ('jurisdiction of Albania'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://en.wikipedia.org/wiki/Supreme_Court_of_Albania'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Albania, a system of courts that includes the supreme court, constitutional court, appeal court and administrative court, and whose Supreme Court of the Republic of Albania is the highest court and is the final court of appeal'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Albania]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seuj[GovernmentOfTheRepublicOfAlbania]
+€fibo_be_ge_seuj[JurisdictionOfAndorra].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdicció d’Andorra'.Langue.ca), ('jurisdiction of Andorra'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Andorra, composed of the Magistrates Court, the Criminal Law Court, the High Court of Andorra, and the Constitutional Court'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Andorra]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seuj[GovernmentOfThePrincipalityOfAndorra]
+€fibo_be_ge_seuj[JurisdictionOfBosniaAndHerzegovina].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdiction of Bosnia and Herzegovina'.Langue.en), ('nadležnost Bosne i Hercegovine'.Langue.bs), ('nadležnost Bosne i Hercegovine'.Langue.hr), ('надлежност Босне и Херцеговине'.Langue.sr)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.mpr.gov.ba/organizacija_nadleznosti/pravosudje/Default.aspx'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Bosnia and Herzegovina, whose Constitutional Court of Bosnia and Herzegovina is the supreme, final arbiter of legal matters'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[BosniaAndHerzegovina]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seuj[GovernmentOfTheFederationOfBosniaAndHerzegovina]
+€fibo_be_ge_seuj[JurisdictionOfCroatia].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdiction of Croatia'.Langue.en), ('nadležnost Hrvatske'.Langue.hr)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.usud.hr/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Croatia, a civil law legal system in which law arises primarily from written statutes, influenced by German and Austrian legal systems, whose national courts include the Constitutional Court, which oversees violations of the Constitution, and the Supreme Court, which is the highest court of appeal'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Croatia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seuj[GovernmentOfTheRepublicOfCroatia]
+€fibo_be_ge_seuj[JurisdictionOfGreece].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdiction of Greece'.Langue.en), ('δικαιοδοσία της Ελλάδας'.Langue.el)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.mfa.gr/missionsabroad/en/about-greece/government-and-politics/judicial-power.html'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of the Hellenic Republic, whose supreme courts include the Court of Cassation, the Council of State and the Court of Auditors'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Greece]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seuj[GovernmentOfTheHellenicRepublic]
+€fibo_be_ge_seuj[JurisdictionOfItaly].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{("giurisdizione dell'Italia".Langue.it), ('jurisdiction of Italy'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Italy, a system of courts that is based on Roman law modified by the Napoleonic code and later statutes, comprising the Supreme Court of Cassation, the highest court in Italy for both criminal and civil appeal cases, and the Constitutional Court of Italy (Corte Costituzionale)'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Italy]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seuj[GovernmentOfTheRepublicOfItaly]
+€fibo_be_ge_seuj[JurisdictionOfMalta].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].('jurisdiction of Malta'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://justice.gov.mt/en/justice/Pages/The-Judiciary-in-Malta.aspx'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Malta, which is based partially on English law and partly on Continental law, that interprets and applies the laws of Malta to ensure equal justice under law, and to provide a mechanism for dispute resolution'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Malta]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seuj[GovernmentOfTheRepublicOfMalta]
+€fibo_be_ge_seuj[JurisdictionOfMontenegro].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].('jurisdiction of Montenegro'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Montenegro, that interprets and applies the laws of Montenegro, and has been working with the European Union over the last several years to increase judicial independence and accountability'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Montenegro]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seuj[GovernmentOfMontenegro]
+€fibo_be_ge_seuj[JurisdictionOfNorthMacedonia].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdiction of North Macedonia'.Langue.en), ('јурисдикција на Северна Македонија'.Langue.mk)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.sobranie.mk/the-constitution-of-the-republic-of-macedonia-ns_article-constitution-of-the-republic-of-north-macedonia.nspx'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of North Macedonia, an independent judicial branch that includes a constitutional court'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[NorthMacedonia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seuj[GovernmentOfTheRepublicOfNorthMacedonia]
+€fibo_be_ge_seuj[JurisdictionOfPortugal].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdiction of Portugal'.Langue.en), ('jurisdição de portugal'.Langue.pt)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://en.wikipedia.org/wiki/Judiciary_of_Portugal'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Portugal, a system of courts that together constitute one of the four organs of Sovereignty as defined by the Portuguese Constitution'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Portugal]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seuj[GovernmentOfThePortugueseRepublic]
+€fibo_be_ge_seuj[JurisdictionOfSanMarino].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('giurisdizione di San Marino'.Langue.it), ('jurisdiction of San Marino'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of San Marino, including the Council of Twelve, which forms the judicial branch during the period of legislature of the Council'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[SanMarino]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seuj[GovernmentOfTheRepublicOfSanMarino]
+€fibo_be_ge_seuj[JurisdictionOfSerbia].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdiction of Serbia'.Langue.en), ('надлежност Србије'.Langue.sr)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Serbia, a three-tiered judicial system that includes the Supreme Court of Cassation as the court of the last resort, Courts of Appeal as the appellate instance, and Basic and High courts as the general jurisdictions at first instance'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Serbia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seuj[GovernmentOfTheRepublicOfSerbia]
+€fibo_be_ge_seuj[JurisdictionOfSlovenia].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdiction of Slovenia'.Langue.en), ('pristojnost Slovenije'.Langue.sl)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.sodisce.si/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Slovenia, a system of courts with general responsibilities and specialised courts that deal with matters relating to specific legal areas, including a Constitutional Court at the highest level'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Slovenia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seuj[GovernmentOfTheRepublicOfSlovenia]
+€fibo_be_ge_seuj[JurisdictionOfSpain].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdicción de España'.Langue.es), ('jurisdiction of Spain'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.poderjudicial.es/cgpj/es/Poder_Judicial'~V
+-[-].€skos[definition].'jurisdiction of judiciary of Spain, a system of courts that includes senior judges - the President and judges of the Constitutional Court (the highest tribunal in the Kingdom) - that interprets and applies the law in Spain'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Spain]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seuj[GovernmentOfTheKingdomOfSpain]
+€fibo_be_ge_seuj[JurisdictionOfTheHolySee].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('giurisdizione della Santa Sede'.Langue.it), ('ius proprium Sanctae Sedis'.Langue.la), ('jurisdiction of the Holy See'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the Bishop of Rome, known as the pope, which includes the apostolic episcopal see of the Diocese of Rome with universal ecclesiastical jurisdiction of the worldwide Catholic Church, as well as a sovereign entity of international law, governing the Vatican City'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[HolySee]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seuj[GovernmentOfTheHolySee]
+€fibo_be_ge_seuj[MalteseEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].('Maltese entity'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Malta'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Malta]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seuj[GovernmentOfTheRepublicOfMalta]
+€fibo_be_ge_seuj[MontenegrinEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].('Montenegrin entity'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Montenegro'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Montenegro]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seuj[GovernmentOfMontenegro]
+€fibo_be_ge_seuj[NorthMacedonianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('North Macedonian entity'.Langue.en), ('Северномакедонски субјект'.Langue.mk)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is North Macedonia'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[NorthMacedonia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seuj[GovernmentOfTheRepublicOfNorthMacedonia]
+€fibo_be_ge_seuj[PortugueseEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Entidade portuguesa'.Langue.pt), ('Portuguese entity'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Portugal'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Portugal]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seuj[GovernmentOfThePortugueseRepublic]
+€fibo_be_ge_seuj[SammarineseEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Ente sammarinese'.Langue.it), ('Sammarinese entity'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is San Marino'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[SanMarino]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seuj[GovernmentOfTheRepublicOfSanMarino]
+€fibo_be_ge_seuj[SerbianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Serbian entity'.Langue.en), ('Српски ентитет'.Langue.sr)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Serbia'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Serbia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seuj[GovernmentOfTheRepublicOfSerbia]
+€fibo_be_ge_seuj[SloveneEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Slovene entity'.Langue.en), ('Slovenska entiteta'.Langue.sl)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Slovenia'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Slovenia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seuj[GovernmentOfTheRepublicOfSlovenia]
+€fibo_be_ge_seuj[SpanishEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Entidad española'.Langue.es), ('Spanish entity'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Spain'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Spain]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seuj[GovernmentOfTheKingdomOfSpain]

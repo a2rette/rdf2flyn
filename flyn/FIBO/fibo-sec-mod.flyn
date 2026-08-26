@@ -1,0 +1,75 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/SEC/MetadataSEC/
+
+$fibo_sec_mod[€_Lie]=Site.Ontology.'fibo-sec-mod'~T
+$fibo_sec_mod[€_Lie]='fibo-sec-mod'~T.Individual.{SECDomain}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='fibo-sec-dbt-mod'~T.$type~T.$nom~T, $fibo_sec_dbt_mod[€nom]=€id}
+{$id='fibo-sec-eq-mod'~T.$type~T.$nom~T, $fibo_sec_eq_mod[€nom]=€id}
+{$id='fibo-sec-fnd-mod'~T.$type~T.$nom~T, $fibo_sec_fnd_mod[€nom]=€id}
+{$id='fibo-sec-sec-mod'~T.$type~T.$nom~T, $fibo_sec_sec_mod[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-sec-mod'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Metadata about the FIBO Securities (SEC) Domain'
+-.€dcterms[abstract].'The Securities (SEC) Domain covers many of the concepts that are common to a wide variety of securities as well as those specific to equities and various debt instruments, including but not limited to bonds and a wide range of asset-backed securities. This ontology provides metadata about the Securities Domain and its contents.'~X
+-.€dcterms[issued].'2018-08-27T18:00:00'~S
+-.€dcterms[license]."Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2018-2026 Object Management Group
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€dcterms[modified].'2026-04-15T18:00:00'~S
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Debt/MetadataSECDebt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Equities/MetadataSECEquities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Funds/MetadataSECFunds/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/MetadataSECSecurities/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/MetadataSEC/'~V
+-.€cmns_av[copyright].{'Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.', 'Copyright (c) 2018-2026 Object Management Group'}
+€fibo_sec_mod[SECDomain].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_utl_av[Module]}
+-[-].€rdfs[label].'securities domain'
+-[-].€dcterms[abstract].'The FIBO Securities (SEC) domain provides a model of concepts that are common to financial instruments that are also securities, including but not limited to exchange-traded securities and funds. High-level concepts relevant to securities classification, identification, issuance, and registration of securities generally are covered, as well as additional detail for equities, debt instruments, and funds. More details defining derivatives in particular are covered in a separate derivatives domain area.'~X
+-[-].€dcterms[contributor].{'Adaptive Analytics, Inc.', 'BIAN', 'Bloomberg LP', 'Citigroup', 'Credit Suisse', 'Dassault Systemes / No Magic', 'Deutsche Bank', 'Exprentis', 'Federated Knowledge, LLC', 'Goldman Sachs', 'HP Enterprise / Mphasis', 'Intuitive Technology Partners, Inc.', 'John F. Gemski', 'John F. Tierney', 'Mizuho', 'Nordea Bank AB', 'Office of Financial Research (US Dept of the Treasury)', 'ProBanker Simulations, LLC', 'Quarule', 'State Street Bank and Trust', 'Statistics Canada', 'Tahoe Blue Ltd', 'Thematix Partners, LLC', 'Wells Fargo Bank, N.A.', 'agnos.ai U.K. Ltd'}
+-[-].€dcterms[creator].'https://wiki.edmcouncil.org/pages/viewpage.action?pageId=786661'~V
+-[-].€dcterms[hasPart].{€fibo_sec_dbt_mod[DebtModule], €fibo_sec_eq_mod[EquitiesModule], €fibo_sec_fnd_mod[FundsModule], €fibo_sec_sec_mod[SecuritiesModule]}
+-[-].€dcterms[issued].'2018-08-27T18:00:00'~S
+-[-].€dcterms[license]."Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2018-2026 Object Management Group
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-[-].€dcterms[modified].'2026-04-15T18:00:00'~S
+-[-].€dcterms[title].{'FIBO SEC Domain', 'Financial Industry Business Ontology (FIBO) Securities (SEC) Domain'}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/MetadataSEC/'~V
+-[-].€rdfs[seeAlso].'https://www.edmcouncil.org/fibo/'~V
+-[-].€skos[altLabel].'Securities (SEC)'
+-[-].€cmns_av[copyright].{'Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.', 'Copyright (c) 2018-2026 Object Management Group'}

@@ -1,0 +1,75 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/DER/MetadataDER/
+
+$fibo_der_mod[€_Lie]=Site.Ontology.'fibo-der-mod'~T
+$fibo_der_mod[€_Lie]='fibo-der-mod'~T.Individual.{DERDomain}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='fibo-der-cr-mod'~T.$type~T.$nom~T, $fibo_der_cr_mod[€nom]=€id}
+{$id='fibo-der-drc-mod'~T.$type~T.$nom~T, $fibo_der_drc_mod[€nom]=€id}
+{$id='fibo-der-rat-mod'~T.$type~T.$nom~T, $fibo_der_rat_mod[€nom]=€id}
+{$id='fibo-der-sbd-mod'~T.$type~T.$nom~T, $fibo_der_sbd_mod[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-der-mod'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Metadata about the FIBO Derivatives (DER) Domain'
+-.€dcterms[abstract].'The Derivatives (DER) Domain covers many of the concepts that are common to derivative instruments, including but not limited to options, futures, forwards, swaps, and a wide range of other derivatives. This ontology provides metadata about the Derivatives Domain and its contents.'~X
+-.€dcterms[issued].'2018-08-27T18:00:00'~S
+-.€dcterms[license]."Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2018-2026 Object Management Group
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€dcterms[modified].'2026-04-15T18:00:00'~S
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/CreditDerivatives/MetadataDERCreditDerivatives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/MetadataDERDerivativesContracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/RateDerivatives/MetadataDERRateDerivatives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/SecurityBasedDerivatives/MetadataDERSecurityBasedDerivatives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/MetadataDER/'~V
+-.€cmns_av[copyright].{'Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.', 'Copyright (c) 2018-2026 Object Management Group'}
+€fibo_der_mod[DERDomain].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_utl_av[Module]}
+-[-].€rdfs[label].'derivatives domain'
+-[-].€dcterms[abstract].'The Derivatives (DER) Domain covers many of the concepts that are common to derivative instruments, including but not limited to options, futures, forwards, swaps, and a wide range of other derivatives.'
+-[-].€dcterms[contributor].{'Adaptive Analytics, Inc.', 'Bloomberg LP', 'Citigroup', 'Commodities Futures Trading Commission (CFTC)', 'Credit Suisse', 'Deutsche Bank', 'Exprentis', 'Federated Knowledge, LLC', 'Intuitive Technology Partners, Inc.', 'John F. Gemski', 'John F. Tierney', 'Mizuho Financial Group, Inc.', 'Nordea Bank AB', 'Office of Financial Research (US Dept of the Treasury)', 'Quarule', 'State Street Bank and Trust', 'Tahoe Blue Ltd', 'Thematix Partners, LLC', 'Wells Fargo Bank, N.A.', 'Working Ontologist', 'agnos.ai'}
+-[-].€dcterms[creator].'https://wiki.edmcouncil.org/display/DER/FIBO+-+FCT+-+Derivatives+Home'~V
+-[-].€dcterms[hasPart].{€fibo_der_cr_mod[CreditDerivativesModule], €fibo_der_drc_mod[DerivativesContractsModule], €fibo_der_rat_mod[RateDerivativesModule], €fibo_der_sbd_mod[SecurityBasedDerivativesModule]}
+-[-].€dcterms[issued].'2018-08-27T18:00:00'~S
+-[-].€dcterms[license]."Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2018-2026 Object Management Group
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-[-].€dcterms[modified].'2026-04-15T18:00:00'~S
+-[-].€dcterms[title].{'FIBO DER Domain', 'Financial Industry Business Ontology (FIBO) Derivatives (DER) Domain'}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/MetadataDER/'~V
+-[-].€rdfs[seeAlso].'https://www.edmcouncil.org/fibo/'~V
+-[-].€skos[altLabel].'Derivatives (DER)'
+-[-].€cmns_av[copyright].{'Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.', 'Copyright (c) 2018-2026 Object Management Group'}

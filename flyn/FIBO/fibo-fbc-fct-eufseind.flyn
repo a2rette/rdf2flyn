@@ -1,0 +1,70 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals/
+
+$fibo_fbc_fct_eufseind[€_Lie]=Site.Ontology.'fibo-fbc-fct-eufseind'~T
+$fibo_fbc_fct_eufseind[€_Lie]='fibo-fbc-fct-eufseind'~T.Individual.{EuropeanBankingFederation, EuropeanMoneyMarketsInstitute, SwedishBankersAssociation}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-be-le-fbo'~T.$type~T.$nom~T, $fibo_be_le_fbo[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fbc-fct-eufseind'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'European Financial Services Entities Individuals Ontology'
+-.€dcterms[abstract].'This ontology extends the primary financial services entities ontology in FBC with individuals representing additional kinds of entities that provide services internationally, such as international market data providers, organizations that provide exchanges in multiple countries, etc.'~X
+-.€dcterms[license]."Copyright (c) 2017-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2017-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/Publishers/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/CorporateBodies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/FormalBusinessOrganizations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/LEIEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/CorporateControl/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/DerivativesBasics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/Swaps/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/BusinessCentersIndividuals/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/BusinessRegistries/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/EuropeanEntities/EURegulatoryAgencies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/FinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/MarketsIndividuals/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/Addresses/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals.rdf version of the ontology was modified to add individuals needed for the ACTUS challenge (SEC-215).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals.rdf version of the ontology was modified to improve clarity, eliminate circularity due to migration of the original US Financial Services Entities Individuals to Commercial Registration Authorities, to move many of the examples that were in this vocabulry to the new Financial Institutions Examples, and for better alignment with the GLEIF LEI repository for broader FIBO usage (FND-407).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals.rdf version of the ontology was modified to merge details from the old corporations ontology into corporate bodies for consistency and useability (BE-259).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals.rdf version of the ontology was modified to refine and streamline the definitions of some service providers (SEC-205).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals.rdf version of this ontology was added via the FIBO 2.0 RFC.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals.rdf version of this ontology was modified to eliminate duplication of concepts in LCC, simplify addresses and merge countries with locations in FND.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals.rdf version of this ontology was modified to eliminate usage of deprecated elements.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals.rdf version of this ontology was modified to reflect revisions to the GLEIF LEI representation for validation level.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals.rdf version of this ontology was revised to add the SIX Group and SIX Financial Information, which owns and operates a number of exchanges and issues the valoren, which is a commonly used financial instrument identifier, as well as to update the LEI data for all LEIs to correspond to the content published by the GLEIF on data.world.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals.rdf version of this ontology was revised to clarify the definitions of various LOUs as well as to update the LEI data for all LEIs to correspond to the content published by the GLEIF and clean up individual definitions as appropriate.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals.rdf version of this ontology was revised to clean up dead links.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals.rdf version of this ontology was revised to replace uses of hasTag in Relations with hasTag from LCC, as the more complex union of datatypes in the Relations concept is not needed here.'~X, "The https://spec.edmcouncil.org/fibo/ontology/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2017-2026 EDM Council, Inc.', 'Copyright (c) 2017-2026 Object Management Group'}
+€fibo_fbc_fct_eufseind[EuropeanBankingFederation].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_fbo[NotForProfitOrganization]}
+-[-].€rdfs[label].'European Banking Federation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals/'~V
+-[-].€skos[definition].'international non-profit association founded in 1960 that is the voice of the European banking sector, uniting 32 national banking associations in Europe that together represent some 4,500 banks - large and small, wholesale and retail, local and international - employing about 2.1 million people'~X
+-[-].€cmns_av[abbreviation].'EBF'
+-[-].€cmns_av[adaptedFrom].'http://www.ebf.eu/about-us/'~V
+€fibo_fbc_fct_eufseind[EuropeanMoneyMarketsInstitute].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_fbo[NotForProfitOrganization]}
+-[-].€rdfs[label].'European Money Markets Institute'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals/'~V
+-[-].€skos[definition].'international non-profit association under Belgian law founded in 1999 with the launch of the Euro and based in Brussels (56, Ave des Arts, 1000 Brussels)'
+-[-].€cmns_av[abbreviation].'EMMI'
+-[-].€cmns_av[adaptedFrom].'http://www.emmi-benchmarks.eu/'~V
+-[-].€cmns_av[explanatoryNote].'Its members are national banking associations in the Member States of the European Union which are involved in the Eurozone.'
+€fibo_fbc_fct_eufseind[SwedishBankersAssociation].€rdf[type].{€owl[NamedIndividual], €cmns_org[FormalOrganization]}
+-[-].€rdfs[label]."Swedish Bankers' Association"
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals/'~V
+-[-].€skos[definition].'association that represents banks and financial institutions established in Sweden that contributes to a sound and efficient regulatory framework that facilitates for banks to help create economic wealth for customers and society'
+-[-].€cmns_av[adaptedFrom].'https://www.swedishbankers.se/en-us/about/about-us/about-us/'~V
+-[-].€cmns_col[isMemberOf].€fibo_fbc_fct_eufseind[EuropeanBankingFederation]

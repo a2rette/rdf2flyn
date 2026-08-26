@@ -1,0 +1,203 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations/
+
+$fibo_fnd_org_fm[€_Lie]=Site.Ontology.'fibo-fnd-org-fm'~T
+$fibo_fnd_org_fm[€_Lie]='fibo-fnd-org-fm'~T.Class.{Employee, Employer, Employment, Group}
+$fibo_fnd_org_fm[€_Lie]='fibo-fnd-org-fm'~T.Property.{employs, hasEmployedParty, hasEmployee, hasEmployingParty, isEmployedBy, isEmployedIn, isEmployeeOf, isEmployingParty}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-fnd-aap-ppl'~T.$type~T.$nom~T, $fibo_fnd_aap_ppl[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='fibo-fnd-gao-obj'~T.$type~T.$nom~T, $fibo_fnd_gao_obj[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='cmns-txt'~T.$type~T.$nom~T, $cmns_txt[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-org-fm'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Formal Organizations Ontology'
+-.€dcterms[abstract].'This ontology extends the Commons concept of a formal organization, which is purposefully underspecified to facilitate mapping to other organization ontologies, such as the W3C organization ontology, or others defined for specific business and financial services standards. It also defines general concepts related to employment by a formal organization.'~X
+-.€dcterms[license]."Copyright (c) 2013-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2013-2025 Object Management Group, Inc.
+		
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/AgentsAndPeople/People/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/GoalsAndObjectives/Objectives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/Commons/TextDatatype/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Organizations/FormalOrganizations/'~V
+-.€skos[changeNote].{'The http://www.omg.org/spec/EDMC-FIBO/FND/20130801/Organizations/FormalOrganizations.rdf version of this ontology was modified per the issue resolutions identified in the FIBO FND 1.0 FTF report and in http://www.omg.org/spec/EDMC-FIBO/FND/1.0/AboutFND-1.0/. It was further revised in the FTF in advance of the Long Beach meeting, resulting in http://www.omg.org/spec/EDMC-FIBO/FND/20141101/Organizations/FormalOrganizations/.'~X, 'The http://www.omg.org/spec/EDMC-FIBO/FND/20141101/Organizations/FormalOrganizations.rdf version of this ontology was modified per the FIBO 2.0 RFC to integrate concepts from LCC.', 'The http://www.omg.org/spec/FIBO/Foundations/20130601/Organizations/FormalOrganizations.owl version of the ontology was revised in advance of the September 2013 New Brunswick, NJ meeting, as follows:
+	(1) to use slash style URI/IRIss (also called 303 URIs, vs. hash style) as required to support server side processing 
+	(2) to use version-independent IRIs for all definitions internally as opposed to version-specific IRIs
+	(3) to change the file suffix from .owl to .rdf to increase usability in RDF tools
+	(4) to use 4-level abbreviations and corresponding namespace prefixes for all FIBO ontologies, reflecting a family/specification/module/ontology structure
+	(5) to incorporate changes to the specification metadata to support documentation at the family, specification, module, and ontology level, similar to the abbreviations.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations.rdf version of the ontology was modified to eliminate elements that have been deprecated for more than 3 quarters (FND-399).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations.rdf version of the ontology was modified to move a restriction on the agent class to this ontology, allowing eliminatation of the agents ontology to simplify imports. (FND-411).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', "The https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", "The https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations.rdf version of this ontology was modified to loosen the domain of 'is domiciled in' to include organization sub-units, such as branches and divisions.", 'The https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations.rdf version of this ontology was revised to address hygiene issues with respect to text formatting.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations.rdf version of this ontology was revised to incorporate the concept of employment, required to support regulatory reporting.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations.rdf version of this ontology was revised to loosen the constraints on the range of isDomiciledIn, allow for multiple values, update definitions to be ISO 704 compliant, and eliminate duplication with concepts in LCC.'~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2013-2025 Object Management Group, Inc.', 'Copyright (c) 2013-2026 EDM Association dba EDM Council, Inc.'}
+€fibo_fnd_org_fm[Employee].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_org[OrganizationMember]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_org_fm[isEmployedIn],
+	€owl[someValuesFrom].€fibo_fnd_org_fm[Employment]
+	})
+€fibo_fnd_org_fm[Employee].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_org_fm[isEmployeeOf],
+	€owl[someValuesFrom].€fibo_fnd_org_fm[Employer]
+	})
+€fibo_fnd_org_fm[Employee].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].€fibo_fnd_aap_ppl[Person]
+	})
+€fibo_fnd_org_fm[Employee].€rdfs[label].'employee'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations/'~V
+-[-].€rdfs[seeAlso].'https://www.bls.gov/opub/mlr/2002/01/art1full.pdf'~V
+-[-].€skos[definition].'person in the service of another under any contract of hire, express or implied, oral or written, where the employer has the right to control and direct that person in the material details of how the work is to be performed'
+€fibo_fnd_org_fm[Employer].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_org[MemberBearingOrganization]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_org_fm[hasEmployee],
+	€owl[someValuesFrom].€fibo_fnd_org_fm[Employee]
+	})
+€fibo_fnd_org_fm[Employer].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_org_fm[isEmployingParty],
+	€owl[someValuesFrom].€fibo_fnd_org_fm[Employment]
+	})
+€fibo_fnd_org_fm[Employer].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].€cmns_org[LegalPerson]
+	})
+€fibo_fnd_org_fm[Employer].€rdfs[label].'employer'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations/'~V
+-[-].€skos[definition].'party that provides compensation, including wages or a salary and potentially other benefits, in exchange for work performed by one or more people, and that has the right to control and direct the employee in the material details of how the work is to be performed'~X
+€fibo_fnd_org_fm[Employment].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_org[Membership]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_org_fm[hasEmployedParty],
+	€owl[someValuesFrom].€fibo_fnd_org_fm[Employee]
+	})
+€fibo_fnd_org_fm[Employment].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_org_fm[hasEmployingParty],
+	€owl[someValuesFrom].€fibo_fnd_org_fm[Employer]
+	})
+€fibo_fnd_org_fm[Employment].€rdfs[label].('employment'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations/'~V
+-[-].€skos[definition].'situation representing the state of being employed, i.e., the relationship that holds between an employer and employee for some period of time'
+-[-].€skos[scopeNote].'This definition does not include workers in contingent arrangements, such as independent contractors, leased employees, temporary employees, on-call workers, and others that do not have a direct contractual relationship with the employer. The distinction is important for legal reasons, particularly for regulatory reporting with respect to responsible parties such as corporate officers, lending officers, others authorized or licensed to perform certain tasks, and traders, for example.'~X
+-[-].€cmns_av[explanatoryNote].'In the broadest sense, employment is the situation in which someone is fully engaged in doing something that they want to do. From a FIBO perspective, however, employment is understood to be more specific. It is the relationship between two parties, evidenced by an implicit or explicit contract, in which work is compensated and in which one party, a legal person, typically a formal organization, acts as the employer and the other, typically a legally capable natural person, as the employee.'~X
+€fibo_fnd_org_fm[Group].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[Collection]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[allValuesFrom].€cmns_pts[Agent]
+	})
+€fibo_fnd_org_fm[Group].€rdfs[label].'group'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations/'~V
+-[-].€skos[definition].'collection of agents (people, organizations, software agents, etc.) that are considered as a unit'
+€fibo_fnd_org_fm[employs].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[playsActiveRoleThatDirectlyAffects]
+-[-].€rdfs[label].'employs'
+-[-].€rdfs[domain].€cmns_org[LegalPerson]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations/'~V
+-[-].€rdfs[range].€fibo_fnd_aap_ppl[Person]
+-[-].€skos[definition].'indicates someone that is employed by the legal person'
+€fibo_fnd_org_fm[hasEmployedParty].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_org[hasOrganizationMember]
+-[-].€rdfs[label].'has employed party'
+-[-].€rdfs[domain].€fibo_fnd_org_fm[Employment]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations/'~V
+-[-].€rdfs[range].€fibo_fnd_org_fm[Employee]
+-[-].€owl[inverseOf].€fibo_fnd_org_fm[isEmployedIn]
+-[-].€skos[definition].'identifies the employee in an employment situation'
+€fibo_fnd_org_fm[hasEmployee].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[actsOn]
+-[-].€rdfs[label].'has employee'
+-[-].€rdfs[domain].€fibo_fnd_org_fm[Employer]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations/'~V
+-[-].€rdfs[range].€fibo_fnd_org_fm[Employee]
+-[-].€owl[inverseOf].€fibo_fnd_org_fm[isEmployeeOf]
+-[-].€skos[definition].'indicates an employee that is employed by the employer'
+€fibo_fnd_org_fm[hasEmployingParty].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_org[hasMembership]
+-[-].€rdfs[label].'has employing party'
+-[-].€rdfs[domain].€fibo_fnd_org_fm[Employment]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations/'~V
+-[-].€rdfs[range].€fibo_fnd_org_fm[Employer]
+-[-].€owl[inverseOf].€fibo_fnd_org_fm[isEmployingParty]
+-[-].€skos[definition].'identifies employer in an employment situation'
+€fibo_fnd_org_fm[isEmployedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[experiencesDirectly]
+-[-].€rdfs[label].'is employed by'
+-[-].€rdfs[domain].€fibo_fnd_aap_ppl[Person]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations/'~V
+-[-].€rdfs[range].€cmns_org[LegalPerson]
+-[-].€skos[definition].'indicates the party (legal person or formal organization) that employs someone'
+€fibo_fnd_org_fm[isEmployedIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_org[isOrganizationMember]
+-[-].€rdfs[label].'is employed in'
+-[-].€rdfs[domain].€fibo_fnd_org_fm[Employee]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations/'~V
+-[-].€rdfs[range].€fibo_fnd_org_fm[Employment]
+-[-].€skos[definition].'indicates the context of employment in which someone is employed'
+€fibo_fnd_org_fm[isEmployeeOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[isAffectedBy]
+-[-].€rdfs[label].'is employee of'
+-[-].€rdfs[domain].€fibo_fnd_org_fm[Employee]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations/'~V
+-[-].€rdfs[range].€fibo_fnd_org_fm[Employer]
+-[-].€skos[definition].'identifies the formal organization for which the employee works'
+€fibo_fnd_org_fm[isEmployingParty].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_org[isMembershipPartyIn]
+-[-].€rdfs[label].'is employing party'
+-[-].€rdfs[domain].€fibo_fnd_org_fm[Employer]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations/'~V
+-[-].€rdfs[range].€fibo_fnd_org_fm[Employment]
+-[-].€skos[definition].'relates a party in the role of employer to the context of employment'
+€cmns_org[Organization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_gao_obj[hasGoal],
+	€owl[onClass].€fibo_fnd_gao_obj[Goal],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_pts[Agent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[hasTextualName],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€cmns_txt[Text]
+	})

@@ -1,0 +1,350 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/
+
+$fibo_ind_ir_ir[€_Lie]=Site.Ontology.'fibo-ind-ir-ir'~T
+$fibo_ind_ir_ir[€_Lie]='fibo-ind-ir-ir'~T.Class.{BaseRate, InterbankBidRate, InterbankMidRate, InterbankOfferedRate, InterbankRate, InterestRateAuthority, InterestRateBenchmark, InterestRateBenchmarkClassificationScheme, OvernightRate, ReferenceInterestRate, SpecificProviderInterestRateBenchmark}
+$fibo_ind_ir_ir[€_Lie]='fibo-ind-ir-ir'~T.Individual.{EighteenMonths, FifteenYears, FiveYears, FortyEightMonths, FourYears, NineMonths, OneDay, OneHundredEightyMonths, OneMonth, OneWeek, OneYear, SixMonths, SixtyMonths, TenYears, ThirtySixMonths, ThirtyYears, ThreeHundredSixtyMonths, ThreeMonths, ThreeYears, TwelveMonths, TwentyFourMonths, TwentyYears, TwoMonths, TwoYears}
+$fibo_ind_ir_ir[€_Lie]='fibo-ind-ir-ir'~T.Property.{hasRateResetTimeOfDay, hasReferenceCurrency, hasTenor}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-be-fct-pub'~T.$type~T.$nom~T, $fibo_be_fct_pub[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='fibo-ind-ind-ind'~T.$type~T.$nom~T, $fibo_ind_ind_ind[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-ind-ir-ir'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Interest Rates Ontology'
+-.€dcterms[abstract].'This ontology provides the basic types of interest rate which are recognized in the financial markets, and the relationships between these where applicable. These include bank base rates, inter-bank offer rates, overnight rates of interest and the US Federal Funds rate which is widely used as a rate of reference. It also includes the concept of a market rate spread between two interest rates.'~X
+-.€dcterms[license]."Copyright (c) 2014-2025 EDM Council, Inc.
+Copyright (c) 2014-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/Publishers/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/FinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/Indicators/Indicators/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/InterestRates/InterestRates/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates.rdf version of the ontology was modified to eliminate deprecations that are more than 6 months old.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates.rdf version of the ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates.rdf version of this ontology was modified per the FIBO 2.0 RFC, including adding support for reference rates from FpML.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates.rdf version of this ontology was modified per the issue resolutions identified in the FIBO IND 1.0 FTF 1 report.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates.rdf version of this ontology was modified per the issue resolutions identified in the FIBO IND 1.0 FTF 2 report.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates.rdf version of this ontology was modified to add the notion of a classifier for reference rates, so that we can differentiate between kinds of rates and the rates themselves, clean up definitions to conform with ISO 704, merge classes referenced in interest rate publishers to eliminate potential circular references, and eliminate duplication of concepts in LCC.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates.rdf version of this ontology was modified to correct a restriction on specific provider interest rate benchmark.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates.rdf version of this ontology was modified to eliminate deprecated elements.', "The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates.rdf version of this ontology was modified to move the property, 'is conferred on' to the Legal Capacity ontology and to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, "The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates.rdf version of this ontology was modified to replace 'financial information publisher' with publisher for simplification purposes."}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2014-2025 EDM Council, Inc.', 'Copyright (c) 2014-2025 Object Management Group, Inc.'}
+€fibo_fbc_dae_dbt[FloatingInterestRate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isBasedOn],
+	€owl[onClass].€fibo_ind_ir_ir[ReferenceInterestRate],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_ind_ir_ir[BaseRate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ir_ir[ReferenceInterestRate]
+-[-].€rdfs[label].'base rate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'basic rate of interest on which the actual rate a bank charges on loans to its customers is calculated'
+-[-].€cmns_av[abbreviation].'BBR'
+-[-].€cmns_av[explanatoryNote]."Typically, the bank base rate is a reference rate set by a central bank. Banks that are regulated by a given central bank cannot lend below the base rate to their customers. The bank base rate is determined on an ongoing basis and represents the central bank's judgement of the price of short-term funds on their interbank market."~X
+-[-].€cmns_av[synonym].'bank base rate'
+€fibo_ind_ir_ir[EighteenMonths].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'eighteen months'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly eighteen months, regardless of the length in days of a given calendar month, but typically 30 days'
+-[-].€cmns_dt[hasDurationValue].'P18M'
+€fibo_ind_ir_ir[FifteenYears].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'fifteen years'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly fifteen years'
+-[-].€cmns_dt[hasDurationValue].'P15Y'
+€fibo_ind_ir_ir[FiveYears].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'five years'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly five years'
+-[-].€cmns_dt[hasDurationValue].'P5Y'
+€fibo_ind_ir_ir[FortyEightMonths].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'forty-eight months'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly forty-eight months, regardless of the length in days of a given calendar month, but typically 30 days'
+-[-].€cmns_dt[hasDurationValue].'P48M'
+€fibo_ind_ir_ir[FourYears].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'four years'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly four years'
+-[-].€cmns_dt[hasDurationValue].'P4Y'
+€fibo_ind_ir_ir[InterbankBidRate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ir_ir[InterbankRate]
+-[-].€rdfs[label].'interbank bid rate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'interbank rate that is the interest rate at which participating banks are willing to borrow deposits from other banks'
+-[-].€cmns_av[explanatoryNote].'Unlike an interbank offered rate, which is the rate at which banks lend money, an interbank bid rate is the rate at which banks ask to borrow.'
+€fibo_ind_ir_ir[InterbankMidRate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ir_ir[InterbankRate]
+-[-].€rdfs[label].'interbank mid rate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'interbank rate that represents the mid-point between bid and offer rates'
+€fibo_ind_ir_ir[InterbankOfferedRate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ir_ir[InterbankRate]
+-[-].€rdfs[label].'interbank offered rate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'interbank rate that is the interest rate at which participating banks lend money'
+€fibo_ind_ir_ir[InterbankRate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ir_ir[ReferenceInterestRate]
+-[-].€rdfs[label].'interbank rate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'reference rate that is the rate of interest charged on short-term loans between banks'
+-[-].€cmns_av[explanatoryNote].'Banks borrow and lend money in the interbank market in order to manage liquidity and meet the requirements placed on them. The interest rate charged depends on the availability of money in the market, on prevailing rates and on the specific terms of the contract, such as term length.'~X
+€fibo_ind_ir_ir[InterestRateAuthority].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_fct_pub[Publisher], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[produces],
+	€owl[someValuesFrom].€fibo_ind_ir_ir[ReferenceInterestRate]
+	})
+€fibo_ind_ir_ir[InterestRateAuthority].€rdfs[label].'interest rate authority'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'financial service provider/publisher responsible for specifying some benchmark interest rate'
+-[-].€skos[example].'This is typically a bank, central bank in the case of the publication of bank interest rates, or the committee responsible for publishing interbank rates, such as EURIBOR.'
+€fibo_ind_ir_ir[InterestRateBenchmark].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[QuantityKind]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isProvidedBy],
+	€owl[onClass].€fibo_be_fct_pub[MarketDataProvider],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_ind_ir_ir[InterestRateBenchmark].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isProducedBy],
+	€owl[onClass].€fibo_be_fct_pub[Publisher],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_ind_ir_ir[InterestRateBenchmark].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_ind_ir_ir[hasRateResetTimeOfDay],
+	€owl[onClass].€cmns_dt[DateTime],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_ind_ir_ir[InterestRateBenchmark].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_ind_ir_ir[hasTenor],
+	€owl[onClass].€cmns_dt[Duration],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_ind_ir_ir[InterestRateBenchmark].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_ind_ir_ir[hasReferenceCurrency],
+	€owl[onClass].€fibo_fnd_acc_cur[Currency],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_ind_ir_ir[InterestRateBenchmark].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_ind_ir_ir[ReferenceInterestRate]
+	})
+€fibo_ind_ir_ir[InterestRateBenchmark].€rdfs[label].'interest rate benchmark'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'classifier for regularly updated interest rates that are publicly accessible, typically set by a central bank or group of financial institutions'
+-[-].€cmns_av[explanatoryNote].'Benchmark rates, such as EURIBOR, the Fed Funds rate, and many others including those identified as FpML rates, are used as benchmarks for a variety of debt instruments.'
+€fibo_ind_ir_ir[InterestRateBenchmarkClassificationScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[ClassificationScheme]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[someValuesFrom].€fibo_ind_ir_ir[InterestRateBenchmark]
+	})
+€fibo_ind_ir_ir[InterestRateBenchmarkClassificationScheme].€rdfs[label].'interest rate benchmark classification scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'scheme for classifying interest rate benchmarks, such as the FpML classification scheme'
+€fibo_ind_ir_ir[NineMonths].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'nine months'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly nine months, regardless of the length in days of a given calendar month, but typically 30 days'
+-[-].€cmns_dt[hasDurationValue].'P9M'
+€fibo_ind_ir_ir[OneDay].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'one day'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly one day, or 24 hours, such as for an overnight rate'
+-[-].€cmns_dt[hasDurationValue].'P1D'
+€fibo_ind_ir_ir[OneHundredEightyMonths].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'one hundred eighty months'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly one hundred eighty months, regardless of the length in days of a given calendar month, but typically 30 days'
+-[-].€cmns_dt[hasDurationValue].'P180M'
+€fibo_ind_ir_ir[OneMonth].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'one month'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly one month, regardless of the length in days of a given calendar month, but typically 30 days'
+-[-].€cmns_dt[hasDurationValue].'P1M'
+€fibo_ind_ir_ir[OneWeek].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'one week'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly one week, or 7 days'
+-[-].€cmns_dt[hasDurationValue].'P7D'
+€fibo_ind_ir_ir[OneYear].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'one year'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly one year'
+-[-].€cmns_dt[hasDurationValue].'P1Y'
+€fibo_ind_ir_ir[OvernightRate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ir_ir[ReferenceInterestRate]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_ind_ir_ir[hasTenor],
+	€owl[hasValue].€fibo_ind_ir_ir[OneDay]
+	})
+€fibo_ind_ir_ir[OvernightRate].€rdfs[label].'overnight rate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'reference rate that is an interest rate at which a depository institution lends funds to another depository institution (short-term), or the interest rate the central bank charges a financial institution to borrow money overnight'
+-[-].€cmns_av[explanatoryNote].'The overnight rate is the lowest available interest rate, and as such, it is only available to the most creditworthy institutions. It is the underlying rate for Overnight Interest Rate Swaps (IOS).'
+€fibo_ind_ir_ir[ReferenceInterestRate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_acc_cur[InterestRate], €fibo_ind_ind_ind[MarketRate]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_ind_ir_ir[hasTenor],
+	€owl[allValuesFrom].€cmns_dt[Duration]
+	})
+€fibo_ind_ir_ir[ReferenceInterestRate].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_ind_ir_ir[hasRateResetTimeOfDay],
+	€owl[onClass].€cmns_dt[DateTime],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_ind_ir_ir[ReferenceInterestRate].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_ind_ir_ir[hasReferenceCurrency],
+	€owl[onClass].€fibo_fnd_acc_cur[Currency],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_ind_ir_ir[ReferenceInterestRate].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasQuantityKind],
+	€owl[someValuesFrom].€fibo_ind_ir_ir[InterestRateBenchmark]
+	})
+€fibo_ind_ir_ir[ReferenceInterestRate].€rdfs[label].'reference interest rate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'market rate that is a rate of interest paid by or agreed among some bank or set of banks'
+-[-].€cmns_av[explanatoryNote].'The reference rate is a moving index such as EURIBOR, the prime rate or the rate on benchmark U.S. Treasuries.'
+€fibo_ind_ir_ir[SixMonths].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'six months'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly six months, regardless of the length in days of a given calendar month, but typically 30 days'
+-[-].€cmns_dt[hasDurationValue].'P6M'
+€fibo_ind_ir_ir[SixtyMonths].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'sixty months'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly sixty months, regardless of the length in days of a given calendar month, but typically 30 days'
+-[-].€cmns_dt[hasDurationValue].'P60M'
+€fibo_ind_ir_ir[SpecificProviderInterestRateBenchmark].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ir_ir[InterestRateBenchmark]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isProvidedBy],
+	€owl[onClass].€fibo_be_fct_pub[MarketDataProvider],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_ind_ir_ir[SpecificProviderInterestRateBenchmark].€rdfs[label].'specific-provider interest rate benchmark'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'interest rate benchmark that is made available by a specific market data provider for reference purposes'
+-[-].€cmns_av[explanatoryNote].'Benchmarks, such as those published by Bloomberg, Thomson-Reuters, and others, are usually quoted as of a specific date and time of day.'
+€fibo_ind_ir_ir[TenYears].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'ten years'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly ten years'
+-[-].€cmns_dt[hasDurationValue].'P10Y'
+€fibo_ind_ir_ir[ThirtySixMonths].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'thirty-six months'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly thirty-six months, regardless of the length in days of a given calendar month, but typically 30 days'
+-[-].€cmns_dt[hasDurationValue].'P36M'
+€fibo_ind_ir_ir[ThirtyYears].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'thirty years'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly thirty years'
+-[-].€cmns_dt[hasDurationValue].'P30Y'
+€fibo_ind_ir_ir[ThreeHundredSixtyMonths].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'three hundred sixty months'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly three hundred sixty months, regardless of the length in days of a given calendar month, but typically 30 days'
+-[-].€cmns_dt[hasDurationValue].'P360M'
+€fibo_ind_ir_ir[ThreeMonths].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'three months'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly three months, regardless of the length in days of a given calendar month, but typically 30 days'
+-[-].€cmns_dt[hasDurationValue].'P3M'
+€fibo_ind_ir_ir[ThreeYears].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'three years'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly three years'
+-[-].€cmns_dt[hasDurationValue].'P3Y'
+€fibo_ind_ir_ir[TwelveMonths].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'twelve months'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly twelve months, regardless of the length in days of a given calendar month, but typically 30 days'
+-[-].€cmns_dt[hasDurationValue].'P12M'
+€fibo_ind_ir_ir[TwentyFourMonths].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'twenty-four months'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly twenty-four months, regardless of the length in days of a given calendar month, but typically 30 days'
+-[-].€cmns_dt[hasDurationValue].'P24M'
+€fibo_ind_ir_ir[TwentyYears].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'twenty years'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly twenty years'
+-[-].€cmns_dt[hasDurationValue].'P20Y'
+€fibo_ind_ir_ir[TwoMonths].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'two months'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly two months, regardless of the length in days of a given calendar month, but typically 30 days'
+-[-].€cmns_dt[hasDurationValue].'P2M'
+€fibo_ind_ir_ir[TwoYears].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDuration]}
+-[-].€rdfs[label].'two years'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€skos[definition].'duration of exactly two years'
+-[-].€cmns_dt[hasDurationValue].'P2Y'
+€fibo_ind_ir_ir[hasRateResetTimeOfDay].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDateTime]
+-[-].€rdfs[label].'has rate reset time of day'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€rdfs[range].€cmns_dt[DateTime]
+-[-].€skos[definition].'indicates the time of day when a change in a benchmark rate is published, typically the same time every business day'
+€fibo_ind_ir_ir[hasReferenceCurrency].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasCurrency]
+-[-].€rdfs[label].'has reference currency'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[Currency]
+-[-].€skos[definition].'relates something to the currency it is based on'
+€fibo_ind_ir_ir[hasTenor].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDuration]
+-[-].€rdfs[label].'has tenor'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/'~V
+-[-].€rdfs[range].€cmns_dt[Duration]
+-[-].€skos[definition].'indicates the length of time for which a given rate, such as an interbank rate, exchange rate, other market rate is quoted, or a debt instrument has remaining prior to maturity or expiration'
+-[-].€cmns_av[explanatoryNote].'The tenor of most financial instruments declines over time, while the maturity remains constant. Risk associated with a given asset tends to decline with the reduction of the time remaining to maturity. The tenor of an interest rate swap can also refer to the frequency with which coupon payments are exchanged.'~X

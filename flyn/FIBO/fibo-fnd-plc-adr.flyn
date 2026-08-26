@@ -1,0 +1,720 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/
+
+$fibo_fnd_plc_adr[€_Lie]=Site.Ontology.'fibo-fnd-plc-adr'~T
+$fibo_fnd_plc_adr[€_Lie]='fibo-fnd-plc-adr'~T.Class.{Address, AddressComponent, AddressingScheme, ConventionalStreetAddress, GeographicDirectionalSymbol, PhysicalAddress, PhysicalAddressIdentifier, PhysicalAddressingScheme, PostCodeArea, PostOfficeBox, PostOfficeBoxAddress, PostOfficeBoxDesignator, Postcode, PostdirectionalSymbol, PredirectionalSymbol, PrimaryAddressNumber, RegionSpecificIdentifier, SecondaryUnit, SecondaryUnitDesignator, SecondaryUnitIndicator, StreetAddress, StreetName, StreetSuffix, StructureName, SupplementalAddressComponent, SupplementalAddressDesignator, SupplementalAddressUnit, VirtualAddress}
+$fibo_fnd_plc_adr[€_Lie]='fibo-fnd-plc-adr'~T.Individual.{Apartment, Basement, Building, Department, Floor, Front, Hangar, Key, Lobby, Lot, Lower, Office, Penthouse, Pier, Rear, Room, Side, Slip, Space, Stop, Suite, Trailer, Unit, Upper}
+$fibo_fnd_plc_adr[€_Lie]='fibo-fnd-plc-adr'~T.Property.{hasAddress, hasAddressLine1, hasAddressLine2, hasAddressLine3, hasAttentionLine, hasIndividualPostcode, hasMailRouting, hasPostalCode, hasPostdirectionalSymbol, hasPredirectionalSymbol, hasPrimaryAddressNumber, hasSecondaryUnit, hasStreetAddress, hasStreetName, hasStreetSuffix, hasStructureName, hasTransliteratedAddress, requiresSecondaryUnitRange}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-arr-id'~T.$type~T.$nom~T, $fibo_fnd_arr_id[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='cmns-cds'~T.$type~T.$nom~T, $cmns_cds[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-txt'~T.$type~T.$nom~T, $cmns_txt[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-plc-adr'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Addresses Ontology'
+-.€dcterms[abstract].'This ontology provides high level definitions for addresses and address components including elements that are common to addressing standards.'
+-.€dcterms[license]."Copyright (c) 2013-2025 EDM Council, Inc.
+		Copyright (c) 2013-2025 Object Management Group, Inc.
+		
+		Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/IdentifiersAndIndices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/Analytics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/CodesAndCodeSets/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/SitesAndFacilities/'~V, 'https://www.omg.org/spec/Commons/TextDatatype/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/Addresses/'~V
+-.€skos[changeNote].{'The http://www.omg.org/spec/EDMC-FIBO/FND/20141101/Places/Addresses.rdf version of this ontology was modified per the issue resolutions identified in the FIBO FND 1.1 RTF report. Differences from the 1.0 version include the addition of a hasAddress property and PhysicalAddress class as a parent of PostalAddress.'~X, 'The http://www.omg.org/spec/EDMC-FIBO/FND/20160201/Places/Addresses.rdf version of this ontology was modified for the FIBO 2.0 RFC to integrate LCC.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses.rdf version of the ontology was modified to reuse concepts from the Commons 1.3 sites and facilities ontology (FND-401).', "The https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses.rdf version of this ontology was modified per the issue resolutions identified in the FIBO FND 1.0 FTF report and in https://spec.edmcouncil.org/fibo/ontology/FND/1.0/AboutFND-1.0/. Primary differences include elimination of data properties in favor of a simple class model,the addition of virtual address, and the addition of addressing scheme.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses.rdf version of this ontology was modified replace hasDefinition with isDefinedIn to clarify intent, and the address hierarchy was simplified to enable extensions for international and national delivery address specification, and to eliminate deprecated elements.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses.rdf version of this ontology was modified to address hygiene issues with respect to text formatting.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses.rdf version of this ontology was modified to correct a missing imports statement.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses.rdf version of this ontology was modified to eliminate duplication of concepts in LCC, simplify address representation and merge countries with locations.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses.rdf version of this ontology was modified to eliminate unnecessary unions and max 1 restrictions.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses.rdf version of this ontology was modified to make postcode a subclass of geographic region identifier and fix spelling errors.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses.rdf version of this ontology was modified to revise names of address elements that could be construed as referring to multiple concepts.', "The https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/Foundations/20130601/Organizations/Addresses.owl version of the ontology was revised in advance of the September 2013 New Brunswick, NJ meeting, as follows:
+	(1) to use slash style URI/IRIss (also called 303 URIs, vs. hash style) as required to support server side processing 
+	(2) to use version-independent IRIs for all definitions internally as opposed to version-specific IRIs
+	(3) to change the file suffix from .owl to .rdf to increase usability in RDF tools
+	(4) to use 4-level abbreviations and corresponding namespace prefixes for all FIBO ontologies, reflecting a family/specification/module/ontology structure
+	(5) to incorporate changes to the specification metadata to support documentation at the family, specification, module, and ontology level, similar to the abbreviations
+	(6) to move this ontology from Organizations to Places and eliminate unnecessary properties and related imports dependencies.'~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2013-2025 EDM Council, Inc.', 'Copyright (c) 2013-2025 Object Management Group, Inc.'}
+€fibo_fnd_plc_adr[Address].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_id[Index]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[onClass].€fibo_fnd_plc_adr[AddressingScheme],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_plc_adr[Address].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_id[isIndexTo],
+	€owl[onClass].€cmns_loc[Location],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[Address].€rdfs[label].('address'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'index to a location to which communications may be delivered'
+€fibo_fnd_plc_adr[AddressComponent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Aspect]
+-[-].€rdfs[label].'address component'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'aspect of an address'
+€fibo_fnd_plc_adr[AddressingScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_id[IndexingScheme]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[allValuesFrom].€fibo_fnd_plc_adr[Address]
+	})
+€fibo_fnd_plc_adr[AddressingScheme].€rdfs[label].'addressing scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'system for allocating addresses to objects'
+€fibo_fnd_plc_adr[Apartment].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('apartment'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'room or a group of related rooms, among similar sets in one building, designed for use as a dwelling'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'true'~B
+€fibo_fnd_plc_adr[Basement].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('basement'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'part of a building consisting of rooms that are partly or entirely below ground'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'false'~B
+€fibo_fnd_plc_adr[Building].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('building'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'relatively permanent enclosed structure, that has a roof and walls and stands more or less permanently in one place'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'true'~B
+€fibo_fnd_plc_adr[ConventionalStreetAddress].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_plc_adr[PhysicalAddress]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_plc_adr[hasStreetAddress],
+	€owl[onClass].€fibo_fnd_plc_adr[StreetAddress],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[ConventionalStreetAddress].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_plc_adr[hasAddressLine1],
+	€owl[maxQualifiedCardinality].'1'~E,
+	€owl[onDataRange].€rdfs[Literal]
+	})
+€fibo_fnd_plc_adr[ConventionalStreetAddress].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_plc_adr[hasAddressLine2],
+	€owl[maxQualifiedCardinality].'1'~E,
+	€owl[onDataRange].€rdfs[Literal]
+	})
+€fibo_fnd_plc_adr[ConventionalStreetAddress].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_plc_adr[hasAddressLine3],
+	€owl[maxQualifiedCardinality].'1'~E,
+	€owl[onDataRange].€rdfs[Literal]
+	})
+€fibo_fnd_plc_adr[ConventionalStreetAddress].€rdfs[label].'conventional street address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'physical address that identifies a location on a street to which communications may be delivered'
+-[-].€cmns_av[explanatoryNote].'Other unconventional addresses may include rural and highway route addresses, general delivery addresses, post office box addresses, private mail center addresses, and so forth.'
+€fibo_fnd_plc_adr[Department].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('department'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'division of a large organization such as a government, university, business, or shop, dealing with a specific subject, commodity, or area of activity'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'true'~B
+€fibo_fnd_plc_adr[Floor].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('floor'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'all of the rooms or areas on the same level of a building; a story'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'true'~B
+-[-].€cmns_av[explanatoryNote].'Labeling systems for floors vary from country to country, and may be specific to the building, for example, whether or not a 13th floor is identified as such tends to be on a case-by-case basis.'
+€fibo_fnd_plc_adr[Front].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('front'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'side or part of a building that presents itself to view first, that faces the street; the most forward part of a building'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'false'~B
+€fibo_fnd_plc_adr[GeographicDirectionalSymbol].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cds[CodeElement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[hasTag],
+	€owl[someValuesFrom].€xsd[string]
+	})
+€fibo_fnd_plc_adr[GeographicDirectionalSymbol].€rdfs[label].'geographic directional symbol'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'code element that gives directional information for postal delivery'
+-[-].€skos[example].'In the United States, these include N, S, E, W, NE, NW, SE, SW.'
+€fibo_fnd_plc_adr[Hangar].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('hanger'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'shed or shelter; any relatively wide structure used for housing airplanes or airships'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'true'~B
+€fibo_fnd_plc_adr[Key].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('key'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'usually metal instrument by which the bolt of a lock is turned'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'true'~B
+€fibo_fnd_plc_adr[Lobby].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('lobby'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'entrance hall, corridor, or vestibule, as in a public building, often serving as an anteroom; foyer'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'false'~B
+€fibo_fnd_plc_adr[Lot].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('lot'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'measured parcel of land having fixed boundaries and designated on a plot or survey'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'true'~B
+€fibo_fnd_plc_adr[Lower].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('lower'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'floor of a building in a multistory structure that is closer to ground level'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'false'~B
+€fibo_fnd_plc_adr[Office].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('office'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'place where a particular kind of business is transacted or a service is supplied'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'false'~B
+€fibo_fnd_plc_adr[Penthouse].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('penthouse'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'structure or dwelling on the roof or top floor of a building'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'false'~B
+€fibo_fnd_plc_adr[PhysicalAddress].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_plc_adr[Address]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_plc_adr[hasIndividualPostcode],
+	€owl[onClass].€fibo_fnd_plc_adr[Postcode],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[PhysicalAddress].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_loc[hasCountry],
+	€owl[onClass].€cmns_loc[Country],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[PhysicalAddress].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_loc[hasMunicipality],
+	€owl[onClass].€cmns_loc[Municipality],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[PhysicalAddress].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_plc_adr[hasPostalCode],
+	€owl[maxQualifiedCardinality].'1'~E,
+	€owl[onDataRange].€rdfs[Literal]
+	})
+€fibo_fnd_plc_adr[PhysicalAddress].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_loc[hasCityName],
+	€owl[maxQualifiedCardinality].'1'~E,
+	€owl[onDataRange].€rdfs[Literal]
+	})
+€fibo_fnd_plc_adr[PhysicalAddress].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_id[isIndexTo],
+	€owl[onClass].€cmns_loc[PhysicalLocation],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_plc_adr[PhysicalAddress].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_loc[hasSubdivision],
+	€owl[someValuesFrom].€cmns_loc[CountrySubdivision]
+	})
+€fibo_fnd_plc_adr[PhysicalAddress].€rdfs[label].('physical address'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'physical address where communications can be addressed, papers served or representatives located for any kind of organization or person'
+-[-].€skos[scopeNote].'An address may be used as an index to the location of a building, apartment, office within an office block, or other structure or parcel of land, often using political boundaries and street names as references, along with other information such as house or building numbers or names. Some addresses also contain secondary elements such as apartment or building numbers, or special codes to aid routing of mail and packages.'~X
+-[-].€cmns_av[usageNote].'Typically, addresses will have only one postcode expressed either as a string value or individual, and only a municipality (individual) or city (string value).'
+€fibo_fnd_plc_adr[PhysicalAddressIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_cds[CodeElement], €cmns_id[Identifier]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fnd_plc_adr[PhysicalAddress],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[PhysicalAddressIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isMemberOf],
+	€owl[onClass].€fibo_fnd_plc_adr[PhysicalAddressingScheme],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[PhysicalAddressIdentifier].€rdfs[label].'physical address identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'unique identifier for a physical address'
+-[-].€skos[example].'Physical address identifiers may include bar codes, QCR codes, and +codes in a number of countries.'
+€fibo_fnd_plc_adr[PhysicalAddressingScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_plc_adr[AddressingScheme]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_dsg[defines],
+		€owl[onClass].€fibo_fnd_plc_adr[PhysicalAddressIdentifier],
+		€owl[minQualifiedCardinality].'0'~E
+		}),
+	€owl[unionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_dsg[defines],
+		€owl[onClass].€fibo_fnd_plc_adr[PhysicalAddress],
+		€owl[minQualifiedCardinality].'0'~E
+		})
+	})
+€fibo_fnd_plc_adr[PhysicalAddressingScheme].€rdfs[label].'physical addressing scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€rdfs[seeAlso].'https://pe.usps.com/cpim/ftp/pubs/Pub28/pub28.pdf'~V
+-[-].€skos[definition].'scheme for specifying physical addresses according to a country specific standard'
+€fibo_fnd_plc_adr[Pier].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('pier'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'structure extending into navigable water for use as a landing place or promenade'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'true'~B
+€fibo_fnd_plc_adr[PostCodeArea].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_loc[GeographicRegion]
+-[-].€rdfs[label].('post code area'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'physical area uniquely identified by some postal code'
+€fibo_fnd_plc_adr[PostOfficeBox].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_plc_adr[SupplementalAddressComponent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_fnd_plc_adr[PostOfficeBoxDesignator],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[PostOfficeBox].€rdfs[label].'post office box'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'post office box associated with an address'
+-[-].€cmns_av[explanatoryNote].'Post office box identifiers are only unique to a given jurisdiction, which may be a post office, town, or other region.'
+€fibo_fnd_plc_adr[PostOfficeBoxAddress].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_plc_adr[PhysicalAddress]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_fnd_plc_adr[PostOfficeBox],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[PostOfficeBoxAddress].€rdfs[label].'post office box address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'physical address used to deliver communications to a designated container at a local post office or the local equivalent for the jurisdiction, where mail is held until the recipient collects it, rather than to a given house, building, or other location'
+€fibo_fnd_plc_adr[PostOfficeBoxDesignator].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_plc_adr[SupplementalAddressDesignator]
+-[-].€rdfs[label].('post office box designator'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'designator used, together with an identifier, for a post office box'
+-[-].€skos[example]."In the U.S., the preferred designator is 'PO BOX'."
+€fibo_fnd_plc_adr[Postcode].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_cds[CodeElement], €cmns_loc[GeographicRegionIdentifier]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fnd_plc_adr[PostCodeArea],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[Postcode].€rdfs[label].('postcode'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'sequence of characters used to assist in the sorting of mail'
+-[-].€cmns_av[synonym].'postal code'
+€fibo_fnd_plc_adr[PostdirectionalSymbol].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_plc_adr[GeographicDirectionalSymbol]
+-[-].€rdfs[label].'postdirectional symbol'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'geographic directional symbol that follows the street name and street suffix in a street address'
+€fibo_fnd_plc_adr[PredirectionalSymbol].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_plc_adr[GeographicDirectionalSymbol]
+-[-].€rdfs[label].'predirectional symbol'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'geographic directional symbol that occurs after the primary street number but before the street name in a street address'
+€fibo_fnd_plc_adr[PrimaryAddressNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_plc_adr[AddressComponent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[hasTag],
+	€owl[onDataRange].€xsd[string],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[PrimaryAddressNumber].€rdfs[label].'primary address number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'address component that identifies a location with respect to a given street'
+-[-].€cmns_av[explanatoryNote]."Although traditionally called a 'number', the street number may consist of alphanumeric characters, for example, '221B'."
+-[-].€cmns_av[synonym].'street number'
+€fibo_fnd_plc_adr[Rear].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('rear'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'side or part of a building at the back, located opposite its front'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'false'~B
+€fibo_fnd_plc_adr[RegionSpecificIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_loc[GeographicRegionIdentifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isUsedBy],
+	€owl[someValuesFrom].€cmns_loc[GeopoliticalEntity]
+	})
+€fibo_fnd_plc_adr[RegionSpecificIdentifier].€rdfs[label].'region-specific identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'geographic region or subdivision identifier used internally by a country or other region'
+€fibo_fnd_plc_adr[Room].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('room'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'partitioned part of the inside of a building'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'true'~B
+€fibo_fnd_plc_adr[SecondaryUnit].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_plc_adr[AddressComponent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_fnd_plc_adr[SecondaryUnitIndicator],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_plc_adr[SecondaryUnit].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_fnd_plc_adr[SecondaryUnitDesignator],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[SecondaryUnit].€rdfs[label].'secondary unit'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'address component that identifies an individual unit within a larger structure, such as an apartment, office, hangar, slip, mailbox, and so forth, at a given street address'
+€fibo_fnd_plc_adr[SecondaryUnitDesignator].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_plc_adr[requiresSecondaryUnitRange],
+	€owl[onDataRange].€xsd[boolean],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[SecondaryUnitDesignator].€rdfs[label].'secondary unit designator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'classifier for a smaller structure or component within a larger facility, such as an apartment, office, mail stop, or other similar designation'
+-[-].€cmns_av[explanatoryNote].'Note that only certain secondary units require a secondary range, such as an apartment number, to complete a delivery point.'
+€fibo_fnd_plc_adr[SecondaryUnitIndicator].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_plc_adr[AddressComponent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[hasTag],
+	€owl[onDataRange].€xsd[string],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[SecondaryUnitIndicator].€rdfs[label].'secondary unit indicator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'index to the specific unit within a secondary unit, such as a building or apartment, at a particular street address'
+€fibo_fnd_plc_adr[Side].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('side'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'place, space, or direction with respect to a center or to a line of division'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'false'~B
+€fibo_fnd_plc_adr[Slip].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('slip'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition]."sloping ramp extending out into the water to serve as a place for landing or repairing ships; ship's or boat's berth between two piers"
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'true'~B
+€fibo_fnd_plc_adr[Space].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('space'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'extent set apart or available, such as a parking or storage space'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'true'~B
+€fibo_fnd_plc_adr[Stop].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('stop'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'stopping place, such as a bus or mail stop'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'true'~B
+€fibo_fnd_plc_adr[StreetAddress].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_plc_adr[AddressComponent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_plc_adr[hasPrimaryAddressNumber],
+	€owl[onClass].€fibo_fnd_plc_adr[PrimaryAddressNumber],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[StreetAddress].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_plc_adr[hasPostdirectionalSymbol],
+	€owl[onClass].€fibo_fnd_plc_adr[PostdirectionalSymbol],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_plc_adr[StreetAddress].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_plc_adr[hasPredirectionalSymbol],
+	€owl[onClass].€fibo_fnd_plc_adr[PredirectionalSymbol],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_plc_adr[StreetAddress].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_plc_adr[hasSecondaryUnit],
+	€owl[onClass].€fibo_fnd_plc_adr[SecondaryUnit],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_plc_adr[StreetAddress].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_plc_adr[hasStreetSuffix],
+	€owl[onClass].€fibo_fnd_plc_adr[StreetSuffix],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_plc_adr[StreetAddress].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_plc_adr[hasStreetName],
+	€owl[someValuesFrom].€fibo_fnd_plc_adr[StreetName]
+	})
+€fibo_fnd_plc_adr[StreetAddress].€rdfs[label].'street address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'index to a location that consists of a primary address number, predirectional, street name, suffix, postdirectional, and an optional secondary unit'
+€fibo_fnd_plc_adr[StreetName].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_plc_adr[AddressComponent], €cmns_dsg[Name]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[hasTag],
+	€owl[onDataRange].€xsd[string],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[StreetName].€rdfs[label].'street name'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'identifier for a street in some context (e.g., city, municipality, geographic region)'
+€fibo_fnd_plc_adr[StreetSuffix].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_plc_adr[AddressComponent], €cmns_cls[Classifier]}
+-[-].€rdfs[label].'street suffix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'classifier for a street or other delivery location, such as a dwelling located along a waterway'
+-[-].€cmns_av[explanatoryNote].'The suffix may provide some insight into the size or length of the street, though not necessarily consistently. In some cities, the suffix differentiates the street from another in the same context, such as 19th Street vs. 19th Avenue in San Francisco.'
+€fibo_fnd_plc_adr[StructureName].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_plc_adr[AddressComponent], €cmns_dsg[Name]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[hasTag],
+	€owl[onDataRange].€xsd[string],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[StructureName].€rdfs[label].'structure name'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'name for a building, house, office complex, shopping center, or other structure or group of structures'
+-[-].€skos[example]."Examples include 'McCoy Center', which is the name of the office complex where JPMorgan Chase's Polaris facility is located, 'Apple Park', which is the name of the corporate headquarters of Apple, Inc., and 'Howells Bridge Cottage', which is the name of a very old cottage in Cornwall."~X
+€fibo_fnd_plc_adr[Suite].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('suite'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'group of rooms occupied as a unit'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'true'~B
+€fibo_fnd_plc_adr[SupplementalAddressComponent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_plc_adr[AddressComponent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_fnd_plc_adr[SupplementalAddressUnit],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_plc_adr[SupplementalAddressComponent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[hasTag],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€rdfs[Literal]
+	})
+€fibo_fnd_plc_adr[SupplementalAddressComponent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_fnd_plc_adr[SupplementalAddressDesignator],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[SupplementalAddressComponent].€rdfs[label].'supplemental address component'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'address component that provides additional information that is important to ensuring proper delivery of communications'
+-[-].€cmns_av[explanatoryNote].'Supplemental components include post office box information, rural route and highway contract route information, private mailboxes, and so forth, that are not part of a conventional street address.'
+€fibo_fnd_plc_adr[SupplementalAddressDesignator].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_fnd_plc_adr[SupplementalAddressComponent]
+	})
+€fibo_fnd_plc_adr[SupplementalAddressDesignator].€rdfs[label].'supplemental address designator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'classifier for supplemental address information, such as a highway contract route, rural route, building complex, shopping center, condominium complex, mail box, or other similar designation'
+€fibo_fnd_plc_adr[SupplementalAddressUnit].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_plc_adr[AddressComponent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[hasTag],
+	€owl[onDataRange].€xsd[string],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[SupplementalAddressUnit].€rdfs[label].'supplemental address unit'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'address component that includes a specific route, box, apartment, condominium or other indicator or unit associated with a specific address'
+€fibo_fnd_plc_adr[Trailer].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('trailer'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'vehicle designed to serve wherever parked as a temporary dwelling or place of business'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'true'~B
+€fibo_fnd_plc_adr[Unit].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('unit'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'area in a facility, such as a medical facility or hospital that is specially staffed and equipped to provide a particular service or type of care'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'true'~B
+€fibo_fnd_plc_adr[Upper].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[SecondaryUnitDesignator]}
+-[-].€rdfs[label].('upper'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'floor of a building in a multistory structure that is farther away from the ground level'
+-[-].€fibo_fnd_plc_adr[requiresSecondaryUnitRange].'false'~B
+€fibo_fnd_plc_adr[VirtualAddress].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_plc_adr[Address]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[hasTag],
+	€owl[onDataRange].€xsd[string],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_plc_adr[VirtualAddress].€rdfs[label].'virtual address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€owl[disjointWith].€fibo_fnd_plc_adr[PhysicalAddress]
+-[-].€skos[definition].'address identifying a virtual, i.e. non-physical, location'
+€fibo_fnd_plc_adr[hasAddress].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cls[isCharacterizedBy]
+-[-].€rdfs[label].'has address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€rdfs[range].€fibo_fnd_plc_adr[Address]
+-[-].€skos[definition].'indicates a means by which something (in the case of a network address) or some entity may be located or contacted or may receive correspondence'
+€fibo_fnd_plc_adr[hasAddressLine1].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_txt[hasTextValue]
+-[-].€rdfs[label].'has address line 1'
+-[-].€rdfs[domain].€fibo_fnd_plc_adr[PhysicalAddress]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'the first line of the street address'
+-[-].€cmns_av[adaptedFrom].'https://www.gleif.org/en/about-lei/common-data-file-format/lei-cdf-format/lei-cdf-format-version-2-1'~V
+€fibo_fnd_plc_adr[hasAddressLine2].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_txt[hasTextValue]
+-[-].€rdfs[label].'has address line 2'
+-[-].€rdfs[domain].€fibo_fnd_plc_adr[PhysicalAddress]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'the second line of the street address'
+-[-].€cmns_av[adaptedFrom].'https://www.gleif.org/en/about-lei/common-data-file-format/lei-cdf-format/lei-cdf-format-version-2-1'~V
+€fibo_fnd_plc_adr[hasAddressLine3].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_txt[hasTextValue]
+-[-].€rdfs[label].'has address line 3'
+-[-].€rdfs[domain].€fibo_fnd_plc_adr[PhysicalAddress]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'the third line of the street address'
+-[-].€cmns_av[adaptedFrom].'https://www.gleif.org/en/about-lei/common-data-file-format/lei-cdf-format/lei-cdf-format-version-2-1'~V
+-[-].€cmns_av[usageNote].'This element SHALL be omitted if address line 2 is omitted.'
+€fibo_fnd_plc_adr[hasAttentionLine].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_txt[hasTextValue]
+-[-].€rdfs[label].'has attention line'
+-[-].€rdfs[domain].€fibo_fnd_plc_adr[PhysicalAddress]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'an optional, free text address line denoting the intended recipient'
+€fibo_fnd_plc_adr[hasIndividualPostcode].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[comprises]
+-[-].€rdfs[label].'has individual postcode'
+-[-].€rdfs[domain].€fibo_fnd_plc_adr[PhysicalAddress]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€rdfs[range].€fibo_fnd_plc_adr[Postcode]
+-[-].€skos[definition].'indicates the local or international postcode element of a delivery address as specified by the local postal service'
+-[-].€cmns_av[adaptedFrom].'https://www.gleif.org/en/about-lei/common-data-file-format/lei-cdf-format/lei-cdf-format-version-2-1'~V
+€fibo_fnd_plc_adr[hasMailRouting].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_txt[hasTextValue]
+-[-].€rdfs[label].'has mail routing'
+-[-].€rdfs[domain].€fibo_fnd_plc_adr[PhysicalAddress]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition]."an optional, free text address line containing explicit routing information (this elements's presence indicates that this address is a routing / 'care of' address)"
+-[-].€cmns_av[adaptedFrom].'https://www.gleif.org/en/about-lei/common-data-file-format/lei-cdf-format/lei-cdf-format-version-2-1'~V
+€fibo_fnd_plc_adr[hasPostalCode].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_txt[hasTextValue]
+-[-].€rdfs[label].'has postal code'
+-[-].€rdfs[domain].€fibo_fnd_plc_adr[PhysicalAddress]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€skos[definition].'the postal code of this address as specified by the local postal service'
+-[-].€cmns_av[adaptedFrom].'https://www.gleif.org/en/about-lei/common-data-file-format/lei-cdf-format/lei-cdf-format-version-2-1'~V
+€fibo_fnd_plc_adr[hasPostdirectionalSymbol].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[comprises]
+-[-].€rdfs[label].'has postdirectional symbol'
+-[-].€rdfs[domain].€fibo_fnd_plc_adr[StreetAddress]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€rdfs[range].€fibo_fnd_plc_adr[PostdirectionalSymbol]
+-[-].€skos[definition].'specifies a geographic directional symbol that follows the street name and street suffix in a street address'
+€fibo_fnd_plc_adr[hasPredirectionalSymbol].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[comprises]
+-[-].€rdfs[label].'has predirectional symbol'
+-[-].€rdfs[domain].€fibo_fnd_plc_adr[StreetAddress]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€rdfs[range].€fibo_fnd_plc_adr[PredirectionalSymbol]
+-[-].€skos[definition].'specifies a geographic directional symbol that occurs after the primary street number but before the street name in a street address'
+€fibo_fnd_plc_adr[hasPrimaryAddressNumber].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[comprises]
+-[-].€rdfs[label].'has primary address number'
+-[-].€rdfs[domain].€fibo_fnd_plc_adr[StreetAddress]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€rdfs[range].€fibo_fnd_plc_adr[PrimaryAddressNumber]
+-[-].€skos[definition].'specifies a a location with respect to a given street'
+€fibo_fnd_plc_adr[hasSecondaryUnit].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[comprises]
+-[-].€rdfs[label].'has secondary unit'
+-[-].€rdfs[domain].€fibo_fnd_plc_adr[StreetAddress]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€rdfs[range].€fibo_fnd_plc_adr[SecondaryUnit]
+-[-].€skos[definition].'specifies an individual unit within a larger structure, such as an apartment, office, hangar, slip, mailbox, and so forth, at a given street address'
+€fibo_fnd_plc_adr[hasStreetAddress].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[comprises]
+-[-].€rdfs[label].'has street address'
+-[-].€rdfs[domain].€fibo_fnd_plc_adr[ConventionalStreetAddress]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€rdfs[range].€fibo_fnd_plc_adr[StreetAddress]
+-[-].€skos[definition].'indicates a fully-specified address component that consists of a primary address number, predirectional, street name, suffix, postdirectional, and an optional secondary unit'
+€fibo_fnd_plc_adr[hasStreetName].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[comprises]
+-[-].€rdfs[label].'has street name'
+-[-].€rdfs[domain].€fibo_fnd_plc_adr[StreetAddress]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€rdfs[range].€fibo_fnd_plc_adr[StreetName]
+-[-].€skos[definition]."specifies an identifier for a street in some context (e.g., 'Baker', 'First', 'Main')"
+€fibo_fnd_plc_adr[hasStreetSuffix].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[comprises]
+-[-].€rdfs[label].'has street suffix'
+-[-].€rdfs[domain].€fibo_fnd_plc_adr[StreetAddress]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€rdfs[range].€fibo_fnd_plc_adr[StreetSuffix]
+-[-].€skos[definition].'specifies an additional qualifier for a street or other delivery location, such as a dwelling located along a waterway'
+€fibo_fnd_plc_adr[hasStructureName].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[comprises]
+-[-].€rdfs[label].'has structure name'
+-[-].€rdfs[domain].€fibo_fnd_plc_adr[PhysicalAddress]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€rdfs[range].€fibo_fnd_plc_adr[StructureName]
+-[-].€skos[definition].'specifies an identifier for a building, house, office complex, shopping center, or other structure or group of structures'
+€fibo_fnd_plc_adr[hasTransliteratedAddress].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_plc_adr[hasAddress]
+-[-].€rdfs[label].'has transliterated address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€rdfs[range].€fibo_fnd_plc_adr[Address]
+-[-].€skos[definition].'identifies a transliterated (i.e., in Latin or Romanized ASCII) address for the registered entity'
+-[-].€cmns_av[adaptedFrom].'https://www.gleif.org/en/about-lei/common-data-file-format/lei-cdf-format/lei-cdf-format-version-2-1'~V
+€fibo_fnd_plc_adr[requiresSecondaryUnitRange].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_txt[hasTextValue]
+-[-].€rdfs[label].'requires secondary unit range'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€rdfs[seeAlso].'https://pe.usps.com/cpim/ftp/pubs/Pub28/pub28.pdf'~V
+-[-].€skos[definition].'if true, indicates that an additional qualifier is needed to complete the delivery point description, such as an apartment number'
+-[-].€cmns_av[explanatoryNote].'Note that in some cases, such as for lobby or office, if there are multiple secondary units then a range may be needed to differentiate between them, even if the range is not always required.'

@@ -1,0 +1,456 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTermMapping/
+
+$fibo_actus_actm[€_Lie]=Site.Ontology.'fibo-actus-actm'~T
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-actus-act'~T.$type~T.$nom~T, $fibo_actus_act[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='fibo-fnd-dt-bd'~T.$type~T.$nom~T, $fibo_fnd_dt_bd[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='fibo-fnd-dt-fd'~T.$type~T.$nom~T, $fibo_fnd_dt_fd[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-actus-acv'~T.$type~T.$nom~T, $fibo_actus_acv[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='fibo-ind-fx-fx'~T.$type~T.$nom~T, $fibo_ind_fx_fx[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='fibo-fnd-acc-csf'~T.$type~T.$nom~T, $fibo_fnd_acc_csf[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='fibo-fbc-pas-caa'~T.$type~T.$nom~T, $fibo_fbc_pas_caa[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='fibo-sec-dbt-bnd'~T.$type~T.$nom~T, $fibo_sec_dbt_bnd[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-sec-dbt-dbti'~T.$type~T.$nom~T, $fibo_sec_dbt_dbti[€nom]=€id}
+{$id='fibo-loan-spc-com'~T.$type~T.$nom~T, $fibo_loan_spc_com[€nom]=€id}
+{$id='fibo-der-drc-opt'~T.$type~T.$nom~T, $fibo_der_drc_opt[€nom]=€id}
+{$id='fibo-der-cr-cds'~T.$type~T.$nom~T, $fibo_der_cr_cds[€nom]=€id}
+{$id='fibo-der-rtd-irswp'~T.$type~T.$nom~T, $fibo_der_rtd_irswp[€nom]=€id}
+{$id='fibo-sec-dbt-tstd'~T.$type~T.$nom~T, $fibo_sec_dbt_tstd[€nom]=€id}
+{$id='fibo-sec-dbt-pbs'~T.$type~T.$nom~T, $fibo_sec_dbt_pbs[€nom]=€id}
+{$id='fibo-der-drc-swp'~T.$type~T.$nom~T, $fibo_der_drc_swp[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+$fibo_actus_act[€_Lie]='fibo-actus-act'~T.Individual.'ACTUSContractTerm-CNTRL'~T				// rajouté manuellement car déclaration manquante dans le fichier
+
+
+'fibo-actus-actm'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'ACTUS Contract Term Mapping'
+-.€dcterms[abstract].'This ontology represents a mapping from ACTUS contract terms that comprise the ACTUS data dictionary as a controlled vocabulary the corresponding concept(s) in FIBO, providing the relevant semantics and enabling integration.'
+-.€dcterms[license]."Copyright (c) 2026 ACTUS Financial Research Foundation
+Copyright (c) 2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2026 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€dcterms[source].'https://www.actusfrf.org'~V
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/ACTUS/ACTUSContractTerms/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/ACTUS/ACTUSTaxonomy/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/CreditDerivatives/CreditDefaultSwaps/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/Options/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/Swaps/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/RateDerivatives/IRSwaps/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/ClientsAndAccounts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CashFlows/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Agreements/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/BusinessDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/ForeignExchange/ForeignExchange/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/LOAN/LoansSpecific/CommercialLoans/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Debt/Bonds/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Debt/DebtInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Debt/PoolBackedSecurities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Debt/TradedShortTermDebt/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/CodesAndCodeSets/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/Commons/TextDatatype/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/ACTUS/ACTUSContractTermMapping/'~V
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Provisional]
+-.€cmns_av[copyright].{'Copyright (c) 2026 ACTUS Financial Research Foundation', 'Copyright (c) 2026 EDM Association dba EDM Council, Inc.', 'Copyright (c) 2026 Object Management Group, Inc.'}
+€fibo_actus_act['ACTUSContractTerm-BDC'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€fibo_fnd_dt_bd[BusinessDayConvention]
+	})
+€fibo_actus_act['ACTUSContractTerm-CDD'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€cmns_dt[Date]
+	})
+€fibo_actus_act['ACTUSContractTerm-CDD'~T].€fibo_actus_act[hasParameterMapping].'Starting from the contract, fibo-fnd-agr-agr:hasEffectiveDate cmns-dt:Date; cmns-dt:hasDateValue xsd:string'
+€fibo_actus_act['ACTUSContractTerm-CID'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€cmns_id[Identifier]
+	})
+€fibo_actus_act['ACTUSContractTerm-CID'~T].€fibo_actus_act[hasParameterMapping].'Starting from the contract, cmns-id:isIdentifiedBy cmns-id:Identifier; cmns-txt;hasTextValue xsd:string'
+-[-].€cmns_av[usageNote]."Financial instrument identifier is the range of the property cmns-id;isIdentifiedBy in the case of any financial instrument, including most loans. In order to map this to ACTUS data, the property, 'is identified by' should be used together with the identifier, where the identifier for the contract may be a CUSIP, SEDOL code, FIGI, or something else, including a bespoke identifier for a contract traded over the counter, non-tradable contract such as many credit agreements, and the like. Typically, CID would denote a financial instrument identifier."~X
+€fibo_actus_act['ACTUSContractTerm-CLDR'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€fibo_fnd_dt_fd[BusinessCalendar]
+	})
+€fibo_actus_act['ACTUSContractTerm-CNTRL'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€cmns_rlcmp[Role]
+	})
+€fibo_actus_act['ACTUSContractTerm-CNTRL'~T].€fibo_actus_act[hasParameterMapping].'Starting from the contract, this concept maps to (1) fibo-fnd-agr-ctr:hasContractParty fibo-fnd-agr-ctr:ContractParty; cmns-rlcmp:isPlayedBy cmns-org:LegalPerson; cmns-id:isIdentifiedBy cmns-id:Identifier; cmns-txt:hasTextValue xsd:string or (2) fibo-fnd-agr-ctr:hasContractParty fibo-fnd-agr-ctr:ContractParty; cmns-pts:actsOn (fibo-fnd-oac-own:Asset union fibo-fbc-dae-dbt:Collateral) or (3) fibo-fnd-agr-ctr:hasContractParty fibo-fnd-agr-ctr:ContractParty; fibo-fnd-oac-own:isOwningParty fibo-fbc-pas-fpas:Position. Note that liability is not defined in FIBO which is a gap and should be added in parallel with asset.'~X
+-[-].€cmns_av[explanatoryNote].{'This is called the contract role in the ACTUS applicability rules.', 'This should really map to a union of roles that themselves map to the controlled vocabulary from the ACTUS specification for such roles (valid values). The roles may include buyer, seller, obligor, obligee, etc., or to a union of roles played by a financial asset or liability on the balance sheet of the legal entity playing the role. The challenge here is one of context, which requires rules to tease out completely.'~X}
+€fibo_actus_act['ACTUSContractTerm-CRID'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€cmns_id[Identifier]
+	})
+€fibo_actus_act['ACTUSContractTerm-CRID'~T].€fibo_actus_act[hasParameterMapping].'Starting from the contract principal, originator, or issuer, cmns-rlcmp:isPlayedBy cmns-pts:Party; cmns-id:isIdentifiedBy cmns-id:Identifier; cmns-txt;hasTextValue xsd:string'
+-[-].€cmns_av[explanatoryNote].'This is called the creator identifier in the ACTUS applicability rules.'
+€fibo_actus_act['ACTUSContractTerm-CT'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€fibo_actus_acv[ACTUSContractType]
+	})
+€fibo_actus_act['ACTUSContractTerm-CTS'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[Contract]
+	})
+€fibo_actus_act['ACTUSContractTerm-CTS'~T].€cmns_av[explanatoryNote].'This should really map to a collection of contracts or a single contract, but to map it properly requires input from the ACTUS experts. Depends on what ACTUS means by contract structure.'
+€fibo_actus_act['ACTUSContractTerm-CUR'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[Currency]
+	})
+€fibo_actus_act['ACTUSContractTerm-CUR'~T].€fibo_actus_act[hasParameterMapping].'Starting from the contract, (1) fibo-fnd-acc-cur:hasCurrency fibo-fnd-acc-cur:Currency; cmns-dsg:isSignifiedBy fibo-fnd-acc-cur:CurrencyIdentifier; fibo-fnd-rel-rel;hasTag xsd:string, or (2) starting specifically from a currency instrument, fibo-fnd-acc-cur:hasBaseCurrency fibo-fnd-acc-cur:Currency; cmns-dsg:isSignifiedBy fibo-fnd-acc-cur:CurrencyIdentifier; fibo-fnd-rel-rel;hasTag xsd:string, where the base currency denotes the selling currency'~X
+€fibo_actus_act['ACTUSContractTerm-CUR2'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[Currency]
+	})
+€fibo_actus_act['ACTUSContractTerm-CUR2'~T].€fibo_actus_act[hasParameterMapping].'Starting from the contract, (1) fibo-fnd-acc-cur:hasCurrency fibo-fnd-acc-cur:Currency; cmns-dsg:isSignifiedBy fibo-fnd-acc-cur:CurrencyIdentifier; fibo-fnd-rel-rel;hasTag xsd:string, or (2) starting specifically from a currency instrument, fibo-fnd-acc-cur:hasDealtCurrency fibo-fnd-acc-cur:Currency; cmns-dsg:isSignifiedBy fibo-fnd-acc-cur:CurrencyIdentifier; fibo-fnd-rel-rel;hasTag xsd:string, where the base currency denotes the buying currency'~X
+€fibo_actus_act['ACTUSContractTerm-CURS'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[Currency]
+	})
+€fibo_actus_act['ACTUSContractTerm-CURS'~T].€fibo_actus_act[hasParameterMapping].'Starting from the contract, (1) fibo-fbc-fi-stl:hasPreferredSettlementCurrency fibo-fnd-acc-cur:Currency; cmns-dsg:isSignifiedBy fibo-fnd-acc-cur:CurrencyIdentifier; fibo-fnd-rel-rel;hasTag xsd:string'
+€fibo_actus_act['ACTUSContractTerm-MOC'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€cmns_av[explanatoryNote].'Need to investigate what to map to represent the market value for a contract ...'
+€fibo_actus_act['ACTUSContractTerm-NT'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[MonetaryAmount]
+	})
+€fibo_actus_act['ACTUSContractTerm-NT'~T].€fibo_actus_act[hasParameterMapping].'Starting from the contract or leg 1 of a swap, fibo-fnd-acc-cur:hasNotionalAmount fibo-fnd-acc-cur:MonetaryAmount; fibo-fnd-acc-cur:hasAmount xsd:decimal'
+€fibo_actus_act['ACTUSContractTerm-NT2'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[MonetaryAmount]
+	})
+€fibo_actus_act['ACTUSContractTerm-NT2'~T].€fibo_actus_act[hasParameterMapping].'Starting from leg 2 of a swap, fibo-fnd-acc-cur:hasNotionalAmount fibo-fnd-acc-cur:MonetaryAmount; fibo-fnd-acc-cur:hasAmount xsd:decimal'
+€fibo_actus_act['ACTUSContractTerm-PPRD'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[MonetaryPrice]
+	})
+€fibo_actus_act['ACTUSContractTerm-PPRD'~T].€fibo_actus_act[hasParameterMapping].'Starting from the contract, fibo-fnd-oac-own:hasAcquisitionPrice fibo-fnd-acc-cur:MonetaryPrice; fibo-fnd-acc-cur:hasAmount xsd:decimal'
+€fibo_actus_act['ACTUSContractTerm-PRD'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€cmns_dt[CombinedDateTime]
+	})
+€fibo_actus_act['ACTUSContractTerm-PRD'~T].€fibo_actus_act[hasParameterMapping].'Starting from the contract, fibo-fnd-dt-fd:hasAcquisitionDate cmns-dt:CombinedDateTime'
+€fibo_actus_act['ACTUSContractTerm-PTD'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€fibo_ind_fx_fx[QuotedExchangeRate]
+	})
+€fibo_actus_act['ACTUSContractTerm-PTD'~T].€fibo_actus_act[hasParameterMapping].'Starting from the contract, fibo-ind-fx-fx:hasQuotedExchangeRate fibo-ind-fx-fx:QuotedExchangeRate; fibo-fnd-acc-cur:hasRateValue xsd:decimal'
+€fibo_actus_act['ACTUSContractTerm-SD'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€cmns_dt[Date]
+	})
+€fibo_actus_act['ACTUSContractTerm-SD'~T].€fibo_actus_act[hasParameterMapping].'Starting from the contract, fibo-fnd-dt-oc:hasEventDate cmns-dt:Date; cmns-dt:hasDateValue xsd:string'
+€fibo_actus_act['ACTUSContractTerm-STP'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€cmns_dt[Duration]
+	})
+€fibo_actus_act['ACTUSContractTerm-STP'~T].€fibo_actus_act[hasParameterMapping].'Starting from the contract, fibo-ind-fx-fx:hasQuotationSettlementBasis cmns-dt:Duration; cmns-dt:hasDurationValue xsd:string'
+€fibo_actus_act['ACTUSContractTerm-TD'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€cmns_dt[Date]
+	})
+€fibo_actus_act['ACTUSContractTerm-TD'~T].€fibo_actus_act[hasParameterMapping].'Starting from the contract, fibo-fnd-arr-doc:hasTerminationDate cmns-dt:Date; cmns-dt:hasDateValue xsd:string'
+€fibo_actus_acv[ACTUSContractType].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_fnd_acc_csf[CashFlowStructure]
+	})
+€fibo_actus_acv[ACTUSContractType].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fnd_agr_ctr[WrittenContract], €fibo_fbc_pas_caa[InvestmentOrDepositAccount]}
+		})
+	})
+€fibo_actus_acv['ACTUSContractType-Annuity'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[CreditAgreementRepaidPeriodically]
+	})
+€fibo_actus_acv['ACTUSContractType-BondWithWarrant'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_sec_dbt_bnd[BondWithWarrant]
+	})
+€fibo_actus_acv['ACTUSContractType-BoundaryControlledSwitch'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[DerivativeInstrument]
+	})
+€fibo_actus_acv['ACTUSContractType-BoundaryControlledSwitch'~T].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[DerivativeInstrument]
+	})
+€fibo_actus_acv['ACTUSContractType-BoundaryControlledSwitch'~T].€skos[editorialNote].'Need to figure out what restrictions are needed on derivative instrument to limit the coverage to the right set of agreements, and then map to those.'
+€fibo_actus_acv['ACTUSContractType-CallMoney'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[intersectionOf].(^;{
+			€rdf[type].€owl[Restriction],
+			€owl[onProperty].€fibo_sec_dbt_dbti[hasCallFeature],
+			€owl[someValuesFrom].€fibo_sec_dbt_dbti[CallFeature]
+			}),
+		€owl[intersectionOf].€fibo_loan_spc_com[CommercialLoan]
+		})
+	})
+€fibo_actus_acv['ACTUSContractType-CallMoney'~T].€skos[editorialNote].'Need to figure out whether this only applies to commercial loans and whether additional restrictions are needed to limit coverage to loans whose borrowers and lenders are financial institutions, possibly other things (short term?, interbank only?).'
+€fibo_actus_acv['ACTUSContractType-CapFloorOption'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_der_drc_opt[InterestRateOption]
+	})
+€fibo_actus_acv['ACTUSContractType-CapFloorOption'~T].€skos[editorialNote].'Need to figure out what restrictions are needed on derivative instrument to limit the coverage to the right set of agreements, and then map to those.'
+€fibo_actus_acv['ACTUSContractType-Cash'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fbc_fi_fi[CashInstrument], €fibo_fbc_pas_caa[InvestmentOrDepositAccount]}
+		})
+	})
+€fibo_actus_acv['ACTUSContractType-Cash'~T].€skos[editorialNote].'Rather than classifying the account, should this classify the value of the funds held in that account or something similar?'
+€fibo_actus_acv['ACTUSContractType-Collateral'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[CollateralAgreement]
+	})
+€fibo_actus_acv['ACTUSContractType-Collateral'~T].€skos[editorialNote].'Rather than classifying the collateral agreement, should this classify any debt instrument that is collateralized?'
+€fibo_actus_acv['ACTUSContractType-Commodity'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[CommodityInstrument]
+	})
+€fibo_actus_acv['ACTUSContractType-ConvertibleNote'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].(^;{
+			€rdf[type].€owl[Restriction],
+			€owl[onProperty].€fibo_sec_dbt_dbti[hasCallFeature],
+			€owl[someValuesFrom].€fibo_sec_dbt_dbti[CallFeature]
+			}),
+		€owl[unionOf].(^;{
+			€rdf[type].€owl[Restriction],
+			€owl[onProperty].€fibo_sec_dbt_dbti[hasPutFeature],
+			€owl[someValuesFrom].€fibo_sec_dbt_dbti[PutFeature]
+			})
+		})
+	})
+€fibo_actus_acv['ACTUSContractType-ConvertibleNote'~T].€skos[editorialNote].'Should this also only classify contracts that are convertible? Does this mean an additional restriction? Does it really apply to any sort of loan?'
+€fibo_actus_acv['ACTUSContractType-CreditDefaultSwap'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_der_cr_cds[CreditDefaultSwap]
+	})
+€fibo_actus_acv['ACTUSContractType-CreditDefaultSwap'~T].€skos[editorialNote].'Is this really limited to CDS, or should it apply to anything (or maybe any derivative) where one of the parties to an underlying contract that triggers payment defaults?'
+€fibo_actus_acv['ACTUSContractType-ExoticAnnuity'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[CreditAgreementRepaidPeriodically]
+	})
+€fibo_actus_acv['ACTUSContractType-ExoticLinearAmortizer'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[CreditAgreementRepaidPeriodically]
+	})
+€fibo_actus_acv['ACTUSContractType-ExoticNegativeAmortizer'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[CreditAgreementRepaidPeriodically]
+	})
+€fibo_actus_acv['ACTUSContractType-ExoticOption'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_der_drc_opt[ExoticOption]
+	})
+€fibo_actus_acv['ACTUSContractType-Future'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[Future]
+	})
+€fibo_actus_acv['ACTUSContractType-Guarantee'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[CreditEnhancementAgreement]
+	})
+€fibo_actus_acv['ACTUSContractType-LinearAmortizer'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[CreditAgreementRepaidPeriodically]
+	})
+€fibo_actus_acv['ACTUSContractType-NegativeAmortizer'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[CreditAgreementRepaidPeriodically]
+	})
+€fibo_actus_acv['ACTUSContractType-Option'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[Option]
+	})
+€fibo_actus_acv['ACTUSContractType-PerpetualBond'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_sec_dbt_bnd[PerpetualBond]
+	})
+€fibo_actus_acv['ACTUSContractType-PlainVanillaSwap'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_der_rtd_irswp[PlainVanillaInterestRateSwap]
+	})
+€fibo_actus_acv['ACTUSContractType-PrincipalAtMaturity'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[CreditAgreementRepaidAtMaturity]
+	})
+€fibo_actus_acv['ACTUSContractType-RepurchaseAgreement'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_sec_dbt_tstd[RepurchaseAgreement]
+	})
+€fibo_actus_acv['ACTUSContractType-SecuritizationCreditRisk'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_sec_dbt_pbs[PoolBackedSecurity]
+	})
+€fibo_actus_acv['ACTUSContractType-SecuritizationMarketRisk'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_sec_dbt_pbs[PoolBackedSecurity]
+	})
+€fibo_actus_acv['ACTUSContractType-Stock'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[EquityInstrument]
+	})
+€fibo_actus_acv['ACTUSContractType-Swap'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_der_drc_swp[Swap]
+	})
+€fibo_actus_acv['ACTUSContractType-TotalReturnSwap'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_der_drc_swp[TotalReturnSwap]
+	})
+€fibo_actus_acv[AlgorithmicContractCategory].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_fnd_acc_csf[CashFlowStructure]
+	})
+€fibo_actus_acv[AlgorithmicContractCategory].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fnd_agr_ctr[WrittenContract], €fibo_fbc_pas_caa[InvestmentOrDepositAccount]}
+		})
+	})
+€fibo_actus_acv[AlgorithmicContractFamily].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_fnd_acc_csf[CashFlowStructure]
+	})
+€fibo_actus_acv[AlgorithmicContractFamily].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fnd_agr_ctr[WrittenContract], €fibo_fbc_pas_caa[InvestmentOrDepositAccount]}
+		})
+	})

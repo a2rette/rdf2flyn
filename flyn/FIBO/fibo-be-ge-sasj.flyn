@@ -1,0 +1,222 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/
+
+$fibo_be_ge_sasj[€_Lie]=Site.Ontology.'fibo-be-ge-sasj'~T
+$fibo_be_ge_sasj[€_Lie]='fibo-be-ge-sasj'~T.Individual.{GovernmentOfTheDemocraticSocialistRepublicOfSriLanka, GovernmentOfTheFederalDemocraticRepublicOfNepal, GovernmentOfTheIslamicRepublicOfAfghanistan, GovernmentOfTheIslamicRepublicOfIran, GovernmentOfTheIslamicRepublicOfPakistan, GovernmentOfTheKingdomOfBhutan, GovernmentOfThePeoplesRepublicOfBangladesh, GovernmentOfTheRepublicOfIndia, GovernmentOfTheRepublicOfMaldives, JurisdictionOfAfghanistan, JurisdictionOfBangladesh, JurisdictionOfBhutan, JurisdictionOfIndia, JurisdictionOfIran, JurisdictionOfMaldives, JurisdictionOfNepal, JurisdictionOfPakistan, JurisdictionOfSriLanka, StateOfAfghanistan, StateOfBangladesh, StateOfBhutan, StateOfIndia, StateOfIran, StateOfMaldives, StateOfNepal, StateOfPakistan, StateOfSriLanka}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-ge-sasj'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Southern Asia Government Entities and Jurisdictions Ontology'
+-.€dcterms[abstract].'This ontology provides government entities and jurisdictions for countries that are defined as being part of Southern Asia in the U.N. M49 codes, primarily those that are considered independent countries in ISO 3166, or are important from a banking perspective.'~X
+-.€dcterms[license]."Copyright (c) 2020-2025 EDM Council, Inc.
+Copyright (c) 2020-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X}
+-.€skos[scopeNote].'The initial version of this ontology reflects the national level only.'
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 EDM Council, Inc.', 'Copyright (c) 2020-2025 Object Management Group, Inc.'}
+€fibo_be_ge_sasj[GovernmentOfTheDemocraticSocialistRepublicOfSriLanka].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Democratic Socialist Republic of Sri Lanka'.Langue.en), ('ශ්‍රී ලංකා ප්‍රජාතාන්ත්‍රික සමාජවාදී ජනරජය'.Langue.si)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.gov.lk/'~V
+-[-].€skos[definition].'unitary semi-presidential constitutional republic in Southern Asia that is an island country situated on the Indian Ocean, southwest of the Bay of Bengal, and southeast of the Arabian Sea'
+-[-].€cmns_rga[governs].€lcc_3166_1[SriLanka]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_sasj[JurisdictionOfSriLanka]
+€fibo_be_ge_sasj[GovernmentOfTheFederalDemocraticRepublicOfNepal].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederalGovernment]}
+-[-].€rdfs[label].{('Government of the Federal Democratic Republic of Nepal'.Langue.en), ('सङ्घीय लोकतान्त्रिक गणतन्त्र नेपाल'.Langue.ne)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'federal parliamentary republic in Southern Asia, mainly situated in the Himalayas, bordering Tibet of China to the north, and India in the south, east, and west'
+-[-].€cmns_rga[governs].€lcc_3166_1[Nepal]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_sasj[JurisdictionOfNepal]
+€fibo_be_ge_sasj[GovernmentOfTheIslamicRepublicOfAfghanistan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Da Afġānistān Islāmī Jumhoryat'.Langue.ps), ('Government of the Islamic Republic of Afghanistan'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://en.wikipedia.org/wiki/Politics_of_Afghanistan'~V
+-[-].€skos[definition].'unitary presidential Islamic republic in Southern Asia, bordered by Pakistan to the east and south, Iran to the west, Turkmenistan, Uzbekistan, and Tajikistan to the north, and China to the northeast'
+-[-].€cmns_rga[governs].€lcc_3166_1[Afghanistan]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_sasj[JurisdictionOfAfghanistan]
+€fibo_be_ge_sasj[GovernmentOfTheIslamicRepublicOfIran].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Islamic Republic of Iran'.Langue.en), ('جمهوری اسلامی ایران'.Langue.fa)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.icana.ir/'~V
+-[-].€skos[definition].'unitary Khomeinist presidential Islamic republic in Southern Asia, bordered to the northwest by Armenia and Azerbaijan, to the north by the Caspian Sea, to the northeast by Turkmenistan, to the east by Afghanistan, to the southeast by Pakistan, to the south by the Persian Gulf and the Gulf of Oman, and to the west by Turkey and Iraq'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Iran]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_sasj[JurisdictionOfIran]
+€fibo_be_ge_sasj[GovernmentOfTheIslamicRepublicOfPakistan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederalGovernment]}
+-[-].€rdfs[label].{('Government of the Islamic Republic of Pakistan'.Langue.en), ('اِسلامی جمہوریہ پاكِستان'.Langue.ur)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.pakistan.gov.pk/'~V
+-[-].€skos[definition].'federal parliamentary constitutional republic in Southern Asia, bordered by India to the east, Afghanistan to the west, Iran to the southwest, and China to the northeast'
+-[-].€cmns_rga[governs].€lcc_3166_1[Pakistan]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_sasj[JurisdictionOfPakistan]
+€fibo_be_ge_sasj[GovernmentOfTheKingdomOfBhutan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Kingdom of Bhutan'.Langue.en), ('འབྲུག་རྒྱལ་ཁབ་'.Langue.dz)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary parliamentary constitutional monarchy in Southern Asia, bordered by China to the north and India to the south'
+-[-].€cmns_rga[governs].€lcc_3166_1[Bhutan]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_sasj[JurisdictionOfBhutan]
+€fibo_be_ge_sasj[GovernmentOfThePeoplesRepublicOfBangladesh].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{("Government of the People's Republic of Bangladesh".Langue.en), ('গণপ্রজাতন্ত্রী বাংলাদেশ'.Langue.bn)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://bangladesh.gov.bd/'~V
+-[-].€skos[definition].'unitary dominant-party parliamentary constitutional republic in Southern Asia, bordered by India to the west, north, and east, Myanmar to the southeast, and the Bay of Bengal to the south'
+-[-].€cmns_rga[governs].€lcc_3166_1[Bangladesh]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_sasj[JurisdictionOfBangladesh]
+€fibo_be_ge_sasj[GovernmentOfTheRepublicOfIndia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederalGovernment]}
+-[-].€rdfs[label].{('Bhārat Gaṇarājya'.Langue.hi), ('Government of the Republic of India'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://parliamentofindia.nic.in/'~V
+-[-].€skos[definition].'federal parliamentary constitutional and democratic republic in Southern Asia, bordered by the Indian Ocean on the south, the Arabian Sea on the southwest, and the Bay of Bengal on the southeast, it shares land borders with Pakistan to the northwest; China, Nepal, and Bhutan to the north; and Bangladesh and Myanmar to the east'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[India]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_sasj[JurisdictionOfIndia]
+€fibo_be_ge_sasj[GovernmentOfTheRepublicOfMaldives].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Maldives'.Langue.en), ('ދިވެހިރާއްޖެ'.Langue.dv)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary presidential republic in Southern Asia, a small archipelagic state situated in the Indian Ocean'
+-[-].€cmns_rga[governs].€lcc_3166_1[Maldives]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_sasj[JurisdictionOfMaldives]
+€fibo_be_ge_sasj[JurisdictionOfAfghanistan].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Afghanistan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://supremecourt.gov.af/en'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Afghanistan, which is the system of courts, including its Supreme Court or Stera Mahkama, that interprets and applies the law in Afghanistan'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Afghanistan]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_sasj[GovernmentOfTheIslamicRepublicOfAfghanistan]
+€fibo_be_ge_sasj[JurisdictionOfBangladesh].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Bangladesh'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://supremecourt.gov.bd/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Bangladesh, which is the system of courts, including its Supreme Court, High Court, and Appellate Divisions, that interprets and applies the law in Bangladesh'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Bangladesh]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_sasj[GovernmentOfThePeoplesRepublicOfBangladesh]
+€fibo_be_ge_sasj[JurisdictionOfBhutan].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Bhutan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Bhutan, which is the system of courts that interprets and applies the law in Bhutan'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Bhutan]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_sasj[GovernmentOfTheKingdomOfBhutan]
+€fibo_be_ge_sasj[JurisdictionOfIndia].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of India'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of India, a three-tier unitary independent judiciary comprising the supreme court, headed by the Chief Justice of India, 25 high courts, and a large number of trial courts, which is the system of courts that interprets and applies the law in India'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[India]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_sasj[GovernmentOfTheRepublicOfIndia]
+€fibo_be_ge_sasj[JurisdictionOfIran].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Iran'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of India, which is the system of courts that interprets and applies the law in Iran'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Iran]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_sasj[GovernmentOfTheIslamicRepublicOfIran]
+€fibo_be_ge_sasj[JurisdictionOfMaldives].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Maldives'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Maldives, which is the system of courts that interprets and applies the law in Maldives'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Maldives]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_sasj[GovernmentOfTheRepublicOfMaldives]
+€fibo_be_ge_sasj[JurisdictionOfNepal].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Nepal'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Nepal, which is the system of courts, including the Supreme Court, that interprets and applies the law in Nepal'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Nepal]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_sasj[GovernmentOfTheFederalDemocraticRepublicOfNepal]
+€fibo_be_ge_sasj[JurisdictionOfPakistan].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Pakistan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Pakistan, which is the system of courts that interprets and applies the law in Pakistan'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Pakistan]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_sasj[GovernmentOfTheIslamicRepublicOfPakistan]
+€fibo_be_ge_sasj[JurisdictionOfSriLanka].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Sri Lanka'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Sri Lanka, which is the system of courts that interprets and applies the law in Sri Lanka'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[SriLanka]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_sasj[GovernmentOfTheDemocraticSocialistRepublicOfSriLanka]
+€fibo_be_ge_sasj[StateOfAfghanistan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Afghanistan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Afghanistan'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Afghanistan]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_sasj[GovernmentOfTheIslamicRepublicOfAfghanistan]
+€fibo_be_ge_sasj[StateOfBangladesh].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Bangladesh'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Bangladesh'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Bangladesh]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_sasj[GovernmentOfThePeoplesRepublicOfBangladesh]
+€fibo_be_ge_sasj[StateOfBhutan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Bhutan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Bhutan'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Bhutan]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_sasj[GovernmentOfTheKingdomOfBhutan]
+€fibo_be_ge_sasj[StateOfIndia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederatedSovereignty]}
+-[-].€rdfs[label].'state of India'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'federated sovereignty and polity that is India'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[India]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_sasj[GovernmentOfTheRepublicOfIndia]
+€fibo_be_ge_sasj[StateOfIran].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Iran'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Iran'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Iran]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_sasj[GovernmentOfTheIslamicRepublicOfIran]
+€fibo_be_ge_sasj[StateOfMaldives].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Maldives'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Maldives'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Maldives]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_sasj[GovernmentOfTheRepublicOfMaldives]
+€fibo_be_ge_sasj[StateOfNepal].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederatedSovereignty]}
+-[-].€rdfs[label].'state of Nepal'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'federated sovereignty and polity that is Nepal'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Nepal]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_sasj[GovernmentOfTheFederalDemocraticRepublicOfNepal]
+€fibo_be_ge_sasj[StateOfPakistan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederatedSovereignty]}
+-[-].€rdfs[label].'state of Pakistan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'federated sovereignty and polity that is Pakistan'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Pakistan]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_sasj[GovernmentOfTheIslamicRepublicOfPakistan]
+€fibo_be_ge_sasj[StateOfSriLanka].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Sri Lanka'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Sri Lanka'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[SriLanka]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_sasj[GovernmentOfTheDemocraticSocialistRepublicOfSriLanka]

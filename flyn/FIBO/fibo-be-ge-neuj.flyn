@@ -1,0 +1,257 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/
+
+$fibo_be_ge_neuj[€_Lie]=Site.Ontology.'fibo-be-ge-neuj'~T
+$fibo_be_ge_neuj[€_Lie]='fibo-be-ge-neuj'~T.Individual.{AlandIslandsJurisdiction, AlandicEntity, DanishEntity, EstonianEntity, FinnishEntity, GovernmentOfAland, GovernmentOfIceland, GovernmentOfTheKingdomOfDenmark, GovernmentOfTheKingdomOfNorway, GovernmentOfTheKingdomOfSweden, GovernmentOfTheRepublicOfEstonia, GovernmentOfTheRepublicOfFinland, GovernmentOfTheRepublicOfIreland, GovernmentOfTheRepublicOfLatvia, GovernmentOfTheRepublicOfLithuania, IcelandicEntity, IrishEntity, JurisdictionOfDenmark, JurisdictionOfEstonia, JurisdictionOfFinland, JurisdictionOfIceland, JurisdictionOfIreland, JurisdictionOfLatvia, JurisdictionOfLithuania, JurisdictionOfNorway, JurisdictionOfSweden, LatvianEntity, LithuanianEntity, NorwegianEntity, SwedishEntity}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-ge-neuj'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Northern Europe Government Entities and Jurisdictions Ontology'
+-.€dcterms[abstract].'This ontology provides government entities and jurisdictions for countries that are defined as being part of Northern Europe in the U.N. M49 codes, primarily those that are considered independent countries in ISO 3166, or are important from a banking perspective.'~X
+-.€dcterms[license]."Copyright (c) 2020-2025 EDM Council, Inc.
+Copyright (c) 2020-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-.€skos[changeNote].{'The http://www.omg.org/spec/EDMC-FIBO/BE/20200801/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to address hygiene issues with diacritical marks that are language-specific.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to correct the value for hasReach for the Jurisdiction of Norway (GitHub-2037).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X}
+-.€skos[scopeNote].'The initial version of this ontology reflects the national level only.'
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 EDM Council, Inc.', 'Copyright (c) 2020-2025 Object Management Group, Inc.'}
+€fibo_be_ge_neuj[AlandIslandsJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('Ahvenanmaan lainkäyttöalue'.Langue.fi), ('Aland Islands jurisdiction'.Langue.en), ('Ålandöarnas jurisdiktion'.Langue.sv)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.lexadin.nl/wlg/courts/nofr/eur/lxctfin.htm/'~V
+-[-].€skos[definition].'jurisdiction of the Aland District Court, which deals with criminal cases, civil cases and petitionary matters in first instance, with escalation to the appellate level in Finland as needed'
+-[-].€cmns_av[synonym].('Ålands tingsrätt'.Langue.fi)
+-[-].€cmns_rga[hasReach].€lcc_3166_1[AlandIslands]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_neuj[GovernmentOfAland]
+€fibo_be_ge_neuj[AlandicEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].{('Ahvenanmaan kokonaisuus'.Langue.fi), ('Alandic entity'.Langue.en), ('Ålandisk enhet'.Langue.sv)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'regional sovereignty and polity that is Aland'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[AlandIslands]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_neuj[GovernmentOfAland]
+€fibo_be_ge_neuj[DanishEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Danish entity'.Langue.en), ('Dansk enhed'.Langue.da)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Denmark'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Denmark]
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].{€lcc_3166_1[FaroeIslands], €lcc_3166_1[Greenland]}
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_neuj[GovernmentOfTheKingdomOfDenmark]
+€fibo_be_ge_neuj[EstonianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Eesti üksus'.Langue.et), ('Estonian entity'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Estonia'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Estonia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_neuj[GovernmentOfTheRepublicOfEstonia]
+€fibo_be_ge_neuj[FinnishEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Finnish entity'.Langue.en), ('Suomen entiteetti'.Langue.fi)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Finland'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Finland]
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[AlandIslands]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_neuj[GovernmentOfTheRepublicOfFinland]
+€fibo_be_ge_neuj[GovernmentOfAland].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].{('Ahvenanmaan hallitus'.Langue.fi), ('Government of Aland'.Langue.en), ('Ålands regering'.Langue.sv)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://en.wikipedia.org/wiki/%C3%85land_Islands/'~V
+-[-].€skos[definition].'regional government of the Aland Islands, an archipelago province at the entrance to the Gulf of Bothnia in the Baltic Sea belonging to Finland'
+-[-].€cmns_av[explanatoryNote]."The Aland Islands are governed according to the Act on the Autonomy of Aland and international treaties. These laws guarantee the islands' autonomy from Finland, which has ultimate sovereignty over them, as well as a demilitarised status. The Government of Aland answers to the Parliament of Aland, in accordance with the principles of parliamentarism."~X
+-[-].€cmns_rga[governs].€lcc_3166_1[AlandIslands]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_neuj[AlandIslandsJurisdiction]
+€fibo_be_ge_neuj[GovernmentOfIceland].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of Iceland'.Langue.en), ('Ríkisstjórn Íslands'.Langue.is)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.government.is/'~V
+-[-].€skos[definition].'unitary parliamentary republic and representative democracy, that is a Nordic island country in the North Atlantic'
+-[-].€cmns_rga[governs].€lcc_3166_1[Iceland]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_neuj[JurisdictionOfIceland]
+€fibo_be_ge_neuj[GovernmentOfTheKingdomOfDenmark].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Kingdom of Denmark'.Langue.en), ('Kongeriget Danmarks regering'.Langue.da)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://denmark.dk/society-and-business/government-and-politics/'~V
+-[-].€skos[definition].'unitary constitutional monarchy and parliamentary democracy, with the monarch as the official head of government, that includes the southernmost of the Scandinavian countries, consisting of a peninsula, Jutland, and an archipelago of 443 named islands'
+-[-].€cmns_av[synonym].{('Danish government'.Langue.en), ('Danmarks regering'.Langue.da)}
+-[-].€cmns_rga[governs].€lcc_3166_1[Denmark]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_neuj[JurisdictionOfDenmark]
+€fibo_be_ge_neuj[GovernmentOfTheKingdomOfNorway].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Kingdom of Norway'.Langue.en), ('Kongeriket Norges regjering'.Langue.no)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.regjeringen.no/en/the-government/id443314/'~V
+-[-].€skos[definition].'unitary constitutional monarchy and parliamentary democracy, wherein the monarch is the head of state and the prime minister is the head of government, whose mainland comprises the western and northernmost portion of the Scandinavian Peninsula and includes the remote island of Jan Mayen as well as the archipelago of Svalbard'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Norway]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_neuj[JurisdictionOfNorway]
+€fibo_be_ge_neuj[GovernmentOfTheKingdomOfSweden].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Kingdom of Sweden'.Langue.en), ('Konungariket Sveriges regering'.Langue.sv)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.government.se/government-of-sweden/'~V
+-[-].€skos[definition].'constitutional monarchy and parliamentary democracy, with a largely ceremonial and representative monarch as head of state, located in Scandinavia between the North Atlantic, the Baltic Sea and Eurasian Russia'
+-[-].€cmns_rga[governs].€lcc_3166_1[Sweden]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_neuj[JurisdictionOfSweden]
+€fibo_be_ge_neuj[GovernmentOfTheRepublicOfEstonia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Eesti Vabariigi valitsus'.Langue.et), ('Government of the Republic of Estonia'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.valitsus.ee/en/'~V
+-[-].€skos[definition].'democratic unitary parliamentary republic divided into fifteen counties, located on the eastern coast of the Baltic Sea in Northern Europe'
+-[-].€cmns_rga[governs].€lcc_3166_1[Estonia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_neuj[JurisdictionOfEstonia]
+€fibo_be_ge_neuj[GovernmentOfTheRepublicOfFinland].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Finland'.Langue.en), ('Suomen tasavallan hallitus'.Langue.fi)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://valtioneuvosto.fi/en/government'~V
+-[-].€skos[definition].'parliamentary republic within the framework of a representative democracy comprised of 19 regions and 310 municipalities, located in the Nordic region of Europe'
+-[-].€cmns_rga[governs].€lcc_3166_1[Finland]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_neuj[JurisdictionOfFinland]
+€fibo_be_ge_neuj[GovernmentOfTheRepublicOfIreland].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Ireland'.Langue.en), ('Rialtas Phoblacht na hÉireann'.Langue.ga)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.gov.ie/'~V
+-[-].€skos[definition].'parliamentary, representative democratic republic, based on the British model, that is an independent state and member of the European Union, which covers five-sixths of the island of Ireland in the North Atlantic'
+-[-].€cmns_rga[governs].€lcc_3166_1[Ireland]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_neuj[JurisdictionOfIreland]
+€fibo_be_ge_neuj[GovernmentOfTheRepublicOfLatvia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Latvia'.Langue.en), ('Latvijas Republikas valdība'.Langue.lv)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.mk.gov.lv/en'~V
+-[-].€skos[definition].'unitary, parliamentary, constitutional republic located in the Baltic region of Northern Europe'
+-[-].€cmns_rga[governs].€lcc_3166_1[Latvia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_neuj[JurisdictionOfLatvia]
+€fibo_be_ge_neuj[GovernmentOfTheRepublicOfLithuania].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Lithuania'.Langue.en), ('Lietuvos Respublikos Vyriausybė'.Langue.lt)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://lrv.lt/en/'~V
+-[-].€skos[definition].'unitary semi-presidential republic situated along the southeastern shore of the Baltic Sea, to the southeast of Sweden and Denmark'
+-[-].€cmns_rga[governs].€lcc_3166_1[Lithuania]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_neuj[JurisdictionOfLithuania]
+€fibo_be_ge_neuj[IcelandicEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Icelandic entity'.Langue.en), ('Íslensk eining'.Langue.is)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Iceland'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Iceland]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_neuj[GovernmentOfIceland]
+€fibo_be_ge_neuj[IrishEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Aonán Éireannach'.Langue.ga), ('Irish entity'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Ireland'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Ireland]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_neuj[GovernmentOfTheRepublicOfIreland]
+€fibo_be_ge_neuj[JurisdictionOfDenmark].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('Danmarks jurisdiktion'.Langue.da), ('jurisdiction of Denmark'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://en.wikipedia.org/wiki/Courts_of_Denmark/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Denmark, a civil law system with some references to Germanic law that was substantially reformed in 2007'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Denmark]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_neuj[GovernmentOfTheKingdomOfDenmark]
+€fibo_be_ge_neuj[JurisdictionOfEstonia].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('Eesti jurisdiktsioon'.Langue.et), ('jurisdiction of Estonia'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.kohus.ee/en/estonian-courts/estonian-court-system'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Estonia, a civil law legal system based on the Germanic legal model, whose Supreme Court is the court of cassation, which also conducts constitutional review'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Estonia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_neuj[GovernmentOfTheRepublicOfEstonia]
+€fibo_be_ge_neuj[JurisdictionOfFinland].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('Suomen lainkäyttövaltaan'.Langue.fi), ('jurisdiction of Finland'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://en.wikipedia.org/wiki/Judicial_system_of_Finland'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Finland, a civil law system divided between courts with regular civil and criminal jurisdiction and administrative courts with jurisdiction over litigation between individuals and the public administration'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Finland]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_neuj[GovernmentOfTheRepublicOfFinland]
+€fibo_be_ge_neuj[JurisdictionOfIceland].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdiction of Iceland'.Langue.en), ('lögsögu Íslands'.Langue.is)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.government.is/topics/law-and-order/the-judicial-system-in-iceland/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Finland, a three-tier civil law system whose highest court is the Supreme Court of Iceland'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Iceland]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_neuj[GovernmentOfIceland]
+€fibo_be_ge_neuj[JurisdictionOfIreland].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('dlínse na hÉireann'.Langue.ga), ('jurisdiction of Ireland'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.citizensinformation.ie/en/justice/courts_system/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Ireland, which is the system of courts that interprets and applies the law in Ireland'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Ireland]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_neuj[GovernmentOfTheRepublicOfIreland]
+€fibo_be_ge_neuj[JurisdictionOfLatvia].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('Latvijas jurisdikcija'.Langue.lv), ('jurisdiction of Latvia'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.satv.tiesa.gov.lv/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Latvia, which is the system of courts that interprets and applies the law in Latvia'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Latvia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_neuj[GovernmentOfTheRepublicOfLatvia]
+€fibo_be_ge_neuj[JurisdictionOfLithuania].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('Lietuvos jurisdikcija'.Langue.lt), ('jurisdiction of Lithuania'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.teismai.lt/en/courts/judicial-system/650'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Lithuania, whose highest court is the Constitutional Court (Konstitucinis Teismas), but the general jurisdiction dealing with civil and criminal cases includes the Supreme Court of Lithuania, the Court of Appeal of Lithuania, regional courts, and district courts'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Lithuania]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_neuj[GovernmentOfTheRepublicOfLithuania]
+€fibo_be_ge_neuj[JurisdictionOfNorway].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdiction of Norway'.Langue.en), ('jurisdiksjon av Norge'.Langue.no)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.domstol.no/en/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary system in Norway, a civil law system where laws are created and amended in parliament and the system regulated through the Courts of Justice of Norway'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Norway]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_neuj[GovernmentOfTheKingdomOfNorway]
+€fibo_be_ge_neuj[JurisdictionOfSweden].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('Sveriges jurisdiktion'.Langue.sv), ('jurisdiction of Sweden'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.government.se/information-material/2019/03/organisation-and-responsibilities-of-the-ministry-of-justice/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary system in Sweden, which is part of the Ministry of Justice, whose courts are divided into two parallel and separate systems - general courts (allmänna domstolar) for criminal and civil cases, and general administrative courts (allmänna förvaltningsdomstolar) for cases relating to disputes between private persons and the authorities'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Sweden]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_neuj[GovernmentOfTheKingdomOfSweden]
+€fibo_be_ge_neuj[LatvianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Latvian entity'.Langue.en), ('Latvijas vienība'.Langue.lv)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Latvia'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Latvia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_neuj[GovernmentOfTheRepublicOfLatvia]
+€fibo_be_ge_neuj[LithuanianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Lietuvos subjektas'.Langue.lt), ('Lithuanian entity'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Lithuania'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Lithuania]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_neuj[GovernmentOfTheRepublicOfLithuania]
+€fibo_be_ge_neuj[NorwegianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Norsk enhet'.Langue.no), ('Norwegian entity'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Norway'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].{€lcc_3166_1[BouvetIsland], €lcc_3166_1[Norway], €lcc_3166_1[SvalbardAndJanMayen]}
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_neuj[GovernmentOfTheKingdomOfNorway]
+€fibo_be_ge_neuj[SwedishEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Svensk enhet'.Langue.sv), ('Swedish entity'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Sweden'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Sweden]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_neuj[GovernmentOfTheKingdomOfSweden]

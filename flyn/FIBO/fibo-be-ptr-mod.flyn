@@ -1,0 +1,47 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/MetadataBEPartnerships/
+
+$fibo_be_ptr_mod[€_Lie]=Site.Ontology.'fibo-be-ptr-mod'~T
+$fibo_be_ptr_mod[€_Lie]='fibo-be-ptr-mod'~T.Individual.{PartnershipsModule}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-ptr-mod'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Metadata about the EDMC-FIBO Business Entities (BE) Partnerships Module'
+-.€dcterms[abstract].'The partnerships module contains ontologies that define concepts relating to types of partnerships, including incorporated and non-incorporated organizations. Partnerships are defined without reference to jurisdiction-specific legal forms. The abstractions distinguish between types of partnerships and related formation characteristics, as well as kinds of partners and types of partnership equity.'~X
+-.€dcterms[issued].'2018-08-27T18:00:00'~S
+-.€dcterms[license].'http://opensource.org/licenses/MIT'~V
+-.€dcterms[modified].'2023-01-27T18:00:00'~S
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/Partnerships/MetadataBEPartnerships/'~V
+-.€cmns_av[copyright].{'Copyright (c) 2015-2023 EDM Council, Inc.', 'Copyright (c) 2015-2023 Object Management Group, Inc.'}
+€fibo_be_ptr_mod[PartnershipsModule].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_utl_av[Module]}
+-[-].€rdfs[label].'partnerships module'
+-[-].€dcterms[abstract].'The partnerships module contains ontologies that define concepts relating to types of partnerships, including incorporated and non-incorporated organizations. Partnerships are defined without reference to jurisdiction-specific legal forms. The abstractions distinguish between types of partnerships and related formation characteristics, as well as kinds of partners and types of partnership equity.'~X
+-[-].€dcterms[hasPart].'https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/'~V
+-[-].€dcterms[license].'http://opensource.org/licenses/MIT'~V
+-[-].€dcterms[title].{'FIBO BE Partnerships Module', 'Financial Industry Business Ontology (FIBO) Business Entities (BE) Partnerships Module'}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/MetadataBEPartnerships/'~V
+-[-].€rdfs[seeAlso].'https://spec.edmcouncil.org/fibo/'~V
+-[-].€cmns_av[copyright].{'Copyright (c) 2015-2023 EDM Council, Inc.', 'Copyright (c) 2015-2023 Object Management Group, Inc.'}

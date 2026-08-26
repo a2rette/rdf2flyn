@@ -1,0 +1,165 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/Commons/RegulatoryAgencies/
+
+$cmns_rga[€_Lie]=Site.Ontology.'cmns-rga'~T
+$cmns_rga[€_Lie]='cmns-rga'~T.Class.{Jurisdiction, RegulatoryAgency, RegulatoryReport, RegulatoryService}
+$cmns_rga[€_Lie]='cmns-rga'~T.Property.{governs, hasJurisdiction, hasReach, isApplicableInJurisdiction, isGovernedBy, isJurisdictionOf, isOrganizedIn, isRecognizedIn, isRegulatedBy, regulates}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='cmns-bauth'~T.$type~T.$nom~T, $cmns_bauth[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'cmns-rga'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Commons Regulatory Agencies Ontology'
+-.€dcterms[abstract].'This ontology defines general purpose concepts for representation of regulatory agencies, also known as regulatory authorities or regulators. It was derived from the FIBO Regulatory Agencies, Legal Capacity, and Jurisdictions ontologies and simplified/adapted for broader use.'~X
+-.€dcterms[license]."Copyright (c) 2015-2025 EDM Council, Inc.
+		Copyright (c) 2015-2025 Object Management Group, Inc.
+		
+		Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/BusinessAuthorizations/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://www.omg.org/spec/Commons/20250801/RegulatoryAgencies/'~V
+-.€skos[changeNote].'The https://www.omg.org/spec/Commons/20240801/RegulatoryAgencies.rdf version of the ontology was modified to integrate the authorization pattern (COMMONS13-38).'
+-.€cmns_av[copyright].{'Copyright (c) 2015-2025 EDM Council, Inc.', 'Copyright (c) 2015-2025 Object Management Group, Inc.'}
+€cmns_org[LegalEntity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[isOrganizedIn],
+	€owl[onClass].€cmns_rga[Jurisdiction],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€cmns_org[LegalPerson].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[isRecognizedIn],
+	€owl[onClass].€cmns_rga[Jurisdiction],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_rga[Jurisdiction].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cxtdsg[Context]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[hasReach],
+	€owl[someValuesFrom].€cmns_loc[GeographicRegion]
+	})
+€cmns_rga[Jurisdiction].€rdfs[label].('jurisdiction'.Langue.en)
+-[-].€skos[definition].'power of a court or regulatory agency to adjudicate cases, issue orders, and interpret and apply the law with respect to some specific geographic area'
+-[-].€cmns_av[adaptedFrom].'https://www.law.cornell.edu/wex/jurisdiction'~V
+€cmns_rga[RegulatoryAgency].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_bauth[AuthorizingParty], €cmns_org[ServiceProvider]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[regulates],
+	€owl[minCardinality].'0'~E
+	})
+€cmns_rga[RegulatoryAgency].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[provides],
+	€owl[onClass].€cmns_rga[RegulatoryService],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_rga[RegulatoryAgency].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[hasJurisdiction],
+	€owl[someValuesFrom].€cmns_rga[Jurisdiction]
+	})
+€cmns_rga[RegulatoryAgency].€rdfs[label].'regulatory agency'
+-[-].€skos[definition].'public authority or government agency responsible for exercising authority over something in a regulatory or supervisory capacity'
+-[-].€skos[example].'See http://www.finra.org/AboutFINRA/ for an example describing a regulatory agency.'
+-[-].€cmns_av[explanatoryNote].'Typically, a regulatory agency is chartered to protect some constituancy, (e.g., investors in the financial industry, consumers with respect to product safety), to ensure the fairness and integrity of some market, and fair and safe business practices among the service providers in that market.'~X
+-[-].€cmns_av[synonym].{'regulator', 'regulatory authority', 'regulatory body'}
+€cmns_rga[RegulatoryReport].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_doc[Record], €cmns_doc[ReferenceDocument]}
+-[-].€rdfs[label].'regulatory report'
+-[-].€skos[definition].'document required to support operational transparency that demonstrates compliance with some specification, law, policy, restriction, or other rule specified by a regulatory agency'
+-[-].€cmns_av[explanatoryNote].'Such a report may be needed for licensing, monitoring, taxation, or for other purposes that demonstrate the integrity, fairness, safety, or other capacity of a given industry, organization, or product.'
+€cmns_rga[RegulatoryService].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_org[Service]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isProvidedBy],
+	€owl[someValuesFrom].€cmns_rga[RegulatoryAgency]
+	})
+€cmns_rga[RegulatoryService].€rdfs[label].'regulatory service'
+-[-].€skos[definition].'service provided by a regulatory agency, which may include, but not be limited to, examination, monitoring, supervision, testing, or other capabilities required to ensure the integrity, fairness, safety, or other capacity of a given industry, organization, or product'~X
+€cmns_rga[governs].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'governs'
+-[-].€skos[definition].'has and exercises authority over'
+€cmns_rga[hasJurisdiction].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rga[governs]
+-[-].€rdfs[label].'has jurisdiction'
+-[-].€rdfs[range].€cmns_rga[Jurisdiction]
+-[-].€skos[definition].'relates a polity, government entity or regulatory agency to a jurisdiction over which it has some level of legal authority'
+€cmns_rga[hasReach].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cxtdsg[isApplicableIn]
+-[-].€rdfs[label].'has reach'
+-[-].€rdfs[domain].€cmns_rga[Jurisdiction]
+-[-].€rdfs[range].€cmns_loc[GeographicRegion]
+-[-].€skos[definition].'indicates the geographic region covered by the jurisdiction'
+€cmns_rga[isApplicableInJurisdiction].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is applicable in jurisdiction'
+-[-].€owl[propertyChainAxiom].{€cmns_cxtdsg[isApplicableIn], €cmns_rga[hasReach], €cmns_id[isIdentifiedBy]}
+-[-].€skos[definition].'indicates the geopolitical region identifier for the jurisdiction in which something is applicable'
+€cmns_rga[isGovernedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is governed by'
+-[-].€owl[inverseOf].€cmns_rga[governs]
+-[-].€skos[definition].'relates a contract, agreement, jurisdiction, or other legal construct and the regulation, policy, procedure, or legal person that regulates or oversees (governs) it'
+€cmns_rga[isJurisdictionOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rga[isGovernedBy]
+-[-].€rdfs[label].'is jurisdiction of'
+-[-].€rdfs[domain].€cmns_rga[Jurisdiction]
+-[-].€owl[inverseOf].€cmns_rga[hasJurisdiction]
+-[-].€skos[definition].'relates a jurisdiction to a polity or other government entity or court that has some level of legal authority over it'
+€cmns_rga[isOrganizedIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rga[isRecognizedIn]
+-[-].€rdfs[label].'is organized in'
+-[-].€rdfs[domain].€cmns_org[LegalEntity]
+-[-].€rdfs[range].€cmns_rga[Jurisdiction]
+-[-].€skos[definition].'indicates the jurisdiction whose laws a legal entity is organized under'
+€cmns_rga[isRecognizedIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rga[isGovernedBy]
+-[-].€rdfs[label].'is recognized in'
+-[-].€rdfs[range].€cmns_rga[Jurisdiction]
+-[-].€skos[definition].'indicates the jurisdiction in which a legal person is considered competent to enter into a contract, conduct business, or participate in other activities, or in which an agreement may be acknowledged and possibly enforceable'
+€cmns_rga[isRegulatedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€cmns_pts[hasPartyRole], €cmns_rga[isGovernedBy]}
+-[-].€rdfs[label].'is regulated by'
+-[-].€rdfs[range].€cmns_rga[RegulatoryAgency]
+-[-].€skos[definition].'specifies a regulatory agency that has regulatory authority for something'
+€cmns_rga[regulates].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rga[governs]
+-[-].€rdfs[label].'regulates'
+-[-].€rdfs[domain].€cmns_rga[RegulatoryAgency]
+-[-].€skos[definition].'has regulatory authority over or directs according to rule or law, typically an industry, organization, or product'
+-[-].€cmns_av[adaptedFrom].'http://www.merriam-webster.com/dictionary/regulate'~V

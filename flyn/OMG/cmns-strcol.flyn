@@ -1,0 +1,130 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/Commons/StructuredCollections/
+
+$cmns_strcol[€_Lie]=Site.Ontology.'cmns-strcol'~T
+$cmns_strcol[€_Lie]='cmns-strcol'~T.Class.{ChronologicallyOrderedCollection, ChronologicallyOrderedConstituent, IndexValue, IndexedConstituent, IndexingScheme, List, Set}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'cmns-strcol'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Commons Structured Collections Ontology'
+-.€dcterms[abstract].'This ontology extends the concept of a structured collection to include sets, lists, and collections whose elements are ordered chronologically or are indexed.'
+-.€dcterms[license]."Copyright (c) 2019-2024 Thematix Partners LLC
+		Copyright (c) 2021-2024 EDM Council, Inc.
+		Copyright (c) 2024 Object Management Group, Inc.
+		Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V}
+-.€owl[versionIRI].'https://www.omg.org/spec/Commons/20250801/StructuredCollections/'~V
+-.€skos[changeNote].'The https://www.omg.org/spec/Commons/20240801/Collections.rdf version of this ontology was modified to clarify the definition of list (COMMONS13-8) and replace the property hasConstituent with hasMember due to a semantics mismatch (COMMONS13-4).'
+-.€cmns_av[copyright].{'Copyright (c) 2019-2025 Thematix Partners LLC', 'Copyright (c) 2021-2025 EDM Council, Inc.', 'Copyright (c) 2024-2025 Dassault Systèmes', 'Copyright (c) 2024-2025 Object Management Group, Inc.'}
+€cmns_col[Constituent].€rdf[type].€owl[Class]
+-[-].€cmns_av[adaptedFrom].'ISO 5127 Information and documentation - Foundation and vocabulary, Second edition, 2017-05'
+-[-].€cmns_av[explanatoryNote].'An element is an object constituting part of a set, and can be a concept.'
+-[-].€cmns_av[synonym].'element'
+€cmns_strcol[ChronologicallyOrderedCollection].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[StructuredCollection]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€cmns_strcol[ChronologicallyOrderedConstituent]
+	})
+€cmns_strcol[ChronologicallyOrderedCollection].€rdfs[label].'chronologically ordered collection'
+-[-].€skos[definition].'structured collection whose elements are ordered by time'
+-[-].€cmns_av[adaptedFrom].'ISO 5127 Information and documentation - Foundation and vocabulary, Second edition, 2017-05'
+-[-].€cmns_av[explanatoryNote].'Examples include simple schedules, bank statements, and other records that are ordered by time.'
+€cmns_strcol[ChronologicallyOrderedConstituent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[Constituent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[hasObservedDateTime],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€cmns_dt[CombinedDateTime]
+	})
+€cmns_strcol[ChronologicallyOrderedConstituent].€rdfs[label].'chronologically ordered constituent'
+-[-].€skos[definition].'element of a collection that is ordered within a collection with respect to time'
+-[-].€cmns_av[adaptedFrom].'ISO 5127 Information and documentation - Foundation and vocabulary, Second edition, 2017-05'
+-[-].€cmns_av[explanatoryNote].'Note that the use of several options for the representation of a date and time stamp enables extensions for milliseconds, nanoseconds using an xsd:string that has the format of an xsd:dateTime datatype but extends the level of granularity consistently. An example of where this is required is to represent records that are ordered by date and time and security prices that change multiple times in a given day.'~X
+€cmns_strcol[IndexValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Aspect]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[allValuesFrom].€cmns_strcol[IndexingScheme]
+	})
+€cmns_strcol[IndexValue].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[minCardinality].'0'~E
+	})
+€cmns_strcol[IndexValue].€rdfs[label].'index value'
+-[-].€skos[definition].'aspect of a collection or retrieval system indicating the address within a record, list, or document where that element can be found'
+-[-].€cmns_av[adaptedFrom].'ISO 5127 Information and documentation - Foundation and vocabulary, Second edition, 2017-05'
+-[-].€cmns_av[explanatoryNote].'An index may be an indirect shortcut derived from and pointing into, a collection of values, data, information or knowledge or a simple ordinal number.'
+-[-].€cmns_av[usageNote].'For index values that are numeric, use hasNumericValue from the Commons Quantities and Units ontology to specify the value itself. For a more complex string-valued index, use hasTextValue from the Commons TextDatatype ontology to specify the value.'
+€cmns_strcol[IndexedConstituent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[Constituent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€cmns_strcol[IndexValue]
+	})
+€cmns_strcol[IndexedConstituent].€rdfs[label].'indexed constituent'
+-[-].€skos[definition].'element of a collection that is ordered within that collection with respect to an index'
+-[-].€cmns_av[adaptedFrom].'ISO 5127 Information and documentation - Foundation and vocabulary, Second edition, 2017-05'
+€cmns_strcol[IndexingScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[Arrangement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[allValuesFrom].€cmns_strcol[IndexValue]
+	})
+€cmns_strcol[IndexingScheme].€rdfs[label].'indexing scheme'
+-[-].€skos[definition].'system for indexing values, data, information, or knowledge'
+€cmns_strcol[List].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[StructuredCollection]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[onClass].€cmns_strcol[IndexedConstituent],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_strcol[List].€rdfs[label].'list'
+-[-].€skos[definition].'finite, linearly ordered collection of items, where the same item may occur more than once'
+-[-].€cmns_av[adaptedFrom].'ISO 5127 Information and documentation - Foundation and vocabulary, Second edition, 2017-05'
+€cmns_strcol[Set].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[Collection]
+-[-].€rdfs[label].'set'
+-[-].€skos[definition].'assembly of distinct objects or concepts considered as a whole'
+-[-].€cmns_av[adaptedFrom].'ISO 5127 Information and documentation - Foundation and vocabulary, Second edition, 2017-05'

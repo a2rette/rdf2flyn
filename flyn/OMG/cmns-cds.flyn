@@ -1,0 +1,65 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/Commons/CodesAndCodeSets/
+
+$cmns_cds[€_Lie]=Site.Ontology.'cmns-cds'~T
+$cmns_cds[€_Lie]='cmns-cds'~T.Class.{CodeElement, CodeSet}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'cmns-cds'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Commons Codes and Code Sets Ontology'
+-.€dcterms[abstract].'This ontology defines commonly used concepts for describing codes, including standardized codes such as ISO language, country, and other code sets, the North American Industry Classification System (NAICS) codes, and custom code sets that many organizations develop for various purposes, derived from the patterns specified in ISO 11179-3, Metadata Registries.'~X
+-.€dcterms[contributor].{'Elisa Kendall, Thematix Partners LLC', 'Pete Rivett, agnos.ai U.K. Ltd'}
+-.€dcterms[license].'http://opensource.org/licenses/MIT'~V
+-.€owl[imports].{'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V}
+-.€owl[versionIRI].'https://www.omg.org/spec/Commons/20221101/CodesAndCodeSets/'~V
+-.€skos[changeNote].'The https://www.omg.org/spec/Commons/20220501/CodesAndCodeSets.rdf version of this ontology was modified to make CodeSet a subclass of Arrangement (COMMONS-19) and to add a note to code set for clarity (COMMONS-26).'
+-.€skos[note].{'The codes and code sets ontology conforms with the OWL 2 DL semantics, and is outside of OWL 2 RL due to (1) imported axioms from the designations ontology, and (2) the inclusion of a local some values constraint. The latter could be removed as needed to support OWL RL rule-based applications that cannot be extended to support it.'~X, 'This ontology was originally designed for use in the OMG Languages, Countries and Codes (LCC) specification as part of the broader LanguageRepresentation ontology. The concepts have also been used in the Financial Industry Business Ontology (FIBO) for representing currency codes, market identifiers (MIC codes), codes for corporate actions, and so forth.'~X}
+-.€cmns_av[copyright].{'Copyright (c) 2014-2022 EDM Council, Inc.', 'Copyright (c) 2014-2022 Thematix Partners LLC', 'Copyright (c) 2021-2022 agnos.ai U.K. Ltd', 'Copyright (c) 2022 Object Management Group, Inc.'}
+€cmns_cds[CodeElement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_dsg[Designation]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isMemberOf],
+	€owl[someValuesFrom].€cmns_cds[CodeSet]
+	})
+€cmns_cds[CodeElement].€rdfs[label].'code element'
+-[-].€dcterms[source].'ISO/IEC 11179-3 Information technology - Metadata registries (MDR) - Part 3: Registry metamodel and basic attributes, Third edition, 2013-02-15'
+-[-].€skos[definition].'sequence of characters denoting something for some purpose, within a specified context, according to some rule set'
+-[-].€skos[example].'An example of a code set that has multiple versions are the International Statistical Classification of Diseases and Related Health Problems (ICD) codes such as ICD-9, ICD-10, and so forth, that specify the same codes across multiple versions.'
+-[-].€skos[note].'Note that codes may be included in multiple code lists, especially in cases where there are multiple versions of those code lists. ICD-9 and ICD-10 are examples of code sets that specify, in some cases, the same codes, but across different versions of those code sets.'~X
+€cmns_cds[CodeSet].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_col[Arrangement], €cmns_col[Collection]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[allValuesFrom].€cmns_cds[CodeElement]
+	})
+€cmns_cds[CodeSet].€rdfs[label].'code set'
+-[-].€dcterms[source].'ISO/IEC 11179-3 Information technology - Metadata registries (MDR) - Part 3: Registry metamodel and basic attributes, Third edition, 2013-02-15'
+-[-].€skos[definition].'system of alpha-numeric symbols, or combinations of symbols, that stand for specified values in some context'
+-[-].€skos[note].'Note that a given code set will typically include a finite and known list of codes. Code sets may also be versioned. ICD-9 and ICD-10 are examples of code sets that specify, in some cases, the same codes, but across different versions of those code sets.'
+-[-].€cmns_av[synonym].'coding scheme'

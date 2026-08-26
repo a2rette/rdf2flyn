@@ -1,0 +1,480 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/
+
+$fibo_fnd_law_lcap[€_Lie]=Site.Ontology.'fibo-fnd-law-lcap'~T
+$fibo_fnd_law_lcap[€_Lie]='fibo-fnd-law-lcap'~T.Class.{Claim, ContingentObligation, ContingentRight, ContractualCapability, ContractualInterest, ContractualObligation, ContractualOption, ContractualRight, DelegatedLegalAuthority, DeliveryObligation, Duty, LegalCapacity, LegalConstruct, LegalObligation, LegalRight, LiabilityCapacity, License, LicenseIdentifier, Licensee, Licensor, LitigationCapacity, NotificationObligation, Policy, Regulation, ReportingPolicy, Right, SignatoryCapacity}
+$fibo_fnd_law_lcap[€_Lie]='fibo-fnd-law-lcap'~T.Property.{hasCapacity, hasFractionalInterest, implements, implies, isCapacityOf, isConferredOn, isImplementedBy, isImpliedBy, isLicensedBy, isPredicatedOn, licenses}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='fibo-fnd-agr-agr'~T.$type~T.$nom~T, $fibo_fnd_agr_agr[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='fibo-fnd-law-cor'~T.$type~T.$nom~T, $fibo_fnd_law_cor[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-fnd-gao-obj'~T.$type~T.$nom~T, $fibo_fnd_gao_obj[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-law-lcap'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Legal Capacity Ontology'
+-.€dcterms[abstract].'This ontology defines high-level legal concepts related to legal responsibilities. The ontology defines things which are conferred upon some entity by some legal instrument, and elaborates this into a number of specific capacities, responsibilities and powers, each of which forms the basis for many of the concepts used elsewhere in FIBO in defining legal personhood, executive powers and the like.'~X
+-.€dcterms[license]."Copyright (c) 2013-2025 EDM Council, Inc.
+Copyright (c) 2013-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Agreements/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/GoalsAndObjectives/Objectives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Law/LegalCore/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Law/LegalCapacity/'~V
+-.€skos[changeNote].{'The http://www.omg.org/spec/FIBO/Foundations/20130601/Law/LegalCapacity.owl version of the ontology was revised in advance of the September 2013 New Brunswick, NJ meeting, as follows:
+	(1) to use slash style URI/IRIss (also called 303 URIs, vs. hash style) as required to support server side processing 
+	(2) to use version-independent IRIs for all definitions internally as opposed to version-specific IRIs
+	(3) to change the file suffix from .owl to .rdf to increase usability in RDF tools
+	(4) to use 4-level abbreviations and corresponding namespace prefixes for all FIBO ontologies, reflecting a family/specification/module/ontology structure
+	(5) to incorporate changes to the specification metadata to support documentation at the family, specification, module, and ontology level, similar to the abbreviations.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of the ontology was modified per the FIBO 1.1 RTF to add the concept of litigation capacity to the ontology.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of the ontology was modified per the FIBO 2.0 RFC integrate contingent rights and obligations.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of the ontology was modified per the FIBO FBC RFC, namely to add concepts to support license, licensee, and licensor to the ontology.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of the ontology was modified per the issue resolutions identified in the FIBO FND 1.0 FTF report.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of the ontology was modified to add concepts related to policies, and adjust the hierarchy to better support regulatory requirements.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of the ontology was modified to add contractual obligations needed for certain agreements, including some master agreements, and to link a condition precedent to the clause of a contract on which it depends (DER-55).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of the ontology was modified to clarify the definition of right and add contractual interest, including a property to represent fractional interest (SEC-200).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of the ontology was modified to eliminate deprecated elements.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of the ontology was modified to eliminate duplication with concepts in LCC as well as minimum cardinality restrictions of 1.', "The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of the ontology was modified to move the property, 'is conferred on' from Relations to the Legal Capacity ontology and to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of the ontology was modified to replace additional concepts from several FIBO FND ontologies with their counterparts added to the Commons Ontology Library (Commons) v1.1.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of the ontology was modified to replace concepts from several FIBO FND ontologies with their counterparts added to the Commons Ontology Library (Commons) v1.1.', "The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of this ontology was modified to add a parent concept for goal and objective, and a parent concept for strategy and method, and adjust definitions accordingly (FND-402).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of this ontology was modified to eliminate an unnecessary link.', "The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of this ontology was modified to introduce 'right' as a kind of legal construct, move legal right, contractual right, and contingent right under right as siblings, and update their definitions as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of this ontology was modified to reflect the merge of Goals and Objectives.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity.rdf version of this ontology was modified to replace autonomous agent with independent party in property declarations.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2013-2025 EDM Council, Inc.', 'Copyright (c) 2013-2025 Object Management Group, Inc.'}
+€fibo_fnd_agr_ctr[ConditionPrecedent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_law_lcap[isPredicatedOn],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fnd_agr_ctr[ContractualCommitment], €fibo_fnd_law_lcap[ContractualObligation]}
+		})
+	})
+€fibo_fnd_law_lcap[Claim].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[LegalConstruct]
+-[-].€rdfs[label].('claim'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'demand or assertion made by one party on another, based on facts that, taken together, give rise to a legally enforceable right or judicial action'
+-[-].€cmns_av[explanatoryNote].'Claims arise from the existence of a formal commitment between the parties or as implicitly agreed upon through the operation of law or constitution.'
+€fibo_fnd_law_lcap[ContingentObligation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[Duty]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_agr[isObligationOf],
+	€owl[someValuesFrom].€fibo_fnd_agr_agr[Obligor]
+	})
+€fibo_fnd_law_lcap[ContingentObligation].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_law_lcap[isImpliedBy],
+	€owl[someValuesFrom].€fibo_fnd_law_lcap[ContingentRight]
+	})
+€fibo_fnd_law_lcap[ContingentObligation].€rdfs[label].('contingent obligation'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'obligation that depends on a future event or the performance of an action'
+€fibo_fnd_law_lcap[ContingentRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[Right]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_law_lcap[implies],
+	€owl[someValuesFrom].€fibo_fnd_law_lcap[ContingentObligation]
+	})
+€fibo_fnd_law_lcap[ContingentRight].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_law_lcap[isConferredOn],
+	€owl[someValuesFrom].€cmns_pts[Party]
+	})
+€fibo_fnd_law_lcap[ContingentRight].€rdfs[label].('contingent right'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'right that depends on a future event or the performance of an action'
+-[-].€cmns_av[explanatoryNote].'Contingent means that the interest, claim, or right is conditional, realized only when and if something occurs.'
+€fibo_fnd_law_lcap[ContractualCapability].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[LegalCapacity]
+-[-].€rdfs[label].('contractual capability'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'the capacity to enter into legally binding contracts'
+-[-].€skos[editorialNote]."This is the capacity which defines Contractually Capable Entity (sometimes labeled as 'Legal Entity') as distinct from 'Legal Person'. In the latter case the liabilities incurred in the contract accrue also to the Legal Person. In the case of contractual capability, the entity has the authority to enter into contracts, whether or not the liabilities accrue to that same entity (which they do if it is also a Legal Person). For Legal Entities which are not Legal Persons, the liability unwinds to some legal person within the structure of the entity, for example a General Partner or a Trustee."~X
+€fibo_fnd_law_lcap[ContractualInterest].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[ContractualRight]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_law_lcap[hasFractionalInterest],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€xsd[decimal]
+	})
+€fibo_fnd_law_lcap[ContractualInterest].€rdfs[label].'contractual interest'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'legally enforceable benefit or entitlement arising from a contract, agreement, or instrument, in which an entity holds specified rights or obligations related to the performance, use, or benefit of something, without necessarily holding ownership'
+-[-].€cmns_av[explanatoryNote].{'Contractual interest may include rights to income, access, use, or participation, and is governed by the terms and conditions of the underlying contract. It may be transferable or limited, and can coexist with or be independent of ownership rights.', 'Contractual interests differ from ownership interests in terms of (1) the source of rights, which are specified in an agreement or contract in the case of contractual interests, and in terms of title or equity with respect to ownership, (2) control, which is typically limited at best in the case of contractual interest, and (3) transferability, which depends on the terms of the contract. Examples of contractual interest include fund units, leaseholds, annuities, and rights to certain services, whereas shares, real estate, and assets of a trust reflect ownership interest.'~X}
+€fibo_fnd_law_lcap[ContractualObligation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[LegalObligation]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_law_lcap[isImpliedBy],
+	€owl[allValuesFrom].€fibo_fnd_law_lcap[ContractualRight]
+	})
+€fibo_fnd_law_lcap[ContractualObligation].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isConferredBy],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[Contract]
+	})
+€fibo_fnd_law_lcap[ContractualObligation].€rdfs[label].'contractual obligation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'legally binding obligation that arises from the terms of a contract'
+-[-].€cmns_av[explanatoryNote].'Contractual obligations require a party to perform or refrain from performing specific actions, and failure to meet an obligation can result in legal consequences.'
+€fibo_fnd_law_lcap[ContractualOption].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[ContractualRight]
+-[-].€rdfs[label].'contractual option'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'contractual right that may be exercised at some point in the future, such as an option to extend a contract, or other available but not obligatory rights as defined in the contract'
+€fibo_fnd_law_lcap[ContractualRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[Right]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_law_lcap[implies],
+	€owl[someValuesFrom].€fibo_fnd_law_lcap[ContractualObligation]
+	})
+€fibo_fnd_law_lcap[ContractualRight].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isConferredBy],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[Contract]
+	})
+€fibo_fnd_law_lcap[ContractualRight].€rdfs[label].'contractual right'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'legally enforceable benefit or entitlement granted to a party within a binding agreement'
+-[-].€cmns_av[explanatoryNote].'Contractual rights are established by the terms of a contract, which can be explicit (written) or implied by law, industry standards, or consistent practices.'
+€fibo_fnd_law_lcap[DelegatedLegalAuthority].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[LegalCapacity]
+-[-].€rdfs[label].'delegated legal authority'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'institutionalized and legal power inherent in a particular job, function, or position that is meant to enable its holder to successfully carry out his or her responsibilities, where such power has been delegated through some formal means'
+-[-].€skos[scopeNote].'This specifically means the authority to make legally binding commitments.'
+-[-].€cmns_av[explanatoryNote]."This is always accompanied by an equal responsibility for one's actions or a failure to act."
+€fibo_fnd_law_lcap[DeliveryObligation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_law_lcap[ContingentObligation], €fibo_fnd_law_lcap[LegalObligation]}
+-[-].€rdfs[label].('delivery obligation'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].('obligation to deliver something in order to satisfy a claim or debt'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('A delivery obligation is the responsibility of one party to deliver goods, services, instruments, money, or other specified items to another party, typically as outlined in an agreement. Failure to do so may result in breach of contract if the obligation is specified as such, which may have further legal ramifications.'~X.Langue.en)
+€fibo_fnd_law_lcap[Duty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[LegalConstruct]
+-[-].€rdfs[label].'duty'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'some obligation which exists and is imposed on some individual'
+-[-].€skos[editorialNote].'This can also be thought of as an obligation - not in the sense in which an obligation and a right are the converse aspects of one another, but in and of itself, independent of the perspective from which it is considered. Examples include statutory obligations, reporting obligations and so on.'~X
+€fibo_fnd_law_lcap[LegalCapacity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[LegalConstruct]
+-[-].€rdfs[label].'legal capacity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'the capability to carry out certain actions or to have certain rights together with the resources to do so'
+€fibo_fnd_law_lcap[LegalConstruct].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_law_lcap[isConferredOn],
+	€owl[onClass].€cmns_pts[Party],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_law_lcap[LegalConstruct].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isConferredBy],
+	€owl[onClass].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fnd_agr_ctr[Contract], €fibo_fnd_law_cor[Constitution], €fibo_fnd_law_cor[Law]}
+		}),
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_law_lcap[LegalConstruct].€rdfs[label].'legal construct'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'something which is conferred by way of law or contract, such as a right'
+-[-].€skos[editorialNote].'Obligations are an aspect of this category of thing, as are rights.'
+€fibo_fnd_law_lcap[LegalObligation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[Duty]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isConferredBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fnd_agr_ctr[Contract], €fibo_fnd_law_cor[StatuteLaw], €fibo_fnd_law_lcap[Regulation]}
+		})
+	})
+€fibo_fnd_law_lcap[LegalObligation].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isMandatedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fnd_agr_ctr[Contract], €fibo_fnd_law_cor[StatuteLaw], €fibo_fnd_law_lcap[Regulation]}
+		})
+	})
+€fibo_fnd_law_lcap[LegalObligation].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[someValuesFrom].€cmns_rga[Jurisdiction]
+	})
+€fibo_fnd_law_lcap[LegalObligation].€rdfs[label].'legal obligation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'an obligation or duty that is enforceable by a court'
+€fibo_fnd_law_lcap[LegalRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[Right]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_law_lcap[implies],
+	€owl[someValuesFrom].€fibo_fnd_law_lcap[LegalObligation]
+	})
+€fibo_fnd_law_lcap[LegalRight].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isConferredBy],
+	€owl[someValuesFrom].€fibo_fnd_law_cor[StatuteLaw]
+	})
+€fibo_fnd_law_lcap[LegalRight].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[someValuesFrom].€cmns_rga[Jurisdiction]
+	})
+€fibo_fnd_law_lcap[LegalRight].€rdfs[label].'legal right'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'personal right, privilege, or benefit that a government, contract, or law provides or protects, making an individual or entity eligible to receive something'
+-[-].€cmns_av[explanatoryNote].{'A legal right, if challenged, may be supported in court as recognizable and enforceable in law, statutes, regulations, or other legislative actions.', 'This entitlement creates a corresponding obligation for the provider to deliver that benefit.'}
+€fibo_fnd_law_lcap[LiabilityCapacity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[LegalCapacity]
+-[-].€rdfs[label].('liability capacity'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'the ability to be sued at law'
+-[-].€skos[editorialNote].'Note that for the purposes of this model, this is distinct from culpability (the ability to commit criminal acts). That would be a separate and analogous term but with grounding in criminal rather than civil law.'
+€fibo_fnd_law_lcap[License].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_doc[LegalDocument]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[holdsDuring],
+	€owl[onClass].€cmns_dt[DatePeriod],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_law_lcap[License].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[confers],
+	€owl[someValuesFrom].€fibo_fnd_law_lcap[LegalCapacity]
+	})
+€fibo_fnd_law_lcap[License].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isIssuedBy],
+	€owl[someValuesFrom].€fibo_fnd_law_lcap[Licensor]
+	})
+€fibo_fnd_law_lcap[License].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[hasPartyRole],
+	€owl[someValuesFrom].€fibo_fnd_law_lcap[Licensee]
+	})
+€fibo_fnd_law_lcap[License].€rdfs[label].'license'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'grant of permission needed to do something'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Business and Economics Terms, Fifth Edition, 2012"
+-[-].€cmns_av[explanatoryNote].'Note that in some cases, a license may also be considered an agreement or contract, depending on the specifics of the license and jurisdiction.'
+€fibo_fnd_law_lcap[LicenseIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[Identifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fnd_law_lcap[License],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_law_lcap[LicenseIdentifier].€rdfs[label].'license identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'an identifier associated with a license'
+€fibo_fnd_law_lcap[Licensee].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[someValuesFrom].€fibo_fnd_law_lcap[License]
+		})
+	})
+€fibo_fnd_law_lcap[Licensee].€rdfs[label].'licensee'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'a party to whom a license has been granted'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Business and Economics Terms, Fifth Edition, 2012"
+€fibo_fnd_law_lcap[Licensor].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_law_lcap[licenses],
+	€owl[someValuesFrom].€owl[Thing]
+	})
+€fibo_fnd_law_lcap[Licensor].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[issues],
+	€owl[someValuesFrom].€fibo_fnd_law_lcap[License]
+	})
+€fibo_fnd_law_lcap[Licensor].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[someValuesFrom].€fibo_fnd_law_lcap[License]
+		})
+	})
+€fibo_fnd_law_lcap[Licensor].€rdfs[label].'licensor'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'a party who grants a license'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Business and Economics Terms, Fifth Edition, 2012"
+€fibo_fnd_law_lcap[LitigationCapacity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[LegalCapacity]
+-[-].€rdfs[label].'litigation capacity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'the legal capacity to pursue a litigation action in law'
+€fibo_fnd_law_lcap[NotificationObligation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_law_lcap[ContingentObligation], €fibo_fnd_law_lcap[LegalObligation]}
+-[-].€rdfs[label].('notification obligation'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].('requirement for one party to formally inform another party (or parties) about specific events, actions, or changes as outlined in the agreement'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Common triggering events include breaches, changes in circumstances, delays, or other kinds of events that may have a material impact on the agreement.'.Langue.en)
+€fibo_fnd_law_lcap[Policy].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_law_lcap[implements],
+	€owl[onClass].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fnd_law_lcap[LegalConstruct], €fibo_fnd_gao_obj[Aim]}
+		}),
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_law_lcap[Policy].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[governs],
+	€owl[someValuesFrom].€fibo_fnd_gao_obj[Strategy]
+	})
+€fibo_fnd_law_lcap[Policy].€rdfs[label].'policy'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'system of principles, rules and guidelines, adopted by an organization to guide decision making with respect to particular situations and implemented via procedures or protocols to achieve stated goals'
+€fibo_fnd_law_lcap[Regulation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[LegalConstruct]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isConferredBy],
+	€owl[someValuesFrom].€fibo_fnd_law_cor[Law]
+	})
+€fibo_fnd_law_lcap[Regulation].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[someValuesFrom].€cmns_rga[Jurisdiction]
+	})
+€fibo_fnd_law_lcap[Regulation].€rdfs[label].'regulation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'a rule used to carry out a law'
+-[-].€cmns_av[explanatoryNote].'Many government agencies issue regulations to administer laws.'
+€fibo_fnd_law_lcap[ReportingPolicy].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[Policy]
+-[-].€rdfs[label].'reporting policy'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'policy specifying principles, rules and/or guidelines regarding some aspect of reporting'
+-[-].€skos[example].'For example a policy for how frequently a given kind of report is produced.'
+€fibo_fnd_law_lcap[Right].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[LegalConstruct]
+-[-].€rdfs[label].'right'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€rdfs[seeAlso].'https://plato.stanford.edu/entries/rights/'~V
+-[-].€skos[definition].'entitlement to perform certain actions (or not), or to be in certain states (or not); or entitlement that requires others to perform certain actions or be in certain states (or not)'
+-[-].€skos[example].'Examples include contractual rights, legal rights, human rights, political rights, and so forth.'
+-[-].€cmns_av[explanatoryNote].'Rights dominate modern understandings of what actions are permissible and which institutions are just. Rights structure the form of governments, the content of laws, and the shape of morality as many now see it. To accept a set of rights is to approve a distribution of freedom and authority, and so to endorse a certain view of what may, must, and must not be done. According to the Hohfeldian incidents (Wesley Hohfeld (1879-1918)), rights are complex and consist of four major components: privilege, claim, power, and immunity.'~X
+€fibo_fnd_law_lcap[SignatoryCapacity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[LegalCapacity]
+-[-].€rdfs[label].'signatory capacity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'the capacity of some natural person to sign agreements on the part of some organization or legal person'
+€fibo_fnd_law_lcap[hasCapacity].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has capacity'
+-[-].€rdfs[domain].€cmns_pts[Party]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€rdfs[range].€fibo_fnd_law_lcap[LegalCapacity]
+-[-].€owl[inverseOf].€fibo_fnd_law_lcap[isCapacityOf]
+-[-].€skos[definition].'identifies an individual or organization that has some ability and availability to carry out certain actions, or has certain rights or obligations'
+€fibo_fnd_law_lcap[hasFractionalInterest].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[hasNumericValue]
+-[-].€rdfs[label].'has fractional interest'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€skos[definition].'has proportionate, non-exclusive entitlement to'
+-[-].€cmns_av[explanatoryNote].'Fractional interest may be expressed as a percentage, ratio, or unit count, and typically arises in contexts where multiple parties share contractual claims to income, usage, ownership, or participation. It does not imply full control or sole ownership, and may be subject to limitations specified in the underlying legal framework.'~X
+€fibo_fnd_law_lcap[implements].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_rel_rel[involves]
+-[-].€rdfs[label].'implements'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'carries out or puts into effect, fulfills'
+€fibo_fnd_law_lcap[implies].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_rel_rel[involves]
+-[-].€rdfs[label].'implies'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'strongly suggests or involves as a logical consequence based on some set of observations, facts, or events'
+€fibo_fnd_law_lcap[isCapacityOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_law_lcap[isConferredOn]
+-[-].€rdfs[label].'is capacity of'
+-[-].€rdfs[domain].€fibo_fnd_law_lcap[LegalCapacity]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€rdfs[range].€cmns_pts[Party]
+-[-].€skos[definition].'identifies an individual or organization on which a given legal capacity has been conferred'
+-[-].€skos[scopeNote].'This includes capacities specific to duties at law (such as those for corporate officers) as well as the ability or capacity to incur liability.'
+€fibo_fnd_law_lcap[isConferredOn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is conferred on'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€rdfs[range].€cmns_pts[Party]
+-[-].€skos[definition].'indicates a party to which some benefit or right has been granted'
+€fibo_fnd_law_lcap[isImplementedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is implemented by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€owl[inverseOf].€fibo_fnd_law_lcap[implements]
+-[-].€skos[definition].'indicates something that is carried out, incorporated or put into effect by'
+-[-].€skos[example].'A regulation may be implemented by or more corporate policies. Such policies, in turn, may be implemented via various systems, executed by humans and/or automation, that can be audited for compliance purposes.'
+€fibo_fnd_law_lcap[isImpliedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is implied by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€owl[inverseOf].€fibo_fnd_law_lcap[implies]
+-[-].€skos[definition].'indicates something that is strongly suggested by something else, such as a logical consequence based on some set of observations, facts, or events'
+€fibo_fnd_law_lcap[isLicensedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rga[isGovernedBy]
+-[-].€rdfs[label].'is licensed by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€rdfs[range].€cmns_pts[PartyRole]
+-[-].€owl[inverseOf].€fibo_fnd_law_lcap[licenses]
+-[-].€skos[definition].'indicates the party that has issued a particular license to some other party'
+€fibo_fnd_law_lcap[isPredicatedOn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€cmns_doc[isSpecifiedIn], €cmns_doc[refersTo]}
+-[-].€rdfs[label].('is predicated on'.Langue.en)
+-[-].€rdfs[domain].€fibo_fnd_agr_ctr[ConditionPrecedent]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€rdfs[range].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_fnd_agr_ctr[ContractualCommitment], €fibo_fnd_law_lcap[ContractualObligation]}
+	})
+€fibo_fnd_law_lcap[isPredicatedOn].€skos[definition].'depends on an assumption or requirement stated in'
+€fibo_fnd_law_lcap[licenses].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rga[governs]
+-[-].€rdfs[label].'licenses'
+-[-].€rdfs[domain].€cmns_pts[PartyRole]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/'~V
+-[-].€skos[definition].'issues a license required in order to perform some task, provide some service, exercise some privilege, or pursue some line of business or occupation to some party'

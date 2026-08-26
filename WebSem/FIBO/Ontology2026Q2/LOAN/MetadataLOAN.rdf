@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rdf:RDF [
+	<!ENTITY cmns-av "https://www.omg.org/spec/Commons/AnnotationVocabulary/">
+	<!ENTITY dcterms "http://purl.org/dc/terms/">
+	<!ENTITY fibo-fnd-utl-av "https://spec.edmcouncil.org/fibo/ontology/FND/Utilities/AnnotationVocabulary/">
+	<!ENTITY fibo-loan-ln-mod "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/MetadataLOANLoansGeneral/">
+	<!ENTITY fibo-loan-mod "https://spec.edmcouncil.org/fibo/ontology/LOAN/MetadataLOAN/">
+	<!ENTITY fibo-loan-reln-mod "https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/MetadataLOANRealEstateLoans/">
+	<!ENTITY fibo-loan-spc-mod "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/MetadataLOANLoansSpecific/">
+	<!ENTITY owl "http://www.w3.org/2002/07/owl#">
+	<!ENTITY rdf "http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+	<!ENTITY rdfs "http://www.w3.org/2000/01/rdf-schema#">
+	<!ENTITY skos "http://www.w3.org/2004/02/skos/core#">
+	<!ENTITY xsd "http://www.w3.org/2001/XMLSchema#">
+]>
+<rdf:RDF xml:base="https://spec.edmcouncil.org/fibo/ontology/LOAN/MetadataLOAN/"
+	xmlns:cmns-av="https://www.omg.org/spec/Commons/AnnotationVocabulary/"
+	xmlns:dcterms="http://purl.org/dc/terms/"
+	xmlns:fibo-fnd-utl-av="https://spec.edmcouncil.org/fibo/ontology/FND/Utilities/AnnotationVocabulary/"
+	xmlns:fibo-loan-ln-mod="https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/MetadataLOANLoansGeneral/"
+	xmlns:fibo-loan-mod="https://spec.edmcouncil.org/fibo/ontology/LOAN/MetadataLOAN/"
+	xmlns:fibo-loan-reln-mod="https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/MetadataLOANRealEstateLoans/"
+	xmlns:fibo-loan-spc-mod="https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/MetadataLOANLoansSpecific/"
+	xmlns:owl="http://www.w3.org/2002/07/owl#"
+	xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+	xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+	xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+	xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+	
+	<owl:Ontology rdf:about="https://spec.edmcouncil.org/fibo/ontology/LOAN/MetadataLOAN/">
+		<rdfs:label>Metadata for the FIBO Loans (LOAN) Domain</rdfs:label>
+		<dcterms:abstract>The FIBO Loan domain defines concepts that are common to loans in various market categories including but not limited to commercial, small business, automobile, education and mortgage. High-level concepts relevant to loan contracts include the obligations of parties playing different roles, credit and risk, security agreements as well as additional detail for HMDA-specific loans. Details defining debt instruments in general are covered in a separate debt module in the Securities domain.</dcterms:abstract>
+		<dcterms:issued rdf:datatype="&xsd;dateTime">2018-08-27T18:00:00</dcterms:issued>
+		<dcterms:license>Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2018-2026 Object Management Group
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &apos;Software&apos;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &apos;AS IS&apos;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT.</dcterms:license>
+		<dcterms:modified rdf:datatype="&xsd;dateTime">2026-04-15T18:00:00</dcterms:modified>
+		<owl:imports rdf:resource="https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/"/>
+		<owl:imports rdf:resource="https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/LOAN/LoansGeneral/MetadataLOANLoansGeneral/"/>
+		<owl:imports rdf:resource="https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/LOAN/LoansSpecific/MetadataLOANLoansSpecific/"/>
+		<owl:imports rdf:resource="https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/LOAN/RealEstateLoans/MetadataLOANRealEstateLoans/"/>
+		<owl:imports rdf:resource="https://www.omg.org/spec/Commons/AnnotationVocabulary/"/>
+		<owl:versionIRI rdf:resource="https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/LOAN/MetadataLOAN/"/>
+		<cmns-av:copyright>Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.</cmns-av:copyright>
+		<cmns-av:copyright>Copyright (c) 2018-2026 Object Management Group</cmns-av:copyright>
+	</owl:Ontology>
+	
+	<owl:NamedIndividual rdf:about="&fibo-loan-mod;LOANDomain">
+		<rdf:type rdf:resource="&fibo-fnd-utl-av;Module"/>
+		<rdfs:label>loan domain</rdfs:label>
+		<dcterms:abstract>The FIBO Loan domain defines concepts that are common to loans in various market categories including but not limited to commercial, small business, automobile, education and mortgage. High-level concepts relevant to loan contracts include the obligations of parties playing different roles, credit and risk, security agreements as well as additional detail for HMDA-specific loans. Details defining debt instruments in general are covered in a separate debt module in the Securities domain.</dcterms:abstract>
+		<dcterms:contributor>Adaptive Analytics, Inc.</dcterms:contributor>
+		<dcterms:contributor>Federated Knowledge, LLC</dcterms:contributor>
+		<dcterms:contributor>Hypercube Ltd.</dcterms:contributor>
+		<dcterms:contributor>Intuitive Technology Partners, Inc.</dcterms:contributor>
+		<dcterms:contributor>John F. Gemski</dcterms:contributor>
+		<dcterms:contributor>Office of Financial Research (US Dept of the Treasury)</dcterms:contributor>
+		<dcterms:contributor>Semantic Arts, Inc.</dcterms:contributor>
+		<dcterms:contributor>Tahoe Blue Ltd</dcterms:contributor>
+		<dcterms:contributor>Thematix Partners, LLC</dcterms:contributor>
+		<dcterms:contributor>Wells Fargo</dcterms:contributor>
+		<dcterms:contributor>agnos.ai U.K. Ltd</dcterms:contributor>
+		<dcterms:hasPart rdf:resource="&fibo-loan-ln-mod;LoansGeneralModule"/>
+		<dcterms:hasPart rdf:resource="&fibo-loan-spc-mod;LoansSpecificModule"/>
+		<dcterms:hasPart rdf:resource="&fibo-loan-reln-mod;RealEstateLoansModule"/>
+		<dcterms:issued rdf:datatype="&xsd;dateTime">2018-08-27T18:00:00</dcterms:issued>
+		<dcterms:license>Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2018-2026 Object Management Group
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &apos;Software&apos;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &apos;AS IS&apos;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT.</dcterms:license>
+		<dcterms:modified rdf:datatype="&xsd;dateTime">2026-04-15T18:00:00</dcterms:modified>
+		<dcterms:title>EDMC Financial Industry Business Ontology (FIBO) Loans (LOAN) Domain</dcterms:title>
+		<dcterms:title>FIBO LOAN Domain</dcterms:title>
+		<rdfs:isDefinedBy rdf:resource="https://spec.edmcouncil.org/fibo/ontology/LOAN/MetadataLOAN/"/>
+		<rdfs:seeAlso rdf:datatype="&xsd;anyURI">https://spec.edmcouncil.org/fibo/</rdfs:seeAlso>
+		<skos:altLabel>Loans (LOAN)</skos:altLabel>
+		<cmns-av:copyright>Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.</cmns-av:copyright>
+		<cmns-av:copyright>Copyright (c) 2018-2026 Object Management Group</cmns-av:copyright>
+	</owl:NamedIndividual>
+
+</rdf:RDF>

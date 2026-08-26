@@ -1,0 +1,285 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/
+
+$fibo_ind_mkt_bas[€_Lie]=Site.Ontology.'fibo-ind-mkt-bas'~T
+$fibo_ind_mkt_bas[€_Lie]='fibo-ind-mkt-bas'~T.Class.{BasketOfCreditRisks, BasketOfEquities, CapitalizationBasedWeightingFunction, CreditIndex, CreditIndexConstituent, EquityIndex, MarketCapitalization, ReferenceIndex}
+$fibo_ind_mkt_bas[€_Lie]='fibo-ind-mkt-bas'~T.Property.{hasDebtRanking, hasIndexName, hasIndexValue, hasMarketCapitalization, hasMarketCapitalizationValue, hasOriginalNotionalValue, hasPremium, hasSpreadRange, hasUpFrontFee}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-fnd-dt-fd'~T.$type~T.$nom~T, $fibo_fnd_dt_fd[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-sec-sec-bsk'~T.$type~T.$nom~T, $fibo_sec_sec_bsk[€nom]=€id}
+{$id='fibo-sec-eq-eq'~T.$type~T.$nom~T, $fibo_sec_eq_eq[€nom]=€id}
+{$id='fibo-fnd-utl-alx'~T.$type~T.$nom~T, $fibo_fnd_utl_alx[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='fibo-fbc-dae-cre'~T.$type~T.$nom~T, $fibo_fbc_dae_cre[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='fibo-fnd-arr-cls'~T.$type~T.$nom~T, $fibo_fnd_arr_cls[€nom]=€id}
+{$id='fibo-sec-sec-cls'~T.$type~T.$nom~T, $fibo_sec_sec_cls[€nom]=€id}
+{$id='fibo-fnd-arr-doc'~T.$type~T.$nom~T, $fibo_fnd_arr_doc[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-ind-mkt-bas'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].('Basket Indices Ontology'.Langue.en)
+-.€dcterms[abstract].'This ontology defines market indices as hypothetical portfolios of investment holdings that correspond to some segment of the financial market, whose value is determined by the prices of the underlying holdings. Coverage includes credit indices, security-based indices, economic indicator based indices, and combinations thereof.'~X
+-.€dcterms[license]."Copyright (c) 2014-2025 EDM Council, Inc.
+Copyright (c) 2014-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/CreditEvents/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/ClassificationSchemes/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Documents/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/Analytics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Equities/EquityInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/Baskets/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/SecuritiesClassification/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/MarketIndices/BasketIndices/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices.rdf version of the ontology was modified to eliminate deprecations that are more than 6 months old and to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices.rdf version of the ontology was modified to eliminate punning in the definition of market cap.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices.rdf version of the ontology was modified to replace hasConstituent with hasMember for better semantic consistency (FND-396).', "The https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", "The https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices.rdf version of this ontology was revised to add the details needed to calculate market cap for a capitalization-based weighting function.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices.rdf version of this ontology was revised to address text processing hygiene issues.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices.rdf version of this ontology was revised to eliminate the restriction on reference index that it has an index value - the restriction should be on the quantity value such that the value refers to the indicator it represents.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices.rdf version of this ontology was revised to loosen the restriction on a reference index to simply reference any weighted basket so that one could include commodity indices, for example.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices.rdf version of this ontology was revised to reflect the move of hasTerm from FinancialInstruments to Contracts.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices.rdf version of this ontology was revised to remedy an illegal property chain (replacing it with an existing non-chained property) in the definition of market capitalization.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2014-2025 EDM Council, Inc.', 'Copyright (c) 2014-2025 Object Management Group, Inc.'}
+€fibo_ind_mkt_bas[BasketOfCreditRisks].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[WeightedBasket], €fibo_fnd_dt_fd[DatedStructuredCollection]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_ind_mkt_bas[CreditIndexConstituent]
+	})
+€fibo_ind_mkt_bas[BasketOfCreditRisks].€rdfs[label].('basket of credit risks'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/'~V
+-[-].€skos[definition].('basket of instruments, legal entities, or a combination thereof collected for the purpose of analyzing risk'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Note that the risk related to a given constituent may be calculated based on either (1) the overall credit risk associated with the entity or, (2) the combined risk associated with an entity and the specific instrument identified, or (3) risk associated with the instrument on its own. Criteria for constituents is based on sectors (emerging market, financial, sovereign, etc), spread range (investment grade, non-investment grade), or asset type (loan, bond, mortgage-backed, asset-backed), second criteria is based on maturity of protection (2,3,5,7,10 yrs). Markit manages over 2000 CDS indexes, for example.'~X.Langue.en)
+€fibo_ind_mkt_bas[BasketOfEquities].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_bsk[BasketOfSecurities]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].€fibo_sec_sec_bsk[SecuritiesBasketConstituent],
+		€owl[unionOf].(^;{
+			€rdf[type].€owl[Restriction],
+			€owl[onProperty].€cmns_col[comprises],
+			€owl[allValuesFrom].€fibo_sec_eq_eq[ListedShare]
+			})
+		})
+	})
+€fibo_ind_mkt_bas[BasketOfEquities].€rdfs[label].('basket of equities'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/'~V
+-[-].€skos[definition].('basket of securities whose constituents are listed shares'.Langue.en)
+€fibo_ind_mkt_bas[CapitalizationBasedWeightingFunction].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_utl_alx[WeightingFunction]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_ind_mkt_bas[hasMarketCapitalization],
+	€owl[someValuesFrom].€fibo_ind_mkt_bas[MarketCapitalization]
+	})
+€fibo_ind_mkt_bas[CapitalizationBasedWeightingFunction].€rdfs[label].('capitalization-based weighting function'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/'~V
+-[-].€skos[definition].('weighting function derived from the relative market capitalization (share price times the number of shares outstanding) of the companies tracked by an index'.Langue.en)
+€fibo_ind_mkt_bas[CreditIndex].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_mkt_bas[ReferenceIndex]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isBasedOn],
+	€owl[someValuesFrom].€fibo_ind_mkt_bas[BasketOfCreditRisks]
+	})
+€fibo_ind_mkt_bas[CreditIndex].€rdfs[label].('credit index'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/'~V
+-[-].€skos[definition].('reference index that is a function of credit events that change the value of an underlying portfolio'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Such an index does not necessarily reference a static portfolio, as there may be provisions for replacing defaulted securities on which the index depends.'.Langue.en)
+€fibo_ind_mkt_bas[CreditIndexConstituent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[WeightedBasketConstituent], €fibo_fnd_dt_fd[DatedCollectionConstituent]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_acc_cur[hasCurrency],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[Currency]
+	})
+€fibo_ind_mkt_bas[CreditIndexConstituent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fbc_dae_cre[CreditEvent]
+	})
+€fibo_ind_mkt_bas[CreditIndexConstituent].€rdfs[label].('credit index constituent'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/'~V
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isConstituentOf],
+	€owl[someValuesFrom].€fibo_ind_mkt_bas[BasketOfCreditRisks]
+	})
+€fibo_ind_mkt_bas[CreditIndexConstituent].€skos[definition].('constituent of a basket of credit risks'.Langue.en)
+€fibo_ind_mkt_bas[EquityIndex].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_mkt_bas[ReferenceIndex]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isBasedOn],
+	€owl[someValuesFrom].€fibo_ind_mkt_bas[BasketOfEquities]
+	})
+€fibo_ind_mkt_bas[EquityIndex].€rdfs[label].('equity index'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/'~V
+-[-].€skos[definition].('benchmark whose constituents are exclusively equity instruments'.Langue.en)
+€fibo_ind_mkt_bas[MarketCapitalization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[Expression]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_ind_mkt_bas[hasMarketCapitalizationValue],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[MonetaryAmount]
+	})
+€fibo_ind_mkt_bas[MarketCapitalization].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_eq_eq[hasSharesOutstanding],
+	€owl[someValuesFrom].€xsd[nonNegativeInteger]
+	})
+€fibo_ind_mkt_bas[MarketCapitalization].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_sec_eq_eq[ShareIssuer]
+	})
+€fibo_ind_mkt_bas[MarketCapitalization].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[hasObservedDateTime],
+	€owl[someValuesFrom].€cmns_dt[CombinedDateTime]
+	})
+€fibo_ind_mkt_bas[MarketCapitalization].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasArgument],
+	€owl[someValuesFrom].€fibo_sec_eq_eq[PricePerShare]
+	})
+€fibo_ind_mkt_bas[MarketCapitalization].€rdfs[label].('market capitalization'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/'~V
+-[-].€skos[definition].('expression representing the perceived value of a company as determined by the stock market at a specific point in time'.Langue.en)
+-[-].€cmns_av[synonym].('market cap'.Langue.en)
+-[-].€cmns_qtu[describesActualExpression].('number of shares outstanding x price per share'.Langue.en)
+€fibo_ind_mkt_bas[ReferenceIndex].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_utl_alx[ScopedMeasure]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_utl_alx[hasPeriodicity],
+	€owl[allValuesFrom].€fibo_fnd_dt_fd[RecurrenceInterval]
+	})
+€fibo_ind_mkt_bas[ReferenceIndex].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[onClass].€fibo_fnd_arr_cls[IndustrySectorClassifier],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_ind_mkt_bas[ReferenceIndex].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[onClass].€fibo_sec_sec_cls[AssetClass],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_ind_mkt_bas[ReferenceIndex].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_utl_alx[hasReleaseDate],
+	€owl[onClass].€cmns_dt[Date],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_ind_mkt_bas[ReferenceIndex].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_utl_alx[hasReleaseDateTime],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€cmns_dt[CombinedDateTime]
+	})
+€fibo_ind_mkt_bas[ReferenceIndex].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_doc[hasReportingPeriod],
+	€owl[onClass].€cmns_dt[ExplicitDatePeriod],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_ind_mkt_bas[ReferenceIndex].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isBasedOn],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[WeightedBasket]
+	})
+€fibo_ind_mkt_bas[ReferenceIndex].€rdfs[label].('reference index'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/'~V
+-[-].€skos[definition].('measure of change in the value of the contents of a basket over a given period of time'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('An index is a function based on a set of structured calculations with respect to a basket of credit risks, financial instruments or other indices over time. Analysis may be computed based on historical values, projected values, etc.'.Langue.en)
+-[-].€cmns_av[synonym].('benchmark'.Langue.en)
+€fibo_ind_mkt_bas[hasDebtRanking].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].('has debt ranking'.Langue.en)
+-[-].€rdfs[domain].€fibo_ind_mkt_bas[CreditIndexConstituent]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/'~V
+-[-].€rdfs[range].€xsd[string]
+-[-].€skos[definition].('indicates the ranking of this debt instrument with respect to the credit index as a whole'.Langue.en)
+€fibo_ind_mkt_bas[hasIndexName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_rel_rel[hasFormalName]
+-[-].€rdfs[label].('has index name'.Langue.en)
+-[-].€rdfs[domain].€fibo_ind_mkt_bas[ReferenceIndex]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/'~V
+-[-].€rdfs[range].€xsd[string]
+-[-].€skos[definition].('specifies a formal name for the index'.Langue.en)
+€fibo_ind_mkt_bas[hasIndexValue].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[hasNumericValue]
+-[-].€rdfs[label].'has index value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/'~V
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€skos[definition].'specifies the value of a given index as of the release date'
+€fibo_ind_mkt_bas[hasMarketCapitalization].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].('has market capitalization'.Langue.en)
+-[-].€rdfs[domain].€fibo_sec_eq_eq[ShareIssuer]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/'~V
+-[-].€rdfs[range].€fibo_ind_mkt_bas[MarketCapitalization]
+-[-].€skos[definition].('indicates the market capitalization of some issuer as of some date'.Langue.en)
+€fibo_ind_mkt_bas[hasMarketCapitalizationValue].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].('has market capitalization value'.Langue.en)
+-[-].€rdfs[domain].€fibo_ind_mkt_bas[MarketCapitalization]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].('indicates the monetary amount representing the market capitalization of some issuer as of some date'.Langue.en)
+€fibo_ind_mkt_bas[hasOriginalNotionalValue].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasNotionalAmount]
+-[-].€rdfs[label].('has original notional value'.Langue.en)
+-[-].€rdfs[domain].€fibo_ind_mkt_bas[CreditIndex]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].('indicates the notional amount represented by the index when it is first constituted'.Langue.en)
+€fibo_ind_mkt_bas[hasPremium].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].('has premium'.Langue.en)
+-[-].€rdfs[domain].€fibo_ind_mkt_bas[CreditIndex]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].('indicates a premium payable for a contract based on the index'.Langue.en)
+€fibo_ind_mkt_bas[hasSpreadRange].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].('has spread range'.Langue.en)
+-[-].€rdfs[domain].€fibo_ind_mkt_bas[CreditIndex]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/'~V
+-[-].€rdfs[range].€xsd[string]
+-[-].€skos[definition].('the range of credit spread for the constituents of the index'.Langue.en)
+€fibo_ind_mkt_bas[hasUpFrontFee].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].('has up front fee'.Langue.en)
+-[-].€rdfs[domain].€fibo_ind_mkt_bas[CreditIndex]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].('specifies a fee payable by any party that wishes to participate in a contract based on the index after the start of its life'.Langue.en)

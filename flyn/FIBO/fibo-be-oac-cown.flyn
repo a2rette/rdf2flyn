@@ -1,0 +1,169 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/
+
+$fibo_be_oac_cown[€_Lie]=Site.Ontology.'fibo-be-oac-cown'~T
+$fibo_be_oac_cown[€_Lie]='fibo-be-oac-cown'~T.Class.{BeneficialOwner, BeneficialOwnership, PurchaseLot, Shareholder, Shareholding, TaxLot}
+$fibo_be_oac_cown[€_Lie]='fibo-be-oac-cown'~T.Property.{consistsOfNumberOfUnits, hasBeneficialOwner, isBeneficialOwnerOf}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-oac-own'~T.$type~T.$nom~T, $fibo_fnd_oac_own[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-be-le-lp'~T.$type~T.$nom~T, $fibo_be_le_lp[€nom]=€id}
+{$id='cmns-ra'~T.$type~T.$nom~T, $cmns_ra[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-be-oac-opty'~T.$type~T.$nom~T, $fibo_be_oac_opty[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-oac-cown'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Corporate Ownership Ontology'
+-.€dcterms[abstract].'This ontology defines concepts relating to corporation-specific ownership. Roles are defined in terms of the ownership enjoyed by the party, and are the specific examples of these concepts as they apply to companies incorporated by the issuance of shares.'
+-.€dcterms[license]."Copyright (c) 2013-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2013-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/CorporateBodies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/LegalPersons/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/OwnershipParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Ownership/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/CorporateOwnership/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership.rdf version of the ontology was modified to align the concept of beneficial ownership with the broader ownership pattern (SEC-202).', 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership.rdf version of the ontology was modified to clarify the differences between a shareholding, purchase lot, and tax lot (SEC-200).', 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership.rdf version of the ontology was modified to eliminate unused references (FND-411) and to reflect migration of concepts from accounting equity to ownership in FND (FND-409).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership.rdf version of the ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", "The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership.rdf version of this ontology was modified per the FIBO 2.0 RFC to reference shareholders' equity in the definition of a shareholder.", 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership.rdf version of this ontology was modified per the issue resolutions identified in the FIBO BE 1.0 FTF report.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership.rdf version of this ontology was modified to generalize the definition of beneficial owner rather than limiting it to shareholding and eliminate a duplicate restriction on shareholder.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership.rdf version of this ontology was modified to modify the inheritance hierarchy for beneficial owner to replace owner with controlling party as one of its parent classes.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership.rdf version of this ontology was modified to replace isEquityHeldBy with its parent, isHeldBy, eliminate redundant classes that were not used anywhere, and clean up a few definitions to be less ambiguous, not circular, and to conform with ISO 704.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership.rdf version of this ontology was revised to eliminate references to external dictionary sites that no longer resolve.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership.rdf version of this ontology was revised to incorporate the latest insights into how control relations should integrate with the control situation.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership.rdf version of this ontology was revised to simplify the contract party hierarchy and add concepts related to beneficial ownership.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2013-2025 Object Management Group', 'Copyright (c) 2013-2026 EDM Association dba EDM Council, Inc.'}
+€fibo_be_oac_cown[BeneficialOwner].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_own[Owner]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].€fibo_be_le_lp[LegallyCompetentNaturalPerson],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_be_oac_cown[BeneficialOwner].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_oac_cown[isBeneficialOwnerOf],
+	€owl[someValuesFrom].€fibo_fnd_oac_own[Asset]
+	})
+€fibo_be_oac_cown[BeneficialOwner].€rdfs[label].'beneficial owner'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/'~V
+-[-].€skos[definition].'party that enjoys the benefits of ownership (such as receipt of income) of something even though its ownership (title) may be in the name of another party (called a nominee or registered owner)'
+-[-].€cmns_av[adaptedFrom].{'https://en.wikipedia.org/wiki/Beneficial_ownership#Financial_Action_Task_Force_on_Money_Laundering_(FATF)'~V, 'https://www.fincen.gov/resources/statutes-regulations/guidance/guidance-obtaining-and-retaining-beneficial-ownership'~V, 'https://www.ncua.gov/regulation-supervision/letters-credit-unions-other-guidance/beneficial-ownership-requirements-legal-entity-customers-overview'~V}
+-[-].€cmns_av[explanatoryNote].{'From World Bank Report: In identifying the beneficial owner, the focus should be on two factors: the control exercised and the benefit derived. Control of a corporate vehicle will always depend on context, as control can be exercised in many different ways, including through ownership, contractually or informally.'~X, "The Financial Action Task Force on Money Laundering (FATF) refers to a 'beneficial owner' as the natural person(s) who ultimately owns or controls a legal entity and/or the natural person on whose behalf a transaction is being conducted. It also includes those persons who exercise ultimate effective control over a legal person or arrangement."~X, "The National Credit Union Administration (NCUA) defines a 'beneficial owner' as (1) a single individual with significant responsibility to control, manage or direct a legal entity customer, or (2) each individual, if any, who, directly or indirectly, through any contract, arrangement, understanding, relationship or otherwise, owns 25 percent or more of the equity interests of a legal entity customer; if a trust owns directly or indirectly, through any contract, arrangement, understanding, relationship or otherwise, 25 percent or more of the equity interests of a legal entity customer, the beneficial owner is the trustee."~X, 'Use of a nominee (who may be an agent, custodian, or a trustee) does not change the position regarding tax reporting and tax liability, and the beneficial owner remains responsible.'}
+€fibo_be_oac_cown[BeneficialOwnership].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_own[Ownership]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_own[hasOwnedAsset],
+	€owl[someValuesFrom].€fibo_fnd_oac_own[Asset]
+	})
+€fibo_be_oac_cown[BeneficialOwnership].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_own[hasOwningParty],
+	€owl[someValuesFrom].€fibo_be_oac_cown[BeneficialOwner]
+	})
+€fibo_be_oac_cown[BeneficialOwnership].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegisteredBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€cmns_ra[RegistrationAuthority], €cmns_ra[Registrar]}
+		})
+	})
+€fibo_be_oac_cown[BeneficialOwnership].€rdfs[label].'beneficial ownership'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/'~V
+-[-].€skos[definition].'situation linking party that enjoys the benefits of ownership (such as receipt of income) of something even though its ownership (title) may be in the name of another party (called a nominee or registered owner) to the asset that they own'
+-[-].€cmns_av[explanatoryNote].'Beneficial ownership may be shared among a group of individuals. If a beneficial owner acquires a position of more than 5 percent in the United States, it must file Schedule 13D or 13G under Section 12 of the Securities Exchange Act of 1934.'
+€fibo_be_oac_cown[PurchaseLot].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_own[FinancialAsset]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_oac_cown[consistsOfNumberOfUnits],
+	€owl[onDataRange].€xsd[decimal],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_be_oac_cown[PurchaseLot].€rdfs[label].'purchase lot'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/'~V
+-[-].€skos[definition].'financial asset that is a block of securities or other financial assets bought in one transaction on a given date at a specific price'
+-[-].€skos[example].'Buying 100 shares of Apple on Jan 10 at $150/share is one purchase lot; buying 50 more shares on Mar 15 at $160/share is another purchase lot.'
+-[-].€cmns_av[explanatoryNote].'Purchase lot is typically used as a trading term by brokers and portfolio managers to describe how holdings are grouped.'
+€fibo_be_oac_cown[Shareholder].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_oac_opty[ConstitutionalOwner], €fibo_fnd_agr_ctr[Counterparty]}
+-[-].€rdfs[label].'shareholder'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/'~V
+-[-].€skos[definition].'party that owns shares in and has rights and responsibilities with respect to some asset, provided in exchange for investment'
+-[-].€cmns_av[explanatoryNote].'The shares represent an ownership interest in a corporation, mutual fund, or partnership, or a unit of ownership in a structured product, such as a real estate investment trust.'
+-[-].€cmns_av[synonym].('stockholder'.Langue.en_US)
+€fibo_be_oac_cown[Shareholding].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_own[FinancialAsset]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_oac_cown[consistsOfNumberOfUnits],
+	€owl[onDataRange].€xsd[decimal],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_be_oac_cown[Shareholding].€rdfs[label].'shareholding'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/'~V
+-[-].€skos[definition].'ownership interest in the equity of a company, represented by shares that confer financial rights and governance privileges'
+-[-].€cmns_av[explanatoryNote].'Shareholding refers to the total ownership a party has in some organization, and determines voting power, dividend entitlement, and exposure to risk.'
+€fibo_be_oac_cown[TaxLot].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_own[FinancialAsset]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_oac_cown[consistsOfNumberOfUnits],
+	€owl[onDataRange].€xsd[decimal],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_be_oac_cown[TaxLot].€rdfs[label].'tax lot'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/'~V
+-[-].€skos[definition].'financial asset that is a block of securities or other financial assets with a distinct cost basis for tax reporting purposes'
+-[-].€cmns_av[explanatoryNote].'Tax lots reflect how shares or other assets are tracked for capital gains and may be adjusted by events including:
+- reinvested dividends (creates very small, new tax lots);
+- stock splits or mergers (adjusts basis, may create fractional lots);
+- Wash sale rules (can change which lots are recognized).
+When an investor sells, they select which tax lot to sell (specific ID, FIFO, etc.), which determines realized gain or loss.'~X
+€fibo_be_oac_cown[consistsOfNumberOfUnits].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasAmount]
+-[-].€rdfs[label].('consists of number of units'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/'~V
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€skos[definition].('indicates the number of units of'.Langue.en)
+-[-].€cmns_av[explanatoryNote].'This property indicates the number of units (e.g., shares, fund units) of the asset held in a shareholding or position, for example.'
+€fibo_be_oac_cown[hasBeneficialOwner].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_oac_own[isAssetOf]
+-[-].€rdfs[label].'has beneficial owner'
+-[-].€rdfs[domain].€fibo_fnd_oac_own[Asset]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/'~V
+-[-].€rdfs[range].€fibo_be_oac_cown[BeneficialOwner]
+-[-].€skos[definition].'indicates the party that retains rights in the asset they own in a beneficial ownership situation'
+€fibo_be_oac_cown[isBeneficialOwnerOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_oac_own[ownsAsset]
+-[-].€rdfs[label].'is beneficial owner of'
+-[-].€rdfs[domain].€fibo_be_oac_cown[BeneficialOwner]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/'~V
+-[-].€rdfs[range].€fibo_fnd_oac_own[Asset]
+-[-].€owl[inverseOf].€fibo_be_oac_cown[hasBeneficialOwner]
+-[-].€skos[definition].'indicates an asset in which the beneficial owner holds rights (typically voting rights, management rights, etc.) in a beneficial ownership situation'

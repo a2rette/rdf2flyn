@@ -1,0 +1,1729 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/
+
+$fibo_actus_act[€_Lie]=Site.Ontology.'fibo-actus-act'~T
+$fibo_actus_act[€_Lie]='fibo-actus-act'~T.Class.{ACTUSBusinessDayConvention, ACTUSCalendarCode, ACTUSContractRoleClassifier, ACTUSContractTerm, ACTUSContractTermGroup}
+$fibo_actus_act[€_Lie]='fibo-actus-act'~T.Individual.{'ACTUSBusinessDayConvention-CSF'~T, 'ACTUSBusinessDayConvention-CSMF'~T, 'ACTUSBusinessDayConvention-CSMP'~T, 'ACTUSBusinessDayConvention-CSP'~T, 'ACTUSBusinessDayConvention-NOS'~T, 'ACTUSBusinessDayConvention-SCF'~T, 'ACTUSBusinessDayConvention-SCMF'~T, 'ACTUSBusinessDayConvention-SCMP'~T, 'ACTUSBusinessDayConvention-SCP'~T, 'ACTUSCalendarClassifier-MondayToFriday'~T, 'ACTUSCalendarClassifier-NoCalendar'~T, 'ACTUSContractRoleClassifier-BUY'~T, 'ACTUSContractRoleClassifier-CNO'~T, 'ACTUSContractRoleClassifier-COL'~T, 'ACTUSContractRoleClassifier-GUA'~T, 'ACTUSContractRoleClassifier-LG'~T, 'ACTUSContractRoleClassifier-OBL'~T, 'ACTUSContractRoleClassifier-PF'~T, 'ACTUSContractRoleClassifier-PFL'~T, 'ACTUSContractRoleClassifier-RF'~T, 'ACTUSContractRoleClassifier-RFL'~T, 'ACTUSContractRoleClassifier-RPA'~T, 'ACTUSContractRoleClassifier-RPL'~T, 'ACTUSContractRoleClassifier-SEL'~T, 'ACTUSContractRoleClassifier-ST'~T, 'ACTUSContractRoleClassifier-UDL'~T, 'ACTUSContractRoleClassifier-UDLM'~T, 'ACTUSContractRoleClassifier-UDLP'~T, 'ACTUSContractTerm-AMD'~T, 'ACTUSContractTerm-ARFIXVAR'~T, 'ACTUSContractTerm-ARINCDEC'~T, 'ACTUSContractTerm-ARIPANXi'~T, 'ACTUSContractTerm-ARIPCLi'~T, 'ACTUSContractTerm-ARPRANXj'~T, 'ACTUSContractTerm-ARPRCLj'~T, 'ACTUSContractTerm-ARPRNXTj'~T, 'ACTUSContractTerm-ARRATE'~T, 'ACTUSContractTerm-ARRRANX'~T, 'ACTUSContractTerm-ARRRCL'~T, 'ACTUSContractTerm-BCF'~T, 'ACTUSContractTerm-BDC'~T, 'ACTUSContractTerm-BDR'~T, 'ACTUSContractTerm-BEF'~T, 'ACTUSContractTerm-BLIA'~T, 'ACTUSContractTerm-BMANX'~T, 'ACTUSContractTerm-BMCL'~T, 'ACTUSContractTerm-BMED'~T, 'ACTUSContractTerm-BV'~T, 'ACTUSContractTerm-CDD'~T, 'ACTUSContractTerm-CECV'~T, 'ACTUSContractTerm-CEGE'~T, 'ACTUSContractTerm-CETC'~T, 'ACTUSContractTerm-CID'~T, 'ACTUSContractTerm-CLA'~T, 'ACTUSContractTerm-CLDR'~T, 'ACTUSContractTerm-CPID'~T, 'ACTUSContractTerm-CRID'~T, 'ACTUSContractTerm-CT'~T, 'ACTUSContractTerm-CT-ANN'~T, 'ACTUSContractTerm-CT-CAPFL'~T, 'ACTUSContractTerm-CT-CEC'~T, 'ACTUSContractTerm-CT-CEG'~T, 'ACTUSContractTerm-CT-CLM'~T, 'ACTUSContractTerm-CT-COM'~T, 'ACTUSContractTerm-CT-CSH'~T, 'ACTUSContractTerm-CT-FUTUR'~T, 'ACTUSContractTerm-CT-FXOUT'~T, 'ACTUSContractTerm-CT-LAM'~T, 'ACTUSContractTerm-CT-LAX'~T, 'ACTUSContractTerm-CT-NAM'~T, 'ACTUSContractTerm-CT-OPTNS'~T, 'ACTUSContractTerm-CT-PAM'~T, 'ACTUSContractTerm-CT-STK'~T, 'ACTUSContractTerm-CT-SWAPS'~T, 'ACTUSContractTerm-CT-SWPPV'~T, 'ACTUSContractTerm-CT-UMP'~T, 'ACTUSContractTerm-CTS'~T, 'ACTUSContractTerm-CUR'~T, 'ACTUSContractTerm-CUR2'~T, 'ACTUSContractTerm-CURS'~T, 'ACTUSContractTerm-DQP'~T, 'ACTUSContractTerm-DQR'~T, 'ACTUSContractTerm-DS'~T, 'ACTUSContractTerm-DVANX'~T, 'ACTUSContractTerm-DVCL'~T, 'ACTUSContractTerm-DVEX'~T, 'ACTUSContractTerm-DVNP'~T, 'ACTUSContractTerm-EOMC'~T, 'ACTUSContractTerm-FEAC'~T, 'ACTUSContractTerm-FEANX'~T, 'ACTUSContractTerm-FEB'~T, 'ACTUSContractTerm-FECL'~T, 'ACTUSContractTerm-FER'~T, 'ACTUSContractTerm-GRP'~T, 'ACTUSContractTerm-IED'~T, 'ACTUSContractTerm-IPAC'~T, 'ACTUSContractTerm-IPANX'~T, 'ACTUSContractTerm-IPCB'~T, 'ACTUSContractTerm-IPCBA'~T, 'ACTUSContractTerm-IPCBANX'~T, 'ACTUSContractTerm-IPCBCL'~T, 'ACTUSContractTerm-IPCED'~T, 'ACTUSContractTerm-IPCL'~T, 'ACTUSContractTerm-IPDC'~T, 'ACTUSContractTerm-IPNR'~T, 'ACTUSContractTerm-IPNR2'~T, 'ACTUSContractTerm-IPPNT'~T, 'ACTUSContractTerm-MD'~T, 'ACTUSContractTerm-MOC'~T, 'ACTUSContractTerm-MPFD'~T, 'ACTUSContractTerm-MRANX'~T, 'ACTUSContractTerm-MRCL'~T, 'ACTUSContractTerm-MRCLH'~T, 'ACTUSContractTerm-MRIM'~T, 'ACTUSContractTerm-MRMML'~T, 'ACTUSContractTerm-MRMMU'~T, 'ACTUSContractTerm-MRVM'~T, 'ACTUSContractTerm-MVO'~T, 'ACTUSContractTerm-NPD'~T, 'ACTUSContractTerm-NT'~T, 'ACTUSContractTerm-NT2'~T, 'ACTUSContractTerm-OPANX'~T, 'ACTUSContractTerm-OPCL'~T, 'ACTUSContractTerm-OPS1'~T, 'ACTUSContractTerm-OPS2'~T, 'ACTUSContractTerm-OPTP'~T, 'ACTUSContractTerm-OPXED'~T, 'ACTUSContractTerm-OPXT'~T, 'ACTUSContractTerm-PDIED'~T, 'ACTUSContractTerm-PFUT'~T, 'ACTUSContractTerm-PPEF'~T, 'ACTUSContractTerm-PPP'~T, 'ACTUSContractTerm-PPRD'~T, 'ACTUSContractTerm-PRANX'~T, 'ACTUSContractTerm-PRCL'~T, 'ACTUSContractTerm-PRD'~T, 'ACTUSContractTerm-PRF'~T, 'ACTUSContractTerm-PRNXT'~T, 'ACTUSContractTerm-PTD'~T, 'ACTUSContractTerm-PYRT'~T, 'ACTUSContractTerm-PYTP'~T, 'ACTUSContractTerm-QT'~T, 'ACTUSContractTerm-RRANX'~T, 'ACTUSContractTerm-RRCL'~T, 'ACTUSContractTerm-RRFIX'~T, 'ACTUSContractTerm-RRLC'~T, 'ACTUSContractTerm-RRLF'~T, 'ACTUSContractTerm-RRMLT'~T, 'ACTUSContractTerm-RRMO'~T, 'ACTUSContractTerm-RRNXT'~T, 'ACTUSContractTerm-RRPC'~T, 'ACTUSContractTerm-RRPF'~T, 'ACTUSContractTerm-RRPNT'~T, 'ACTUSContractTerm-RRSP'~T, 'ACTUSContractTerm-SCANX'~T, 'ACTUSContractTerm-SCCDD'~T, 'ACTUSContractTerm-SCCL'~T, 'ACTUSContractTerm-SCEF'~T, 'ACTUSContractTerm-SCIP'~T, 'ACTUSContractTerm-SCMO'~T, 'ACTUSContractTerm-SCNT'~T, 'ACTUSContractTerm-SD'~T, 'ACTUSContractTerm-SEN'~T, 'ACTUSContractTerm-STP'~T, 'ACTUSContractTerm-TD'~T, 'ACTUSContractTerm-UT'~T, 'ACTUSContractTerm-XA'~T, 'ACTUSContractTerm-XD'~T, 'ACTUSContractTerm-XDN'~T, 'ACTUSContractTermGroup-Boundary'~T, 'ACTUSContractTermGroup-Calendar'~T, 'ACTUSContractTermGroup-ContractIdentification'~T, 'ACTUSContractTermGroup-Counterparty'~T, 'ACTUSContractTermGroup-Dividend'~T, 'ACTUSContractTermGroup-Fees'~T, 'ACTUSContractTermGroup-Interest'~T, 'ACTUSContractTermGroup-Margining'~T, 'ACTUSContractTermGroup-NotionalPrincipal'~T, 'ACTUSContractTermGroup-Optionality'~T, 'ACTUSContractTermGroup-RateReset'~T, 'ACTUSContractTermGroup-Settlement'~T, AlgorithmicContractTypesDataDictionary}
+$fibo_actus_act[€_Lie]='fibo-actus-act'~T.Property.{hasOptionSequenceNumber, hasParameterMapping, hasParameterName}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-cds'~T.$type~T.$nom~T, $cmns_cds[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-actus-acv'~T.$type~T.$nom~T, $fibo_actus_acv[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='cmns-txt'~T.$type~T.$nom~T, $cmns_txt[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-actus-act'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'ACTUS Contract Terms'
+-.€dcterms[abstract].'This ontology represents the ACTUS contract terms that comprise the ACTUS data dictionary as a controlled vocabulary and maps it to FIBO, providing the corresponding semantics and enabling integration of knowledge graphs based on FIBO with the ACTUS system.'~X
+-.€dcterms[license]."Copyright (c) 2026 ACTUS Financial Research Foundation
+Copyright (c) 2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2026 Object Management Group
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€dcterms[source].'https://www.actusfrf.org'~V
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/ACTUS/ACTUSTaxonomy/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/CodesAndCodeSets/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/Commons/TextDatatype/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/ACTUS/ACTUSContractTerms/'~V
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Provisional]
+-.€cmns_av[copyright].{'Copyright (c) 2026 ACTUS Financial Research Foundation', 'Copyright (c) 2026 EDM Association dba EDM Council, Inc.', 'Copyright (c) 2026 Object Management Group'}
+€fibo_actus_act[ACTUSBusinessDayConvention].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cds[CodeElement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[hasValue].€fibo_actus_act[AlgorithmicContractTypesDataDictionary]
+	})
+€fibo_actus_act[ACTUSBusinessDayConvention].€rdfs[label].'ACTUS business day convention'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€skos[definition].'code element for one of a set of conventions that ACTUS supports'
+€fibo_actus_act['ACTUSBusinessDayConvention-CSF'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSBusinessDayConvention]}
+-[-].€rdfs[label].'ACTUS business day convention - CSF'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'convention that a scheduled date will be calculated from a formula, coupon schedule, or tenor first, then if it falls on a non-business date will be adjusted to the first following day that is a business day'
+-[-].€cmns_dsg[hasTag].'CSF'
+-[-].€cmns_dsg[hasTextualName].'Calculate/Shift following'
+€fibo_actus_act['ACTUSBusinessDayConvention-CSMF'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSBusinessDayConvention]}
+-[-].€rdfs[label].'ACTUS business day convention - CSMF'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'convention that a scheduled date will be calculated from a formula, coupon schedule, or tenor first, then if it falls on a non-business date will be shifted to the first following day that is a business day unless that day falls in the next calendar month, in which case that date will be the first preceding day that is a calendar date'~X
+-[-].€cmns_dsg[hasTag].'CSMF'
+-[-].€cmns_dsg[hasTextualName].'Calculate/Shift modified following'
+€fibo_actus_act['ACTUSBusinessDayConvention-CSMP'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSBusinessDayConvention]}
+-[-].€rdfs[label].'ACTUS business day convention - CSMP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'convention that a scheduled date will be calculated from a formula, coupon schedule, or tenor first, then if it falls on a non-business date will be shifted to the first preceding day that is a business day unless that day falls in the prior calendar month, in which case that date will be the first subsequent day that is a calendar date'~X
+-[-].€cmns_dsg[hasTag].'CSMP'
+-[-].€cmns_dsg[hasTextualName].'Calculate/Shift modified preceding'
+€fibo_actus_act['ACTUSBusinessDayConvention-CSP'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSBusinessDayConvention]}
+-[-].€rdfs[label].'ACTUS business day convention - CSP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'convention that a scheduled date will be calculated from a formula, coupon schedule, or tenor first, then if it falls on a non-business date will be adjusted to the first preceding day that is a business day'
+-[-].€cmns_dsg[hasTag].'CSP'
+-[-].€cmns_dsg[hasTextualName].'Calculate/Shift preceding'
+€fibo_actus_act['ACTUSBusinessDayConvention-NOS'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSBusinessDayConvention]}
+-[-].€rdfs[label].'ACTUS business day convention - NOS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'convention for no shift, indicating that there is no date change with respect to the business day'
+-[-].€cmns_dsg[hasTag].'NOS'
+-[-].€cmns_dsg[hasTextualName].'No Shift'
+€fibo_actus_act['ACTUSBusinessDayConvention-SCF'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSBusinessDayConvention]}
+-[-].€rdfs[label].'ACTUS business day convention - SCF'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'convention that a non-business date will be shifted to the first following day that is a business day, follwed by calculating the scheduled date from a formula, coupon schedule, or tenor'
+-[-].€cmns_dsg[hasTag].'SCF'
+-[-].€cmns_dsg[hasTextualName].'Shift/Calculate following'
+€fibo_actus_act['ACTUSBusinessDayConvention-SCMF'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSBusinessDayConvention]}
+-[-].€rdfs[label].'ACTUS business day convention - SCMF'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'convention that a non-business date will be shifted to the first following day that is a business day unless that day falls in the next calendar month, in which case that date will be the first preceding day that is a calendar date, followed by calculating the scheduled date from a formula, coupon schedule, or tenor'~X
+-[-].€cmns_dsg[hasTag].'SCMF'
+-[-].€cmns_dsg[hasTextualName].'Shift/Calculate modified following'
+€fibo_actus_act['ACTUSBusinessDayConvention-SCMP'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSBusinessDayConvention]}
+-[-].€rdfs[label].'ACTUS business day convention - SCMP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'convention that a non-business date will be shifted to the first preceding day that is a business day unless that day falls in the prior calendar month, in which case that date will be the first subsequent day that is a calendar date, followed by calculating the scheduled date from a formula, coupon schedule, or tenor'~X
+-[-].€cmns_dsg[hasTag].'SCMP'
+-[-].€cmns_dsg[hasTextualName].'Shift/Calculate modified preceding'
+€fibo_actus_act['ACTUSBusinessDayConvention-SCP'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSBusinessDayConvention]}
+-[-].€rdfs[label].'ACTUS business day convention - SCP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'convention that a non-business date will be shifted to the first preceding day that is a business day, follwed by calculating the scheduled date from a formula, coupon schedule, or tenor'
+-[-].€cmns_dsg[hasTag].'SCP'
+-[-].€cmns_dsg[hasTextualName].'Shift/Calculate preceding'
+€fibo_actus_act['ACTUSCalendarClassifier-MondayToFriday'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSCalendarCode]}
+-[-].€rdfs[label].'ACTUS calendar code - Monday to Friday'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'calendar code indicating that only week days are considered'
+-[-].€cmns_dsg[hasTag].'MondayToFriday'
+-[-].€cmns_dsg[hasTextualName].'Monday to Friday calendar'
+€fibo_actus_act['ACTUSCalendarClassifier-NoCalendar'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSCalendarCode]}
+-[-].€rdfs[label].'ACTUS calendar code - no calendar'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'calendar code indicating that there is no specific calendar, other than the default for the venue/location'
+-[-].€cmns_dsg[hasTag].'NoCalendar'
+-[-].€cmns_dsg[hasTextualName].'No calendar'
+€fibo_actus_act[ACTUSCalendarCode].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cds[CodeElement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[hasValue].€fibo_actus_act[AlgorithmicContractTypesDataDictionary]
+	})
+€fibo_actus_act[ACTUSCalendarCode].€rdfs[label].'ACTUS calendar code'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€skos[definition].'code for a calendar that applies to a particular contract'
+€fibo_actus_act[ACTUSContractRoleClassifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_actus_act[ACTUSContractTerm], €cmns_cls[Classifier]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[hasValue].€fibo_actus_act['ACTUSContractTermGroup-ContractIdentification'~T]
+	})
+€fibo_actus_act[ACTUSContractRoleClassifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€cmns_rlcmp[Role]
+	})
+€fibo_actus_act[ACTUSContractRoleClassifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[someValuesFrom].€cmns_rlcmp[Role]
+	})
+€fibo_actus_act[ACTUSContractRoleClassifier].€rdfs[label].'ACTUS contract role classifier'
+-[-].€dcterms[description].'CNTRL defines which position the CRID (the identifier for the creator of the data about the contract, i.e., the record for the contract, which currently must be a contract party, not a third party, such as a regulator, but not necessarily the originator) takes in a contract. For example, whether the contract is an asset or liability, a long or short position for the CRID. Note that this may change as ACTUS evolves beyond the current known implementations and libraries for processing the contract.
+
+Most contracts are simple on or off balance sheet positions which are assets, liabilities. Such contracts can also play a secondary role as a collateral. 
+
+The attribute is highly significant since it determines the direction of all cash flows. The exact meaning is given with each CT in the ACTUS High Level Specification document.'~X
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€skos[definition].'classifier for various roles that are relevant to how the contract is processed by a particular contract party'
+-[-].€cmns_av[abbreviation].'CNTRL'
+-[-].€cmns_av[synonym].{'Contract Role', 'contractRole'}
+€fibo_actus_act['ACTUSContractRoleClassifier-BUY'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractRoleClassifier]}
+-[-].€rdfs[label].'ACTUS contract term - BUY'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'6'~E
+-[-].€fibo_actus_act[hasParameterName].'buyer'
+-[-].€cmns_dsg[hasDescription].'Contract creator holds the right to buy the underlying / exercise the option.'
+-[-].€cmns_dsg[hasTag].'BUY'
+-[-].€cmns_dsg[hasTextualName].'Buyer'
+€fibo_actus_act['ACTUSContractRoleClassifier-CNO'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractRoleClassifier]}
+-[-].€rdfs[label].'ACTUS contract term - CNO'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'9'~E
+-[-].€fibo_actus_act[hasParameterName].'closeOutNetting'
+-[-].€cmns_dsg[hasDescription].'Contract creator and counterparty agree on netting payment obligations of underlying instruments in case of default.'
+-[-].€cmns_dsg[hasTag].'CNO'
+-[-].€cmns_dsg[hasTextualName].'Close Out Netting'
+€fibo_actus_act['ACTUSContractRoleClassifier-COL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractRoleClassifier]}
+-[-].€rdfs[label].'ACTUS contract term - COL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'8'~E
+-[-].€fibo_actus_act[hasParameterName].'collateralPosition'
+-[-].€cmns_dsg[hasDescription].'Contract represents a collateral to an underlying instrument.'
+-[-].€cmns_dsg[hasTag].'COL'
+-[-].€cmns_dsg[hasTextualName].'Collateral Position'
+€fibo_actus_act['ACTUSContractRoleClassifier-GUA'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractRoleClassifier]}
+-[-].€rdfs[label].'ACTUS contract term - GUA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'guarantor'
+-[-].€cmns_av[explanatoryNote].'This is missing from the JSON representation of the data dictionary.'
+-[-].€cmns_dsg[hasDescription].'Contract creator plays the role of guarantor with respect to the contract.'
+-[-].€cmns_dsg[hasTag].'GUA'
+-[-].€cmns_dsg[hasTextualName].'Guarantor'
+€fibo_actus_act['ACTUSContractRoleClassifier-LG'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractRoleClassifier]}
+-[-].€rdfs[label].'ACTUS contract term - LG'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'longPosition'
+-[-].€cmns_av[explanatoryNote].'Not currently represented in the JSON version of the dictionary terms.'
+-[-].€cmns_dsg[hasDescription].'indicates that the contract creator holds a long position in the contract'
+-[-].€cmns_dsg[hasTag].'LG'
+-[-].€cmns_dsg[hasTextualName].'Long Position'
+€fibo_actus_act['ACTUSContractRoleClassifier-OBL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractRoleClassifier]}
+-[-].€rdfs[label].'ACTUS contract term - OBL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'obligor'
+-[-].€cmns_av[explanatoryNote].'This is missing from the JSON representation of the data dictionary.'
+-[-].€cmns_dsg[hasDescription].'Contract creator plays the role of obligor with respect to the contract.'
+-[-].€cmns_dsg[hasTag].'OBL'
+-[-].€cmns_dsg[hasTextualName].'Obligor'
+€fibo_actus_act['ACTUSContractRoleClassifier-PF'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractRoleClassifier]}
+-[-].€rdfs[label].'ACTUS contract term - PF'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'5'~E
+-[-].€fibo_actus_act[hasParameterName].'payFix'
+-[-].€cmns_av[explanatoryNote].'This is missing from the online data dictionary, merged with PFL and thus ambiguous.'
+-[-].€cmns_dsg[hasDescription].'Contract creator pays the fixed leg.'
+-[-].€cmns_dsg[hasTag].'PF'
+-[-].€cmns_dsg[hasTextualName].'Pay Fix'
+€fibo_actus_act['ACTUSContractRoleClassifier-PFL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractRoleClassifier]}
+-[-].€rdfs[label].'ACTUS contract term - PFL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'3'~E
+-[-].€fibo_actus_act[hasParameterName].'payFirstLeg'
+-[-].€cmns_av[explanatoryNote].'This is split into two terms in the JSON version, which we followed herein. It is ambiguous in the online data dictionary.'
+-[-].€cmns_dsg[hasDescription].'Contract creator pays the first leg.'
+-[-].€cmns_dsg[hasTag].'PFL'
+-[-].€cmns_dsg[hasTextualName].'Pay First Leg'
+€fibo_actus_act['ACTUSContractRoleClassifier-RF'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractRoleClassifier]}
+-[-].€rdfs[label].'ACTUS contract term - RF'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'4'~E
+-[-].€fibo_actus_act[hasParameterName].'receiveFix'
+-[-].€cmns_av[explanatoryNote].'This is missing from the online data dictionary, merged with RFL and thus ambiguous.'
+-[-].€cmns_dsg[hasDescription].'Contract creator receives the fixed leg.'
+-[-].€cmns_dsg[hasTag].'RF'
+-[-].€cmns_dsg[hasTextualName].'Receive Fix'
+€fibo_actus_act['ACTUSContractRoleClassifier-RFL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractRoleClassifier]}
+-[-].€rdfs[label].'ACTUS contract term - RFL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'2'~E
+-[-].€fibo_actus_act[hasParameterName].'receiveFirstLeg1'
+-[-].€cmns_av[explanatoryNote].'This is split into two terms in the JSON version, which we followed herein. It is ambiguous in the online data dictionary.'
+-[-].€cmns_dsg[hasDescription].'Contract creator receives the first leg.'
+-[-].€cmns_dsg[hasTag].'RFL'
+-[-].€cmns_dsg[hasTextualName].'Receive First Leg'
+€fibo_actus_act['ACTUSContractRoleClassifier-RPA'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractRoleClassifier]}
+-[-].€rdfs[label].'ACTUS contract term - RPA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'0'~E
+-[-].€fibo_actus_act[hasParameterName].'realPositionAsset'
+-[-].€cmns_dsg[hasDescription].'Contract creator takes the asset or lender side.'
+-[-].€cmns_dsg[hasTag].'RPA'
+-[-].€cmns_dsg[hasTextualName].'Real Position Asset'
+€fibo_actus_act['ACTUSContractRoleClassifier-RPL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractRoleClassifier]}
+-[-].€rdfs[label].'ACTUS contract term - RPL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'1'~E
+-[-].€fibo_actus_act[hasParameterName].'realPositionLiability'
+-[-].€cmns_dsg[hasDescription].'Contract creator takes the liability or borrower side.'
+-[-].€cmns_dsg[hasTag].'RPL'
+-[-].€cmns_dsg[hasTextualName].'Real Position Liability'
+€fibo_actus_act['ACTUSContractRoleClassifier-SEL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractRoleClassifier]}
+-[-].€rdfs[label].'ACTUS contract term - SEL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'7'~E
+-[-].€fibo_actus_act[hasParameterName].'seller'
+-[-].€cmns_dsg[hasDescription].'Contract creator holds the obligation to sell the underlying / deliver the option.'
+-[-].€cmns_dsg[hasTag].'SEL'
+-[-].€cmns_dsg[hasTextualName].'Seller'
+€fibo_actus_act['ACTUSContractRoleClassifier-ST'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractRoleClassifier]}
+-[-].€rdfs[label].'ACTUS contract term - ST'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'short position'
+-[-].€cmns_av[explanatoryNote].'Not currently represented in the JSON version of the dictionary terms.'
+-[-].€cmns_dsg[hasDescription].'indicates that the contract creator holds a short position in the contract'
+-[-].€cmns_dsg[hasTag].'ST'
+-[-].€cmns_dsg[hasTextualName].'Short Position'
+€fibo_actus_act['ACTUSContractRoleClassifier-UDL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractRoleClassifier]}
+-[-].€rdfs[label].'ACTUS contract term - UDL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'10'~E
+-[-].€fibo_actus_act[hasParameterName].'underlying'
+-[-].€cmns_av[explanatoryNote].'This is missing from the online data dictionary.'
+-[-].€cmns_dsg[hasDescription].'Contract represents the underlying to a composed contract. Role of the underlying is derived from the parent.'
+-[-].€cmns_dsg[hasTag].'UDL'
+-[-].€cmns_dsg[hasTextualName].'Underlying'
+€fibo_actus_act['ACTUSContractRoleClassifier-UDLM'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractRoleClassifier]}
+-[-].€rdfs[label].'ACTUS contract term - UDLM'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'12'~E
+-[-].€fibo_actus_act[hasParameterName].'underlyingMinus'
+-[-].€cmns_av[explanatoryNote].'This is missing from the online data dictionary.'
+-[-].€cmns_dsg[hasDescription]."Contract represents the underlying to a composed contract. Role of the underlying is derived from the parent. When considered a standalone contract the underlying's creator takes the liability side."
+-[-].€cmns_dsg[hasTag].'UDLM'
+-[-].€cmns_dsg[hasTextualName].'Underlying Minus'
+€fibo_actus_act['ACTUSContractRoleClassifier-UDLP'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractRoleClassifier]}
+-[-].€rdfs[label].'ACTUS contract term - UDLP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'11'~E
+-[-].€fibo_actus_act[hasParameterName].'underlyingPlus'
+-[-].€cmns_av[explanatoryNote].'This is missing from the online data dictionary.'
+-[-].€cmns_dsg[hasDescription]."Contract represents the underlying to a composed contract. Role of the underlying is derived from the parent. When considered a standalone contract the underlying's creator takes the asset side."
+-[-].€cmns_dsg[hasTag].'UDLP'
+-[-].€cmns_dsg[hasTextualName].'Underlying Plus'
+€fibo_actus_act[ACTUSContractTerm].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cds[CodeElement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isMemberOf],
+	€owl[hasValue].€fibo_actus_act[AlgorithmicContractTypesDataDictionary]
+	})
+€fibo_actus_act[ACTUSContractTerm].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[hasValue].€fibo_actus_act[AlgorithmicContractTypesDataDictionary]
+	})
+€fibo_actus_act[ACTUSContractTerm].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_actus_act[hasParameterName],
+	€owl[onDataRange].€xsd[string],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_actus_act[ACTUSContractTerm].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[characterizes],
+	€owl[someValuesFrom].€fibo_actus_acv[ACTUSContractType]
+	})
+€fibo_actus_act[ACTUSContractTerm].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[someValuesFrom].€fibo_actus_act[ACTUSContractTermGroup]
+	})
+€fibo_actus_act[ACTUSContractTerm].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[hasTag],
+	€owl[someValuesFrom].€xsd[string]
+	})
+€fibo_actus_act[ACTUSContractTerm].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[hasTextualName],
+	€owl[someValuesFrom].€xsd[string]
+	})
+€fibo_actus_act[ACTUSContractTerm].€rdfs[label].'ACTUS contract term'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€skos[definition].'code denoting a term describing an aspect of one or more ACTUS contract type(s)'
+€fibo_actus_act['ACTUSContractTerm-AMD'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - AMD'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'amortizationDate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription]."This Date is used to calculate the annuity amounts for ANN and ANX NGX CT's. Needs only to be set in case where the contract balloon at MD and MD is less than AD."
+-[-].€cmns_dsg[hasTag].'AMD'
+-[-].€cmns_dsg[hasTextualName].'Amortization Date'
+€fibo_actus_act['ACTUSContractTerm-ARFIXVAR'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - ARFIXVAR'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'arrayFixedVariable'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-RateReset'~T]
+-[-].€cmns_dsg[hasDescription].'For array-type rate reset schedules, this attributes defines the meaning of ARRATE.'
+-[-].€cmns_dsg[hasTag].'ARRRCL'
+-[-].€cmns_dsg[hasTextualName].'Array Fixed Variable'
+€fibo_actus_act['ACTUSContractTerm-ARINCDEC'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - ARINCDEC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'arrayIncreaseDecrease'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'Indicates whether a certain PRNXT element in ARPRNX increases the principal (NT) or decreases it.
+
+Applies only for ANX, NAX, LAX Maturity CTs. For all other Maturity CTs the first principal payment is always in the opposite direction of all other (following) payments.'~X
+-[-].€cmns_dsg[hasTag].'ARRRCL'
+-[-].€cmns_dsg[hasTextualName].'Array Increase Decrease'
+€fibo_actus_act['ACTUSContractTerm-ARIPANXi'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - ARIPANXi'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'arrayCycleAnchorDateOfInterestPayment'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Interest'~T]
+-[-].€cmns_dsg[hasDescription].'Same like IPANX but as array'
+-[-].€cmns_dsg[hasTag].'ARIPANXi'
+-[-].€cmns_dsg[hasTextualName].'Array Cycle Anchor Date Of Interest Payment'
+€fibo_actus_act['ACTUSContractTerm-ARIPCLi'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - ARIPCLi'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'arrayCycleOfInterestPayment'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Interest'~T]
+-[-].€cmns_dsg[hasDescription].'Same like IPCL but as array'
+-[-].€cmns_dsg[hasTag].'ARIPCLi'
+-[-].€cmns_dsg[hasTextualName].'Array Cycle Of Interest Payment'
+€fibo_actus_act['ACTUSContractTerm-ARPRANXj'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - ARPRANXj'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'arrayCycleAnchorDateOfPrincipalRedemption'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'Same like PRANX but as array'
+-[-].€cmns_dsg[hasTag].'ARIPANXj'
+-[-].€cmns_dsg[hasTextualName].'Array Cycle Anchor Date Of Principal Redemption'
+€fibo_actus_act['ACTUSContractTerm-ARPRCLj'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - ARPRCLj'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'arrayCycleOfPrincipalRedemption'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'Same like PRCL but as array'
+-[-].€cmns_dsg[hasTag].'ARPRCLj'
+-[-].€cmns_dsg[hasTextualName].'Array Cycle Of Principal Redemption'
+€fibo_actus_act['ACTUSContractTerm-ARPRNXTj'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - ARPRNXTj'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'arrayNextPrincipalRedemptionPayment'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'Same like PRNXT but as array'
+-[-].€cmns_dsg[hasTag].'ARPRNXTj'
+-[-].€cmns_dsg[hasTextualName].'Array Next Principal Redemption Payment'
+€fibo_actus_act['ACTUSContractTerm-ARRATE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - ARRATE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'arrayRate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-RateReset'~T]
+-[-].€cmns_dsg[hasDescription].'For array-type rate reset schedules, this attribute represents either an interest rate (corresponding to IPNR) or a spread (corresponding to RRSP). Which case applies depends on the attribute ARFIXVAR: if ARFIXVAR=FIX then it represents the new IPNR and if ARFIXVAR=VAR then the applicable RRSP.'~X
+-[-].€cmns_dsg[hasTag].'ARRATE'
+-[-].€cmns_dsg[hasTextualName].'Array Rate'
+€fibo_actus_act['ACTUSContractTerm-ARRRANX'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - ARRRANX'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'arrayCycleAnchorDateOfRateReset'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-RateReset'~T]
+-[-].€cmns_dsg[hasDescription].'Same like RRANX but as array'
+-[-].€cmns_dsg[hasTag].'ARRRANX'
+-[-].€cmns_dsg[hasTextualName].'Array Cycle Anchor Date Of Rate Reset'
+€fibo_actus_act['ACTUSContractTerm-ARRRCL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - ARRRCL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'arrayCycleOfRateReset'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-RateReset'~T]
+-[-].€cmns_dsg[hasDescription].'Same like RRCL but as array'
+-[-].€cmns_dsg[hasTag].'ARRRCL'
+-[-].€cmns_dsg[hasTextualName].'Array Cycle Of Rate Reset'
+€fibo_actus_act['ACTUSContractTerm-BCF'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - BCF'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'boundaryCrossedFlag'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Boundary'~T]
+-[-].€cmns_dsg[hasDescription].'Initializes the value of Boundary Crossed Flag state variable at statusDate'
+-[-].€cmns_dsg[hasTag].'BCF'
+-[-].€cmns_dsg[hasTextualName].'Boundary Crossed Flag'
+€fibo_actus_act['ACTUSContractTerm-BDC'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - BDC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'businessDayConvention'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Calendar'~T]
+-[-].€cmns_dsg[hasDescription]."BDC's are linked to a calendar. Calendars have working and non-working days. A BDC value other than N means that cash flows cannot fall on non-working days, they must be shifted to the next business day (following) or the previous on (preceding).
+
+These two simple rules get refined twofold:
+
+- Following modified (preceding): Same like following (preceding), however if a cash flow gets shifted into a new month, then it is shifted to preceding (following) business day.
+
+- Shift/calculate (SC) and calculate/shift (CS). Accrual, principal, and possibly other calculations are affected by this choice. In the case of SC first the dates are shifted and after the shift cash flows are calculated. In the case of CS it is the other way round.
+
+Attention: Does not affect non-cyclical dates such as PRD, MD, TD, IPCED since they can be set to the correct date directly."~X
+-[-].€cmns_dsg[hasTag].'BDC'
+-[-].€cmns_dsg[hasTextualName].'Business Day Convention'
+€fibo_actus_act['ACTUSContractTerm-BDR'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - BDR'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'boundaryDirection'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Boundary'~T]
+-[-].€cmns_dsg[hasDescription]."Boundary direction specifies the direction of motion in the underlying asset's price which will be considered a valid crossing of the boundary and trigger the boundary effect changing which, if any, of the boundary legs is active."
+-[-].€cmns_dsg[hasTag].'BDR'
+-[-].€cmns_dsg[hasTextualName].'Boundary Direction'
+€fibo_actus_act['ACTUSContractTerm-BEF'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - BEF'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'boundaryEffect'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Boundary'~T]
+-[-].€cmns_dsg[hasDescription]."This term specifies which leg - if any- becomes the active subcontract when the underlying asset's price crosses the specified boundary value in the specified direction triggerring a boundary crossing event."
+-[-].€cmns_dsg[hasTag].'BEF'
+-[-].€cmns_dsg[hasTextualName].'Boundary Effect'
+€fibo_actus_act['ACTUSContractTerm-BLIA'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - BLIA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'boundaryLegInitiallyActive'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Boundary'~T]
+-[-].€cmns_dsg[hasDescription].'Specifies which leg - if any - is the active contract in effect when the boundary controlled switch contract starts.'
+-[-].€cmns_dsg[hasTag].'BLIA'
+-[-].€cmns_dsg[hasTextualName].'Boundary Leg Initially Active'
+€fibo_actus_act['ACTUSContractTerm-BMANX'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - BMANX'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'boundaryMonitoringAnchorDate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Boundary'~T]
+-[-].€cmns_dsg[hasDescription].'The first Boundary monitoring event occurs on this date'
+-[-].€cmns_dsg[hasTag].'BMANX'
+-[-].€cmns_dsg[hasTextualName].'Boundary Monitoring Anchor Date'
+€fibo_actus_act['ACTUSContractTerm-BMCL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - BMCL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'boundaryMonitoringCycle'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Boundary'~T]
+-[-].€cmns_dsg[hasDescription].'The frequency with which boundary monitoring events occur. It defines how often the system checks to test whether the market value of the underlying asset has crossed the boundary in the specified direction triggerring a boundary crossing event.'
+-[-].€cmns_dsg[hasTag].'BMCL'
+-[-].€cmns_dsg[hasTextualName].'Boundary Monitoring Cycle'
+€fibo_actus_act['ACTUSContractTerm-BMED'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - BMED'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'boundaryMonitoringEndDate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Boundary'~T]
+-[-].€cmns_dsg[hasDescription].'Boundary monitoring ends on this date'
+-[-].€cmns_dsg[hasTag].'BMED'
+-[-].€cmns_dsg[hasTextualName].'Boundary Monitoring End Date'
+€fibo_actus_act['ACTUSContractTerm-BV'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - BV'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'boundaryValue'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Boundary'~T]
+-[-].€cmns_dsg[hasDescription].'Boundary value in a barrier options contract, when reached, triggers the boundary effect specified e.g. Knock-In or Knock-out'
+-[-].€cmns_dsg[hasTag].'BV'
+-[-].€cmns_dsg[hasTextualName].'Boundary Value'
+€fibo_actus_act['ACTUSContractTerm-CDD'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CDD'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'contractDealDate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'This date signifies the origination of the contract where an agreement between the customer and the bank has been settled. From this date on, the institution will have a (market) risk position for financial contracts. This is even the case when IED is in future.'~X
+-[-].€cmns_dsg[hasTag].'CDD'
+-[-].€cmns_dsg[hasTextualName].'Contract Deal Date'
+€fibo_actus_act['ACTUSContractTerm-CECV'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CECV'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'coverageOfCreditEnhancement'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Counterparty'~T]
+-[-].€cmns_dsg[hasDescription].'Defines which percentage of the exposure is covered'
+-[-].€cmns_dsg[hasTag].'CECV'
+-[-].€cmns_dsg[hasTextualName].'Coverage Of Credit Enhancement'
+€fibo_actus_act['ACTUSContractTerm-CEGE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CEGE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'guaranteedExposure'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Counterparty'~T]
+-[-].€cmns_dsg[hasDescription].'Defines which value of the exposure is covered:
+
+- NO: Nominal Value
+
+- NI: Nominal plus Interest
+
+- MV: Market Value'~X
+-[-].€cmns_dsg[hasTag].'CEGE'
+-[-].€cmns_dsg[hasTextualName].'Guaranteed Exposure'
+€fibo_actus_act['ACTUSContractTerm-CETC'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CETC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'creditEventTypeCovered'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Counterparty'~T]
+-[-].€cmns_dsg[hasDescription].'The type of credit events covered e.g. in credit enhancement or credit default swap contracts. Only the defined credit event types may trigger the protection.'
+-[-].€cmns_dsg[hasTag].'CETC'
+-[-].€cmns_dsg[hasTextualName].'Credit Event Type Covered'
+€fibo_actus_act['ACTUSContractTerm-CID'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CID'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'contractID'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-ContractIdentification'~T]
+-[-].€cmns_dsg[hasDescription].'Unique identifier of a contract.
+
+If the system is used on a single firm level, an internal unique ID can be generated. If used on a national or globally level, a globally unique ID is required.'~X
+-[-].€cmns_dsg[hasTag].'CID'
+-[-].€cmns_dsg[hasTextualName].'Contract Identifier'
+€fibo_actus_act['ACTUSContractTerm-CLA'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CLA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'creditLineAmount'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'If defined, gives the total amount that can be drawn from a credit line. The remaining amount that can still be drawn is given by CLA-NT.
+
+For ANN, NAM, the credit line can only be drawn prior to PRANX-1PRCL.
+
+For CRL, the remaining amount that can still be drawn is given by CLA-Sum(NT of attached contracts).'~X
+-[-].€cmns_dsg[hasTag].'CLA'
+-[-].€cmns_dsg[hasTextualName].'Credit Line Amount'
+€fibo_actus_act['ACTUSContractTerm-CLDR'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CLDR'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'calendar'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Calendar'~T]
+-[-].€cmns_dsg[hasDescription]."Calendar defines the non-working days which affect the dates of contract events (CDE's) in combination with EOMC and BDC. Custom calendars can be added as additional enum options."
+-[-].€cmns_dsg[hasTag].'CLDR'
+-[-].€cmns_dsg[hasTextualName].'Calendar'
+€fibo_actus_act['ACTUSContractTerm-CPID'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CPID'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'counterpartyID'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Counterparty'~T]
+-[-].€cmns_dsg[hasDescription].'CPID identifies the counterparty to the CRID in this contract.
+
+CPID is ideally the official LEI which can be a firm, a government body, even a single person etc. However, this can also refer to a annonymous group in which case this information is not to be disclosed. CPID may also refer to a group taking a joint risk or more generally, CPID is the main counterparty, against which the contract has been settled.'~X
+-[-].€cmns_dsg[hasTag].'CPID'
+-[-].€cmns_dsg[hasTextualName].'Counterparty Identifier'
+€fibo_actus_act['ACTUSContractTerm-CRID'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CRID'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'creatorID'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-ContractIdentification'~T]
+-[-].€cmns_dsg[hasDescription].'This identifies the legal entity creating the contract record. The counterparty of the contract is tracked in CPID.
+
+CRID is ideally the official LEI which can be a firm, a government body, even a single person etc. However, this can also refer to a annonymous group in which case this information is not to be disclosed. CRID may also refer to a group taking a joint risk.'~X
+-[-].€cmns_dsg[hasTag].'CRID'
+-[-].€cmns_dsg[hasTextualName].'Creator Identifier'
+€fibo_actus_act['ACTUSContractTerm-CT'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'contractType'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-ContractIdentification'~T]
+-[-].€cmns_dsg[hasDescription].'The ContractType is the most important information. It defines the cash flow generating pattern of a contract. The ContractType information in combination with a given state of the risk factors will produce a deterministic sequence of cash flows which are the basis of any financial analysis.'~X
+-[-].€cmns_dsg[hasTag].'CT'
+-[-].€cmns_dsg[hasTextualName].'Contract Type'
+€fibo_actus_act['ACTUSContractTerm-CT-ANN'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT - ANN'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'1'~E
+-[-].€fibo_actus_act[hasParameterName].'annuity'
+-[-].€cmns_col[isMemberOf].€fibo_actus_act['ACTUSContractTerm-CT'~T]
+-[-].€cmns_dsg[denotes].€fibo_actus_acv['ACTUSContractType-Annuity'~T]
+-[-].€cmns_dsg[hasDescription].'Lending agreements with fixed periodic payments consisting of an interest and principal portion. The periodic payments are adjusted for variable rate instruments such that maturity remains fixed.'
+-[-].€cmns_dsg[hasTag].'ANN'
+-[-].€cmns_dsg[hasTextualName].'Annuity'
+€fibo_actus_act['ACTUSContractTerm-CT-CAPFL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT - CAPFL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'13'~E
+-[-].€fibo_actus_act[hasParameterName].'capFloor'
+-[-].€cmns_col[isMemberOf].€fibo_actus_act['ACTUSContractTerm-CT'~T]
+-[-].€cmns_dsg[denotes].€fibo_actus_acv['ACTUSContractType-CapFloorOption'~T]
+-[-].€cmns_dsg[hasDescription].'An agreement of paying the differential (cap or floor) of a reference rate versus a fixed rate.'
+-[-].€cmns_dsg[hasTag].'CAPFL'
+-[-].€cmns_dsg[hasTextualName].'Cap and Floor'
+€fibo_actus_act['ACTUSContractTerm-CT-CEC'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT - CEC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'17'~E
+-[-].€fibo_actus_act[hasParameterName].'creditEnhancementCollateral'
+-[-].€cmns_col[isMemberOf].€fibo_actus_act['ACTUSContractTerm-CT'~T]
+-[-].€cmns_dsg[denotes].€fibo_actus_acv['ACTUSContractType-Collateral'~T]
+-[-].€cmns_dsg[hasDescription].'A collateral securing the scheduled payment obligations of an underlying instrument'
+-[-].€cmns_dsg[hasTag].'CEC'
+-[-].€cmns_dsg[hasTextualName].'Credit Enhancement Collateral'
+€fibo_actus_act['ACTUSContractTerm-CT-CEG'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT - CEG'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'16'~E
+-[-].€fibo_actus_act[hasParameterName].'creditEnhancementGuarantee'
+-[-].€cmns_col[isMemberOf].€fibo_actus_act['ACTUSContractTerm-CT'~T]
+-[-].€cmns_dsg[denotes].€fibo_actus_acv['ACTUSContractType-Guarantee'~T]
+-[-].€cmns_dsg[hasDescription].'A guarantee / letter of credit by a third party on the scheduled payment obligations of an underlying instrument'
+-[-].€cmns_dsg[hasTag].'CEG'
+-[-].€cmns_dsg[hasTextualName].'Credit Enhancement Guarantee'
+€fibo_actus_act['ACTUSContractTerm-CT-CLM'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT - CLM'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'5'~E
+-[-].€fibo_actus_act[hasParameterName].'callMoney'
+-[-].€cmns_col[isMemberOf].€fibo_actus_act['ACTUSContractTerm-CT'~T]
+-[-].€cmns_dsg[denotes].€fibo_actus_acv['ACTUSContractType-CallMoney'~T]
+-[-].€cmns_dsg[hasDescription].'Loans that are rolled over as long as they are not called. Once called it has to be paid back after the stipulated notice period.'
+-[-].€cmns_dsg[hasTag].'CLM'
+-[-].€cmns_dsg[hasTextualName].'Call Money'
+€fibo_actus_act['ACTUSContractTerm-CT-COM'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT - COM'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'9'~E
+-[-].€fibo_actus_act[hasParameterName].'commodity'
+-[-].€cmns_col[isMemberOf].€fibo_actus_act['ACTUSContractTerm-CT'~T]
+-[-].€cmns_dsg[denotes].€fibo_actus_acv['ACTUSContractType-Commodity'~T]
+-[-].€cmns_dsg[hasDescription].'Represents commodities.'
+-[-].€cmns_dsg[hasTag].'COM'
+-[-].€cmns_dsg[hasTextualName].'Commodity'
+€fibo_actus_act['ACTUSContractTerm-CT-CSH'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT - CSH'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'7'~E
+-[-].€fibo_actus_act[hasParameterName].'cash'
+-[-].€cmns_col[isMemberOf].€fibo_actus_act['ACTUSContractTerm-CT'~T]
+-[-].€cmns_dsg[denotes].€fibo_actus_acv['ACTUSContractType-Cash'~T]
+-[-].€cmns_dsg[hasDescription].'Represents cash holdings.'
+-[-].€cmns_dsg[hasTag].'CSH'
+-[-].€cmns_dsg[hasTextualName].'Cash'
+€fibo_actus_act['ACTUSContractTerm-CT-FUTUR'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT - FUTUR'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'14'~E
+-[-].€fibo_actus_act[hasParameterName].'future'
+-[-].€cmns_col[isMemberOf].€fibo_actus_act['ACTUSContractTerm-CT'~T]
+-[-].€cmns_dsg[denotes].€fibo_actus_acv['ACTUSContractType-Future'~T]
+-[-].€cmns_dsg[hasDescription].'An agreement of exchanging an underlying instrument against a fixed price in the future.'
+-[-].€cmns_dsg[hasTag].'FUTUR'
+-[-].€cmns_dsg[hasTextualName].'Future'
+€fibo_actus_act['ACTUSContractTerm-CT-FXOUT'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT - FXOUT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'12'~E
+-[-].€fibo_actus_act[hasParameterName].'foreignExchangeOutright'
+-[-].€cmns_col[isMemberOf].€fibo_actus_act['ACTUSContractTerm-CT'~T]
+-[-].€cmns_dsg[denotes].€fibo_actus_acv['ACTUSContractType-ForeignExchangeOutright'~T]
+-[-].€cmns_dsg[hasDescription].'An agreement of swapping two cash flows in different currencies at a future point in time.'
+-[-].€cmns_dsg[hasTag].'FXOUT'
+-[-].€cmns_dsg[hasTextualName].'Foreign Exchange Outright'
+€fibo_actus_act['ACTUSContractTerm-CT-LAM'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT - LAM'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'3'~E
+-[-].€fibo_actus_act[hasParameterName].'linearAmortizer'
+-[-].€cmns_col[isMemberOf].€fibo_actus_act['ACTUSContractTerm-CT'~T]
+-[-].€cmns_dsg[denotes].€fibo_actus_acv['ACTUSContractType-LinearAmortizer'~T]
+-[-].€cmns_dsg[hasDescription].'Lending agreements with fixed principal repayment amounts and variable interest payments.'
+-[-].€cmns_dsg[hasTag].'LAM'
+-[-].€cmns_dsg[hasTextualName].'Linear Amortizer'
+€fibo_actus_act['ACTUSContractTerm-CT-LAX'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT - LAX'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'4'~E
+-[-].€fibo_actus_act[hasParameterName].'exoticLinearAmortizer'
+-[-].€cmns_col[isMemberOf].€fibo_actus_act['ACTUSContractTerm-CT'~T]
+-[-].€cmns_dsg[denotes].€fibo_actus_acv['ACTUSContractType-ExoticLinearAmortizer'~T]
+-[-].€cmns_dsg[hasDescription].'Lending agreements with exotic repayment schedules.'
+-[-].€cmns_dsg[hasTag].'LAX'
+-[-].€cmns_dsg[hasTextualName].'Exotic Linear Amortizer'
+€fibo_actus_act['ACTUSContractTerm-CT-NAM'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT - NAM'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'2'~E
+-[-].€fibo_actus_act[hasParameterName].'negativeAmortizer'
+-[-].€cmns_col[isMemberOf].€fibo_actus_act['ACTUSContractTerm-CT'~T]
+-[-].€cmns_dsg[denotes].€fibo_actus_acv['ACTUSContractType-NegativeAmortizer'~T]
+-[-].€cmns_dsg[hasDescription].'Lending agreements with fixed periodic payments consisting of an interest and principal portion. The periodic payments are adjusted for variable rate instruments such that maturity remains fixed.'
+-[-].€cmns_dsg[hasTag].'NAM'
+-[-].€cmns_dsg[hasTextualName].'Negative Amortizer'
+€fibo_actus_act['ACTUSContractTerm-CT-OPTNS'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT - OPTNS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'15'~E
+-[-].€fibo_actus_act[hasParameterName].'option'
+-[-].€cmns_col[isMemberOf].€fibo_actus_act['ACTUSContractTerm-CT'~T]
+-[-].€cmns_dsg[denotes].€fibo_actus_acv['ACTUSContractType-Option'~T]
+-[-].€cmns_dsg[hasDescription].'Different types of options on buying an underlying instrument at a fixed price in the future.'
+-[-].€cmns_dsg[hasTag].'OPTNS'
+-[-].€cmns_dsg[hasTextualName].'Option'
+€fibo_actus_act['ACTUSContractTerm-CT-PAM'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT - PAM'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'0'~E
+-[-].€fibo_actus_act[hasParameterName].'principalAtMaturity'
+-[-].€cmns_col[isMemberOf].€fibo_actus_act['ACTUSContractTerm-CT'~T]
+-[-].€cmns_dsg[denotes].€fibo_actus_acv['ACTUSContractType-PrincipalAtMaturity'~T]
+-[-].€cmns_dsg[hasDescription].'Lending agreements with full amortization at maturity.'
+-[-].€cmns_dsg[hasTag].'PAM'
+-[-].€cmns_dsg[hasTextualName].'Principal at Maturity'
+€fibo_actus_act['ACTUSContractTerm-CT-STK'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT - STK'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'8'~E
+-[-].€fibo_actus_act[hasParameterName].'stock'
+-[-].€cmns_col[isMemberOf].€fibo_actus_act['ACTUSContractTerm-CT'~T]
+-[-].€cmns_dsg[denotes].€fibo_actus_acv['ACTUSContractType-Stock'~T]
+-[-].€cmns_dsg[hasDescription].'Represents stocks/shares/equity.'
+-[-].€cmns_dsg[hasTag].'STK'
+-[-].€cmns_dsg[hasTextualName].'Stock'
+€fibo_actus_act['ACTUSContractTerm-CT-SWAPS'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT - SWAPS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'10'~E
+-[-].€fibo_actus_act[hasParameterName].'swap'
+-[-].€cmns_col[isMemberOf].€fibo_actus_act['ACTUSContractTerm-CT'~T]
+-[-].€cmns_dsg[denotes].€fibo_actus_acv['ACTUSContractType-Swap'~T]
+-[-].€cmns_dsg[hasDescription].'An agreement of swapping two legs such as fixed against variable or currency 1 against currency 2 etc.'
+-[-].€cmns_dsg[hasTag].'SWAPS'
+-[-].€cmns_dsg[hasTextualName].'Swap'
+€fibo_actus_act['ACTUSContractTerm-CT-SWPPV'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT - SWPPV'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'11'~E
+-[-].€fibo_actus_act[hasParameterName].'plainVanillaSwap'
+-[-].€cmns_col[isMemberOf].€fibo_actus_act['ACTUSContractTerm-CT'~T]
+-[-].€cmns_dsg[denotes].€fibo_actus_acv['ACTUSContractType-PlainVanillaSwap'~T]
+-[-].€cmns_dsg[hasDescription].'Plain vanilla interest rate swaps.'
+-[-].€cmns_dsg[hasTag].'SWPPV'
+-[-].€cmns_dsg[hasTextualName].'Plain Vanilla Swap'
+€fibo_actus_act['ACTUSContractTerm-CT-UMP'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CT - UMP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasOptionSequenceNumber].'6'~E
+-[-].€fibo_actus_act[hasParameterName].'undefinedMaturityProfile'
+-[-].€cmns_col[isMemberOf].€fibo_actus_act['ACTUSContractTerm-CT'~T]
+-[-].€cmns_dsg[denotes].€fibo_actus_acv['ACTUSContractType-UndefinedMaturityProfile'~T]
+-[-].€cmns_dsg[hasDescription].'Interest paying cash accounts (current / savings / etc.).'
+-[-].€cmns_dsg[hasTag].'UMP'
+-[-].€cmns_dsg[hasTextualName].'Undefined Maturity Profile'
+€fibo_actus_act['ACTUSContractTerm-CTS'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CTS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'contractStructure'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-ContractIdentification'~T]
+-[-].€cmns_dsg[hasDescription].'A structure identifying individual or sets of underlying contracts. E.g. for FUTUR, this structure identifies the single underlying contract, for SWAPS, the FirstLeg and SecondLeg are identified, or for CEG, CEC the structure identifies Covered and Covering contracts.'~X
+-[-].€cmns_dsg[hasTag].'CTS'
+-[-].€cmns_dsg[hasTextualName].'Contract Structure'
+€fibo_actus_act['ACTUSContractTerm-CUR'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CUR'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'currency'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'The currency of the cash flows.'
+-[-].€cmns_dsg[hasTag].'CUR'
+-[-].€cmns_dsg[hasTextualName].'Currency'
+€fibo_actus_act['ACTUSContractTerm-CUR2'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CUR2'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'currency2'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'The currency of the cash flows of the second leg (if not defined, main currency applies)'
+-[-].€cmns_dsg[hasTag].'CUR2'
+-[-].€cmns_dsg[hasTextualName].'Currency 2'
+€fibo_actus_act['ACTUSContractTerm-CURS'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - CURS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'settlementCurrency'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Settlement'~T]
+-[-].€cmns_dsg[hasDescription].'The currency in which cash flows are settled. This currency can be different from the currency (CUR) in which cash flows or the contract, respectively, is denominated in which case the respective FX-rate applies at settlement time.
+
+If no settlement currency is defined the cash flows are settled in the currency in which they are denominated.'~X
+-[-].€cmns_dsg[hasTag].'CURS'
+-[-].€cmns_dsg[hasTextualName].'Settlement Currency'
+€fibo_actus_act['ACTUSContractTerm-DQP'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - DQP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'delinquencyPeriod'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Counterparty'~T]
+-[-].€cmns_dsg[hasDescription].'If real payment happens after scheduled payment date plus DLP, then the counterparty is in technical default. This means that the creditor legally has the right to declare default of the debtor.'
+-[-].€cmns_dsg[hasTag].'DQP'
+-[-].€cmns_dsg[hasTextualName].'Delinquency Period'
+€fibo_actus_act['ACTUSContractTerm-DQR'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - DQR'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'delinquencyRate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Counterparty'~T]
+-[-].€cmns_dsg[hasDescription].'Rate at which Delinquency Payments accrue on NT (in addition to the interest rate) during the DelinquencyPeriod'
+-[-].€cmns_dsg[hasTag].'DQR'
+-[-].€cmns_dsg[hasTextualName].'Delinquency Rate'
+€fibo_actus_act['ACTUSContractTerm-DS'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - DS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'deliverySettlement'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Settlement'~T]
+-[-].€cmns_dsg[hasDescription].'Indicates whether the contract is settled in cash or physical delivery.
+
+In case of physical delivery, the underlying contract and associated (future) cash flows are effectively exchanged. In case of cash settlement, the current market value of the underlying contract determines the cash flow exchanged.'~X
+-[-].€cmns_dsg[hasTag].'DS'
+-[-].€cmns_dsg[hasTextualName].'Delivery Settlement'
+€fibo_actus_act['ACTUSContractTerm-DVANX'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - DVANX'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cycleAnchorDateOfDividend'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Dividend'~T]
+-[-].€cmns_dsg[hasDescription].'Date from which the dividend payment date schedule is calculated according to the cycle length. The first dividend payment event takes place on this anchor.'
+-[-].€cmns_dsg[hasTag].'DVANX'
+-[-].€cmns_dsg[hasTextualName].'Cycle Anchor Date Of Dividend'
+€fibo_actus_act['ACTUSContractTerm-DVCL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - DVCL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cycleOfDividend'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Dividend'~T]
+-[-].€cmns_dsg[hasDescription].'Defines in combination with DVANX the payment points of dividends. The dividend payment schedule will start at DVANX and end at MaximumProjectionPeriod (cf. sheet Modeling Parameters).'
+-[-].€cmns_dsg[hasTag].'DVCL'
+-[-].€cmns_dsg[hasTextualName].'Cycle Of Dividend'
+€fibo_actus_act['ACTUSContractTerm-DVEX'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - DVEX'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'exDividendDate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Dividend'~T]
+-[-].€cmns_dsg[hasDescription].'In case contract is traded between DVEX and next DV payment date (i.e. PRD>DVEX & PRD<next DV payment date), then the old holder of the contract (previous to the trade) receives the next DV payment. In other words, the next DV payment is cancelled for the new (after the trade) holder of the contract.'~X
+-[-].€cmns_dsg[hasTag].'DVEX'
+-[-].€cmns_dsg[hasTextualName].'Ex Dividend Date'
+€fibo_actus_act['ACTUSContractTerm-DVNP'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - DVNP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'nextDividendPaymentAmount'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Dividend'~T]
+-[-].€cmns_dsg[hasDescription].'Defines the next dividend payment (amount) whereas the date of dividend payment is defined through the DVANX/DVCL pair. 
+ If DVCL is defined, then this amount will be used as dividend payment for each future dividend payment date.'~X
+-[-].€cmns_dsg[hasTag].'DVNP'
+-[-].€cmns_dsg[hasTextualName].'Next Dividend Payment Amount'
+€fibo_actus_act['ACTUSContractTerm-EOMC'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - EOMC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'endOfMonthConvention'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Calendar'~T]
+-[-].€cmns_dsg[hasDescription].'When computing schedules a special problem arises if an anchor date is at the end of a month and a cycle of monthly or quarterly is applied (yearly in the case of leap years only). How do we have to interpret an anchor date April 30 plus 1M cycles? In case where EOM is selected, it will jump to the 31st of May, then June 30, July 31 and so on. If SM is selected, it will jump to the 30st always with of course an exception in February. 
+
+This logic applies for all months having 30 or less days and an anchor date at the last day. Month with 31 days will at any rate jump to the last of the month if anchor date is on the last day.'~X
+-[-].€cmns_dsg[hasTag].'EOMC'
+-[-].€cmns_dsg[hasTextualName].'End Of Month Convention'
+€fibo_actus_act['ACTUSContractTerm-FEAC'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - FEAC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'feeAccrued'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Fees'~T]
+-[-].€cmns_dsg[hasDescription].'Accrued fees as per SD'
+-[-].€cmns_dsg[hasTag].'FEAC'
+-[-].€cmns_dsg[hasTextualName].'Fee Accrued'
+€fibo_actus_act['ACTUSContractTerm-FEANX'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - FEANX'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cycleAnchorDateOfFee'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Fees'~T]
+-[-].€cmns_dsg[hasDescription].'Date from which the fee payment date schedule is calculated according to the cycle length. The first fee payment event takes place on this anchor.'
+-[-].€cmns_dsg[hasTag].'FEANX'
+-[-].€cmns_dsg[hasTextualName].'Cycle Anchor Date Of Fee'
+€fibo_actus_act['ACTUSContractTerm-FEB'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - FEB'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'feeBasis'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Fees'~T]
+-[-].€cmns_dsg[hasDescription]."Basis, on which Fee is calculated. For FEB='A', FER is interpreted as an absolute amount to be paid at every FP event and for FEB='N', FER represents a rate at which FP amounts accrue on the basis of the contract's NT."
+-[-].€cmns_dsg[hasTag].'FEB'
+-[-].€cmns_dsg[hasTextualName].'Fee Basis'
+€fibo_actus_act['ACTUSContractTerm-FECL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - FECL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cycleOfFee'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Fees'~T]
+-[-].€cmns_dsg[hasDescription].'Defines in combination with FEANX the payment points of fees'
+-[-].€cmns_dsg[hasTag].'FECL'
+-[-].€cmns_dsg[hasTextualName].'Cycle Of Fee'
+€fibo_actus_act['ACTUSContractTerm-FER'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - FER'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'feeRate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Fees'~T]
+-[-].€cmns_dsg[hasDescription].'Rate of Fee which is a percentage of the underlying or FER is an absolute amount. For all contracts where FEB does not apply (cf. business rules), FER is interpreted as an absolute amount.'
+-[-].€cmns_dsg[hasTag].'FER'
+-[-].€cmns_dsg[hasTextualName].'Fee Rate'
+€fibo_actus_act['ACTUSContractTerm-GRP'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - GRP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'gracePeriod'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Counterparty'~T]
+-[-].€cmns_dsg[hasDescription].'If real payment happens after scheduled payment date plus GRP, then the payment is in delay.'
+-[-].€cmns_dsg[hasTag].'GRP'
+-[-].€cmns_dsg[hasTextualName].'Grace Period'
+€fibo_actus_act['ACTUSContractTerm-IED'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - IED'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'initialExchangeDate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription]."Date of the initial cash flow for Maturity and Non-Maturity CT's. It also coincides with the beginning of interest accrual calculation."
+-[-].€cmns_dsg[hasTag].'IED'
+-[-].€cmns_dsg[hasTextualName].'Initial Exchange Date'
+€fibo_actus_act['ACTUSContractTerm-IPAC'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - IPAC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'accruedInterest'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Interest'~T]
+-[-].€cmns_dsg[hasDescription].'Accrued interest as per SD. In case of NULL, this value will be recalculated using IPANX, IPCL and IPNR information. Can be used to represent irregular next IP payments.'
+-[-].€cmns_dsg[hasTag].'IPAC'
+-[-].€cmns_dsg[hasTextualName].'Accrued Interest'
+€fibo_actus_act['ACTUSContractTerm-IPANX'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - IPANX'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cycleAnchorDateOfInterestPayment'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Interest'~T]
+-[-].€cmns_dsg[hasDescription].'Date from which the interest payment date schedule is calculated according to the cycle length. The first interest payment event takes place on this anchor.'
+-[-].€cmns_dsg[hasTag].'IPANX'
+-[-].€cmns_dsg[hasTextualName].'Cycle Anchor Date Of Interest Payment'
+€fibo_actus_act['ACTUSContractTerm-IPCB'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - IPCB'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'interestCalculationBase'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Interest'~T]
+-[-].€cmns_dsg[hasDescription].'This is important for amortizing instruments. The basis of interest calculation is normally the notional outstanding amount as per SD. This is considered the fair basis and in many countries the only legal basis. If NULL or NTSD is selected, this is the case. 
+
+Alternative bases (normally in order to favor the lending institution) are found. In the extreme case the original balance (PCDD=NT+PDCDD) never gets adjusted. In this case PCDD must be chosen. 
+
+An intermediate case exist wherre balances do get adjusted, however with lags. In this case NTL mut be selected and anchor dates and cycles must be set.'~X
+-[-].€cmns_dsg[hasTag].'IPCB'
+-[-].€cmns_dsg[hasTextualName].'Interest Calculation Base'
+€fibo_actus_act['ACTUSContractTerm-IPCBA'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - IPCBA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'interestCalculationBaseAmount'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Interest'~T]
+-[-].€cmns_dsg[hasDescription].'This is the amount used for the calculation of interest. Calculation base per SD.'
+-[-].€cmns_dsg[hasTag].'IPCBA'
+-[-].€cmns_dsg[hasTextualName].'Interest Calculation Base Amount'
+€fibo_actus_act['ACTUSContractTerm-IPCBANX'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - IPCBANX'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cycleAnchorDateOfInterestCalculationBase'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Interest'~T]
+-[-].€cmns_dsg[hasDescription].'Date from which the interest calculation base date schedule is calculated according to the cycle length. The first interest calculation base event takes place on this anchor.'
+-[-].€cmns_dsg[hasTag].'IPCBANX'
+-[-].€cmns_dsg[hasTextualName].'Cycle Anchor Date Of Interest Calculation Base'
+€fibo_actus_act['ACTUSContractTerm-IPCBCL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - IPCBCL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cycleOfInterestCalculationBase'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Interest'~T]
+-[-].€cmns_dsg[hasDescription].'Concerning the format see PRCL. 
+
+Defines the subsequent adjustment points to NT of the interest payment calculation base.'~X
+-[-].€cmns_dsg[hasTag].'IPCBCL'
+-[-].€cmns_dsg[hasTextualName].'Cycle Of Interest Calculation Base'
+€fibo_actus_act['ACTUSContractTerm-IPCED'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - IPCED'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'capitalizationEndDate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Interest'~T]
+-[-].€cmns_dsg[hasDescription].'If IPCED is set, then interest is not paid or received but added to the balance (NT) until IPCED. If IPCED does not coincide with an IP cycle, one additional interest payment gets calculated at IPCED and capitalized. Thereafter normal interest payments occur.'~X
+-[-].€cmns_dsg[hasTag].'IPCED'
+-[-].€cmns_dsg[hasTextualName].'Capitalization End Date'
+€fibo_actus_act['ACTUSContractTerm-IPCL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - IPCL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cycleOfInterestPayment'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Interest'~T]
+-[-].€cmns_dsg[hasDescription].'Cycle according to which the interest payment date schedule will be calculated.
+
+In case IPCL is not set, then there will only be an interest payment event at MD (and possibly at IPANX if set).
+
+The interval will be adjusted yet by EOMC and BDC.'~X
+-[-].€cmns_dsg[hasTag].'IPCL'
+-[-].€cmns_dsg[hasTextualName].'Cycle Of Interest Payment'
+€fibo_actus_act['ACTUSContractTerm-IPDC'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - IPDC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'dayCountConvention'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Interest'~T]
+-[-].€cmns_dsg[hasDescription].'Method defining how days are counted between two dates. This finally defines the year fraction in accrual calculations.'
+-[-].€cmns_dsg[hasTag].'IPDC'
+-[-].€cmns_dsg[hasTextualName].'Day Count Convention'
+€fibo_actus_act['ACTUSContractTerm-IPNR'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - IPNR'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'nominalInterestRate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Interest'~T]
+-[-].€cmns_dsg[hasDescription].'The nominal interest rate which will be used to calculate accruals and the next interest payment at the next IP date. NT multiplied with IPNR is the base for the interest payment calculation. The relevant time period is a function of IPDC. 
+
+If the contract is variable (RRANX set) this field is periodically updated per SD. 
+
+In the case of plan vanilla interest rate swaps (IRSPV) this defines the rate of fixed leg.'~X
+-[-].€cmns_dsg[hasTag].'IPNR'
+-[-].€cmns_dsg[hasTextualName].'Nominal Interest Rate'
+€fibo_actus_act['ACTUSContractTerm-IPNR2'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - IPNR2'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'nominalInterestRate2'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Interest'~T]
+-[-].€cmns_dsg[hasDescription].'The nominal interest rate which will be used to calculate accruals and the next interest payment at the next IP date on the second leg (the one not mentioned in CNTRL) of a plain vanilla swap. The relevant time period is a function of IPDC. 
+
+It is periodically updated per SD.'~X
+-[-].€cmns_dsg[hasTag].'IPNR2'
+-[-].€cmns_dsg[hasTextualName].'Nominal Interest Rate 2'
+€fibo_actus_act['ACTUSContractTerm-IPPNT'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - IPPNT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cyclePointOfInterestPayment'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Interest'~T]
+-[-].€cmns_dsg[hasDescription].'Usually, interest is paid at the end of each IPCL which corresponds to a IPPNT value of E which is also the default. If interest payment occurs at the beginning of the cycle, the value is B.'
+-[-].€cmns_dsg[hasTag].'IPPNT'
+-[-].€cmns_dsg[hasTextualName].'Cycle Point Of Interest Payment'
+€fibo_actus_act['ACTUSContractTerm-MD'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - MD'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'maturityDate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'Marks the contractual end of the lifecycle of a CT. Generally, date of the last cash flows. 
+
+This includes normally a principal and an interest payment. Some Maturity CTs as perpetuals (PBN) do not have such a date. For variable amortizing contracts of the ANN CT, this date might be less than the scheduled end of the contract (which is deduced from the periodic payment amount 
+
+PRNXT). In this case it balloons.'~X
+-[-].€cmns_dsg[hasTag].'MD'
+-[-].€cmns_dsg[hasTextualName].'Maturity Date'
+€fibo_actus_act['ACTUSContractTerm-MOC'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - MOC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'marketObjectCode'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-ContractIdentification'~T]
+-[-].€cmns_dsg[hasDescription].'Is pointing to the market value at SD (MarketObject).
+
+Unique codes for market objects must be used.'~X
+-[-].€cmns_dsg[hasTag].'MOC'
+-[-].€cmns_dsg[hasTextualName].'Market Object Code'
+€fibo_actus_act['ACTUSContractTerm-MPFD'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - MPFD'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'maximumPenaltyFreeDisbursement'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Optionality'~T]
+-[-].€cmns_dsg[hasDescription].'Defines the notional amount which can be withdrawn before XDN without penalty'
+-[-].€cmns_dsg[hasTag].'MPFD'
+-[-].€cmns_dsg[hasTextualName].'Maximum Penalty Free Disbursement'
+€fibo_actus_act['ACTUSContractTerm-MRANX'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - MRANX'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cycleAnchorDateOfMargining'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Margining'~T]
+-[-].€cmns_dsg[hasDescription].'Date from which the margin call date schedule is calculated according to the cycle length. The first margin call event takes place on this anchor.'
+-[-].€cmns_dsg[hasTag].'MRANX'
+-[-].€cmns_dsg[hasTextualName].'Cycle Anchor Date Of Margining'
+€fibo_actus_act['ACTUSContractTerm-MRCL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - MRCL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cycleOfMargining'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Margining'~T]
+-[-].€cmns_dsg[hasDescription].'Defines together with MRANX the points where margins can be called.'
+-[-].€cmns_dsg[hasTag].'MRCL'
+-[-].€cmns_dsg[hasTextualName].'Cycle Of Margining'
+€fibo_actus_act['ACTUSContractTerm-MRCLH'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - MRCLH'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'clearingHouse'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Margining'~T]
+-[-].€cmns_dsg[hasDescription].'Indicates wheter CRID takes a clearing house function or not. In other word, whether CRID receive margins (MRIM, MRVM).'
+-[-].€cmns_dsg[hasTag].'MRCLH'
+-[-].€cmns_dsg[hasTextualName].'Clearing House'
+€fibo_actus_act['ACTUSContractTerm-MRIM'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - MRIM'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'initialMargin'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Margining'~T]
+-[-].€cmns_dsg[hasDescription].'Margin to cover losses which may be incurred as a result of market fluctuations. 
+
+Upon contract closing or maturity, the MRIM is reimbursed.'~X
+-[-].€cmns_dsg[hasTag].'MRIM'
+-[-].€cmns_dsg[hasTextualName].'Initial Margin'
+€fibo_actus_act['ACTUSContractTerm-MRMML'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - MRMML'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'maintenanceMarginLowerBound'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Margining'~T]
+-[-].€cmns_dsg[hasDescription].'Defines the lower bound of the Maintenance Margin. If MRVM falls below MRMML, then capital must be added to reach the original MRIM.'
+-[-].€cmns_dsg[hasTag].'MRMML'
+-[-].€cmns_dsg[hasTextualName].'Maintenance Margin Lower Bound'
+€fibo_actus_act['ACTUSContractTerm-MRMMU'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - MRMMU'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'maintenanceMarginUpperBound'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Margining'~T]
+-[-].€cmns_dsg[hasDescription].'Defines the upper bound of the Maintenance Margin. If MRVM falls above MRMMU, then capital is refunded to reach the original MRIM.'
+-[-].€cmns_dsg[hasTag].'MRMMU'
+-[-].€cmns_dsg[hasTextualName].'Maintenance Margin Upper Bound'
+€fibo_actus_act['ACTUSContractTerm-MRVM'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - MRVM'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'variationMargin'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Margining'~T]
+-[-].€cmns_dsg[hasDescription].'MRVM reflects the accrued but not yet paid margin as per SD. 
+
+Open traded positions are revalued by the exchange at the end of every trading day using mark-to-market valuation. Often clearing members do not credit or debit their clients daily with MRVM, but rather use a Maintenance Margin. If the balance falls outside MRMML (and MRMMU), then capital must be added (is refunded) to reach the original margin amount MRIM. We can also say that MVO+MRVM is equal to the reference value as per last margin update.'~X
+-[-].€cmns_dsg[hasTag].'MRVM'
+-[-].€cmns_dsg[hasTextualName].'Variation Margin'
+€fibo_actus_act['ACTUSContractTerm-MVO'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - MVO'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'marketValueObserved'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'Value as observed in the market at SD per unit. Incase of fixed income instruments it is a fraction.'
+-[-].€cmns_dsg[hasTag].'MVO'
+-[-].€cmns_dsg[hasTextualName].'Market Value Observed'
+€fibo_actus_act['ACTUSContractTerm-NPD'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - NPD'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'nonPerformingDate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Counterparty'~T]
+-[-].€cmns_dsg[hasDescription].'The date of the (uncovered) payment event responsible for the current value of the Contract Performance attribute.'
+-[-].€cmns_dsg[hasTag].'NPD'
+-[-].€cmns_dsg[hasTextualName].'Non Performing Date'
+€fibo_actus_act['ACTUSContractTerm-NT'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - NT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'notionalPrincipal'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'Current nominal value of the contract. For debt instrument this is the current remaining notional outstanding. 
+
+NT is generally the basis on which interest payments are calculated. If IPCBS is set, IPCBS may introduce a different basis for interest payment calculation.'~X
+-[-].€cmns_dsg[hasTag].'NT'
+-[-].€cmns_dsg[hasTextualName].'Notional Principal'
+€fibo_actus_act['ACTUSContractTerm-NT2'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - NT2'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'notionalPrincipal2'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'Notional amount of the second currency to be exchanged in an FXOUT CT.'
+-[-].€cmns_dsg[hasTag].'NT2'
+-[-].€cmns_dsg[hasTextualName].'Notional Principal 2'
+€fibo_actus_act['ACTUSContractTerm-OPANX'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - OPANX'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cycleAnchorDateOfOptionality'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Optionality'~T]
+-[-].€cmns_dsg[hasDescription].'Used for Basic Maturities (such as PAM, RGM, ANN, NGM and their Step-up versions) and American and Bermudan style options. 
+
+- Basic Maturities: Within the group of these Maturities, it indicates the possibility of prepayments. Prepayment features are controlled by Behavior. 
+
+- American and Bermudan style Options: Begin of exercise period.'~X
+-[-].€cmns_dsg[hasTag].'OPANX'
+-[-].€cmns_dsg[hasTextualName].'Cycle Anchor Date Of Optionality'
+€fibo_actus_act['ACTUSContractTerm-OPCL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - OPCL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cycleOfOptionality'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Optionality'~T]
+-[-].€cmns_dsg[hasDescription].'Cycle according to which the option exercise date schedule will be calculated.
+
+OPCL can be NULL for American Options or Prepayment Optionality in which case the optionality period starts at OPANX and ends at OPXED (for american options) or MD (in case of prepayment optionality).
+
+The interval will be adjusted yet by EOMC and BDC.'~X
+-[-].€cmns_dsg[hasTag].'OPCL'
+-[-].€cmns_dsg[hasTextualName].'Cycle Of Optionality'
+€fibo_actus_act['ACTUSContractTerm-OPS1'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - OPS1'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'optionStrike1'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Optionality'~T]
+-[-].€cmns_dsg[hasDescription].'Strike price of the option. Whether it is a call/put is determined by the attribute OPTP, i.e a call or a put (or a combination of call/put).
+
+This attribute is used for price related options such as options on bonds, stocks or FX. Interest rate related options (caps/floos) are handled within th RatReset group.'~X
+-[-].€cmns_dsg[hasTag].'OPS1'
+-[-].€cmns_dsg[hasTextualName].'Option Strike 1'
+€fibo_actus_act['ACTUSContractTerm-OPS2'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - OPS2'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'optionStrike2'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Optionality'~T]
+-[-].€cmns_dsg[hasDescription].'Put price in case of call/put.'
+-[-].€cmns_dsg[hasTag].'OPS2'
+-[-].€cmns_dsg[hasTextualName].'Option Strike 2'
+€fibo_actus_act['ACTUSContractTerm-OPTP'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - OPTP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'optionType'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Optionality'~T]
+-[-].€cmns_dsg[hasDescription].'Defines whether the option is a call or put or a combination of it. This field has to be seen in combination with CNTRL where it is defined whether CRID is the buyer or the seller.'
+-[-].€cmns_dsg[hasTag].'OPTP'
+-[-].€cmns_dsg[hasTextualName].'Option Type'
+€fibo_actus_act['ACTUSContractTerm-OPXED'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - OPXED'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'optionExerciseEndDate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Optionality'~T]
+-[-].€cmns_dsg[hasDescription].'Final exercise date for American and Bermudan options, expiry date for European options.'
+-[-].€cmns_dsg[hasTag].'OPXED'
+-[-].€cmns_dsg[hasTextualName].'Option Exercise End Date'
+€fibo_actus_act['ACTUSContractTerm-OPXT'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - OPXT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'optionExerciseType'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Optionality'~T]
+-[-].€cmns_dsg[hasDescription].'Defines whether the option is European (exercised at a specific date), American (exercised during a span of time) or Bermudan (exercised at certain points during a span of time).'
+-[-].€cmns_dsg[hasTag].'OPXT'
+-[-].€cmns_dsg[hasTextualName].'Option Exercise Type'
+€fibo_actus_act['ACTUSContractTerm-PDIED'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - PDIED'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'premiumDiscountAtIED'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'Total original premium or discount that has been set at CDD and will be added to the (notional) cash flow at IED (cash flow at IED = NT+PDIED, w.r.t. an RPA CT). 
+
+Negative value for discount and positive for premium.
+
+Note, similar to interest the PDIED portion is part of P&L.'~X
+-[-].€cmns_dsg[hasTag].'PDIED'
+-[-].€cmns_dsg[hasTextualName].'Premium Discount At IED'
+€fibo_actus_act['ACTUSContractTerm-PFUT'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - PFUT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'futuresPrice'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Settlement'~T]
+-[-].€cmns_dsg[hasDescription].'The price the counterparties agreed upon at which the underlying contract (of a FUTUR) is exchanged/settled at STD. Quoting is different for different types of underlyings: Fixed Income = in percentage, all others in nominal terms.'
+-[-].€cmns_dsg[hasTag].'PFUT'
+-[-].€cmns_dsg[hasTextualName].'Futures Price'
+€fibo_actus_act['ACTUSContractTerm-PPEF'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - PPEF'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'prepaymentEffect'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Optionality'~T]
+-[-].€cmns_dsg[hasDescription].'This attribute defines whether or not the right of prepayment exists and if yes, how prepayment affects the remaining principal redemption schedule of the contract'
+-[-].€cmns_dsg[hasTag].'PPEF'
+-[-].€cmns_dsg[hasTextualName].'Prepayment Effect'
+€fibo_actus_act['ACTUSContractTerm-PPP'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - PPP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'prepaymentPeriod'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Counterparty'~T]
+-[-].€cmns_dsg[hasDescription].'If real payment happens before scheduled payment date minus PPP, then it is considered a prepayment. Effect of prepayments are further described in PPEF and related fields.'
+-[-].€cmns_dsg[hasTag].'PPP'
+-[-].€cmns_dsg[hasTextualName].'Prepayment Period'
+€fibo_actus_act['ACTUSContractTerm-PPRD'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - PPRD'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'priceAtPurchaseDate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'Purchase price exchanged at PRD. 
+
+PPRD represents a clean price (includes premium/discount but not IPAC).'~X
+-[-].€cmns_dsg[hasTag].'PPRD'
+-[-].€cmns_dsg[hasTextualName].'Price At Purchase Date'
+€fibo_actus_act['ACTUSContractTerm-PRANX'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - PRANX'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cycleAnchorDateOfPrincipalRedemption'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'Date from which the principal payment date schedule is calculated according to the cycle length. The first principal payment event takes place on this anchor.'
+-[-].€cmns_dsg[hasTag].'PRANX'
+-[-].€cmns_dsg[hasTextualName].'Cycle Anchor Date Of Principal Redemption'
+€fibo_actus_act['ACTUSContractTerm-PRCL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - PRCL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cycleOfPrincipalRedemption'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'Cycle according to which the interest payment date schedule will be calculated.
+
+In case PRCL is not set, then there will only be one principal payment event at MD (and possibly at PRANX if set).
+
+The interval will be adjusted yet by EOMC and BDC.'~X
+-[-].€cmns_dsg[hasTag].'PRCL'
+-[-].€cmns_dsg[hasTextualName].'Cycle Of Principal Redemption'
+€fibo_actus_act['ACTUSContractTerm-PRD'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - PRD'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'purchaseDate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'If a contract is bought after initiation (for example a bond on the secondary market) this date has to be set. It refers to the date at which the payment (of PPRD) and transfer of the security happens. In other words, PRD - if set - takes the role otherwise IED has from a cash flow perspective.
+
+Note, CPID of the CT is not the counterparty of the transaction.'~X
+-[-].€cmns_dsg[hasTag].'PRD'
+-[-].€cmns_dsg[hasTextualName].'Purchase Date'
+€fibo_actus_act['ACTUSContractTerm-PRF'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - PRF'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'contractPerformance'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Counterparty'~T]
+-[-].€cmns_dsg[hasDescription].'Indicates the current contract performance status. Different states of the contract range from performing to default.'
+-[-].€cmns_dsg[hasTag].'PRF'
+-[-].€cmns_dsg[hasTextualName].'Contract Performance'
+€fibo_actus_act['ACTUSContractTerm-PRNXT'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - PRNXT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'nextPrincipalRedemptionPayment'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'Amount of principal that will be paid during the redemption cycle at the next payment date. For amortizing contracts like ANN, NAM, ANX, and NAX this is the total periodic payment amount (sum of interest and principal).'
+-[-].€cmns_dsg[hasTag].'PRNXT'
+-[-].€cmns_dsg[hasTextualName].'Next Principal Redemption Payment'
+€fibo_actus_act['ACTUSContractTerm-PTD'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - PTD'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'priceAtTerminationDate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'Sellingprice exchanged at PTD PTDrepresents a clean price (includes premium/discount but not IPAC'
+-[-].€cmns_dsg[hasTag].'PTD'
+-[-].€cmns_dsg[hasTextualName].'Price At Termination Date'
+€fibo_actus_act['ACTUSContractTerm-PYRT'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - PYRT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'penaltyRate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Optionality'~T]
+-[-].€cmns_dsg[hasDescription].'Either the rate or the absolute amount of the prepayment.'
+-[-].€cmns_dsg[hasTag].'PYRT'
+-[-].€cmns_dsg[hasTextualName].'Penalty Rate'
+€fibo_actus_act['ACTUSContractTerm-PYTP'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - PYTP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'penaltyType'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Optionality'~T]
+-[-].€cmns_dsg[hasDescription].'Defines whether prepayment is linked to a penalty and of which kind.'
+-[-].€cmns_dsg[hasTag].'PYTP'
+-[-].€cmns_dsg[hasTextualName].'Penalty Type'
+€fibo_actus_act['ACTUSContractTerm-QT'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - QT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'quantity'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'This attribute relates either to physical contracts (COM) or underlyings of traded contracts. 
+
+In case of physical contracts it holds the number of underlying units of the specific good (e.g. number of barrels of oil). 
+
+In case of well defined traded contracts it holds the number of defined underlying instruments. Example: QT of STK CTs underlying a FUTUR indicates the number of those specific STK CTs which underlie the FUTUR.'~X
+-[-].€cmns_dsg[hasTag].'QT'
+-[-].€cmns_dsg[hasTextualName].'Quantity'
+€fibo_actus_act['ACTUSContractTerm-RRANX'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - RRANX'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cycleAnchorDateOfRateReset'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-RateReset'~T]
+-[-].€cmns_dsg[hasDescription].'Date from which the rate reset date schedule is calculated according to the cycle length. The first rate reset event takes place on this anchor.'
+-[-].€cmns_dsg[hasTag].'RRANX'
+-[-].€cmns_dsg[hasTextualName].'Cycle Anchor Date Of Rate Reset'
+€fibo_actus_act['ACTUSContractTerm-RRCL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - RRCL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cycleOfRateReset'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-RateReset'~T]
+-[-].€cmns_dsg[hasDescription].'Cycle according to which the rate reset date schedule will be calculated.
+
+In case RRCL is not set, then there will only be one rate reset event at RRANX given RRANX if set.
+
+The interval will be adjusted yet by EOMC and BDC.'~X
+-[-].€cmns_dsg[hasTag].'RRCL'
+-[-].€cmns_dsg[hasTextualName].'Cycle Of Rate Reset'
+€fibo_actus_act['ACTUSContractTerm-RRFIX'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - RRFIX'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'fixingPeriod'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-RateReset'~T]
+-[-].€cmns_dsg[hasDescription].'Interest rate resets (adjustments) are usually fixed one or two days (usually Business Days) before the new rate applies (defined by the rate reset schedule). This field holds the period between fixing and application of a rate.'
+-[-].€cmns_dsg[hasTag].'RRFIX'
+-[-].€cmns_dsg[hasTextualName].'Fixing Period'
+€fibo_actus_act['ACTUSContractTerm-RRLC'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - RRLC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'lifeCap'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-RateReset'~T]
+-[-].€cmns_dsg[hasDescription].'For variable rate basic CTs this represents a cap on the interest rate that applies during the entire lifetime of the contract.
+
+For CAPFL CTs this represents the cap strike rate.'~X
+-[-].€cmns_dsg[hasTag].'RRLC'
+-[-].€cmns_dsg[hasTextualName].'Life Cap'
+€fibo_actus_act['ACTUSContractTerm-RRLF'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - RRLF'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'lifeFloor'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-RateReset'~T]
+-[-].€cmns_dsg[hasDescription].'For variable rate basic CTs this represents a floor on the interest rate that applies during the entire lifetime of the contract.
+
+For CAPFL CTs this represents the floor strike rate.'~X
+-[-].€cmns_dsg[hasTag].'RRLF'
+-[-].€cmns_dsg[hasTextualName].'Life Floor'
+€fibo_actus_act['ACTUSContractTerm-RRMLT'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - RRMLT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'rateMultiplier'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-RateReset'~T]
+-[-].€cmns_dsg[hasDescription].'Interest rate multiplier. A typical rate resetting rule is LIBOR plus x basis point where x represents the interest rate spread.
+
+However, in some cases like reverse or super floater contracts an additional rate multiplier applies. In this case, the new rate is determined as: IPNR after rate reset = Rate selected from the market object * RRMLT + RRSP.'~X
+-[-].€cmns_dsg[hasTag].'RRMLT'
+-[-].€cmns_dsg[hasTextualName].'Rate Multiplier'
+€fibo_actus_act['ACTUSContractTerm-RRMO'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - RRMO'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'marketObjectCodeOfRateReset'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-RateReset'~T]
+-[-].€cmns_dsg[hasDescription].'Is pointing to the interest rate driver (MarketObject) used for rate reset uniquely.
+
+Unique codes for market objects must be used.'~X
+-[-].€cmns_dsg[hasTag].'RRMO'
+-[-].€cmns_dsg[hasTextualName].'Market Object Code Of Rate Reset'
+€fibo_actus_act['ACTUSContractTerm-RRNXT'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - RRNXT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'nextResetRate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-RateReset'~T]
+-[-].€cmns_dsg[hasDescription].'Holds the new rate that has been fixed already (cf. attribute FixingDays) but not applied. This new rate will be applied at the next rate reset event (after SD and according to the rate reset schedule). Attention, RRNXT must be set to NULL after it is applied.'~X
+-[-].€cmns_dsg[hasTag].'RRNXT'
+-[-].€cmns_dsg[hasTextualName].'Next Reset Rate'
+€fibo_actus_act['ACTUSContractTerm-RRPC'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - RRPC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'periodCap'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-RateReset'~T]
+-[-].€cmns_dsg[hasDescription].'For variable rate basic CTs this represents the maximum positive rate change per rate reset cycle.'
+-[-].€cmns_dsg[hasTag].'RRPC'
+-[-].€cmns_dsg[hasTextualName].'Period Cap'
+€fibo_actus_act['ACTUSContractTerm-RRPF'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - RRPF'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'periodFloor'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-RateReset'~T]
+-[-].€cmns_dsg[hasDescription].'For variable rate basic CTs this represents the maximum negative rate change per rate reset cycle.'
+-[-].€cmns_dsg[hasTag].'RRPF'
+-[-].€cmns_dsg[hasTextualName].'Period Floor'
+€fibo_actus_act['ACTUSContractTerm-RRPNT'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - RRPNT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cyclePointOfRateReset'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-RateReset'~T]
+-[-].€cmns_dsg[hasDescription].'Normally rates get reset at the beginning of any resetting cycles. There are contracts where the rate is not set at the beginning but at the end of the cycle and then applied to the previous cycle (post-fixing); in other words the rate applies before it is fixed. Hence, the new rate is not known during the entire cycle where it applies. Therefore, the rate will be applied backwards at the end of the cycle. This happens through a correction of interest accrued.'~X
+-[-].€cmns_dsg[hasTag].'RRPNT'
+-[-].€cmns_dsg[hasTextualName].'Cycle Point Of Rate Reset'
+€fibo_actus_act['ACTUSContractTerm-RRSP'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - RRSP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'rateSpread'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-RateReset'~T]
+-[-].€cmns_dsg[hasDescription].'Interest rate spread. A typical rate resetting rule is LIBOR plus x basis point where x represents the interest rate spread. 
+
+The following equation can be taken if RRMLT is not set: IPNR after rate reset = Rate selected from the market object + RRSP.'~X
+-[-].€cmns_dsg[hasTag].'RRSP'
+-[-].€cmns_dsg[hasTextualName].'Rate Spread'
+€fibo_actus_act['ACTUSContractTerm-SCANX'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - SCANX'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cycleAnchorDateOfScalingIndex'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'Date from which the scaling date schedule is calculated according to the cycle length. The first scaling event takes place on this anchor.'
+-[-].€cmns_dsg[hasTag].'SCANX'
+-[-].€cmns_dsg[hasTextualName].'Cycle Anchor Date Of Scaling Index'
+€fibo_actus_act['ACTUSContractTerm-SCCDD'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - SCCDD'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'scalingIndexAtContractDealDate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'The value of the Scaling Index as per Contract Deal Date.'
+-[-].€cmns_dsg[hasTag].'SCCDD'
+-[-].€cmns_dsg[hasTextualName].'Scaling Index At Contract Deal Date'
+€fibo_actus_act['ACTUSContractTerm-SCCL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - SCCL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'cycleOfScalingIndex'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'Cycle according to which the scaling date schedule will be calculated.
+
+In case SCCL is not set, then there will only be one scaling event at SCANX given SCANX is set.
+
+The interval will be adjusted yet by EOMC and BDC.'~X
+-[-].€cmns_dsg[hasTag].'SCCL'
+-[-].€cmns_dsg[hasTextualName].'Cycle Of Scaling Index'
+€fibo_actus_act['ACTUSContractTerm-SCEF'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - SCEF'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'scalingEffect'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'Indicates which payments are scaled. I = Interest payments, N = Nominal payments and M = Maximum deferred interest amount. They can be scaled in any combination.'
+-[-].€cmns_dsg[hasTag].'SCEF'
+-[-].€cmns_dsg[hasTextualName].'Scaling Effect'
+€fibo_actus_act['ACTUSContractTerm-SCIP'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - SCIP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'interestScalingMultiplier'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'The multiplier being applied to interest cash flows'
+-[-].€cmns_dsg[hasTag].'SCIP'
+-[-].€cmns_dsg[hasTextualName].'Interest Scaling Multiplier'
+€fibo_actus_act['ACTUSContractTerm-SCMO'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - SCMO'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'marketObjectCodeOfScalingIndex'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasTag].'SCMO'
+-[-].€cmns_dsg[hasTextualName].'Market Object Code Of Scaling Index'
+€fibo_actus_act['ACTUSContractTerm-SCNT'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - SCNT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'notionalScalingMultiplier'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'The multiplier being applied to principal cash flows'
+-[-].€cmns_dsg[hasTag].'SCNT'
+-[-].€cmns_dsg[hasTextualName].'Notional Scaling Multiplier'
+€fibo_actus_act['ACTUSContractTerm-SD'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - SD'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'statusDate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-ContractIdentification'~T]
+-[-].€cmns_dsg[hasDescription].'SD holds the date per which all attributes of the record were updated. This is especially important for the highly dynamic attributes like Accruals, Notional, interest rates in variable instruments etc.'
+-[-].€cmns_dsg[hasTag].'SD'
+-[-].€cmns_dsg[hasTextualName].'Status Date'
+€fibo_actus_act['ACTUSContractTerm-SEN'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - SEN'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'seniority'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Counterparty'~T]
+-[-].€cmns_dsg[hasDescription].'Refers to the order of repayment in the event of a sale or default of the issuer.'
+-[-].€cmns_dsg[hasTag].'SEN'
+-[-].€cmns_dsg[hasTextualName].'Seniority'
+€fibo_actus_act['ACTUSContractTerm-STP'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - STP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'settlementPeriod'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Settlement'~T]
+-[-].€cmns_dsg[hasDescription].'Defines the period from fixing of a contingent event/obligation (Exercise Date) to settlement of the obligation.'
+-[-].€cmns_dsg[hasTag].'STP'
+-[-].€cmns_dsg[hasTextualName].'Settlement Period'
+€fibo_actus_act['ACTUSContractTerm-TD'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - TD'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'terminationDate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'If a contract is sold before MD (for example a bond on the secondary market) this date has to be set. It refers to the date at which the payment (of PTD) and transfer of the security happens. In other words, TD - if set - takes the role otherwise MD has from a cash flow perspective.
+
+Note, CPID of the CT is not the counterparty of the transaction.'~X
+-[-].€cmns_dsg[hasTag].'TD'
+-[-].€cmns_dsg[hasTextualName].'Termination Date'
+€fibo_actus_act['ACTUSContractTerm-UT'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - UT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'unit'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription].'The physical unit of the contract. Example: Barrels for an Oil COM CT.'
+-[-].€cmns_dsg[hasTag].'UT'
+-[-].€cmns_dsg[hasTextualName].'Unit'
+€fibo_actus_act['ACTUSContractTerm-XA'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - XA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'exerciseAmount'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Settlement'~T]
+-[-].€cmns_dsg[hasDescription].'The amount fixed at Exercise Date for a contingent event/obligation such as a forward condition, optionality etc. The Exercise Amount is fixed at Exercise Date but not settled yet.'
+-[-].€cmns_dsg[hasTag].'XA'
+-[-].€cmns_dsg[hasTextualName].'Exercise Amount'
+€fibo_actus_act['ACTUSContractTerm-XD'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - XD'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'exerciseDate'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-Settlement'~T]
+-[-].€cmns_dsg[hasDescription].'Date of exercising a contingent event/obligation such as a forward condition, optionality etc. The Exercise date marks the observed timestamp of fixing the contingent event and respective payment obligation not necessarily the timestamp of settling the obligation.'~X
+-[-].€cmns_dsg[hasTag].'XD'
+-[-].€cmns_dsg[hasTextualName].'Exercise Date'
+€fibo_actus_act['ACTUSContractTerm-XDN'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTerm]}
+-[-].€rdfs[label].'ACTUS contract term - XDN'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€fibo_actus_act[hasParameterName].'xDayNotice'
+-[-].€cmns_cls[isClassifiedBy].€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T]
+-[-].€cmns_dsg[hasDescription]."Used as rolling attribute with the callable CT's UMP and CLM uniquely. CLM's and UMP's will not be settled (MD not set) until the client uses his option to call the contract X_Day_Notice after Current Date. As long as MD or TD is not set, the client postpones his right to call to the future. The cycle is normally defined in number of business days."~X
+-[-].€cmns_dsg[hasTag].'XDN'
+-[-].€cmns_dsg[hasTextualName].'X Day Notice'
+€fibo_actus_act[ACTUSContractTermGroup].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[hasValue].€fibo_actus_act[AlgorithmicContractTypesDataDictionary]
+	})
+€fibo_actus_act[ACTUSContractTermGroup].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_actus_act[ACTUSContractTerm]
+	})
+€fibo_actus_act[ACTUSContractTermGroup].€rdfs[label].'ACTUS dictionary term group'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€skos[definition].'classifier for a collection of ACTUS dictionary parameters that tend to be applied together'
+€fibo_actus_act['ACTUSContractTermGroup-Boundary'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTermGroup]}
+-[-].€rdfs[label].'ACTUS dictionary term group - boundary'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'name for a collection of parameters related to the concept boundary (or boundary condition) in relation to a contract'
+-[-].€cmns_dsg[hasTextualName].'Boundary'
+€fibo_actus_act['ACTUSContractTermGroup-Calendar'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTermGroup]}
+-[-].€rdfs[label].'ACTUS dictionary term group - calendar'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'name for a collection of parameters related to the concept of a calendar'
+-[-].€cmns_dsg[hasTextualName].'Calendar'
+€fibo_actus_act['ACTUSContractTermGroup-ContractIdentification'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTermGroup]}
+-[-].€rdfs[label].'ACTUS dictionary term group - contract identification'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'name for a collection of parameters related to the concept of identifying a contract'
+-[-].€cmns_dsg[hasTextualName].'Contract Identification'
+€fibo_actus_act['ACTUSContractTermGroup-Counterparty'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTermGroup]}
+-[-].€rdfs[label].'ACTUS dictionary term group - counterparty'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'name for a collection of parameters related to the concept of a counterparty to a contract'
+-[-].€cmns_dsg[hasTextualName].'Counterparty'
+€fibo_actus_act['ACTUSContractTermGroup-Dividend'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTermGroup]}
+-[-].€rdfs[label].'ACTUS dictionary term group - dividend'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'name for a collection of parameters related to the concept of a dividend'
+-[-].€cmns_dsg[hasTextualName].'Dividend'
+€fibo_actus_act['ACTUSContractTermGroup-Fees'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTermGroup]}
+-[-].€rdfs[label].'ACTUS dictionary term group - fees'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'name for a collection of parameters related to the concept of a fee associated with a contract'
+-[-].€cmns_dsg[hasTextualName].'Fees'
+€fibo_actus_act['ACTUSContractTermGroup-Interest'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTermGroup]}
+-[-].€rdfs[label].'ACTUS dictionary term group - interest'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'name for a collection of parameters related to the concept of interest'
+-[-].€cmns_dsg[hasTextualName].'Interest'
+€fibo_actus_act['ACTUSContractTermGroup-Margining'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTermGroup]}
+-[-].€rdfs[label].'ACTUS dictionary term group - margining'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'name for a collection of parameters related to the concept of margining'
+-[-].€cmns_dsg[hasTextualName].'Margining'
+€fibo_actus_act['ACTUSContractTermGroup-NotionalPrincipal'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTermGroup]}
+-[-].€rdfs[label].'ACTUS dictionary term group - notional principal'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'name for a collection of parameters related to the concept of notional principal'
+-[-].€cmns_dsg[hasTextualName].'Notional Principal'
+€fibo_actus_act['ACTUSContractTermGroup-Optionality'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTermGroup]}
+-[-].€rdfs[label].'ACTUS dictionary term group - optionality'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'name for a collection of parameters related to the concept of something that is not required for all contracts of a given type, but may be associated with some contracts of that type'
+-[-].€cmns_dsg[hasTextualName].'Optionality'
+€fibo_actus_act['ACTUSContractTermGroup-RateReset'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTermGroup]}
+-[-].€rdfs[label].'ACTUS dictionary term group - rate reset'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'name for a collection of parameters related to the concept of rate reset'
+-[-].€cmns_dsg[hasTextualName].'Rate Reset'
+€fibo_actus_act['ACTUSContractTermGroup-Settlement'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_act[ACTUSContractTermGroup]}
+-[-].€rdfs[label].'ACTUS dictionary term group - settlement'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€cmns_dsg[hasDescription].'name for a collection of parameters related to the concept settlement of a contract'
+-[-].€cmns_dsg[hasTextualName].'Settlement'
+€fibo_actus_act[AlgorithmicContractTypesDataDictionary].€rdf[type].{€owl[NamedIndividual], €cmns_cds[CodeSet]}
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[someValuesFrom].€fibo_actus_act[ACTUSContractTerm]
+	})
+€fibo_actus_act[AlgorithmicContractTypesDataDictionary].€rdfs[label].'Algorithmic Contract Types data dictionary'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€skos[definition].'system of alpha-numeric symbols, or combinations of symbols, that stand for the terms in the ACTUS data dictionary, a controlled vocabulary defining the parameters that may apply to any given contract type'
+-[-].€cmns_av[abbreviation].'ACTUS data dictionary'
+-[-].€cmns_av[adaptedFrom].'https://www.actusfrf.org/methodology'~V
+€fibo_actus_act[hasOptionSequenceNumber].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[hasNumericValue]
+-[-].€rdfs[label].'has option sequence number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€rdfs[range].€xsd[nonNegativeInteger]
+-[-].€skos[definition].'specifies the order of occurance of an optional element in an enumerated list'
+€fibo_actus_act[hasParameterMapping].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_txt[hasTextValue]
+-[-].€rdfs[label].'has parameter mapping'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€skos[definition].'maps a quantitative or qualitative parameter defined in the ACTUS data dictionary with something else, such as a property specified in FIBO'
+€fibo_actus_act[hasParameterName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dsg[hasTextualName]
+-[-].€rdfs[label].'has parameter name'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/'~V
+-[-].€skos[definition].'associates a name with a quantitative or qualitative factor defined in the ACTUS data dictionary used as a condition for classification of one or more contract type'

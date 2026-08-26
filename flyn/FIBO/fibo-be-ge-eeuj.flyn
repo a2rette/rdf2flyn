@@ -1,0 +1,242 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/
+
+$fibo_be_ge_eeuj[€_Lie]=Site.Ontology.'fibo-be-ge-eeuj'~T
+$fibo_be_ge_eeuj[€_Lie]='fibo-be-ge-eeuj'~T.Individual.{BelarusianEntity, BulgarianEntity, CzechEntity, GovernmentOfHungary, GovernmentOfRomania, GovernmentOfTheCzechRepublic, GovernmentOfTheRepublicOfBelarus, GovernmentOfTheRepublicOfBulgaria, GovernmentOfTheRepublicOfMoldova, GovernmentOfTheRepublicOfPoland, GovernmentOfTheRussianFederation, GovernmentOfTheSlovakRepublic, GovernmentOfUkraine, HungarianEntity, JurisdictionOfBelarus, JurisdictionOfBulgaria, JurisdictionOfCzechia, JurisdictionOfHungary, JurisdictionOfMoldova, JurisdictionOfPoland, JurisdictionOfRomania, JurisdictionOfRussianFederation, JurisdictionOfSlovakia, JurisdictionOfUkraine, MoldovanEntity, PolishEntity, RomanianEntity, RussianEntity, SlovakEntity, UkranianEntity}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-ge-eeuj'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Eastern Europe Government Entities and Jurisdictions Ontology'
+-.€dcterms[abstract].'This ontology provides government entities and jurisdictions for countries that are defined as being part of Eastern Europe in the U.N. M49 codes, primarily those that are considered independent countries in ISO 3166, or are important from a banking perspective.'~X
+-.€dcterms[license]."Copyright (c) 2020-2025 EDM Council, Inc.
+Copyright (c) 2020-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-.€skos[changeNote].{'The http://www.omg.org/spec/EDMC-FIBO/BE/20200801/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to address hygiene issues with diacritical marks that are language-specific.', 'The http://www.omg.org/spec/EDMC-FIBO/BE/20210201/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to replace a dead link.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to address a typo (BE-245).', 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X}
+-.€skos[scopeNote].'The initial version of this ontology reflects the national level only.'
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 EDM Council, Inc.', 'Copyright (c) 2020-2025 Object Management Group, Inc.'}
+€fibo_be_ge_eeuj[BelarusianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Belarusian entity'.Langue.en), ('Беларускае ўтварэнне'.Langue.be), ('Белорусское предприятие'.Langue.ru)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Belarus'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Belarus]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_eeuj[GovernmentOfTheRepublicOfBelarus]
+€fibo_be_ge_eeuj[BulgarianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Bulgarian entity'.Langue.en), ('Българско образувание'.Langue.bg)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Bulgaria'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Bulgaria]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_eeuj[GovernmentOfTheRepublicOfBulgaria]
+€fibo_be_ge_eeuj[CzechEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Czech entity'.Langue.en), ('Český subjekt'.Langue.cs)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Czechia'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Czechia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_eeuj[GovernmentOfTheCzechRepublic]
+€fibo_be_ge_eeuj[GovernmentOfHungary].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of Hungary'.Langue.en), ('Magyarország kormánya'.Langue.hu)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.kormany.hu/en/'~V
+-[-].€skos[definition].'unitary, dominant-party, parliamentary republic, bordering Slovakia to the north, Ukraine to the northeast, Romania to the east and southeast, Serbia to the south, Croatia and Slovenia to the southwest, and Austria to the west'
+-[-].€cmns_rga[governs].€lcc_3166_1[Hungary]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_eeuj[JurisdictionOfHungary]
+€fibo_be_ge_eeuj[GovernmentOfRomania].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of Romania'.Langue.en), ('Guvernul României'.Langue.ro)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.gov.ro/en/'~V
+-[-].€skos[definition].'unitary, semi-presidential republic at the crossroads of Central, Eastern, and Southeastern Europe, bordering Bulgaria to the south, Ukraine to the north, Hungary to the west, Serbia to the southwest, and Moldova to the east'
+-[-].€cmns_rga[governs].€lcc_3166_1[Romania]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_eeuj[JurisdictionOfRomania]
+€fibo_be_ge_eeuj[GovernmentOfTheCzechRepublic].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Czech Republic'.Langue.en), ('Vláda České republiky'.Langue.cs)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.vlada.cz/en/'~V
+-[-].€skos[definition].'unitary, parliamentary, constitutional republic and multi-party, representative democracy, with the president as head of state and prime minister as head of government, that is a landlocked country in Central Europe bordered by Austria to the south, Germany to the west, Poland to the northeast and Slovakia to the southeast'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Czechia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_eeuj[JurisdictionOfCzechia]
+€fibo_be_ge_eeuj[GovernmentOfTheRepublicOfBelarus].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Belarus'.Langue.en), ('Правительство Республики Беларусь'.Langue.ru), ('Урад Рэспублікі Беларусь'.Langue.be)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.bundeskanzleramt.gv.at/en.html'~V
+-[-].€skos[definition].'unitary presidential republic, a landlocked country in Eastern Europe bordered by Russia to the northeast, Ukraine to the south, Poland to the west, and Lithuania and Latvia to the northwest'
+-[-].€cmns_rga[governs].€lcc_3166_1[Belarus]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_eeuj[JurisdictionOfBelarus]
+€fibo_be_ge_eeuj[GovernmentOfTheRepublicOfBulgaria].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Bulgaria'.Langue.en), ('Правителство на Република България'.Langue.bg)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://gov.bg/'~V
+-[-].€skos[definition].'unitary parliamentary democracy where the prime minister is the head of government, located in Southeastern Europe bordered by Romania to the north, Serbia and North Macedonia to the west, Greece and Turkey to the south, and the Black Sea to the east'
+-[-].€cmns_rga[governs].€lcc_3166_1[Bulgaria]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_eeuj[JurisdictionOfBulgaria]
+€fibo_be_ge_eeuj[GovernmentOfTheRepublicOfMoldova].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Moldova'.Langue.en), ('Guvernul Republicii Moldova'.Langue.ro)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://gov.md/en/'~V
+-[-].€skos[definition].'unitary parliamentary constitutional republic that is a landlocked country in Eastern Europe, bordered by Romania to the west and Ukraine to the north, east, and south'
+-[-].€cmns_rga[governs].€lcc_3166_1[Moldova]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_eeuj[JurisdictionOfMoldova]
+€fibo_be_ge_eeuj[GovernmentOfTheRepublicOfPoland].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Poland'.Langue.en), ('Rząd Rzeczpospolita Polska'.Langue.pl)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.gov.pl/'~V
+-[-].€skos[definition]."unitary, semi-presidential, constitutional, and representative democratic republic located in Central Europe and bordered by the Baltic Sea, Lithuania, and Russia's Kaliningrad Oblast to the north, Belarus and Ukraine to the east, Slovakia and the Czech Republic to the south, and Germany to the west"~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Poland]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_eeuj[JurisdictionOfPoland]
+€fibo_be_ge_eeuj[GovernmentOfTheRussianFederation].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederalGovernment]}
+-[-].€rdfs[label].{('Government of the Russian Federation'.Langue.en), ('Правительство Российской Федерации'.Langue.ru)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://government.ru/en/'~V
+-[-].€skos[definition].'federal, dominant-party and semi-presidential constitutional republic located in Eastern Europe and Northern Asia'
+-[-].€cmns_rga[governs].€lcc_3166_1[RussianFederation]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_eeuj[JurisdictionOfRussianFederation]
+€fibo_be_ge_eeuj[GovernmentOfTheSlovakRepublic].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Slovak Republic'.Langue.en), ('Vláda Slovenskej republiky'.Langue.sk)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.vlada.gov.sk/government-of-the-slovak-republic/'~V
+-[-].€skos[definition].'unitary, parliamentary democratic republic that is a landlocked country in Central Europe, bordered by Poland to the north, Ukraine to the east, Hungary to the south, Austria to the southwest, and Czech Republic to the northwest'
+-[-].€cmns_rga[governs].€lcc_3166_1[Slovakia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_eeuj[JurisdictionOfSlovakia]
+€fibo_be_ge_eeuj[GovernmentOfUkraine].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of Ukraine'.Langue.en), ('Уряд України'.Langue.uk)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.president.gov.ua/en/'~V
+-[-].€skos[definition].'unitary, mixed semi-parliamentary and semi-presidential, constitutional republic located in Eastern Europe, bordered by Russia to the north-east; Belarus to the north; Poland, Slovakia and Hungary to the west; and Romania, Moldova, and the Black Sea to the south'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Ukraine]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_eeuj[JurisdictionOfUkraine]
+€fibo_be_ge_eeuj[HungarianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Hungarian entity'.Langue.en), ('Magyar entitás'.Langue.hu)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Hungary'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Hungary]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_eeuj[GovernmentOfHungary]
+€fibo_be_ge_eeuj[JurisdictionOfBelarus].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdiction of Belarus'.Langue.en), ('юрисдикция Беларуси'.Langue.ru), ('юрысдыкцыя Беларусі'.Langue.be)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Belarus, consisting of the Supreme Court and specialized courts such as the Constitutional Court, which deals with specific issues related to constitutional and business law'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Belarus]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_eeuj[GovernmentOfTheRepublicOfBelarus]
+€fibo_be_ge_eeuj[JurisdictionOfBulgaria].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdiction of Bulgaria'.Langue.en), ('юрисдикция на България'.Langue.bg)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Bulgaria, a civil law legal system under the Ministry of Justice, including the Supreme Administrative Court and the Supreme Court of Cassation, which are the highest courts of appeal and oversee the application of laws in subordinate courts'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Bulgaria]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_eeuj[GovernmentOfTheRepublicOfBulgaria]
+€fibo_be_ge_eeuj[JurisdictionOfCzechia].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdiction of Czechia'.Langue.en), ('jurisdikce česka'.Langue.cs)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of the Czech Republic, a civil law system grounded in the Constitution of the Czech Republic, including the Constitutional Court, Supreme Court, and Supreme Administrative Court, as well as district and county courts that are divided into civil, criminal, and administrative branches'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Czechia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_eeuj[GovernmentOfTheCzechRepublic]
+€fibo_be_ge_eeuj[JurisdictionOfHungary].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('Magyarország joghatósága'.Langue.hu), ('jurisdiction of Hungary'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Hungary, a civil law system based primarily on German that is divided between courts with regular civil and criminal jurisdiction and administrative courts, including local courts, regional appellate courts, and the supreme court'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Hungary]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_eeuj[GovernmentOfHungary]
+€fibo_be_ge_eeuj[JurisdictionOfMoldova].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdiction of Moldova'.Langue.en), ('jurisdicția Moldovei'.Langue.ro)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Moldova, which is the system of courts that interprets and applies the law in Moldova, including an independent Constitutional Court'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Moldova]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_eeuj[GovernmentOfTheRepublicOfMoldova]
+€fibo_be_ge_eeuj[JurisdictionOfPoland].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdiction of Poland'.Langue.en), ('jurysdykcja Polski'.Langue.pl)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Poland, a four-tier court system composed of the Supreme Court, the Supreme Administrative Court, Common Courts (District, Regional, Appellate) and the Military Court'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Poland]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_eeuj[GovernmentOfTheRepublicOfPoland]
+€fibo_be_ge_eeuj[JurisdictionOfRomania].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdiction of Romania'.Langue.en), ('jurisdicția României'.Langue.ro)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Romania, a civil law system influenced by the French system that is a hierarchical system of courts with the High Court of Cassation and Justice being the supreme court of Romania, and includes courts of appeal, county courts and local courts'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Romania]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_eeuj[GovernmentOfRomania]
+€fibo_be_ge_eeuj[JurisdictionOfRussianFederation].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdiction of Russian Federation'.Langue.en), ('юрисдикция Российской Федерации'.Langue.ru)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Russian Federation, which is the system of courts that interprets and applies the law in the Russian Federation, including Constitutional Court, Supreme Court and lower federal courts, whose judges are appointed by the Federation Council on the recommendation of the President'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[RussianFederation]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_eeuj[GovernmentOfTheRussianFederation]
+€fibo_be_ge_eeuj[JurisdictionOfSlovakia].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdiction of Slovakia'.Langue.en), ('jurisdikcia Slovenska'.Langue.sk)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of the Slovak Republic, which is the system of courts that interprets and applies the law in Slovakia, whose highest judicial body is the Constitutional Court of Slovakia, which rules on constitutional issues'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Slovakia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_eeuj[GovernmentOfTheSlovakRepublic]
+€fibo_be_ge_eeuj[JurisdictionOfUkraine].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdiction of Ukraine'.Langue.en), ('юрисдикція України'.Langue.uk)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Ukraine, which is the system of courts that interprets and applies the law in Ukraine, including the Supreme Court of Ukraine, which is the highest judicial body in the system of courts of general jurisdiction in Ukraine'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Ukraine]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_eeuj[GovernmentOfUkraine]
+€fibo_be_ge_eeuj[MoldovanEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Entitate moldovenească'.Langue.ro), ('Moldovan entity'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Moldova'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Moldova]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_eeuj[GovernmentOfTheRepublicOfMoldova]
+€fibo_be_ge_eeuj[PolishEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Podmiot polski'.Langue.pl), ('Polish entity'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Poland'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Poland]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_eeuj[GovernmentOfTheRepublicOfPoland]
+€fibo_be_ge_eeuj[RomanianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Entitate românească'.Langue.ro), ('Romanian entity'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Romania'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Romania]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_eeuj[GovernmentOfRomania]
+€fibo_be_ge_eeuj[RussianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederatedSovereignty]}
+-[-].€rdfs[label].{('Russian entity'.Langue.en), ('Российское предприятие'.Langue.ru)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'federated sovereignty and polity that is the Russian Federation'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[RussianFederation]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_eeuj[GovernmentOfTheRussianFederation]
+€fibo_be_ge_eeuj[SlovakEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Slovak entity'.Langue.en), ('Slovenský subjekt'.Langue.sk)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Slovakia'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Slovakia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_eeuj[GovernmentOfTheSlovakRepublic]
+€fibo_be_ge_eeuj[UkranianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].{('Ukrainian entity'.Langue.en), ('Українське утворення'.Langue.uk)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Ukraine'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Ukraine]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_eeuj[GovernmentOfUkraine]

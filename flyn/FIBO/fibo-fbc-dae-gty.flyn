@@ -1,0 +1,278 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/
+
+$fibo_fbc_dae_gty[€_Lie]=Site.Ontology.'fibo-fbc-dae-gty'~T
+$fibo_fbc_dae_gty[€_Lie]='fibo-fbc-dae-gty'~T.Class.{CollateralizedGuaranty, GovernmentGuaranty, Guarantor, Guaranty, InsuranceBackedGuaranty, InsurancePolicy, Insurer, JointGuaranty, LetterOfCredit, LetterOfCreditGuaranty, NegativePledge, Policyholder, PriorityLevel}
+$fibo_fbc_dae_gty[€_Lie]='fibo-fbc-dae-gty'~T.Property.{hasGuaranteedAmount, hasGuarantor, hasGuarantorParty, hasPriorityLevel, isGuaranteedBy, isGuarantorOf}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='fibo-be-oac-cpty'~T.$type~T.$nom~T, $fibo_be_oac_cpty[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='fibo-fnd-agr-agr'~T.$type~T.$nom~T, $fibo_fnd_agr_agr[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='fibo-fnd-arr-doc'~T.$type~T.$nom~T, $fibo_fnd_arr_doc[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-fnd-oac-own'~T.$type~T.$nom~T, $fibo_fnd_oac_own[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='fibo-fnd-oac-ctl'~T.$type~T.$nom~T, $fibo_fnd_oac_ctl[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fbc-dae-gty'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Guaranty Ontology'
+-.€dcterms[abstract].'This ontology defines concepts related to contractual guaranty.'
+-.€dcterms[license]."Copyright (c) 2016-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2016-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/ControlParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Agreements/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Documents/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Control/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Ownership/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Guaranty/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', "The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty.rdf version of this ontology was modified to add concepts related to credit enhancement agreements (DER-55a), and to eliminate certain constructs that are redundant and will never be materialized to reduce the number of nodes required for various contract-related constructs (FND-391).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty.rdf version of this ontology was modified to reflect migration of concepts from accounting equity to ownership in FND (FND-409).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/ version of this ontology revised to add financial asset as a parent of letter of credit.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/ version of this ontology revised to address text formatting issues uncovered by hygiene testing.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/ version of this ontology revised to eliminate duplication of concepts in LCC.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/ version of this ontology revised to incorporate refinement of the concept of a guaranty as needed for debt securities and loans.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/ version of this ontology revised to make letter of credit a subclass of committed credit facility, and to differentiate financial collateral from physical collateral.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/ version of this ontology revised to simplify the contract party hierarchy, add properties linking controlled parties to their guarantor, and clean up definitions to eliminate ambiguity, etc.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/ version of this ontology was added to the FBC domain via the FIBO 2.0 RFC in support of several FIBO debt-oriented initiatives.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2016-2025 Object Management Group, Inc.', 'Copyright (c) 2016-2026 EDM Association dba EDM Council, Inc.'}
+€fibo_fbc_dae_dbt[CreditEnhancementAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isCollateralizedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fbc_dae_dbt[Collateral], €fibo_fbc_dae_gty[Guaranty]}
+		})
+	})
+€fibo_fbc_dae_gty[CollateralizedGuaranty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_gty[Guaranty]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isCollateralizedBy],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[Collateral]
+	})
+€fibo_fbc_dae_gty[CollateralizedGuaranty].€rdfs[label].'collateralized guaranty'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€skos[definition].'guaranty that takes the form of some asset that is pledged by a borrower to a lender (usually in return for a loan)'
+-[-].€cmns_av[explanatoryNote].'In some cases, the lender may require the borrower to place pledged assets such as cash or securities in a separate account that the lender controls.'
+€fibo_fbc_dae_gty[GovernmentGuaranty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_gty[Guaranty]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_gty[isGuaranteedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_be_ge_ge[Polity]
+		})
+	})
+€fibo_fbc_dae_gty[GovernmentGuaranty].€rdfs[label].'government guaranty'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€skos[definition].'guaranty provided by a government entity, such as for a government-backed security'
+€fibo_fbc_dae_gty[Guarantor].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_oac_cpty[DeJureControllingInterestParty], €fibo_fnd_agr_ctr[ContractThirdParty]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[allValuesFrom].€cmns_org[LegalPerson]
+	})
+€fibo_fbc_dae_gty[Guarantor].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[someValuesFrom].€fibo_fnd_agr_ctr[Contract]
+		})
+	})
+€fibo_fbc_dae_gty[Guarantor].€rdfs[label].'guarantor'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€skos[definition].'party that guarantees, endorses, or provides indemnity for some obligation on behalf of some other party'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Business and Economics Terms, Fifth Edition, 2012"
+-[-].€cmns_av[explanatoryNote].'In some cases, the party acting as guarantor may also be a party to the contract, such as in the case of Fannie Mae or Freddie Mac. In such cases, the same individual would be modeled as having both roles.'
+€fibo_fbc_dae_gty[Guaranty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_agr[Commitment]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_gty[isGuaranteedBy],
+	€owl[allValuesFrom].€fibo_fbc_dae_gty[Guarantor]
+	})
+€fibo_fbc_dae_gty[Guaranty].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_gty[hasPriorityLevel],
+	€owl[allValuesFrom].€fibo_fbc_dae_gty[PriorityLevel]
+	})
+€fibo_fbc_dae_gty[Guaranty].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_gty[hasGuaranteedAmount],
+	€owl[allValuesFrom].€fibo_fnd_acc_cur[MonetaryAmount]
+	})
+€fibo_fbc_dae_gty[Guaranty].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_doc[hasExpirationDate],
+	€owl[allValuesFrom].€cmns_dt[Date]
+	})
+€fibo_fbc_dae_gty[Guaranty].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[holdsDuring],
+	€owl[allValuesFrom].€cmns_dt[DatePeriod]
+	})
+€fibo_fbc_dae_gty[Guaranty].€rdfs[label].'guaranty'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€skos[definition].'commitment whereby something is formally assured if a party with primary liability fails to perform'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Business and Economics Terms, Fifth Edition, 2012"
+-[-].€cmns_av[explanatoryNote].'The commitment may cover a debt, cash flows on a debt instrument (such as interest payments), or performance of some obligation.'
+€fibo_fbc_dae_gty[InsuranceBackedGuaranty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_gty[Guaranty]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isExemplifiedBy],
+	€owl[someValuesFrom].€fibo_fbc_dae_gty[InsurancePolicy]
+	})
+€fibo_fbc_dae_gty[InsuranceBackedGuaranty].€rdfs[label].'insurance-backed guaranty'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€skos[definition].'guaranty that is realized as an insurance policy'
+€fibo_fbc_dae_gty[InsurancePolicy].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[WrittenContract]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasCounterparty],
+	€owl[someValuesFrom].€fibo_fbc_dae_gty[Policyholder]
+	})
+€fibo_fbc_dae_gty[InsurancePolicy].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isIssuedBy],
+	€owl[someValuesFrom].€fibo_fbc_dae_gty[Insurer]
+	})
+€fibo_fbc_dae_gty[InsurancePolicy].€rdfs[label].'insurance policy'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€skos[definition].'contract that (1) puts an indemnity cover into effect, (2) serves as a legal evidence of the insurance agreement, (3) sets out the exact terms on which the indemnity cover has been provided, and (4) states associated information such as the (a) specific risks and perils covered, (b) duration of coverage, (c) amount of premium, (d) mode of premium payment, and (e) deductibles, if any'~X
+€fibo_fbc_dae_gty[Insurer].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[FinancialServiceProvider], €fibo_fnd_agr_ctr[ContractPrincipal]}
+-[-].€rdfs[label].'insurer'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€skos[definition].'financial service provider that issues an insurance policy'
+€fibo_fbc_dae_gty[JointGuaranty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_gty[Guaranty]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_gty[isGuaranteedBy],
+	€owl[onClass].€fibo_fbc_dae_gty[Guarantor],
+	€owl[minQualifiedCardinality].'2'~E
+	})
+€fibo_fbc_dae_gty[JointGuaranty].€rdfs[label].'joint guaranty'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€skos[definition].'guaranty provided by at least two parties, jointly and severally'
+€fibo_fbc_dae_gty[LetterOfCredit].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[CommittedCreditFacility]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isIssuedBy],
+	€owl[someValuesFrom].€cmns_pts[PartyRole]
+	})
+€fibo_fbc_dae_gty[LetterOfCredit].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[playsRole],
+	€owl[someValuesFrom].€fibo_fnd_oac_own[FinancialAsset]
+	})
+€fibo_fbc_dae_gty[LetterOfCredit].€rdfs[label].'letter of credit'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€skos[definition]."letter from a bank or other creditworthy institution guaranteeing that a buyer's payment to a seller will be received on time and for the correct amount"
+-[-].€cmns_av[abbreviation].'L/C'
+-[-].€cmns_av[explanatoryNote].{'In some states in the U.S., the issuer is not limited to financial institutions -- it is simply a written instrument, addressed by one person to another, requesting the latter to give credit to the person in whose favor it is drawn.', 'In the event that the buyer is unable to make payment, the bank or other issuer is required to cover the full or remaining amount.'}
+€fibo_fbc_dae_gty[LetterOfCreditGuaranty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_gty[CollateralizedGuaranty]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isExemplifiedBy],
+	€owl[someValuesFrom].€fibo_fbc_dae_gty[LetterOfCredit]
+	})
+€fibo_fbc_dae_gty[LetterOfCreditGuaranty].€rdfs[label].'letter of credit guaranty'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€skos[definition].'guaranty that takes the form of a letter of credit, i.e., a document issued by a bank guaranteeing the payment up to a stated amount for a specified period'
+€fibo_fbc_dae_gty[NegativePledge].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_gty[Guaranty]
+-[-].€rdfs[label].'negative pledge'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€skos[definition].'guaranty whereby the issuer will not pledge any assets if doing so would result in less security for lender(s) or investor(s)'
+€fibo_fbc_dae_gty[Policyholder].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[Counterparty]
+-[-].€rdfs[label].'policyholder'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€skos[definition].'counterparty to and typically owner of an insurance policy'
+-[-].€cmns_av[synonym].'insured party'
+€fibo_fbc_dae_gty[PriorityLevel].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[label].'priority level'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€skos[definition].'relative ranking that a guaranty has in the context of a contract, for example for a credit enhancement priority'
+€fibo_fbc_dae_gty[hasGuaranteedAmount].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].'has guaranteed amount'
+-[-].€rdfs[domain].€fibo_fbc_dae_gty[Guaranty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].'relates the guaranty to the monetary amount guaranteed'
+€fibo_fbc_dae_gty[hasGuarantor].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_agr_ctr[hasThirdParty]
+-[-].€rdfs[label].'has guarantor'
+-[-].€rdfs[domain].€fibo_fnd_agr_ctr[Contract]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€rdfs[range].€fibo_fbc_dae_gty[Guarantor]
+-[-].€skos[definition].'relates the guarantor to the contract for which they are providing a guaranty'
+€fibo_fbc_dae_gty[hasGuarantorParty].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_oac_ctl[hasControllingParty]
+-[-].€rdfs[label].'has guarantor party'
+-[-].€rdfs[domain].€fibo_be_oac_cpty[ControlledParty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€rdfs[range].€fibo_fbc_dae_gty[Guarantor]
+-[-].€owl[inverseOf].€fibo_fbc_dae_gty[isGuarantorOf]
+-[-].€skos[definition].'indicates a party that guarantees, endorses, or provides indemnity for some obligation on its behalf'
+€fibo_fbc_dae_gty[hasPriorityLevel].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cls[isClassifiedBy]
+-[-].€rdfs[label].'has priority level'
+-[-].€rdfs[domain].€fibo_fbc_dae_gty[Guaranty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€rdfs[range].€fibo_fbc_dae_gty[PriorityLevel]
+-[-].€skos[definition].'relates a guaranty to some relative ranking that the guaranty has in the context of the contract, for example for a credit enhancement priority'
+€fibo_fbc_dae_gty[isGuaranteedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is guaranteed by'
+-[-].€rdfs[domain].€fibo_fbc_dae_gty[Guaranty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€rdfs[range].€fibo_fbc_dae_gty[Guarantor]
+-[-].€skos[definition].'relates guaranty to the contract guarantor, i.e., to the legal person providing the guaranty'
+€fibo_fbc_dae_gty[isGuarantorOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_oac_ctl[isPartyControlling]
+-[-].€rdfs[label].'is guarantor of'
+-[-].€rdfs[domain].€fibo_fbc_dae_gty[Guarantor]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/'~V
+-[-].€rdfs[range].€fibo_be_oac_cpty[ControlledParty]
+-[-].€skos[definition].'identifies a party over which a guarantor has some measure of control by virtue of the guarantee'

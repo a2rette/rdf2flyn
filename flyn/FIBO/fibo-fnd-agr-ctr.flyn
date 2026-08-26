@@ -1,0 +1,751 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/
+
+$fibo_fnd_agr_ctr[€_Lie]=Site.Ontology.'fibo-fnd-agr-ctr'~T
+$fibo_fnd_agr_ctr[€_Lie]='fibo-fnd-agr-ctr'~T.Class.{AssignableContract, BilateralContract, BilateralNettingProvision, BreachOfContract, BreachOfCovenant, CloseOutNettingProvision, CollateralAgreement, ConditionPrecedent, Contract, ContractDocument, ContractMilestone, ContractParty, ContractPrincipal, ContractThirdParty, ContractualCommitment, ContractualDefinition, ContractualElement, Counterparty, DisclosureProvision, EarlyTerminationProvision, ExtensionProvision, MasterAgreement, MilestoneEvent, MilestoneSchedule, MultilateralContract, MultilateralNettingProvision, NettingProvision, NonBindingTerm, NonTransferableContract, NotificationProvision, NovateableContract, NovationNettingProvision, PaymentNettingProvision, Representation, SettlementNettingProvision, TermSheet, TerminationProvision, TransferableContract, UnilateralContract, UseOfProceedsProvision, VerbalContract, Warranty, WrittenContract}
+$fibo_fnd_agr_ctr[€_Lie]='fibo-fnd-agr-ctr'~T.Property.{definesTermsFor, hasBeneficiary, hasContractDuration, hasContractParty, hasContractualElement, hasCounterparty, hasEarlyTerminationDate, hasEffectiveDate, hasEffectiveDateTimeStamp, hasExecutionDate, hasExecutionDateTimeStamp, hasExtendablePeriod, hasExtensionProvision, hasGoverningJurisdiction, hasLegalDescription, hasMilestoneProvision, hasNonBindingTerm, hasPrincipalParty, hasTerm, hasThirdParty, isAssignable, isBeneficiaryOf, isEvidenceFor, isEvidencedBy, isNettingAutomatic, isPrimaryContractFor, isQualifiedBy, isSubordinateTo, qualifies, supersedes}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-aap-ppl'~T.$type~T.$nom~T, $fibo_fnd_aap_ppl[€nom]=€id}
+{$id='fibo-fnd-plc-adr'~T.$type~T.$nom~T, $fibo_fnd_plc_adr[€nom]=€id}
+{$id='fibo-fnd-agr-agr'~T.$type~T.$nom~T, $fibo_fnd_agr_agr[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='fibo-fnd-dt-oc'~T.$type~T.$nom~T, $fibo_fnd_dt_oc[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-fnd-arr-doc'~T.$type~T.$nom~T, $fibo_fnd_arr_doc[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='fibo-fnd-dt-fd'~T.$type~T.$nom~T, $fibo_fnd_dt_fd[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-agr-ctr'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Contracts Ontology'
+-.€dcterms[abstract].'This ontology defines the concept of contract and roles that parties to contract play in the context of financial agreements. Coverage includes written contracts which are the concrete evidence of agreements between parties and verbal contracts. Contracts are further broken down into bilateral and transferable contracts, the latter being the basis for most financial instruments, and basic properties of contracts, such as terms and conditions, are also covered.'~X
+-.€dcterms[license]."Copyright (c) 2013-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2013-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/AgentsAndPeople/People/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Agreements/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Documents/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/Occurrences/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/Addresses/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V
+-.€skos[changeNote].{'The http://www.omg.org/spec/FIBO/Foundations/20130601/Agreements/Contracts.owl version of the ontology was revised in advance of the September 2013 New Brunswick, NJ meeting, as follows:
+		(1) to use slash style URI/IRIss (also called 303 URIs, vs. hash style) as required to support server side processing 
+		(2) to use version-independent IRIs for all definitions internally as opposed to version-specific IRIs
+		(3) to change the file suffix from .owl to .rdf to increase usability in RDF tools
+		(4) to use 4-level abbreviations and corresponding namespace prefixes for all FIBO ontologies, reflecting a family/specification/module/ontology structure
+		(5) to incorporate changes to the specification metadata to support documentation at the family, specification, module, and ontology level, similar to the abbreviations.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/Agreements/Contracts.rdf version of this ontology was modified to eliminate deprecated constructs that have been deprecated for more than a year (FND-407).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of the ontology was modified to add an optional date of issuance to written contract, which may or may not be the same as the effective date (FBC-322), to add a general notion of collateral agreement (LOAN-168), and to add provisions for disclosures and use of proceeds (LOAN-169).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of the ontology was modified to better integrate the parties to a contract with the latest patterns (FBC-284).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of the ontology was modified to link a beneficiary to the contract to which they are a counterparty, add netting provisions (DER-55a), and to eliminate certain constructs that are redundant and will never be materialized to reduce the number of nodes required for various contract-related constructs (FND-391).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of the ontology was modified to link a condition precedent to the contract or clause of a contract on which it depends (DER-55).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of the ontology was modified to replace additional concepts from several FIBO FND ontologies with their counterparts added to the Commons Ontology Library (Commons) v1.1.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of the ontology was modified to replace concepts from several FIBO FND ontologies with their counterparts added to the Commons Ontology Library (Commons) v1.1.', "The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of the ontology was was modified per the issue resolutions identified in the FIBO FND 1.0 FTF report and in https://spec.edmcouncil.org/fibo/ontology/FND/1.0/AboutFND-1.0/.', "The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of this ontology was revised as a part of the issue resolutions identified in the FIBO FND 1.1 RTF report to add a parent of hasDate to date properties.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of this ontology was revised as a part of the issue resolutions identified in the FIBO FND 1.2 RTF report to revise definitions related to contractual element, add contractual commitment and deprecate contract terms set.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of this ontology was revised as a part of the issue resolutions identified in the FIBO FND 2.0 RFC to augment restrictions on contract and contractual commitment.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of this ontology was revised to add the concept of a master agreement and fix spelling errors.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of this ontology was revised to add the concept of a term sheet, revise definitions to be ISO 704 compliant, and eliminate duplication of concepts in LCC.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of this ontology was revised to add the concepts of breach of contract and breach of covenant.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of this ontology was revised to address hygiene issues with respect to text formatting.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of this ontology was revised to change a duplicate definition on hasContractDuration to an explanatory note.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of this ontology was revised to clean up the definition of transferable contract, including eliminating an unnecessary equivalence, adding subclasses for assignable and novatable contracts, and to restrictions from contract to written contract that did not make sense with respect to a verbal contract.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of this ontology was revised to eliminate deprecated elements.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of this ontology was revised to eliminate references to external dictionary sites that no longer resolve, move the concept of an extension provision from Debt to Contracts to support representation of preferred shares and other extendable contracts, added a property for contract duration which is needed for long-term options, moved PromissoryNote to Debt for better integration with related concepts, and integrated additional contractual elements, including representations, warranties, and termination provision.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of this ontology was revised to move the property hasTerm from FinancialInstruments to Contracts as it is more broadly applicable.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts.rdf version of this ontology was revised to simplify the contract party hierarchy, eliminate ambiguity in definitions where feasible and add restrictions on identity documents to avoid circular dependencies.'~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2013-2025 Object Management Group, Inc.', 'Copyright (c) 2013-2026 EDM Association dba EDM Council, Inc.'}
+€fibo_fnd_aap_ppl[BirthCertificate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isEvidenceFor],
+	€owl[onClass].€fibo_fnd_aap_ppl[PlaceOfBirth],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[DeathCertificate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isEvidenceFor],
+	€owl[onClass].€fibo_fnd_aap_ppl[DateOfDeath],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[IdentityDocument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isEvidenceFor],
+	€owl[onClass].€fibo_fnd_plc_adr[PhysicalAddress],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[IdentityDocument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isEvidenceFor],
+	€owl[onClass].€fibo_fnd_aap_ppl[PlaceOfBirth],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_aap_ppl[IdentityDocument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isEvidenceFor],
+	€owl[onClass].€fibo_fnd_aap_ppl[DateOfBirth],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_agr_ctr[AssignableContract].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[TransferableContract]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isAssignable],
+	€owl[hasValue].'true'~B
+	})
+€fibo_fnd_agr_ctr[AssignableContract].€rdfs[label].'assignable contract'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'contract in which contract holder (assignor) may transfer some or all of their rights and obligations to another party (assignee)'
+-[-].€skos[example].'Many, though not all, futures contracts are assignable. This means that the original contract holder can sell the contract to another party in return for cash, and that party then assumes the rights, responsibilities, and benefits of that contract from that point onwards.'~X
+-[-].€cmns_av[explanatoryNote].'Note that while the assignor may divest themselves of some rights, that assignment does not necessarily eliminate performance obligations of the assignor to the third party. Characteristics that are important to understand with respect to an assignment include the circumstances in which the assignor remains obligated and any remedies available if the assignor does not perform.'~X
+€fibo_fnd_agr_ctr[BilateralContract].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_agr_agr[BilateralAgreement], €fibo_fnd_agr_ctr[WrittenContract]}
+-[-].€rdfs[label].'bilateral contract'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'contract where two parties commit to perform specific actions or obligations towards each other'
+€fibo_fnd_agr_ctr[BilateralNettingProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[NettingProvision]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[BilateralContract]
+	})
+€fibo_fnd_agr_ctr[BilateralNettingProvision].€rdfs[label].('bilateral netting provision'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].('netting provision that occurs between two parties, in which mutual obligations are offset to determine a single net payment'.Langue.en)
+€fibo_fnd_agr_ctr[BreachOfContract].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[OccurrenceKind]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[Contract]
+	})
+€fibo_fnd_agr_ctr[BreachOfContract].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[ContractualCommitment]
+	})
+€fibo_fnd_agr_ctr[BreachOfContract].€rdfs[label].('breach of contract'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].('classifier of events representing a violation of an express, or implied, condition of a contract to do or not to do something, without a legitimate excuse'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("Examples of events that are considered a breach of contract include discovery of misrepresentation, not completing a job, not paying in full or on time, failing to deliver all the goods, substituting inferior or significantly different goods, not providing a bond when required, being late without excuse, or any act that demonstrates that a party will not complete required work ('anticipatory breach.') Breach of contract is one of the most common causes of law suits for damages and/or court-ordered 'specific performance' of the contract. A breach of contract frequently invalidates the contract."~X.Langue.en)
+€fibo_fnd_agr_ctr[BreachOfCovenant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[OccurrenceKind]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[Contract]
+	})
+€fibo_fnd_agr_ctr[BreachOfCovenant].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[ContractualCommitment]
+	})
+€fibo_fnd_agr_ctr[BreachOfCovenant].€rdfs[label].('breach of covenant'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].('classifier of events representing breaking a promise specified in a contract to do or not to do something, without a legitimate excuse'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('In the case of a breach of a covenant or warranty, the contract remains binding and damages only are recoverable for the breach, whereas a breach of contract typically invalidates the entire contract.'.Langue.en)
+€fibo_fnd_agr_ctr[CloseOutNettingProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[NettingProvision]
+-[-].€rdfs[label].('close-out netting provision'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€owl[disjointWith].€fibo_fnd_agr_ctr[SettlementNettingProvision]
+-[-].€skos[definition].('netting provision that may be triggered when a counterparty defaults, leading to the termination of all outstanding transactions between the parties'.Langue.en)
+-[-].€cmns_av[explanatoryNote].'In the case of close-out netting, the financial positions of the defaulting party are assessed to determine their worth, and total amounts owed are offset, resulting in a single net payment obligation.'
+-[-].€cmns_av[synonym].'close out netting provision'
+€fibo_fnd_agr_ctr[CollateralAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[WrittenContract]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isSubordinateTo],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[WrittenContract]
+	})
+€fibo_fnd_agr_ctr[CollateralAgreement].€rdfs[label].'collateral agreement'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'written contract related to another contract designed to provide clarity and additional protection for all parties involved, that is separate from the primary contract and that can be independently enforced'
+-[-].€skos[example].'Examples may be related to leases, to clarify responsibilities with respect to maintance and repair, to partnerships, clarifying how disputes should be resolved, loan agreements such as deeds of trust, covering the conditions under which the collateral would be forfeited, and uniform commercial code (UCC) agreements.'~X
+-[-].€cmns_av[explanatoryNote].'In cases where there are discrepancies between the collateral agreement and primary contract, the primary contract, which may be a master agreement, for example, takes precedence.'
+€fibo_fnd_agr_ctr[ConditionPrecedent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractualElement]
+-[-].€rdfs[label].'condition precedent'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'stipulation that specifies conditions that must be met before some aspect of a contract takes effect'
+-[-].€cmns_av[explanatoryNote].{'Condition precedents are common in wills and trusts. They include events or states of affairs that act as triggers for the contract to come into effect, such as a beneficiary reaching the age of maturity, or death of a trustor, as well as define obligations on a party to the contract, such as those required of a trustee on the death of a trustor.'~X, 'There may also be condition precedents in the ongoing life of a contract, which state that if condition X occurs, event Y will then occur. Condition X is the condition precedent.'}
+€fibo_fnd_agr_ctr[Contract].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_agr[Agreement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasEffectiveDate],
+	€owl[onClass].€cmns_dt[Date],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_agr_ctr[Contract].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractParty],
+	€owl[onClass].€fibo_fnd_agr_ctr[ContractParty],
+	€owl[minQualifiedCardinality].'2'~E
+	})
+€fibo_fnd_agr_ctr[Contract].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractualElement],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[ContractualElement]
+	})
+€fibo_fnd_agr_ctr[Contract].€rdfs[label].'contract'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'voluntary, deliberate agreement between competent parties to which the parties agree to be legally bound, and for which the parties provide valuable consideration'
+-[-].€cmns_av[explanatoryNote].{'A contractual relationship is evidenced by (1) an offer, (2) acceptance of the offer, and a (3) valid (legal and valuable) consideration. A contract is a kind of agreement, and as such it embodies the assertion that it has been negotiated, such negotiation having included the presence of some offer and the acceptance of that offer on the part of either or both of the parties.'~X, 'Contracts are usually written but may be spoken or implied, and generally have to do with employment, sale or lease, or tenancy.', 'Note that the data of issuance may be, but is not always, the same as the effective date.'}
+€fibo_fnd_agr_ctr[ContractDocument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_doc[LegalDocument]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[records],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[Contract]
+	})
+€fibo_fnd_agr_ctr[ContractDocument].€rdfs[label].'contract document'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'legal document that records the formal terms and conditions of some contract'
+-[-].€skos[scopeNote].'Written here does not necessarily mean a paper document but includes situations in which the contract is expressed electronically, whether as an electronic representation of a formal document such as in PDF form or as an electronic message, provided in the latter case that the message is expressly given formal contractual standing, for example as indicated in a separate covering agreement between the parties.'~X
+€fibo_fnd_agr_ctr[ContractMilestone].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_agr_ctr[ConditionPrecedent], €fibo_fnd_dt_oc[OccurrenceKind]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[onClass].€fibo_fnd_agr_ctr[MilestoneEvent],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_agr_ctr[ContractMilestone].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[Contract]
+	})
+€fibo_fnd_agr_ctr[ContractMilestone].€rdfs[label].('contract milestone'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].('classifier for an event (milestone), or set of events related to the status or level of completion of a designated activity, task, or segment of work required for contract fulfillment'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Milestones are checkpoints that are predefined in the contract, used to measure progress. They specify tasks, deliverables, or objectives that must be achieved to meet each milestone and may trigger partial payment.'.Langue.en)
+€fibo_fnd_agr_ctr[ContractParty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].€cmns_org[LegalPerson],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_agr_ctr[ContractParty].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[someValuesFrom].€fibo_fnd_agr_ctr[Contract]
+		})
+	})
+€fibo_fnd_agr_ctr[ContractParty].€rdfs[label].'contract party'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'legally competent party that has entered into a binding agreement, accepting and conceding obligations, responsibilities, and benefits as specified'
+€fibo_fnd_agr_ctr[ContractPrincipal].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractParty]
+-[-].€rdfs[label].'contract principal'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'party that originates a contract and is identified as the first party to that contract, in the event that the contract distinguishes any party as such'
+-[-].€cmns_av[explanatoryNote].'The principal to a contract is typically the originator and, in the case of a security, the issuer. In law, the principal is the party that has the primary responsibility in a liability or obligation, as opposed to an endorser, guarantor, or surety.'
+€fibo_fnd_agr_ctr[ContractThirdParty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[label].'contract third party'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'party that is indirectly involved in, but not a counterparty to, an agreement'
+€fibo_fnd_agr_ctr[ContractualCommitment].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractualElement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasPart],
+	€owl[allValuesFrom].€fibo_fnd_agr_ctr[ContractualCommitment]
+	})
+€fibo_fnd_agr_ctr[ContractualCommitment].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isMandatedBy],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[Contract]
+	})
+€fibo_fnd_agr_ctr[ContractualCommitment].€rdfs[label].'contractual commitment'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'provision specifying something that the contracting parties agree to, i.e., a promise or pledge made by one of the parties to perform some action or fulfill some duty'
+-[-].€skos[scopeNote].'Contractual commitments include general conditions which are common to all types of contracts, such as general and special arrangements, provisions, requirements, rules, rights and obligations, specifications, and standards that form an integral part of an agreement or contract, as well as special conditions which are peculiar to a specific contract (such as, contract change conditions, payment conditions, price variation clauses, penalties). Such a commitment indicates an intention or willingness to do something, which may not be legally binding, for example, to negotiate in good faith.'~X
+€fibo_fnd_agr_ctr[ContractualDefinition].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractualElement]
+-[-].€rdfs[label].'contractual definition'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'contractual element that specifies the meaning of a term in a legal document, whose definition is substitutable for the term whenever it occurs in the body of that document'
+€fibo_fnd_agr_ctr[ContractualElement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[Constituent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasLegalDescription],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€xsd[string]
+	})
+€fibo_fnd_agr_ctr[ContractualElement].€rdfs[label].'contractual element'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'element, such as an arrangement, provision, requirement, rule, specification, and standard that forms an integral part of an agreement'
+€fibo_fnd_agr_ctr[Counterparty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractParty]
+-[-].€rdfs[label].'counterparty'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'party to a contract with whom one negotiates on a given agreement'
+-[-].€cmns_av[explanatoryNote]."The counterparty is usually the party 'on the other side' of a contract from the perspective of the issuer or holder. The term 'counterparty' can refer to any party to an agreement, depending on context."
+€fibo_fnd_agr_ctr[DisclosureProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractualCommitment]
+-[-].€rdfs[label].('disclosure provision'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'contractual provision that outlines the requirements and responsibilities of one or both parties to reveal certain information to each other'
+-[-].€cmns_av[explanatoryNote].{'Disclosure provisions are crucial in ensuring transparency, mitigating risks, and maintaining trust between the parties. Typical elements of a disclosure provision include (1) scope - defining the kind of information that must be disclosed, (2) materiality - which usually states that only information material to the agreement must be disclosed, (3) timing - specifying when such disclosures must be made, (4) ongoing requirements - outlining whether or not disclosures any time significant changes or new information must be made available over some period of time, (5) method - specifying how such disclosures must be made, for example, in writing, (6) exclusions - information that is explicitly out of scope with respect to disclosure requirements, (7) confidentiality - restrictions related to whether or not the information is confidential and on how it may be used, and (8) penalities - specifying consequences for failing to disclose relevant information.'~X, 'With respect to contracts, failure to disclose key details can lead to breaches of contract or claims of misrepresentation. Disclosure requirements are typically specific to the nature of the contract and jurisdiction.'}
+€fibo_fnd_agr_ctr[EarlyTerminationProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[TerminationProvision]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_doc[hasExpirationDate],
+	€owl[someValuesFrom].€cmns_dt[ExplicitDate]
+	})
+€fibo_fnd_agr_ctr[EarlyTerminationProvision].€rdfs[label].'early termination provision'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'termination of an agreement for any reason prior to its expiration date'
+-[-].€cmns_av[explanatoryNote].'Early termination date refers to the date set within an agreement for the parties to exercise the option to terminate the contract prior to its original expiration, typically subject to predefined terms such as notice periods or specific conditions. Early termination may be automatically triggered by an event of default with respect to any contract obligation, due to corporate action, or for other reasons. An early termination date may be calculated per the terms of the agreement or specified explicitly at the time the termination event occurs.'~X
+€fibo_fnd_agr_ctr[ExtensionProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractualCommitment]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasExtendablePeriod],
+	€owl[onClass].€cmns_dt[ExplicitDatePeriod],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_agr_ctr[ExtensionProvision].€rdfs[label].'extension provision'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'contract terms that specify the conditions under which a contract can be extended'
+-[-].€cmns_av[explanatoryNote].'In the case of a debt instrument, an extension may include extending the time allowed for repayment of the principal, the maturity date, and so forth.'
+€fibo_fnd_agr_ctr[MasterAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[WrittenContract]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[governs],
+	€owl[onClass].€fibo_fnd_agr_ctr[Contract],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_agr_ctr[MasterAgreement].€rdfs[label].'master agreement'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'contract between named parties that outlines the terms and conditions designed to apply to a number of accounts, transactions, or other activities between the parties, and that consolidates and provides overarching terms for separate but related agreements'
+-[-].€skos[example].{"A master services agreement governs the terms between a service provider and client. Typically, clients will use Statements of Work that point back to the master agreement so they don't have to recreate a new contract with new terms each time there is a new project, or to cover common terms across services, warranties, and deliveries."~X, 'Some credit facilities and many brokerage arrangements are master agreements.'}
+-[-].€cmns_av[explanatoryNote]."A master agreement can be used to set out standard terms and conditions so that any new agreements don't need to cover the same information again."
+-[-].€cmns_av[synonym].'master contract'
+€fibo_fnd_agr_ctr[MilestoneEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[Occurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[ContractMilestone]
+	})
+€fibo_fnd_agr_ctr[MilestoneEvent].€rdfs[label].'milestone event'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'event related to the status or level of completion of a designated activity, task, or segment of work required for contract fulfillment'
+€fibo_fnd_agr_ctr[MilestoneSchedule].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_fd[Schedule]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[MilestoneEvent]
+	})
+€fibo_fnd_agr_ctr[MilestoneSchedule].€rdfs[label].'milestone schedule'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'schedule of milestone events, observations, or other occurrences and the associated dates and/or times when they will be done'
+€fibo_fnd_agr_ctr[MultilateralContract].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_agr_agr[MultilateralAgreement], €fibo_fnd_agr_ctr[WrittenContract]}
+-[-].€rdfs[label].'multilateral contract'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'contract where multiple parties (i.e., more than two) commit to perform specific actions or obligations towards each other'
+€fibo_fnd_agr_ctr[MultilateralNettingProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[NettingProvision]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[MultilateralContract]
+	})
+€fibo_fnd_agr_ctr[MultilateralNettingProvision].€rdfs[label].('multilateral netting provision'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€owl[disjointWith].€fibo_fnd_agr_ctr[BilateralNettingProvision]
+-[-].€skos[definition].('netting provision that, when triggered, is facilitated by a central clearinghouse or financial institution'.Langue.en)
+-[-].€cmns_av[explanatoryNote].'Rather than settling individual obligations between each party, as in bilateral netting, all transactions are aggregated, and a single net amount is determined for each participant.'
+€fibo_fnd_agr_ctr[NettingProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractualCommitment]
+-[-].€rdfs[label].('netting provision'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[seeAlso].'https://www.newyorkfed.org/medialibrary/microsites/fmlg/files/Millerspresentationonnetting.pdf'~V
+-[-].€skos[definition].('contractual element that specifies the method of reducing credit, settlement and other risks by aggregating (combining) two or more obligations to achieve a reduced net obligation'.Langue.en)
+€fibo_fnd_agr_ctr[NonBindingTerm].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractualElement]
+-[-].€rdfs[label].'non-binding term'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'contractual element that is not legally binding on any party to the agreement'
+€fibo_fnd_agr_ctr[NonTransferableContract].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[WrittenContract]
+-[-].€rdfs[label].'non-transferable contract'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€owl[disjointWith].€fibo_fnd_agr_ctr[TransferableContract]
+-[-].€skos[definition].'contract between whose individual rights and obligations are not transferable to another party without prior written permission'
+€fibo_fnd_agr_ctr[NotificationProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractualCommitment]
+-[-].€rdfs[label].'notification provision'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'provision indicating that notification is required prior to the occurrence of a relevant event'
+€fibo_fnd_agr_ctr[NovateableContract].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[TransferableContract]
+-[-].€rdfs[label].'novateable contract'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'contract that may be replaced by another contract, and in that event, extinguishes the rights and obligations in effect under the original contract with those in the new agreement'
+-[-].€cmns_av[explanatoryNote].{'In general, novation means consensual substitution of a party or obligation in the original contract with a new party or obligation in the successor contract. The new party takes on the rights and obligations of the original party. The corresponding novation agreement must be signed by the transferor, the transferee, and the counterparty (the other contracting party). Novation is frequently used in mergers and acquisitions to replace any outstanding relationships or rights and obligations of the organization being subsumed with relationships or obligations of the acquiring entity. It is also commonly used with respect to loan rescheduling.'~X, 'Novation is different from assignment in the following ways: (1) novation is a consensual transfer of contractual rights and obligations, while an assignment can transfer only obligations and does not require the consent of the benefiting party, and (2) novation terminates the original contract, but assignment does not.'~X}
+€fibo_fnd_agr_ctr[NovationNettingProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[NettingProvision]
+-[-].€rdfs[label].('novation netting provision'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].('contractual element that specifies what should be done with respect to netting when a given contract is replaced with another'.Langue.en)
+-[-].€cmns_av[explanatoryNote].'Novation netting contemplates that for each value date and for each currency, the parties agree that all existing contracts will be canceled (discharged and extinguished) and simultaneously replaced by a new contract that aggregates and nets all of the payment obligations of the original contracts. Novation netting occurs immediately when a nettable transaction is entered into.'~X
+€fibo_fnd_agr_ctr[PaymentNettingProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[NettingProvision]
+-[-].€rdfs[label].('payment netting provision'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[seeAlso].'https://www.newyorkfed.org/medialibrary/microsites/fmlg/files/Millerspresentationonnetting.pdf'~V
+-[-].€skos[definition].('netting provision that specifies the way in which all payments in a single currency owed between parties will be aggregated for each traded currency per value date and within the larger aggregate obligation'.Langue.en)
+-[-].€cmns_av[explanatoryNote].'For each value date and for each traded currency, the parties will aggregate and net all payments owed between them to arrive at a single currency obligation for each currency payable between the parties. The parties calculate net payments at some pre-agreed time, typically the day before value date (although it is possible to agree net payments on the value date, depending on the currency and time zone).'~X
+€fibo_fnd_agr_ctr[Representation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractualCommitment]
+-[-].€rdfs[label].('representation'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].('contractual element that is a statement made by a party to the contract, before or at the time of making the contract, in regard to some fact, circumstance, or state of affairs pertinent to the contract, which the counterparty(ies) rely on, or is influential in bringing about the contract'~X.Langue.en)
+-[-].€cmns_av[explanatoryNote].'A party may later claim misrepresentation if a false representation has been made. They may be entitled to rescind the contract, which means that the contract would be set aside and the receiving party may also be entitled to damages to put them back into the position they would have been had the contract never been entered into.'~X
+€fibo_fnd_agr_ctr[SettlementNettingProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[NettingProvision]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_fnd_agr_ctr[PaymentNettingProvision], €fibo_fnd_agr_ctr[NovationNettingProvision]}
+	})
+€fibo_fnd_agr_ctr[SettlementNettingProvision].€rdfs[label].('settlement netting provision'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[seeAlso].'https://www.newyorkfed.org/medialibrary/microsites/fmlg/files/Millerspresentationonnetting.pdf'~V
+-[-].€skos[definition].('netting provision that specifies the way in which on a given payment date, each party will aggregate the amounts of a currency to be delivered by it, and only the difference in the aggregate amounts will be delivered by the party with the larger aggregate obligation'~X.Langue.en)
+€fibo_fnd_agr_ctr[TermSheet].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_agr[Agreement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasNonBindingTerm],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[NonBindingTerm]
+	})
+€fibo_fnd_agr_ctr[TermSheet].€rdfs[label].'term sheet'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'nonbinding agreement setting forth the basic terms and conditions under which a proposed business deal may be made'
+-[-].€cmns_av[explanatoryNote].'Term sheets state the intentions of the parties and are used to guide legal counsel in the preparation of proposed agreements or contracts.'
+€fibo_fnd_agr_ctr[TerminationProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractualCommitment]
+-[-].€rdfs[label].('termination provision'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].('contractual element that specifies the circumstances under which the parties can dissolve their legal relationship and discontinue the fulfillment of their obligations under the contract'.Langue.en)
+-[-].€cmns_av[explanatoryNote].'Common reasons for termination include mutual consent, certain notices, breach or failure of a precedent or condition, insolvency, change in control, the occurrence of certain events, and court orders that prohibit continuation of the contract. Termination provisions may include whether they are mutual or unilateral, and may include rights with respect to any cure.'~X
+€fibo_fnd_agr_ctr[TransferableContract].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[WrittenContract]
+-[-].€rdfs[label].'transferable contract'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'contract in which the rights and obligations of one party may be transferred to another party'
+€fibo_fnd_agr_ctr[UnilateralContract].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[WrittenContract]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[confers],
+	€owl[allValuesFrom].€fibo_fnd_agr_agr[UnilateralCommitment]
+	})
+€fibo_fnd_agr_ctr[UnilateralContract].€rdfs[label].'unilateral contract'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'contract in which one party makes an offer that can only be accepted through performance rather than a return promise'
+-[-].€cmns_av[explanatoryNote]."In a unilateral, or one-sided, contract, one party, known as the offeror, makes a promise in exchange for an act (or abstention from acting) by another party, known as the offeree. If the offeree acts on the offeror's promise, the offeror is legally obligated to fulfill the contract, but an offeree cannot be forced to act (or not act), because no return promise has been made to the offeror. After an offeree has performed, only one enforceable promise exists, that of the offeror."~X
+€fibo_fnd_agr_ctr[UseOfProceedsProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractualCommitment]
+-[-].€rdfs[label].'use of proceeds provision'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'contract provision specifying how funds obtained through financing, such as through a credit agreement, offering, warrant, or other instrument are intended to be used'
+-[-].€cmns_av[explanatoryNote].'Examples include for working capital and corporate expenses, for the purchase or upgrades to facilities and/or equipment, and so forth.'
+€fibo_fnd_agr_ctr[VerbalContract].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[Contract]
+-[-].€rdfs[label].'verbal contract'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€owl[disjointWith].€fibo_fnd_agr_ctr[WrittenContract]
+-[-].€skos[definition].'contract that exists as a result of some verbal exchange'
+€fibo_fnd_agr_ctr[Warranty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractualCommitment]
+-[-].€rdfs[label].('warranty'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].('contractual element that is a statement of fact'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('If a warranty is determined to be false, the receiving party has a claim for breach of contract. If it is a fundamental breach the receiving party may have the right to terminate the contact in addition to a claim for damages. However, unlike a claim for misrepresentation, the contract may not necessarily be voided in its entirety as a consequence.'~X.Langue.en)
+€fibo_fnd_agr_ctr[WrittenContract].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[Contract]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasExecutionDate],
+	€owl[onClass].€cmns_dt[Date],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_agr_ctr[WrittenContract].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[hasDateOfIssuance],
+	€owl[onClass].€cmns_dt[Date],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_agr_ctr[WrittenContract].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasEffectiveDateTimeStamp],
+	€owl[onClass].€cmns_dt[DateTimeStamp],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_agr_ctr[WrittenContract].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasExecutionDateTimeStamp],
+	€owl[onClass].€cmns_dt[DateTimeStamp],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_agr_ctr[WrittenContract].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isAssignable],
+	€owl[onDataRange].€xsd[boolean],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_agr_ctr[WrittenContract].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasCounterparty],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[Counterparty]
+	})
+€fibo_fnd_agr_ctr[WrittenContract].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasPrincipalParty],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[ContractPrincipal]
+	})
+€fibo_fnd_agr_ctr[WrittenContract].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isEvidencedBy],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[ContractDocument]
+	})
+€fibo_fnd_agr_ctr[WrittenContract].€rdfs[label].'written contract'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'formal contract that is written and signed by the parties thereto'
+€fibo_fnd_agr_ctr[definesTermsFor].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dsg[defines]
+-[-].€rdfs[label].'defines terms for'
+-[-].€rdfs[domain].€fibo_fnd_agr_ctr[Contract]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'relates a contract to something for which the contract defines legally binding terms and conditions'
+€fibo_fnd_agr_ctr[hasBeneficiary].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€fibo_fnd_agr_ctr[hasCounterparty], €cmns_pts[actsOn]}
+-[-].€rdfs[label].('has beneficiary'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€fibo_fnd_agr_agr[Beneficiary]
+-[-].€skos[definition].'party that receives some benefit or advantage or profits from something as specified in the agreement'
+€fibo_fnd_agr_ctr[hasContractDuration].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_agr_ctr[hasTerm]
+-[-].€rdfs[label].('has contract duration'.Langue.en)
+-[-].€rdfs[domain].€fibo_fnd_agr_ctr[Contract]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€cmns_dt[Duration]
+-[-].€skos[definition].'indicates the period of time during which a contract is intended to be in force once it has been executed'
+-[-].€cmns_av[explanatoryNote].'Note that the duration may be relative or explicit, depending on the nature of the contract, and may be extended if the provisions of the contract permit extension.'
+€fibo_fnd_agr_ctr[hasContractParty].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasPartyRole]
+-[-].€rdfs[label].'has contract party'
+-[-].€rdfs[domain].€fibo_fnd_agr_ctr[Contract]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€fibo_fnd_agr_ctr[ContractParty]
+-[-].€skos[definition].'indicates a party that has entered into a binding agreement, accepting and conceding obligations, responsibilities, and benefits as specified'
+€fibo_fnd_agr_ctr[hasContractualElement].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[comprises]
+-[-].€rdfs[label].'has contractual element'
+-[-].€rdfs[domain].€fibo_fnd_agr_agr[Agreement]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€fibo_fnd_agr_ctr[ContractualElement]
+-[-].€skos[definition].'indicates something that is a component of an agreement'
+€fibo_fnd_agr_ctr[hasCounterparty].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€fibo_fnd_agr_ctr[hasContractParty], €cmns_pts[hasUndergoer]}
+-[-].€rdfs[label].'has counterparty'
+-[-].€rdfs[domain].€fibo_fnd_agr_ctr[Contract]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€fibo_fnd_agr_ctr[Counterparty]
+-[-].€skos[definition].'identifies a party to a contract, typically not the contract principal'
+€fibo_fnd_agr_ctr[hasEarlyTerminationDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_arr_doc[hasTerminationDate]
+-[-].€rdfs[label].('has early termination date'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].('indicates a termination date that occurs prior to an explicit expiration date'.Langue.en)
+€fibo_fnd_agr_ctr[hasEffectiveDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDate]
+-[-].€rdfs[label].'has effective date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€cmns_dt[Date]
+-[-].€skos[definition].'indicates the date a contract, relationship, or policy comes into force'
+€fibo_fnd_agr_ctr[hasEffectiveDateTimeStamp].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDateTimeStamp]
+-[-].€rdfs[label].'has effective date time stamp'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€cmns_dt[DateTimeStamp]
+-[-].€skos[definition].'indicates the date and time, including time zone, something comes into force'
+€fibo_fnd_agr_ctr[hasExecutionDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDate]
+-[-].€rdfs[label].'has execution date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€cmns_dt[Date]
+-[-].€skos[definition].'indicates the date a contract has been signed by all the necessary parties'
+-[-].€cmns_av[explanatoryNote]."This may or may not be the 'effective date' of the contract, which may be specified in the body of the document."
+€fibo_fnd_agr_ctr[hasExecutionDateTimeStamp].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDateTimeStamp]
+-[-].€rdfs[label].'has execution date time stamp'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€cmns_dt[DateTimeStamp]
+-[-].€skos[definition].'indicates the date and time, including time zone, a contract has been signed by all the necessary parties'
+€fibo_fnd_agr_ctr[hasExtendablePeriod].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDatePeriod]
+-[-].€rdfs[label].'has extendable period'
+-[-].€rdfs[domain].€fibo_fnd_agr_ctr[ExtensionProvision]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDatePeriod]
+-[-].€skos[definition].'indicates the window of time during which an extension is allowed under the terms of the contract'
+€fibo_fnd_agr_ctr[hasExtensionProvision].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_agr_ctr[hasContractualElement]
+-[-].€rdfs[label].'has extension provision'
+-[-].€rdfs[domain].€fibo_fnd_agr_ctr[Contract]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€fibo_fnd_agr_ctr[ExtensionProvision]
+-[-].€skos[definition].'specifies the details of a contract provision allowing extension of some aspect of the contract'
+-[-].€cmns_av[explanatoryNote].'Typically a contract extension refers to the termination date, coverage period, or, in the case of a security, may refer to extension of repayment or maturity dates.'
+€fibo_fnd_agr_ctr[hasGoverningJurisdiction].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rga[isGovernedBy]
+-[-].€rdfs[label].'has governing jurisdiction'
+-[-].€rdfs[domain].€fibo_fnd_agr_ctr[Contract]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€cmns_rga[Jurisdiction]
+-[-].€skos[definition].'indicates the jurisdiction governing the contract, as agreed by all parties'
+-[-].€skos[editorialNote]."As modeled, this relationship combines two slightly different senses in which a Jurisdiction may be named in some Contract: the jurisdiction under whose laws the contract is deemed to be in force, and the jurisdiction under which the parties agree to submit in the event of any dispute resolution. ScopeNote: One thing to tease out is whether 'Dispute Resolution' and other forms of 'Governing Law' are one and the same thing or not. Dispute Resolution is uncontroversial, the question is whether there are other implications to Governing Law or if it's the same thing. For instance I may undertake to behave as though I were responsible to a particular authority i.e., a particular set of statutes."~X
+-[-].€cmns_av[explanatoryNote].'In a written contract this is generally identified, for example, as Governing Law, namely the jurisdiction in which any disputes arising from the contract are to be resolved.'
+€fibo_fnd_agr_ctr[hasLegalDescription].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dsg[hasDescription]
+-[-].€rdfs[label].'has legal description'
+-[-].€rdfs[domain].€fibo_fnd_agr_ctr[ContractualElement]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€xsd[string]
+-[-].€skos[definition].'provides the text, or a summary thereof, expressed in legal terms, of the contract provision, clause, or other element'
+€fibo_fnd_agr_ctr[hasMilestoneProvision].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_agr_ctr[hasContractualElement]
+-[-].€rdfs[label].'has milestone provision'
+-[-].€rdfs[domain].€fibo_fnd_agr_agr[Agreement]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€fibo_fnd_agr_ctr[ContractMilestone]
+-[-].€skos[definition].'refers to a requirement included in an agreement related to fulfillment as of some point in time in the lifetime of the contract'
+€fibo_fnd_agr_ctr[hasNonBindingTerm].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_agr_ctr[hasContractualElement]
+-[-].€rdfs[label].'has non-binding term'
+-[-].€rdfs[domain].€fibo_fnd_agr_agr[Agreement]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€fibo_fnd_agr_ctr[NonBindingTerm]
+-[-].€skos[definition].'refers to a term that is included in an agreement that is not considered legally binding'
+-[-].€cmns_av[explanatoryNote].'In other words, a breach of such terms in the future would not be considered to be a breach of the contract.'
+€fibo_fnd_agr_ctr[hasPrincipalParty].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€fibo_fnd_agr_ctr[hasContractParty], €cmns_pts[hasActor]}
+-[-].€rdfs[label].'has principal party'
+-[-].€rdfs[domain].€fibo_fnd_agr_ctr[Contract]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€fibo_fnd_agr_ctr[ContractPrincipal]
+-[-].€skos[definition].'identifies the main or principal party to a contract'
+€fibo_fnd_agr_ctr[hasTerm].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDuration]
+-[-].€rdfs[label].('has term'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€cmns_dt[Duration]
+-[-].€skos[definition].('indicates a fixed or limited period for which something, e.g., a contract, an investment, or an offer, lasts or is intended to last'.Langue.en)
+€fibo_fnd_agr_ctr[hasThirdParty].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasPartyRole]
+-[-].€rdfs[label].'has third party'
+-[-].€rdfs[domain].€fibo_fnd_agr_ctr[Contract]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€fibo_fnd_agr_ctr[ContractThirdParty]
+-[-].€skos[definition].'identifies a party which is not signatory to the party but has some role in the overall context defined by the contract.'
+€fibo_fnd_agr_ctr[isAssignable].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'is assignable'
+-[-].€rdfs[domain].€fibo_fnd_agr_ctr[Contract]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates whether the contract and the rights thereunder may be assigned by one of the signatories to some other party'
+-[-].€skos[editorialNote].'This is believed to be the basis on which transferable contracts such as financial securities and software licences may be bought and sold on some market, and also the basis on which a bilateral contract such as an over the counter derivative may be novated so that a new party becomes one of the parties. There are subtle distinctions between these three concepts which are not yet represented here.'~X
+-[-].€cmns_av[explanatoryNote].'An assignment (Latin cessio) is a term used with similar meanings in the law of contracts and in the law of real estate. In both instances, it encompasses the transfer of rights held by one party, the assignor, to another party, the assignee. The details of the assignment determines some additional rights and liabilities (or duties). Typically a third-party is involved in a contract with the assignor, and the contract is in effect transferred to the assignee.'~X
+€fibo_fnd_agr_ctr[isBeneficiaryOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[isAffectedBy]
+-[-].€rdfs[label].'is beneficiary of'
+-[-].€rdfs[domain].€fibo_fnd_agr_agr[Beneficiary]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€fibo_fnd_agr_agr[Agreement]
+-[-].€skos[definition].'specifies the agreement that a beneficiary is named in'
+€fibo_fnd_agr_ctr[isEvidenceFor].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is evidence for'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€owl[inverseOf].€fibo_fnd_agr_ctr[isEvidencedBy]
+-[-].€skos[definition].'corroborates'
+€fibo_fnd_agr_ctr[isEvidencedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is evidenced by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€owl[inverseOf].€fibo_fnd_agr_ctr[isEvidenceFor]
+-[-].€skos[definition].'is attested by'
+€fibo_fnd_agr_ctr[isNettingAutomatic].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].('is netting automatic'.Langue.en)
+-[-].€rdfs[domain].€fibo_fnd_agr_ctr[NettingProvision]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].('indicates whether netting takes place automatically under the scope of the agreement'.Langue.en)
+-[-].€skos[example].('Example text: "If on any date amounts would otherwise be payable:- (i) in the same currency; and (ii) in respect of the same Transaction, by each party to the other, then, on such date, each party\'s obligation to make payment of any such amount will be automatically satisfied and discharged and, if the aggregate amount that would otherwise have been payable by one party exceeds the aggregate amount that would otherwise have been payable by the other party, replaced by an obligation upon the party by whom the larger aggregate amount would have been payable to pay to the other party the excess of the larger aggregate amount over the smaller aggregate amount."'~X.Langue.en)
+€fibo_fnd_agr_ctr[isPrimaryContractFor].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_doc[isReferredToBy]
+-[-].€rdfs[label].'is primary contract for'
+-[-].€rdfs[domain].€fibo_fnd_agr_ctr[WrittenContract]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€fibo_fnd_agr_ctr[WrittenContract]
+-[-].€owl[inverseOf].€fibo_fnd_agr_ctr[isSubordinateTo]
+-[-].€skos[definition].'indicates any subordinate agreement, such as a collateral agreement'
+€fibo_fnd_agr_ctr[isQualifiedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cls[isCharacterizedBy]
+-[-].€rdfs[label].'is qualified by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€skos[definition].'indicates a constraint, limitation or refinement on something'
+€fibo_fnd_agr_ctr[isSubordinateTo].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_doc[refersTo]
+-[-].€rdfs[label].'is subordinate to'
+-[-].€rdfs[domain].€fibo_fnd_agr_ctr[WrittenContract]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€fibo_fnd_agr_ctr[WrittenContract]
+-[-].€skos[definition].'indicates the primary contract referenced by a subordinate agreement, such as a collateral agreement'
+-[-].€cmns_av[explanatoryNote].'This property may also be used as the basis for linking agreements based on priority, such as linking a second or junior lien to the primary lien on some collateral'
+€fibo_fnd_agr_ctr[qualifies].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cls[characterizes]
+-[-].€rdfs[label].'qualifies'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€owl[inverseOf].€fibo_fnd_agr_ctr[isQualifiedBy]
+-[-].€skos[definition].'limits, constrains or refines'
+€fibo_fnd_agr_ctr[supersedes].€rdf[type].{€owl[ObjectProperty], €owl[TransitiveProperty]}
+-[-].€rdfs[label].'supersedes'
+-[-].€rdfs[domain].€fibo_fnd_agr_ctr[Contract]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/'~V
+-[-].€rdfs[range].€fibo_fnd_agr_ctr[Contract]
+-[-].€skos[definition].'indicates a contract that was executed prior to and is replaced by this contract'

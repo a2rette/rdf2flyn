@@ -1,0 +1,325 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/
+
+$fibo_be_ge_cbj[€_Lie]=Site.Ontology.'fibo-be-ge-cbj'~T
+$fibo_be_ge_cbj[€_Lie]='fibo-be-ge-cbj'~T.Individual.{AntiguaAndBarbudaEntity, BahamianEntity, BarbadianEntity, BermudanEntity, CaymanIslandsEntity, CubanEntity, DominicaEntity, DominicanRepublicEntity, GovernmentOfAntiguaAndBarbuda, GovernmentOfBarbados, GovernmentOfBermuda, GovernmentOfGrenada, GovernmentOfJamaica, GovernmentOfSaintLucia, GovernmentOfSaintVincentAndTheGrenadines, GovernmentOfTheCaymanIslands, GovernmentOfTheCommonwealthOfDominica, GovernmentOfTheCommonwealthOfTheBahamas, GovernmentOfTheDominicanRepublic, GovernmentOfTheFederationOfSaintChristopherAndNevis, GovernmentOfTheRepublicOfCuba, GovernmentOfTheRepublicOfHaiti, GovernmentOfTheRepublicOfTrinidadAndTobago, GrenadianEntity, HaitianEntity, JamaicanEntity, JurisdictionOfAntiguaAndBarbuda, JurisdictionOfBarbados, JurisdictionOfBermuda, JurisdictionOfCuba, JurisdictionOfDominica, JurisdictionOfGrenada, JurisdictionOfHaiti, JurisdictionOfJamaica, JurisdictionOfSaintLucia, JurisdictionOfSaintVincentAndTheGrenadines, JurisdictionOfTheCaymanIslands, JurisdictionOfTheCommonwealthOfTheBahamas, JurisdictionOfTheDominicanRepublic, JurisdictionOfTheFederationOfSaintChristopherAndNevis, JurisdictionOfTheRepublicOfTrinidadAndTobago, SaintKittsAndNevisEntity, SaintLucianEntity, SaintVincentianEntity, TrinidadianAndTobagonianEntity}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-ge-cbj'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Caribbean Government Entities and Jurisdictions Ontology'
+-.€dcterms[abstract].'This ontology provides the set of basic government-level entities and jurisdictions for independent countries and British Commonwealth regional sovereignties identified as part of the Caribbean in the U.N. M49 classification.'
+-.€dcterms[license]."Copyright (c) 2020-2025 EDM Council, Inc.
+Copyright (c) 2020-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-.€skos[changeNote].{'The http://www.omg.org/spec/EDMC-FIBO/BE/20200701/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to correct the ontology prefix and address language-specific diacritical marks.'~X, 'The http://www.omg.org/spec/EDMC-FIBO/BE/20210201/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to correct spelling issues.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X}
+-.€skos[scopeNote].'The initial version of this ontology reflects the highest national or regional level (for British Commonwealth members) only.'
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 EDM Council, Inc.', 'Copyright (c) 2020-2025 Object Management Group, Inc.'}
+€fibo_be_ge_cbj[AntiguaAndBarbudaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Antigua and Barbuda entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that consists of two major islands, Antigua and Barbuda (separated by 39 miles), and a number of smaller islands in the middle of the Leeward Islands, that is part of the Lesser Antilles'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[AntiguaAndBarbuda]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_cbj[GovernmentOfAntiguaAndBarbuda]
+€fibo_be_ge_cbj[BahamianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Bahamian entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is The Bahamas'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[Bahamas]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_cbj[GovernmentOfTheCommonwealthOfTheBahamas]
+€fibo_be_ge_cbj[BarbadianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Barbadian entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Barbados'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[Barbados]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_cbj[GovernmentOfBarbados]
+€fibo_be_ge_cbj[BermudanEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'Bermudan entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'regional sovereignty and polity that is Bermuda'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[Bermuda]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_cbj[GovernmentOfBermuda]
+€fibo_be_ge_cbj[CaymanIslandsEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'Cayman Islands entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'regional sovereignty and polity that is the Cayman Islands'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[CaymanIslands]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_cbj[GovernmentOfTheCaymanIslands]
+€fibo_be_ge_cbj[CubanEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Cuban entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Cuba'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Cuba]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_cbj[GovernmentOfTheRepublicOfCuba]
+€fibo_be_ge_cbj[DominicaEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Dominica entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'soverign state and polity that is Dominica'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Dominica]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_cbj[GovernmentOfTheCommonwealthOfDominica]
+€fibo_be_ge_cbj[DominicanRepublicEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Dominican Republic entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'soverign state and polity that is the Dominican Republic'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[DominicanRepublic]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_cbj[GovernmentOfTheDominicanRepublic]
+€fibo_be_ge_cbj[GovernmentOfAntiguaAndBarbuda].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].('Government of Antigua and Barbuda'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary parliamentary constitutional monarchy, with the queen (Elizabeth II) as head of state represented locally by a governor-general'
+-[-].€cmns_rga[governs].€lcc_3166_1[AntiguaAndBarbuda]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_cbj[JurisdictionOfAntiguaAndBarbuda]
+€fibo_be_ge_cbj[GovernmentOfBarbados].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].('Government of Barbados'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary parliamentary constitutional monarchy, modeled on the British Westminster system, with the Queen of Barbados (Elizabeth II) as head of state, represented locally by a governor-general'
+-[-].€cmns_rga[governs].€lcc_3166_1[Barbados]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_cbj[JurisdictionOfBarbados]
+€fibo_be_ge_cbj[GovernmentOfBermuda].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].('Government of Bermuda'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.gov.bm/'~V
+-[-].€skos[definition].'parliamentary representative democratic dependency and a British island territory in the North Atlantic Ocean'
+-[-].€cmns_rga[governs].€lcc_3166_1[Bermuda]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_cbj[JurisdictionOfBermuda]
+€fibo_be_ge_cbj[GovernmentOfGrenada].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].('Government of Grenada'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary two-party parliamentary constitutional monarchy that is a Commonwealth realm with Queen Elizabeth II as head of state, represented locally by a governor-general, located in the West Indies in the Caribbean Sea at the southern end of the Grenadines island chain'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Grenada]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_cbj[JurisdictionOfGrenada]
+€fibo_be_ge_cbj[GovernmentOfJamaica].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].('Government of Jamaica'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'parliamentary constitutional monarchy with legislative power vested in the bicameral Parliament of Jamaica, consisting of an appointed Senate and a directly elected House of Representatives, and an independent member of the British Commonwealth, situated in the Caribbean Sea'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Jamaica]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_cbj[JurisdictionOfJamaica]
+€fibo_be_ge_cbj[GovernmentOfSaintLucia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].('Government of Saint Lucia'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary parliamentary constitutional monarchy that is a Commonwealth realm with Queen Elizabeth II as head of state, represented locally by a governor-general, located in the West Indies in the eastern Caribbean Sea on the boundary with the Atlantic Ocean'
+-[-].€cmns_rga[governs].€lcc_3166_1[SaintLucia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_cbj[JurisdictionOfSaintLucia]
+€fibo_be_ge_cbj[GovernmentOfSaintVincentAndTheGrenadines].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].('Government of Saint Vincent and the Grenadines'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary parliamentary constitutional monarchy, with the Queen of Saint Vincent and the Grenadines (Elizabeth II) as head of state represented locally by a governor-general, an Anglo-Caribbean country of several islands in the Lesser Antilles island arc, in the southeast Windward Islands, which lies in the West Indies at the southern end of the eastern border of the Caribbean Sea where the latter meets the Atlantic Ocean'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[SaintVincentAndTheGrenadines]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_cbj[JurisdictionOfSaintVincentAndTheGrenadines]
+€fibo_be_ge_cbj[GovernmentOfTheCaymanIslands].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].('Government of the Cayman Islands'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.gov.ky/'~V
+-[-].€skos[definition].'parliamentary democracy with judicial, executive and legislative branches, and a British Overseas Territory, encompassing 3 islands in the western Caribbean Sea'
+-[-].€cmns_rga[governs].€lcc_3166_1[CaymanIslands]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_cbj[JurisdictionOfTheCaymanIslands]
+€fibo_be_ge_cbj[GovernmentOfTheCommonwealthOfDominica].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].('Government of the Commonwealth of Dominica'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary parliamentary democracy that is an independent republic and member of the Commonwealth of Nations, one of few republics in the Caribbean'
+-[-].€cmns_rga[governs].€lcc_3166_1[Dominica]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_cbj[JurisdictionOfDominica]
+€fibo_be_ge_cbj[GovernmentOfTheCommonwealthOfTheBahamas].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].('Government of the Commonwealth of the Bahamas'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'parliamentary constitutional monarchy, with the queen of the Bahamas (Elizabeth II) as head of state represented locally by a governor-general'
+-[-].€cmns_rga[governs].€lcc_3166_1[Bahamas]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_cbj[JurisdictionOfTheCommonwealthOfTheBahamas]
+€fibo_be_ge_cbj[GovernmentOfTheDominicanRepublic].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].('Government of the the Dominican Republic'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary presidential republic that occupies the eastern five-eighths of the island of Hispaniola in the Greater Antilles archipelago, which it shares with Haiti'
+-[-].€cmns_rga[governs].€lcc_3166_1[DominicanRepublic]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_cbj[JurisdictionOfTheDominicanRepublic]
+€fibo_be_ge_cbj[GovernmentOfTheFederationOfSaintChristopherAndNevis].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].('Government of the Federation of Saint Christopher and Nevis'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'federal parliamentary constitutional monarchy that is a Commonwealth realm with the Queen of Saint Christopher and Nevis (Queen Elizabeth II) as head of state, represented locally by a governor-general, located in the Leeward Islands chain of the Lesser Antilles'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[SaintKittsAndNevis]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_cbj[JurisdictionOfTheFederationOfSaintChristopherAndNevis]
+€fibo_be_ge_cbj[GovernmentOfTheRepublicOfCuba].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Gobierno de la República de Cuba'.Langue.es), ('Government of the Republic of Cuba'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.presidencia.gob.cu/en/government/'~V
+-[-].€skos[definition].'unitary Marxist-Leninist, one party socialist republic that includes the island of Cuba as well as Isla de la Juventud and several minor archipelagos'
+-[-].€cmns_rga[governs].€lcc_3166_1[Cuba]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_cbj[JurisdictionOfCuba]
+€fibo_be_ge_cbj[GovernmentOfTheRepublicOfHaiti].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{("Gouvernement de la République d'Haïti".Langue.fr), ('Government of the Republic of Haiti'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary semi-presidential republic located on the island of Hispaniola in the Greater Antilles archipelago'
+-[-].€cmns_rga[governs].€lcc_3166_1[Haiti]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_cbj[JurisdictionOfHaiti]
+€fibo_be_ge_cbj[GovernmentOfTheRepublicOfTrinidadAndTobago].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].('Government of the Republic of Trinidad and Tobago'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary parliamentary constitutional republic with a two-party system and a bicameral parliamentary system based on the Westminster System, that is the southernmost island country in the Caribbean'
+-[-].€cmns_rga[governs].€lcc_3166_1[TrinidadAndTobago]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_cbj[JurisdictionOfTheRepublicOfTrinidadAndTobago]
+€fibo_be_ge_cbj[GrenadianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Grenadian entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'soverign state and polity that is Grenada'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[Grenada]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_cbj[GovernmentOfGrenada]
+€fibo_be_ge_cbj[HaitianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Haitian entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'soverign state and polity that is Haiti'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Haiti]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_cbj[GovernmentOfTheRepublicOfHaiti]
+€fibo_be_ge_cbj[JamaicanEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Jamaican entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'soverign state and polity that is Jamaica'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[Jamaica]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_cbj[GovernmentOfJamaica]
+€fibo_be_ge_cbj[JurisdictionOfAntiguaAndBarbuda].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Antigua and Barbuda'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the Eastern Caribbean Supreme Court (based in Saint Lucia; one judge of the Supreme Court is a resident of the islands and presides over the High Court of Justice, including the Judicial Committee of the Privy Council (JCPC), which is the highest court of appeal for certain British territories, some Commonwealth countries and a few UK bodies'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[AntiguaAndBarbuda]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_cbj[GovernmentOfAntiguaAndBarbuda]
+€fibo_be_ge_cbj[JurisdictionOfBarbados].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Barbados'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition]."jurisdiction of the judiciary of Barbados, an independent branch of the Barbadian government, subject only to the Barbadian Constitution, including the Magistrates' Court, Supreme Court, and Caribbean Court of Justice"
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Barbados]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_cbj[GovernmentOfBarbados]
+€fibo_be_ge_cbj[JurisdictionOfBermuda].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Bermuda'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition]."jurisdiction of the judiciary of Bermuda, including the Magistrates' Court, Supreme Court, Court of Appeal, and Judicial Committee of the Privy Council (JCPC), which is the highest court of appeal for certain British territories, some Commonwealth countries and a few UK bodies"~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Bermuda]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_cbj[GovernmentOfBermuda]
+€fibo_be_ge_cbj[JurisdictionOfCuba].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{('jurisdicción de la República de Cuba'.Langue.es), ('jurisdiction of Cuba'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of the Republic of Cuba, including the system of courts that interprets and applies the law in Cuba'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Cuba]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_cbj[GovernmentOfTheRepublicOfCuba]
+€fibo_be_ge_cbj[JurisdictionOfDominica].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Dominica'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of the Commonwealth of Dominica, which is a member of the International Criminal Court, with a Bilateral Immunity Agreement of protection with the US military, as covered under Article 98'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Dominica]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_cbj[GovernmentOfTheCommonwealthOfDominica]
+€fibo_be_ge_cbj[JurisdictionOfGrenada].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Grenada'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Grenada, which is part of the Eastern Caribbean States Supreme Court with an associate judge residing in Grenada'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Grenada]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_cbj[GovernmentOfGrenada]
+€fibo_be_ge_cbj[JurisdictionOfHaiti].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].{("juridiction de la République d'Haïti".Langue.fr), ('jurisdiction of Haiti'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Haiti, whose highest court is the Cour de Cassation, assisted by local and civil courts at a communal level'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Haiti]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_cbj[GovernmentOfTheRepublicOfHaiti]
+€fibo_be_ge_cbj[JurisdictionOfJamaica].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Jamaica'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'the jurisdiction of the judiciary of Jamaica, a system based on English common law and local statutes, including the Judicial Committee of the Privy Council (JCPC), which is the highest court of appeal for certain British territories, some Commonwealth countries and a few UK bodies'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Jamaica]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_cbj[GovernmentOfJamaica]
+€fibo_be_ge_cbj[JurisdictionOfSaintLucia].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Saint Lucia'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Saint Lucia, a mixed judicial system based on on both the civil law and English common law'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[SaintLucia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_cbj[GovernmentOfSaintLucia]
+€fibo_be_ge_cbj[JurisdictionOfSaintVincentAndTheGrenadines].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Federation of Saint Vincent and the Grenadines'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Saint Vincent and the Grenadines, which is divided into district courts, the Eastern Caribbean Supreme Court and the Privy Council in London being the court of last resort'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[SaintVincentAndTheGrenadines]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_cbj[GovernmentOfSaintVincentAndTheGrenadines]
+€fibo_be_ge_cbj[JurisdictionOfTheCaymanIslands].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Cayman Islands'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of the Cayman Islands, a four-tiered judicial system is based on English common law, colonial and local statutes, including the Judicial Committee of the Privy Council (JCPC), which is the highest court of appeal for certain British territories, some Commonwealth countries and a few UK bodies'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[CaymanIslands]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_cbj[GovernmentOfTheCaymanIslands]
+€fibo_be_ge_cbj[JurisdictionOfTheCommonwealthOfTheBahamas].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Commonwealth of the Bahamas'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of the Bahamas, a judicial system based on English common law and local statutes, including the Judicial Committee of the Privy Council (JCPC), which is the highest court of appeal for certain British territories, some Commonwealth countries and a few UK bodies, and which considered a safe jurisdiction as an International Financial Center (IFC), with a legal framework that is in compliance with the standards set by Organization for Economic Cooperation and Development (OECD)'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Bahamas]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_cbj[GovernmentOfTheCommonwealthOfTheBahamas]
+€fibo_be_ge_cbj[JurisdictionOfTheDominicanRepublic].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Dominican Republic'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of the Dominican Republic, whose highest court is the Supreme Court of Justice, composed of 16 judges appointed by the National Council of Magistrates, an entity created by the constitutional reform of 1994 to ensure the independence of the Judicial Branch'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[DominicanRepublic]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_cbj[GovernmentOfTheDominicanRepublic]
+€fibo_be_ge_cbj[JurisdictionOfTheFederationOfSaintChristopherAndNevis].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Federation of Saint Christopher and Nevis'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Saint Kitts and Nevis, a mixed judicial system based on on both the civil law and English common law'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[SaintKittsAndNevis]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_cbj[GovernmentOfTheFederationOfSaintChristopherAndNevis]
+€fibo_be_ge_cbj[JurisdictionOfTheRepublicOfTrinidadAndTobago].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Republic of Trinidad and Tobago'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Trinidad and Tobago, a hierarchical system comprising a Supreme Court of Judicature, a Magistracy and a Family Court, with final appeal on some matters decided by the Judicial Committee of the Privy Council (JCPC)'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[TrinidadAndTobago]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_cbj[GovernmentOfTheRepublicOfTrinidadAndTobago]
+€fibo_be_ge_cbj[SaintKittsAndNevisEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Saint Kitts and Nevis entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'soverign state and polity that is the Federation of Saint Christopher and Nevis'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[SaintKittsAndNevis]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_cbj[GovernmentOfTheFederationOfSaintChristopherAndNevis]
+€fibo_be_ge_cbj[SaintLucianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Saint Lucian entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'soverign state and polity that is Saint Lucia'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[SaintLucia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_cbj[GovernmentOfSaintLucia]
+€fibo_be_ge_cbj[SaintVincentianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Saint Vincentian entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'soverign state and polity that is Saint Vincent and the Grenadines (or simply Saint Vincent)'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[SaintVincentAndTheGrenadines]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_cbj[GovernmentOfSaintVincentAndTheGrenadines]
+€fibo_be_ge_cbj[TrinidadianAndTobagonianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Trinidadian and Tobagonian entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'soverign state and polity that is the Republic of Trinidad and Tobago'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[TrinidadAndTobago]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_cbj[GovernmentOfTheRepublicOfTrinidadAndTobago]

@@ -1,0 +1,232 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/
+
+$fibo_ind_ind_ind[€_Lie]=Site.Ontology.'fibo-ind-ind-ind'~T
+$fibo_ind_ind_ind[€_Lie]='fibo-ind-ind-ind'~T.Class.{DailyAverageMarketRate, EndOfDayMarketRate, HistoricalPriceVolatility, HistoricalVolatility, ImpliedPriceVolatility, ImpliedVolatility, MarketRate, MarketSpread, PriceStructure, PriceVolatility, QuotedPrice, TermStructure, Volatility}
+$fibo_ind_ind_ind[€_Lie]='fibo-ind-ind-ind'~T.Property.{hasQuotationDate, hasQuotationDateTime, isVolatilityOf}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='fibo-fnd-utl-alx'~T.$type~T.$nom~T, $fibo_fnd_utl_alx[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-fnd-dt-fd'~T.$type~T.$nom~T, $fibo_fnd_dt_fd[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-ind-ind-ind'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Indicators Ontology'
+-.€dcterms[abstract].'This ontology provides the concepts common to all market rates, indices and indicators; that is concepts descriptive of the numeric parameters themselves. These are modeled independently of the values they may take over time.'
+-.€dcterms[license]."Copyright (c) 2013-2025 EDM Council, Inc.
+Copyright (c) 2013-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Organizations/FormalOrganizations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/Analytics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/Indicators/Indicators/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators.rdf version of the ontology was modified to eliminate deprecations that are more than 6 months old and to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators.rdf version of the ontology was modified to replace hasConstituent with hasMember for better semantic consistency (FND-396).', "The https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators.rdf version of this ontology was modified per the FIBO 2.0 RFC, namely, to integrate concepts recently added to the FND domain including Rate, ExchangeRate, InterestRate and StructuredCollection and revise definitions of TermStructure and Volatility to better support concepts such as yield curves and analysis of market rates generally.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators.rdf version of this ontology was modified per the issue resolutions identified in the FIBO IND 1.0 FTF 1 report.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators.rdf version of this ontology was modified to a restriction on isValueOf to MarketRate and eliminate its dependence on PublishedFinancialInformation, and to revise the definition of market rate, daily average market rate, and end of day market rate.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators.rdf version of this ontology was modified to add definitions for historical and implied volatility, and differentiate price volatility accordingly.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators.rdf version of this ontology was modified to eliminate a redundant superclass declaration on MarketSpread, introduced by refactoring of FND analytics.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators.rdf version of this ontology was modified to eliminate deprecated elements.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators.rdf version of this ontology was modified to extend the definition of price structure to include a synonym of price history and state that it is intended to be used for any sort of analysis of historic prices.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators.rdf version of this ontology was modified to integrate the composite date value and reflect migration of statistical measures to Analytics.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators.rdf version of this ontology was modified to loosen the nature of a price in a price structure to include any price, not limited to a quoted price from a specific source, to allow for calculated prices to be included in the structure and to deprecate redundant terms including financial information publisher, and published financial information.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators.rdf version of this ontology was modified to reflect the move of dated collection from arrangements to financial dates.', "The https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2014-2025 EDM Council, Inc.', 'Copyright (c) 2014-2025 Object Management Group, Inc.'}
+€fibo_ind_ind_ind[DailyAverageMarketRate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ind_ind[MarketRate]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_ind_ind_ind[hasQuotationDateTime],
+	€owl[onDataRange].€cmns_dt[CombinedDateTime],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_ind_ind_ind[DailyAverageMarketRate].€rdfs[label].'daily average market rate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/'~V
+-[-].€skos[definition].'overall level of a given rate, calculated as the sum of some selected observed values of the rates for a particular reference rate, foreign exchange rate, lending rate, or other market rate divided by the number of samples collected over the course of a twenty-four (24) hour period for a specific date'~X
+-[-].€cmns_av[adaptedFrom].'http://www.investopedia.com/terms/m/marketaverage.asp'~V
+€fibo_ind_ind_ind[EndOfDayMarketRate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ind_ind[MarketRate]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_ind_ind_ind[hasQuotationDateTime],
+	€owl[onDataRange].€cmns_dt[CombinedDateTime],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_ind_ind_ind[EndOfDayMarketRate].€rdfs[label].'end-of-day market rate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/'~V
+-[-].€skos[definition].'value of a given market rate of the end of the business day for a specific date'
+€fibo_ind_ind_ind[HistoricalPriceVolatility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_ind_ind_ind[HistoricalVolatility], €fibo_ind_ind_ind[PriceVolatility]}
+-[-].€rdfs[label].'historical price volatility'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/'~V
+-[-].€skos[definition].'historical volatility measure of past trading ranges of prices of underlying securities and indexes'
+-[-].€cmns_av[explanatoryNote].'Calculations for historical volatility are generally based on the change from one closing price to the next.'
+€fibo_ind_ind_ind[HistoricalVolatility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ind_ind[Volatility]
+-[-].€rdfs[label].'historical volatility'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/'~V
+-[-].€skos[definition].'measure of volatility that uses actual values for pricing, rates, and other measurements calculated over some prior period'
+-[-].€cmns_av[synonym].'realized volatility'
+€fibo_ind_ind_ind[ImpliedPriceVolatility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_ind_ind_ind[ImpliedVolatility], €fibo_ind_ind_ind[PriceVolatility]}
+-[-].€rdfs[label].'implied price volatility'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/'~V
+-[-].€skos[definition].'measure of volatility that represents the expected fluctuations of an underlying stock or index over a specific time frame'
+€fibo_ind_ind_ind[ImpliedVolatility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ind_ind[Volatility]
+-[-].€rdfs[label].'implied volatility'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/'~V
+-[-].€skos[definition].'measure of volatility that is a forward-looking metric used to calculate probability'
+-[-].€cmns_av[synonym].'projected volatility'
+€fibo_ind_ind_ind[MarketRate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[Ratio]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[isValueOf],
+	€owl[onClass].€fibo_fnd_utl_alx[ScopedMeasure],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_ind_ind_ind[MarketRate].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_ind_ind_ind[hasQuotationDateTime],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€cmns_dt[CombinedDateTime]
+	})
+€fibo_ind_ind_ind[MarketRate].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_acc_cur[hasRateValue],
+	€owl[onDataRange].€xsd[decimal],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_ind_ind_ind[MarketRate].€rdfs[label].'market rate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/'~V
+-[-].€skos[definition].'value of a rate established in the marketplace for a set of instruments or that describes the economic climate for an industry and/or political region (e.g., SOFR, Prime)'
+-[-].€skos[example]."Financial market rates include, but are not limited to reference rates, foreign exchange rates, lending rates, bankers' acceptance rates, and so forth."
+-[-].€skos[scopeNote].{"Market rates include but may not be limited to the following:
+	(1) Index: Statistical composite that measures changes in the economy or in financial markets, often expressed in percentage changes from a base year or from the previous month
+	(2) Money Rate: Benchmark or guideline for interest rates determined by central banks or economical climate as a whole
+	(3) Bankers' Acceptance Rate: Benchmark reflecting market fluctuations of Bankers' Acceptance issued instruments
+	(4) Commercial Paper Rate: Benchmark reflecting market fluctuations of Commercial Paper issued instruments
+	(5) Certificate of Deposit Rate: Benchmark reflecting market fluctuations of Certificate of Deposit issued instruments
+	(6) Interbank Rate
+	(7) Prime
+	(8) Time Deposit Rate: Benchmark reflecting market fluctuations of Deposit/Redeposit issued instruments"~X, 'known collectively (in the CFI Standard) as referential instruments'}
+€fibo_ind_ind_ind[MarketSpread].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_utl_alx[ScopedMeasure]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasArgument],
+	€owl[onClass].€fibo_ind_ind_ind[MarketRate],
+	€owl[qualifiedCardinality].'2'~E
+	})
+€fibo_ind_ind_ind[MarketSpread].€rdfs[label].'market spread'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/'~V
+-[-].€skos[definition].'statistical measure providing the difference (or spread) between two market rates'
+€fibo_ind_ind_ind[PriceStructure].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_fd[DatedStructuredCollection]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[MonetaryPrice]
+	})
+€fibo_ind_ind_ind[PriceStructure].€rdfs[label].'price structure'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/'~V
+-[-].€skos[definition].'structured collection of prices, such as market prices for some index or security, such that volatility or other analyses may be performed over the structure'
+-[-].€cmns_av[explanatoryNote].'Historical prices are needed not only for various statistical analyses but for determining best prices for certain kinds of options, for example. Note that prices may be quoted or calculated.'
+-[-].€cmns_av[synonym].'price history'
+€fibo_ind_ind_ind[PriceVolatility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ind_ind[Volatility]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasArgument],
+	€owl[someValuesFrom].€fibo_ind_ind_ind[PriceStructure]
+	})
+€fibo_ind_ind_ind[PriceVolatility].€rdfs[label].'price volatility'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/'~V
+-[-].€skos[definition].'statistical measure of the rate of change in pricing for a given security or market index'
+-[-].€skos[editorialNote].'Volatility is modeled here using a structured collection, comprised of a series of individual prices of something (a security, index, etc., typically quoted prices), dates, and the source for those prices for some overall period of time'
+-[-].€cmns_av[explanatoryNote]."Volatility can be determined using the standard deviation or variance among prices for the security or market index over some period of time. For a specific security, volatility may measure the amount and frequency in rapid price fluctuation. It is computed as the annualized standard deviation of the percentage change in a security's daily price."~X
+€fibo_ind_ind_ind[QuotedPrice].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_acc_cur[MonetaryPrice]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_ind_ind_ind[hasQuotationDateTime],
+	€owl[onDataRange].€cmns_dt[CombinedDateTime],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_ind_ind_ind[QuotedPrice].€rdfs[label].'quoted price'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/'~V
+-[-].€skos[definition].'a monetary price quoted by some publisher on a given date'
+€fibo_ind_ind_ind[TermStructure].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_fd[DatedStructuredCollection]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_ind_ind_ind[MarketRate]
+	})
+€fibo_ind_ind_ind[TermStructure].€rdfs[label].'term structure'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/'~V
+-[-].€skos[definition].'structured collection of rates, such as interest rates, or bond yields with different terms to maturity, such that a yield curve may be constructed for the structure'
+-[-].€cmns_av[explanatoryNote].'Term structure refers to a set of discrete points; elements are ordered by time. Restrictions on the rate (see above) and a point in time, paired together, and then ordered in a structured collection is how this should ultimately be modeled. Then the concept of yield curve would be a child of term structure, for calculation of net present value, for example. Term structures consist of two or more observed or projected values, typically related to debt instruments or interest rates. assessment of monetary policy conditions, and so forth.'~X
+€fibo_ind_ind_ind[Volatility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_utl_alx[Dispersion]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_fnd_utl_alx[Variance], €fibo_fnd_utl_alx[StandardDeviation]}
+	})
+€fibo_ind_ind_ind[Volatility].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[hasDatePeriod],
+	€owl[someValuesFrom].€cmns_dt[DatePeriod]
+	})
+€fibo_ind_ind_ind[Volatility].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasArgument],
+	€owl[someValuesFrom].€fibo_fnd_dt_fd[DatedStructuredCollection]
+	})
+€fibo_ind_ind_ind[Volatility].€rdfs[label].'volatility'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/'~V
+-[-].€skos[definition].'statistical measure of the dispersion around the average of some random variable over some period of time'
+€fibo_ind_ind_ind[hasQuotationDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDate]
+-[-].€rdfs[label].'has quotation date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/'~V
+-[-].€rdfs[range].€cmns_dt[Date]
+-[-].€skos[definition].'indicates the quotation date for a given market rate or indicator'
+-[-].€cmns_av[explanatoryNote].'Typically this property reflects a daily average or end of day quote.'
+-[-].€cmns_av[usageNote].'Note that this property requires a reified date value, if used.'
+€fibo_ind_ind_ind[hasQuotationDateTime].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasObservedDateTime]
+-[-].€rdfs[label].'has quotation date and time'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/'~V
+-[-].€rdfs[range].€cmns_dt[CombinedDateTime]
+-[-].€skos[definition].'indicates a quotation date and possibly a time for a given market rate, interest rate, indicator, or other quoted pricing information'
+€fibo_ind_ind_ind[isVolatilityOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cxtdsg[appliesTo]
+-[-].€rdfs[label].'is volatility of'
+-[-].€rdfs[domain].€fibo_ind_ind_ind[Volatility]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/'~V
+-[-].€skos[definition].'indicates something to which the volatility measure applies and of which it is a measure'

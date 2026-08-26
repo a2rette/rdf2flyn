@@ -1,0 +1,238 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/
+
+$fibo_be_ptr_ptr[€_Lie]=Site.Ontology.'fibo-be-ptr-ptr'~T
+$fibo_be_ptr_ptr[€_Lie]='fibo-be-ptr-ptr'~T.Class.{GeneralPartner, GeneralPartnership, LimitedLiabilityLimitedPartnership, LimitedLiabilityPartnership, LimitedPartner, LimitedPartnership, Partner, Partnership, PartnershipAgreement}
+$fibo_be_ptr_ptr[€_Lie]='fibo-be-ptr-ptr'~T.Property.{hasGeneralPartner, hasLimitedPartner, isGeneralPartnerOf, isLimitedPartnerOf}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-be-oac-cpty'~T.$type~T.$nom~T, $fibo_be_oac_cpty[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-fnd-law-lcap'~T.$type~T.$nom~T, $fibo_fnd_law_lcap[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-be-oac-opty'~T.$type~T.$nom~T, $fibo_be_oac_opty[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='fibo-be-le-lp'~T.$type~T.$nom~T, $fibo_be_le_lp[€nom]=€id}
+{$id='fibo-fnd-gao-obj'~T.$type~T.$nom~T, $fibo_fnd_gao_obj[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='fibo-be-le-fbo'~T.$type~T.$nom~T, $fibo_be_le_fbo[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-ptr-ptr'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Partnerships Ontology'
+-.€dcterms[abstract].'This ontology defines partnerships and related concepts. The concepts distinguish general from limited partners, as well as the types of equity that they hold. Included are abstract definitions of partnership types based on whether they have general, limited or both kinds of partners. Both legally incorporated and non incorporated forms of partnerships are covered.'~X
+-.€dcterms[license]."Copyright (c) 2013-2025 EDM Council, Inc.
+Copyright (c) 2013-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/FormalBusinessOrganizations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/LegalPersons/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/ControlParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/OwnershipParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/GoalsAndObjectives/Objectives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Law/LegalCapacity/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/Partnerships/Partnerships/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', "The https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", "The https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships.rdf version of this ontology was modified per the FIBO 2.0 RFC to reference shareholders' equity vs. stockholders' equity and correct a number of restrictions.", 'The https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships.rdf version of this ontology was modified per the issue resolutions identified in the FIBO BE 1.0 FTF report.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships.rdf version of this ontology was modified to address text formatting hygiene issues.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships.rdf version of this ontology was modified to eliminate deprecated elements.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships.rdf version of this ontology was modified to eliminate duplication with concepts in LCC.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships.rdf version of this ontology was modified to fix spelling errors.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships.rdf version of this ontology was modified to reflect the move of OrganizationMember from Parties to Organizations in FND.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships.rdf version of this ontology was modified to reflect the move of hasObjective to FND to enable higher level reuse.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships.rdf version of this ontology was modified to simplify / merge the legal person and formal organization class hierarchies.', "The https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships.rdf version of this ontology was restructured to simplify the overall structure of partnerships, eliminate kinds of partnerships that do not exist, simplify the concept of a partnership agreement, loosen or eliminate restrictions as appropriate, add common forms of partnership that were missing, and revise definitions to be ISO 704 compliant.'~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2013-2025 EDM Council, Inc.', 'Copyright (c) 2013-2025 Object Management Group, Inc.'}
+€fibo_be_ptr_ptr[GeneralPartner].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_oac_cpty[DeJureControllingInterestParty], €fibo_be_ptr_ptr[Partner]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_fnd_law_lcap[hasCapacity],
+		€owl[someValuesFrom].€fibo_fnd_law_lcap[LiabilityCapacity]
+		})
+	})
+€fibo_be_ptr_ptr[GeneralPartner].€rdfs[label].'general partner'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/'~V
+-[-].€skos[definition].'partner and part-owner that is responsible for managing the day to day operations of the partnership and that may be jointly and severally liable for the obligations of the partnership'
+-[-].€cmns_av[explanatoryNote].'Note that although typically a general partner is a person, in the context of certain funds, such as private equity, a general partner may be a firm that manages the fund.'
+€fibo_be_ptr_ptr[GeneralPartnership].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ptr_ptr[Partnership]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_ptr_ptr[hasGeneralPartner],
+	€owl[someValuesFrom].€fibo_be_ptr_ptr[GeneralPartner]
+	})
+€fibo_be_ptr_ptr[GeneralPartnership].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[playsRole],
+		€owl[onClass].€fibo_be_ptr_ptr[GeneralPartner],
+		€owl[minQualifiedCardinality].'2'~E
+		})
+	})
+€fibo_be_ptr_ptr[GeneralPartnership].€rdfs[label].'general partnership'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/'~V
+-[-].€skos[definition].'partnership that has at least two general partners that agree to share in all assets, profits, and financial and legal liabilities of the business'
+-[-].€cmns_av[abbreviation].'GP'
+-[-].€cmns_av[explanatoryNote].'General partnerships are the most basic and common form of partnership world-wide.'
+€fibo_be_ptr_ptr[LimitedLiabilityLimitedPartnership].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ptr_ptr[LimitedPartnership]
+-[-].€rdfs[label].'limited liability limited partnership'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/'~V
+-[-].€skos[definition].'limited partnership that consists of one or more general partners who are liable for the obligations of the entity as well as one or more protected limited liability partners'
+-[-].€cmns_av[abbreviation].'LLLP'
+-[-].€cmns_av[explanatoryNote]."The primary difference between an LLLP and more traditional limited partnership is that an LLLP allows liability transfer from the general partner's (to external insurer) for debts and obligations of the limited partnership. Typically, general partners manage the LLLP, while the limited partners' interest is primarily for investment purposes."~X
+€fibo_be_ptr_ptr[LimitedLiabilityPartnership].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ptr_ptr[Partnership]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_ptr_ptr[hasGeneralPartner],
+	€owl[someValuesFrom].€fibo_be_ptr_ptr[GeneralPartner]
+	})
+€fibo_be_ptr_ptr[LimitedLiabilityPartnership].€rdfs[label].'limited liability partnership'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/'~V
+-[-].€owl[disjointWith].€fibo_be_ptr_ptr[LimitedPartnership]
+-[-].€skos[definition].'partnership that has general partners but provides its individual partners some level of protection against personal liability for certain partnership liabilities'
+-[-].€skos[example].{'Law firms, accountancies, wealth managers, professional medical groups, and other professional consultancies often take the form of a limited liability partnership.', 'One example of a limited liability partnership is that of an incorporated limited partnership (ILP) in Australia.'}
+-[-].€cmns_av[abbreviation].'LLP'
+-[-].€cmns_av[explanatoryNote].'LLPs are a flexible legal and tax entity that allows partners to benefit from economies of scale by working together while also reducing their liability for the actions of other partners.'
+€fibo_be_ptr_ptr[LimitedPartner].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ptr_ptr[Partner]
+-[-].€rdfs[label].'limited partner'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/'~V
+-[-].€owl[disjointWith].€fibo_be_ptr_ptr[GeneralPartner]
+-[-].€skos[definition].'partner whose liabilities are limited to the extent of their investment or guarantees and that has no involvement in the day to day operations of the partnership'
+€fibo_be_ptr_ptr[LimitedPartnership].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ptr_ptr[Partnership]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_ptr_ptr[hasGeneralPartner],
+	€owl[someValuesFrom].€fibo_be_ptr_ptr[GeneralPartner]
+	})
+€fibo_be_ptr_ptr[LimitedPartnership].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_ptr_ptr[hasLimitedPartner],
+	€owl[someValuesFrom].€fibo_be_ptr_ptr[LimitedPartner]
+	})
+€fibo_be_ptr_ptr[LimitedPartnership].€rdfs[label].'limited partnership'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/'~V
+-[-].€skos[definition].'partnership that has at least one general partner and at least one limited partner'
+-[-].€skos[example].'In the United States, film production companies, real estate investment firms, and private equity firms are typically formed as limited partnerships. In the United Kingdom, limited partnerships are governed by the Limited Partnerships Act 1907 and, on matters on which that Act is silent, also by the Partnership Act 1890.'~X
+-[-].€cmns_av[abbreviation].'LP'
+-[-].€cmns_av[explanatoryNote].'Limited partnerships are distinct from limited liability partnerships, in which all partners have limited liability. Similar to a general partnership, the general partners have management control, share the right to use partnership property, share the profits of the firm in predefined proportions, and have joint and several liability for the debts of the partnership.'~X
+€fibo_be_ptr_ptr[Partner].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_oac_opty[ConstitutionalOwner], €cmns_org[OrganizationMember]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].€cmns_org[LegalPerson],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_be_ptr_ptr[Partner].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_col[isMemberOf],
+		€owl[someValuesFrom].€fibo_be_ptr_ptr[Partnership]
+		})
+	})
+€fibo_be_ptr_ptr[Partner].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[someValuesFrom].€fibo_be_ptr_ptr[PartnershipAgreement]
+		})
+	})
+€fibo_be_ptr_ptr[Partner].€rdfs[label].'partner'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/'~V
+-[-].€skos[definition].'co-owner, member, and agent of a partnership whose participation level, including proportional liabilities and share in the profit / loss of the business is specified in a partnership agreement'
+€fibo_be_ptr_ptr[Partnership].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_le_lp[BusinessEntity], €cmns_org[LegalEntity]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_gao_obj[hasObjective],
+	€owl[onClass].€fibo_be_le_lp[ProfitObjective],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_be_ptr_ptr[Partnership].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[playsRole],
+		€owl[someValuesFrom].€fibo_be_ptr_ptr[Partner]
+		})
+	})
+€fibo_be_ptr_ptr[Partnership].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[isGovernedBy],
+	€owl[someValuesFrom].€fibo_be_ptr_ptr[PartnershipAgreement]
+	})
+€fibo_be_ptr_ptr[Partnership].€rdfs[label].'partnership'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/'~V
+-[-].€skos[definition].'association of two or more legal persons to carry on as co-owners a business for profit'
+-[-].€cmns_av[explanatoryNote].{'Partnerships exist in many countries world-wide. Examples of the laws related to the establishment and operation of partnerships include the Partnership Act of 1890 in the United Kingdom and the Uniform Partnership Act in the United States.', 'Whether or not partnerships are established through, for example, incorporation, depends on the jurisdiction. Partnerships typically not corporations in the US, but can be in Australia and Ghana. See https://legalvision.com.au/what-are-incorporated-limited-partnerships/ and http://swiftlaw.co/incorporated-partnership/ for additional details.'~X}
+€fibo_be_ptr_ptr[PartnershipAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_le_fbo[OrganizationCoveringAgreement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[hasPartyRole],
+	€owl[someValuesFrom].€fibo_be_ptr_ptr[Partner]
+	})
+€fibo_be_ptr_ptr[PartnershipAgreement].€rdfs[label].'partnership agreement'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/'~V
+-[-].€skos[definition].'contract between partners in a partnership that establishes the terms and conditions of the relationship between the partners'
+-[-].€cmns_av[synonym].'articles of partnership'
+€fibo_be_ptr_ptr[hasGeneralPartner].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[isAffectedBy]
+-[-].€rdfs[label].'has general partner'
+-[-].€rdfs[domain].€fibo_be_ptr_ptr[Partnership]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/'~V
+-[-].€rdfs[range].€fibo_be_ptr_ptr[GeneralPartner]
+-[-].€skos[definition].'indicates an actor that has some measure of control over the partnership'
+€fibo_be_ptr_ptr[hasLimitedPartner].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[isAffectedBy]
+-[-].€rdfs[label].'has limited partner'
+-[-].€rdfs[domain].€fibo_be_ptr_ptr[Partnership]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/'~V
+-[-].€rdfs[range].€fibo_be_ptr_ptr[LimitedPartner]
+-[-].€skos[definition].'indicates an actor that may have some measure of influence over the partnership'
+€fibo_be_ptr_ptr[isGeneralPartnerOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[actsOn]
+-[-].€rdfs[label].'is general partner of'
+-[-].€rdfs[domain].€fibo_be_ptr_ptr[GeneralPartner]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/'~V
+-[-].€rdfs[range].€fibo_be_ptr_ptr[Partnership]
+-[-].€owl[inverseOf].€fibo_be_ptr_ptr[hasGeneralPartner]
+-[-].€skos[definition].'indicates the organization that the general partner manages'
+€fibo_be_ptr_ptr[isLimitedPartnerOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[actsOn]
+-[-].€rdfs[label].'is limited partner of'
+-[-].€rdfs[domain].€fibo_be_ptr_ptr[LimitedPartner]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/'~V
+-[-].€rdfs[range].€fibo_be_ptr_ptr[Partnership]
+-[-].€owl[inverseOf].€fibo_be_ptr_ptr[hasLimitedPartner]
+-[-].€skos[definition].'indicates the organization that the limited partner participates in'

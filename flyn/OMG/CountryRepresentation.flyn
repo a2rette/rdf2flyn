@@ -1,0 +1,340 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/LCC/Countries/CountryRepresentation/
+
+$lcc_cr[€_Lie]=Site.Ontology.'lcc-cr'~T
+$lcc_cr[€_Lie]='lcc-cr'~T.Property.{classifies, hasPart, hasSubregion, isClassifiedBy, isPartOf, isSubregionOf, isUsedBy, uses, usesAdministrativeLanguage, hasEnglishFullName, hasEnglishShortName, hasEnglishShortNameInCapitals, hasFrenchFullName, hasFrenchShortName, hasFrenchShortNameInCapitals, hasLatitude, hasLocalShortName, hasLongitude, hasMaximumLatitude, hasMaximumLongitude, hasMinimumLatitude, hasMinimumLongitude, hasNumericRegionCode, hasRemarks, isIndependent}
+$lcc_cr[€_Lie]='lcc-cr'~T.Class.{Alpha2Code, Alpha3Code, CoordinateSystem, Country, CountrySubdivision, GeographicCoordinateSystem, GeographicRegion, GeographicRegionIdentifier, GeographicRegionKind, GeopoliticalEntity, Location, Territory}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=sm.$type~T.$nom~T, $sm[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='lcc-lr'~T.$type~T.$nom~T, $lcc_lr[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'lcc-cr'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Country and Subdivision Representation Ontology'
+-.€sm[copyright].{'Copyright (c) 2015-2021 Object Management Group, Inc.'~P, 'Copyright (c) 2015-2019 Adaptive Inc.', 'Copyright (c) 2020-2021 agnos.ai', 'Copyright (c) 2015-2021 Thematix Partners LLC', 'Copyright (c) 2015-2017 Unisys'}
+-.€dcterms[license].'http://opensource.org/licenses/MIT'~V
+-.€sm[filename].'CountryRepresentation.rdf'~P
+-.€sm[fileAbbreviation].'lcc-cr'~P
+-.€owl[versionIRI].'https://www.omg.org/spec/LCC/20211101/Countries/CountryRepresentation/'~V
+-.€sm[fileAbstract].'The purpose of the Country Representation ontology, based on ISO 3166 and other representations of geographic regions and countries, such as the ISO Online Browsing Platform, UN M49 Region codes, SWIFT registry, UN FAO and CIA World Factbook, FIPA and International Olympics codes for countries, and GeoNames, is to provide a systematic description of the vocabulary used for country and geopolitical entity representation (based strictly on requirements for business applications, not broader geographic or political uses). A few additional properties to support geophysical coordinates, identified in the UN FAO and CIA World Factbook as well as from the well-known GeoNames ontology, have been added, but extensions to support other coding systems, such as the FAOSTAT code, have not been included.
+
+ISO 3166 provides widely, though not universally, applicable coded representations of names of countries, dependencies, and other areas of particular geopolitical interest and their subdivisions.
+ - ISO 3166-1 (Country codes) establishes codes that represent the current names of countries, dependencies, and other areas of particular geopolitical interest, on the basis of lists of country names obtained from the United Nations.
+ - ISO 3166-2 (Country subdivision code) establishes a code that represents the names of the principal administrative divisions, or similar areas, of the countries, etc. included in the ISO 3166-1.
+ - ISO 3166-3 (Code for formerly used names of countries) establishes a code that represents non-current country names, i.e., the country names deleted from ISO 3166 since its first publication in 1974.
+ 
+The United Nations Standard Country or Area Codes for Statistical Use (M49), described at https://unstats.un.org/unsd/methodology/m49/, provides further regional classification for countries by continent, region within a continent, and sub-regions within regions that are widely used as well, and so this ontology is designed to support the M49 code set as well.  M49 reuses the ISO 3166 codes for countries and some regions, and augments that with additional, broader regional codes.
+
+This ontology provides a reference model to support the first two parts of ISO 3166, along with the other coding systems mentioned above.'~X
+-.€sm[relatedSpecification].{'ISO 3166-1 Codes for the representation of names of countries and their subdivisions- Part 1: Country codes, Second edition, 2006-11-15'~P, 'ISO 3166-2 Codes for the representation of names of countries and their subdivisions- Part 2: Country subdivision code, First edition, 1998-12-15'~P, 'ISO 3166-3 Codes for the representation of names of countries and their subdivisions- Part 3: Code for formerly used names of countries, First edition, 1998-03-01'~P, 'Food and Agriculture Organization of the United Nations, see http://www.fao.org/countryprofiles/en/'~P, 'Society for Worldwide Interbank Financial Telecommunication (SWIFT) Online Directories, see http://www.swift.com/bsl/index.faces'~P, 'CIA World Factbook, see https://www.cia.gov/library/publications/the-world-factbook/'~P, 'International Olympic Committee list of national committees and their representation, see https://www.olympic.org/national-olympic-committees'~P}
+-.€skos[changeNote].{'The http://www.omg.org/spec/LCC/20151101/Countries/CountryRepresentation.rdf version of this ontology has been revised to reflect the issues addressed by the LCC 1.0 FTF report. This includes generalizing the ontology to accommodate country and region coding systems in addition to the ISO 3166 codes, providing some flexibility to use this ontology as the schema to support integration and use of other systems.  Such coding systems might include governmental and corporate distinctions from the codes published by the U.N. and standardized by ISO, or reflect domain-specific codes such as the International Olympic Committee, International Federation of Association Football (FIFA), or other international or national sporting organizations. The structure of the ontologies representing the codes themselves has been revised to support an ontology per country for the subdivision codes, so that users can leverage only those they need rather than having to load close to five thousand individuals for applications requiring a small subset of that number. Generation of the country and subdivision ontologies is entirely automated to facilitate change management going forward.'~X, 'The http://www.omg.org/spec/LCC/20171801/Countries/CountryRepresentation.rdf version of this ontology was revised loosen the range constraints on the hasName properties to enable use of language tags, as stated in the LCC 1.1 RTF report.'~P, 'The http://www.omg.org/spec/LCC/20190201/Countries/CountryRepresentation.rdf version of this ontology was revised to update metadata only, as stated in the LCC 1.2 RTF report.'~P}
+-.€sm[contentLanguage].'https://www.w3.org/TR/owl2-quick-reference/'~V
+-.€sm[dependsOn].'https://www.omg.org/spec/LCC/Languages/LanguageRepresentation/'~V
+-.€rdfs[seeAlso].{'https://www.omg.org/spec/LCC/AboutLCC/'~V, 'https://www.omg.org/spec/LCC/Countries/AboutCountries/'~V}
+-.€owl[imports].'https://www.omg.org/spec/LCC/Languages/LanguageRepresentation/'~V
+€lcc_cr[classifies].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'classifies'
+-[-].€skos[definition].'arranges in categories according to shared characteristics'~P
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[hasPart].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has part'
+-[-].€skos[definition].'indicates any portion of something, regardless of whether the portion itself is attached to the remainder or detached; cognitively salient or arbitrarily demarcated; self-connected or disconnected; homogeneous or gerrymandered; material or immaterial; extended or unextended; spatial or temporal'~X
+-[-].€sm[directSource].'Stanford Encyclopedia of Philosophy at http://plato.stanford.edu/entries/mereology/'~P
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[hasSubregion].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has subregion'
+-[-].€skos[definition].'relates a geographic region to another geographic region that is a designated subregion of it'~P
+-[-].€rdfs[subPropertyOf].€lcc_cr[hasPart]
+-[-].€rdfs[domain].€lcc_cr[GeographicRegion]
+-[-].€rdfs[range].€lcc_cr[GeographicRegion]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[isClassifiedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is classified by'
+-[-].€skos[definition].'indicates the classifier used to characterize something'~P
+-[-].€owl[inverseOf].€lcc_cr[classifies]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[isPartOf].€rdf[type].{€owl[ObjectProperty], €owl[TransitiveProperty]}
+-[-].€rdfs[label].'is a part of'
+-[-].€sm[directSource].'Stanford Encyclopedia of Philosophy at http://plato.stanford.edu/entries/mereology/'~P
+-[-].€skos[definition].'relates something to another thing that it is some component or portion of, regardless of how that whole-part relationship is manifested, i.e., attached to the remainder or detached; cognitively salient or arbitrarily demarcated; self-connected or disconnected; homogeneous or gerrymandered; material or immaterial; extended or unextended; spatial or temporal; the most generic part relation, reflexive, asymmetric, and transitive'~X
+-[-].€owl[inverseOf].€lcc_cr[hasPart]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[isSubregionOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is a subregion of'
+-[-].€skos[definition].'relates a geographic region to another geographic region that it is a part of'~P
+-[-].€rdfs[subPropertyOf].€lcc_cr[isPartOf]
+-[-].€rdfs[domain].€lcc_cr[GeographicRegion]
+-[-].€rdfs[range].€lcc_cr[GeographicRegion]
+-[-].€owl[inverseOf].€lcc_cr[hasSubregion]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[isUsedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is used by'
+-[-].€skos[definition].'is employed in the process of accomplishing something'~P
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[uses].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'uses'
+-[-].€skos[definition].'employs as a means of accomplishing some task or achieving some result'~P
+-[-].€owl[inverseOf].€lcc_cr[isUsedBy]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[usesAdministrativeLanguage].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'uses administrative language'
+-[-].€skos[definition].'relates a country or geopolitical entity to an administrative language that entity uses for international communications'~P
+-[-].€rdfs[subPropertyOf].€lcc_cr[uses]
+-[-].€rdfs[domain].€lcc_cr[GeopoliticalEntity]
+-[-].€rdfs[range].€lcc_lr[Language]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[hasEnglishFullName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has English full name'
+-[-].€skos[definition].'the full name, if different from the short form of the country name, in lower case'~P
+-[-].€rdfs[subPropertyOf].€lcc_lr[hasEnglishName]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[hasEnglishShortName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has English short name'
+-[-].€skos[definition].'the short form of the country name, in English'~P
+-[-].€rdfs[subPropertyOf].€lcc_lr[hasEnglishName]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[hasEnglishShortNameInCapitals].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has English short name in capitals'
+-[-].€skos[definition].'the short form of the country name, in English (capitals)'~P
+-[-].€rdfs[subPropertyOf].€lcc_lr[hasEnglishName]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[hasFrenchFullName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has French full name'
+-[-].€skos[definition].'the full name, if different from the short form of the country name, in lower case'~P
+-[-].€rdfs[subPropertyOf].€lcc_lr[hasFrenchName]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[hasFrenchShortName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has French short name'
+-[-].€skos[definition].'the short form of the country name, in French'~P
+-[-].€rdfs[subPropertyOf].€lcc_lr[hasFrenchName]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[hasFrenchShortNameInCapitals].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has French short name in capitals'
+-[-].€skos[definition].'the short form of the country name, in French (capitals)'~P
+-[-].€rdfs[subPropertyOf].€lcc_lr[hasFrenchName]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[hasLatitude].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has latitude'
+-[-].€skos[definition]."the angle formed by the intersection of a line perpendicular to the Earth's surface at a point and the plane of the Equator"~P
+-[-].€skos[note].'Points north of the Equator have positive latitude values, while points south have negative values. Latitude values range from minus 90 to plus 90 degrees. Lines of latitude are also called parallels because a particular value of latitude forms a circle parallel to the Equator.'~X
+-[-].€rdfs[range].(^;{
+	€rdf[type].€rdfs[Datatype],
+	€owl[onDatatype].€xsd[decimal],
+	€owl[withRestrictions].(^;€xsd[maxInclusive].'90'~R),
+	€owl[withRestrictions].(^;€xsd[minInclusive].'-90'~R)
+	})
+€lcc_cr[hasLatitude].€dcterms[source].'http://edndoc.esri.com/arcsde/9.1/general_topics/what_coord_sys.htm'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[hasLocalShortName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has local short name'
+-[-].€skos[definition].'the local, regional, cultural, or indigenous short form of the country name'~P
+-[-].€rdfs[subPropertyOf].€lcc_lr[hasName]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[hasLongitude].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has longitude'
+-[-].€skos[definition].'the angle between a plane that passes through the point and the North and South poles, and a reference plane'~P
+-[-].€skos[note].'The reference plane is known as the prime meridian. The most common prime meridian passes through Greenwich, United Kingdom. Other examples of prime meridians in use pass through Paris and Bogota. Longitude values range from minus 180 to plus 180 degrees.'~P
+-[-].€rdfs[range].(^;{
+	€rdf[type].€rdfs[Datatype],
+	€owl[onDatatype].€xsd[decimal],
+	€owl[withRestrictions].(^;€xsd[maxInclusive].'180'~R),
+	€owl[withRestrictions].(^;€xsd[minInclusive].'-180'~R)
+	})
+€lcc_cr[hasLongitude].€dcterms[source].'http://edndoc.esri.com/arcsde/9.1/general_topics/what_coord_sys.htm'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[hasMaximumLatitude].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has maximum latitude'
+-[-].€skos[definition].'a maximum latitude with respect to a range'~P
+-[-].€rdfs[subPropertyOf].€lcc_cr[hasLatitude]
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[hasMaximumLongitude].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has maximum longitude'
+-[-].€skos[definition].'a maximum longitude with respect to a range'~P
+-[-].€rdfs[subPropertyOf].€lcc_cr[hasLongitude]
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[hasMinimumLatitude].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has minimum latitude'
+-[-].€skos[definition].'a minimum latitude with respect to a range'~P
+-[-].€rdfs[subPropertyOf].€lcc_cr[hasLatitude]
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[hasMinimumLongitude].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has minimum longitude'
+-[-].€skos[definition].'a minimum longitude with respect to a range'~P
+-[-].€rdfs[subPropertyOf].€lcc_cr[hasLongitude]
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[hasNumericRegionCode].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has numeric region code'
+-[-].€skos[definition].'a three-digit numeric code assigned to a region according to some code set'~P
+-[-].€skos[note].'For certain territories that do not have an alternate designation (i.e. country or country subdivision code in ISO 3166), the corresponding numeric code may have four digits.'~P
+-[-].€rdfs[range].€xsd[string]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[hasRemarks].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has remarks'
+-[-].€skos[definition].'remarks, such as other widely-used country names, names of geographically separated territories covered by the coding system, and so forth'~P
+-[-].€rdfs[domain].€lcc_cr[GeopoliticalEntity]
+-[-].€rdfs[range].€xsd[string]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[isIndependent].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'is independent'
+-[-].€skos[definition].'indicates whether a geopolitical entity stands alone or is part of another country'~P
+-[-].€rdfs[domain].€lcc_cr[GeopoliticalEntity]
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[Alpha2Code].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'alpha-2 code'
+-[-].€rdfs[subClassOf].€lcc_cr[GeographicRegionIdentifier]
+-[-].€skos[definition].'a digraph representing a country or geographic region'~P
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[Alpha3Code].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'alpha-3 code'
+-[-].€rdfs[subClassOf].€lcc_cr[GeographicRegionIdentifier]
+-[-].€skos[definition].'a trigraph representing a country or geographic region'~P
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[CoordinateSystem].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'coordinate system'
+-[-].€rdfs[subClassOf].€lcc_lr[Arrangement]
+-[-].€skos[definition].'a system that uses one or more numbers, or coordinates, to uniquely determine the position of a point or other geometric element on a planar or spherical surface'~P
+-[-].€skos[note].'Without a concise definition of the coordinate system used to represent a point, it is difficult to change to a new coordinate system. Changing coordinate systems is required when integrating data from different sources into a common coordinate system.'~P
+-[-].€dcterms[source].{'http://edndoc.esri.com/arcsde/9.1/general_topics/what_coord_sys.htm'~V, 'https://en.wikipedia.org/wiki/Coordinate_system'~V}
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[Country].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'country'
+-[-].€rdfs[subClassOf].€lcc_cr[GeopoliticalEntity]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€lcc_cr[hasEnglishShortName],
+	€owl[cardinality].'1'~E
+	})
+€lcc_cr[Country].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€lcc_cr[hasFrenchShortNameInCapitals],
+	€owl[cardinality].'1'~E
+	})
+€lcc_cr[Country].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€lcc_cr[hasEnglishShortNameInCapitals],
+	€owl[cardinality].'1'~E
+	})
+€lcc_cr[Country].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€lcc_cr[hasFrenchShortName],
+	€owl[cardinality].'1'~E
+	})
+€lcc_cr[Country].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€lcc_cr[hasEnglishFullName],
+	€owl[maxCardinality].'1'~E
+	})
+€lcc_cr[Country].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€lcc_cr[hasFrenchFullName],
+	€owl[maxCardinality].'1'~E
+	})
+€lcc_cr[Country].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€lcc_cr[usesAdministrativeLanguage],
+	€owl[allValuesFrom].€lcc_lr[Language]
+	})
+€lcc_cr[Country].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€lcc_cr[isIndependent],
+	€owl[onDataRange].€xsd[boolean],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€lcc_cr[Country].€skos[definition].'a geopolitical entity representing a country or dependent territory'~P
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[CountrySubdivision].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'country subdivision'
+-[-].€rdfs[subClassOf].€lcc_cr[GeopoliticalEntity]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€lcc_cr[isClassifiedBy],
+	€owl[someValuesFrom].€lcc_cr[GeographicRegionKind]
+	})
+€lcc_cr[CountrySubdivision].€skos[definition].'a geopolitical entity, typically a division of a country, dependency, or other area of special geopolitical interest related to a country or other geopolitical entity'~P
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[GeographicCoordinateSystem].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'geographic coordinate system'
+-[-].€rdfs[subClassOf].€lcc_cr[CoordinateSystem]
+-[-].€skos[definition]."a three-dimensional reference system that locates points on the Earth's surface"~P
+-[-].€skos[note].'The unit of measure is usually decimal degrees. A point has two coordinate values, latitude and longitude. Latitude and longitude measure angles.'~P
+-[-].€skos[example].'The three most widely used systems for indicating point locations in the United States are (1) latitude and longitude [and optionally elevation], (2) Universal Transverse Mercator (UTM) system, and (3) State Plane Coordinate Systems (SPCS).'~P
+-[-].€dcterms[source].{'http://edndoc.esri.com/arcsde/9.1/general_topics/what_coord_sys.htm'~V, 'https://pubs.usgs.gov/circ/1983/0878b/report.pdf'~V}
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[GeographicRegion].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'geographic region'
+-[-].€rdfs[subClassOf].€lcc_cr[Location]
+-[-].€skos[definition].'an area, especially part of a country or the world having definable characteristics but not always fixed boundaries'~P
+-[-].€dcterms[source].'https://en.oxforddictionaries.com/definition/region'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[GeographicRegionIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'geographic region identifier'
+-[-].€rdfs[subClassOf].{€lcc_lr[CodeElement], €lcc_lr[Identifier]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€lcc_lr[hasTag],
+	€owl[onDataRange].€xsd[string],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€lcc_cr[GeographicRegionIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€lcc_lr[denotes],
+	€owl[allValuesFrom].€lcc_cr[GeographicRegion]
+	})
+€lcc_cr[GeographicRegionIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€lcc_lr[identifies],
+	€owl[allValuesFrom].€lcc_cr[GeographicRegion]
+	})
+€lcc_cr[GeographicRegionIdentifier].€skos[definition].'a string of letters assigned to a country or other geographic region for the purpose of uniquely representing it'~P
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[GeographicRegionKind].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'kind of geographic region'
+-[-].€rdfs[subClassOf].€lcc_lr[Arrangement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€lcc_cr[classifies],
+	€owl[allValuesFrom].€lcc_cr[GeographicRegion]
+	})
+€lcc_cr[GeographicRegionKind].€skos[definition].'a classification scheme for geographic regions, including but not limited to subdivisions of a geopolitical entity, (noting that there may be more than one kind for a given country or other entity)'~P
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[GeopoliticalEntity].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'geopolitical entity'
+-[-].€rdfs[subClassOf].€lcc_cr[GeographicRegion]
+-[-].€skos[definition].'any country, federal province, city or other administrative unit that represents a geophysical location and has some political identity'~P
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[Location].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'location'
+-[-].€skos[definition].'a place or position in time and/or space, including virtual place'~P
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V
+€lcc_cr[Territory].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'territory'
+-[-].€rdfs[subClassOf].€lcc_cr[GeopoliticalEntity]
+-[-].€skos[definition].'a geopolitical entity, typically considered an area of special geopolitical interest, related to a country or other geopolitical entity'~P
+-[-].€skos[note].'Certain territories are included in the ISO 3166-2 code set without an alpha 2 or alpha 3 code.  In these cases, the numeric code for the subregion may have more than 3 characters in their corresponding numeric region codes.'~P
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V

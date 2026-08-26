@@ -1,0 +1,731 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/
+
+$fibo_fbc_fct_fse[€_Lie]=Site.Ontology.'fibo-fbc-fct-fse'~T
+$fibo_fbc_fct_fse[€_Lie]='fibo-fbc-fct-fse'~T.Class.{Bank, BankHoldingCompany, BankingProduct, BankingService, BrokerageFirm, BusinessIdentifierCode, BusinessIdentifierCodeScheme, BusinessPartyPrefix, BusinessPartySuffix, CentralBank, CentralCounterpartyClearingHouse, CentralSecuritiesDepository, ClearingBank, ClearingCorporation, ClearingHouse, ClearingService, CommercialBank, CommercialFinanceCompany, CommodityTradingAdvisor, ConsumerFinanceCompany, ContractualSavingsInstitution, CreditUnion, DataProcessingService, DataProcessingServicer, DepositoryInstitution, DevelopmentBank, ElectronicFundsTransferService, FaceAmountCertificateCompany, FinanceCompany, FinancialInstitution, FinancialServiceProviderIdentifier, FinancialServiceProviderIdentifierScheme, FuturesCommissionMerchant, HoldingCompany, InsuranceCompany, InsuranceService, InvestmentBank, InvestmentCompany, InvestmentService, ManagementCompany, MerchantService, MonetaryAuthority, MoneyServicesBusiness, MortgageCompany, NonDepositoryInstitution, PaymentService, PayrollService, PrincipalUnderwriter, RegisteredInvestmentAdvisor, RiskPoolingInstitution, SalesFinanceCompany, SavingsAssociation, SelfRegulatingOrganization, TrustCompany, Underwriter, UnderwritingArrangement, UnitInvestmentTrust, WealthManagementService}
+$fibo_fbc_fct_fse[€_Lie]='fibo-fbc-fct-fse'~T.Property.{hasDateEstablished, hasDateEstablishmentTerminated, hasDateInsured, hasPortfolioCompany, isPortfolioCompanyOf, regulatesSupplyOf}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-be-le-cb'~T.$type~T.$nom~T, $fibo_be_le_cb[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='cmns-cds'~T.$type~T.$nom~T, $cmns_cds[€nom]=€id}
+{$id='cmns-cxtid'~T.$type~T.$nom~T, $cmns_cxtid[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='lcc-cr'~T.$type~T.$nom~T, $lcc_cr[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='fibo-be-oac-opty'~T.$type~T.$nom~T, $fibo_be_oac_opty[€nom]=€id}
+{$id='fibo-be-le-lp'~T.$type~T.$nom~T, $fibo_be_le_lp[€nom]=€id}
+{$id='fibo-be-plc-plc'~T.$type~T.$nom~T, $fibo_be_plc_plc[€nom]=€id}
+{$id='fibo-be-ptr-ptr'~T.$type~T.$nom~T, $fibo_be_ptr_ptr[€nom]=€id}
+{$id='fibo-be-fct-fct'~T.$type~T.$nom~T, $fibo_be_fct_fct[€nom]=€id}
+{$id='fibo-be-le-fbo'~T.$type~T.$nom~T, $fibo_be_le_fbo[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='fibo-fnd-pty-pty'~T.$type~T.$nom~T, $fibo_fnd_pty_pty[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='fibo-be-oac-cpty'~T.$type~T.$nom~T, $fibo_be_oac_cpty[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='fibo-fnd-pas-psch'~T.$type~T.$nom~T, $fibo_fnd_pas_psch[€nom]=€id}
+{$id='cmns-ra'~T.$type~T.$nom~T, $cmns_ra[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-fnd-arr-doc'~T.$type~T.$nom~T, $fibo_fnd_arr_doc[€nom]=€id}
+{$id='fibo-fnd-oac-ctl'~T.$type~T.$nom~T, $fibo_fnd_oac_ctl[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fbc-fct-fse'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Financial Services Entities Ontology'
+-.€dcterms[abstract].'This ontology defines basic financial service providers, such as holding companies, financial institutions (both depository and non-depository institutions), and clearing houses at a relatively general level. Nuances specific to the institutions located in a specific country are defined in jurisdiction specific dependent ontologies.'~X
+-.€dcterms[license]."Copyright (c) 2015-2026 EDM Council, Inc.
+Copyright (c) 2015-2026 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/FunctionalEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/CorporateBodies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/FormalBusinessOrganizations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/LegalPersons/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/ControlParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/OwnershipParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/Partnerships/Partnerships/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Documents/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Control/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Parties/Parties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/ProductsAndServices/PaymentsAndSchedules/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/CodesAndCodeSets/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualIdentifiers/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of the ontology was modified to add an acronym to unit investment trust (SEC-200).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of the ontology was modified to eliminate certain constructs that are redundant and will never be materialized to reduce the number of nodes required for various contract-related constructs (FND-391).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of the ontology was modified to eliminate the disjointness between depository institution and non-depository institution, which is not the case outside of the US (SEC-215).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of this ontology was modified per the issue resolutions identified in the FIBO FBC 1.0 FTF report.', "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of this ontology was revised to add missing functional entities and related properties, and eliminate circular or ambiguous definitions where possible.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of this ontology was revised to apply the new composite identifier definition to BIC codes.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of this ontology was revised to augment the representation of institutions based on their definitions in the law, to clarify and extend definitions related to non-bank financial institutions,and to add multilingual labels.'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of this ontology was revised to clean up a few definitions to conform with ISO 704, to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary, and to add the concept of a data processing servicer."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of this ontology was revised to clean up dead links and address text formatting issues uncovered by hygiene testing.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of this ontology was revised to correct a labelling issue.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of this ontology was revised to eliminate duplication with concepts in LCC.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of this ontology was revised to eliminate references to external dictionary sites that no longer resolve and address additional circular definitions.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of this ontology was revised to enable merging business and functional business entity in BE.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of this ontology was revised to leverage the new party identifier and replace hasDefinition with isDefinedIn to clarify intent.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of this ontology was revised to move the definition of the Bank for International Settlements (BIS) to the EU Regulatory Agencies ontology and build out the individual details there, and to reflect the move of some organization-specific concepts from BE to FND.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities.rdf version of this ontology was revised to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/ version of this ontology was modified per the FIBO 2.0 RFC, including, but not limited to, the addition of trade settlement concepts and generalizing the concept of a credit union.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/ version of this ontology was modified to generalize certain unions where they were no longer required and incorporate a new financial service provider identifier that is assigned functionally rather than to a legal entity.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/ version of this ontology was modified to refine the concept of a credit union and generalize the definition of an underwriter.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2015-2026 EDM Council, Inc.', 'Copyright (c) 2015-2026 Object Management Group, Inc.'}
+€fibo_fbc_fct_fse[Bank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[DepositoryInstitution]
+-[-].€rdfs[label].'bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€rdfs[seeAlso].'https://www.sec.gov/about/laws/ica40.pdf'~V
+-[-].€skos[definition].'depository institution, usually a corporation, that accepts deposits, makes loans, pays checks, and performs related services, for individual members of the public, businesses or other organizations'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Banking Terms, Sixth Edition, 2012"
+€fibo_fbc_fct_fse[BankHoldingCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[HoldingCompany], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].€fibo_be_le_cb[Corporation],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_fse[BankHoldingCompany].€rdfs[label].'bank holding company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'any company that owns and/or has direct or indirect control of one or more banks; BHCs may also own nonbanking subsidiaries such as broker-dealers and asset managers'
+-[-].€cmns_av[adaptedFrom].'Office of Financial Research (OFR) Annual Report, 2012, Glossary'
+-[-].€cmns_av[explanatoryNote].'A bank holding company may also own another bank holding company, which in turn owns or controls a bank; the company at the top of the ownership chain is called the top holder.'
+€fibo_fbc_fct_fse[BankingProduct].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialProduct]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isProvidedBy],
+	€owl[someValuesFrom].€fibo_fbc_fct_fse[DepositoryInstitution]
+	})
+€fibo_fbc_fct_fse[BankingProduct].€rdfs[label].'banking product'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'product provided to consumers and businesses by a depository institution'
+-[-].€skos[example].'Examples include checking account, savings account, certificate of deposit, debit or pre-paid card, or credit card.'
+€fibo_fbc_fct_fse[BankingService].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialService]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isProvidedBy],
+	€owl[someValuesFrom].€fibo_fbc_fct_fse[DepositoryInstitution]
+	})
+€fibo_fbc_fct_fse[BankingService].€rdfs[label].'banking service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'financial service offered by a depository institution'
+-[-].€skos[example].'Examples include cash management service, foreign exchange service, lending or credit service, investment service, insurance service, merchant service, payroll service, and the like.'
+€fibo_fbc_fct_fse[BrokerageFirm].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[NonDepositoryInstitution], €fibo_fbc_pas_fpas[BrokerDealer]}
+-[-].€rdfs[label].'brokerage firm'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'firm in the business of buying and selling securities, operating as both a broker and a dealer, depending on the transaction'
+-[-].€fibo_fnd_utl_av[definitionOrigin].'Office of Financial Research (OFR) Annual Report, 2012, Glossary'
+-[-].€cmns_av[adaptedFrom].'https://www.worldbank.org/en/publication/gfdr/gfdr-2016/background/nonbank-financial-institution'~V
+-[-].€cmns_av[explanatoryNote].'The term broker-dealer is used in U.S. securities regulation parlance to describe stock brokerages, because most of them act as both agents and principals. A brokerage acts as a broker (or agent) when it executes orders on behalf of clients, whereas it acts as a dealer (or principal) when it trades for its own account.'~X
+-[-].€cmns_av[synonym].'market maker'
+€fibo_fbc_fct_fse[BusinessIdentifierCode].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_cds[CodeElement], €cmns_cxtid[StructuredIdentifier], €cmns_org[OrganizationIdentifier]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€cmns_org[OrganizationSubUnitIdentifier],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_fse[BusinessIdentifierCode].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_fbc_fct_fse[BusinessPartyPrefix],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_fse[BusinessIdentifierCode].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_fbc_fct_fse[BusinessPartySuffix],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_fse[BusinessIdentifierCode].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[onClass].€cmns_org[FormalOrganization],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_fse[BusinessIdentifierCode].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€lcc_cr[Alpha2Code],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_fse[BusinessIdentifierCode].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isMemberOf],
+	€owl[someValuesFrom].€fibo_fbc_fct_fse[BusinessIdentifierCodeScheme]
+	})
+€fibo_fbc_fct_fse[BusinessIdentifierCode].€rdfs[label].'business identifier code'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'international identifier for financial and non-financial institutions used to facilitate automated processing of information for financial services'
+-[-].€cmns_av[abbreviation].'BIC'
+-[-].€cmns_av[adaptedFrom].'ISO 9362:2014 Banking -- Banking telecommunication messages -- Business identifier code (BIC)'
+-[-].€cmns_av[explanatoryNote].'The BIC is used for addressing messages, routing business transactions and identifying business parties. Note that the use of OrganizationSubUnitIdentifier in FIBO corresponds to the Branch Code in the SWIFT scheme.'
+-[-].€cmns_av[synonym].{'SWIFT ID', 'SWIFT code', 'SWIFT-BIC', 'bank identifier code', 'business entity identifier'}
+€fibo_fbc_fct_fse[BusinessIdentifierCodeScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_cds[CodeSet], €cmns_org[OrganizationIdentificationScheme]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_fbc_fct_fse[BusinessIdentifierCode]
+	})
+€fibo_fbc_fct_fse[BusinessIdentifierCodeScheme].€rdfs[label].'business identifier code scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'scheme that specifies the elements of a unique business identifier code (BIC) scheme to identify financial and non-financial institutions used to facilitate automated processing of information for financial services'
+-[-].€cmns_av[adaptedFrom].{'ISO 9362:2014 Banking -- Banking telecommunication messages -- Business identifier code (BIC)', 'https://www.iso.org/standard/60390.html'~V}
+€fibo_fbc_fct_fse[BusinessPartyPrefix].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_cds[CodeElement], €cmns_org[OrganizationIdentifier]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isIncludedIn],
+	€owl[onClass].€fibo_fbc_fct_fse[BusinessIdentifierCode],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_fse[BusinessPartyPrefix].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[someValuesFrom].€fibo_fbc_fct_fse[BusinessIdentifierCodeScheme]
+	})
+€fibo_fbc_fct_fse[BusinessPartyPrefix].€rdfs[label].'business party prefix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'four-character (4 alphanumeric) code associated with an organization for the purposes of banking telecommunications'
+-[-].€cmns_av[adaptedFrom].'ISO 9362:2014 Banking -- Banking telecommunication messages -- Business identifier code (BIC)'
+-[-].€cmns_av[explanatoryNote].{'For new BIC registration by an organization already identified with a BIC or an affiliated organization [after the transition period ending November 2018], SWIFT will still reserve the usage of an existing party prefix to these organizations. This legacy rule will be reserved to existing BIC owners. If they wish to preserve this value, no other organization will be allowed to use the same code'~X, 'For new BIC registration from an organization not yet identified by a BIC, the party prefix will be allocated at the discretion of the RA. The code will not have a mnemonic or acronym value anymore.'}
+-[-].€cmns_av[synonym].{'bank code', 'institution code'}
+€fibo_fbc_fct_fse[BusinessPartySuffix].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cds[CodeElement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isIncludedIn],
+	€owl[someValuesFrom].€fibo_fbc_fct_fse[BusinessIdentifierCode]
+	})
+€fibo_fbc_fct_fse[BusinessPartySuffix].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[someValuesFrom].€fibo_fbc_fct_fse[BusinessIdentifierCodeScheme]
+	})
+€fibo_fbc_fct_fse[BusinessPartySuffix].€rdfs[label].'business party suffix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'two-character (2 alphanumeric) code associated with the organization for the purposes of banking telecommunications'
+-[-].€cmns_av[adaptedFrom].'ISO 9362:2014 Banking -- Banking telecommunication messages -- Business identifier code (BIC)'
+-[-].€cmns_av[explanatoryNote].{'In the prior version of the standard, position 7 of the BIC determined the location of the BIC in a particular country. In a country spanning over multiple time zones, each character may have been used to define a different time zone. If an organization moved location to a different time zone within the same country, the existing BIC would normally have been deleted and replaced by a new BIC with the appropriate location code.'~X, "With the revision of the standard [and transition period ending November 2018], the location code has been re-defined as a 'party suffix' without any specific meaning. A new reference data attribute has been introduced in the SWIFTRef directories to indicate where the institution is located and to which time zone it refers."~X}
+€fibo_fbc_fct_fse[CentralBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[Bank], €fibo_fbc_fct_fse[MonetaryAuthority]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[allValuesFrom].€fibo_be_ge_ge[Instrumentality]
+	})
+€fibo_fbc_fct_fse[CentralBank].€rdfs[label].'central bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'financial institution that is the monetary authority and major regulatory bank for a country (or group of countries)'
+-[-].€cmns_av[explanatoryNote]."Its functions include issuing and managing the country's currency, controlling monetary policy and supervising money market operations, managing exchange and gold reserves, acting as lender of last resort to commercial banks, and providing banking services to the government. Central banks are state-controlled but are increasingly being given an independent status to insulate them from partisan politics."~X
+€fibo_fbc_fct_fse[CentralCounterpartyClearingHouse].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[ClearingHouse]
+-[-].€rdfs[label].'central counterparty clearing house'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€rdfs[seeAlso].'https://www.esma.europa.eu/sites/default/files/EACH2.pdf'~V
+-[-].€skos[definition].'clearing house that helps facilitate trading in derivatives and equities markets'
+-[-].€cmns_av[abbreviation].'CCP'
+-[-].€cmns_av[explanatoryNote]."These clearing houses are often operated by the major banks in the country. The house's prime responsibility is to provide efficiency and stability to the financial markets that they operate in.
+
+There are two main processes that are carried out by CCPs: clearing and settlement of market transactions. Clearing relates to identifying the obligations of both parties on either side of a transaction. Settlement occurs when the final transfer of securities and funds occur.
+
+CCPs benefit both parties in a transaction because they bear most of the credit risk. If two individuals deal with one another, the buyer bears the credit risk of the seller, and vice versa. When a CCP is used the credit risk that is held against both buyer and seller is coming from the CCP, which in all likelihood is much less than in the previous situation."~X
+€fibo_fbc_fct_fse[CentralSecuritiesDepository].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+-[-].€rdfs[label].'central securities depository'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition]."functional entity that provides a central point for depositing financial instruments ('securities'), for example, bonds and shares"
+-[-].€cmns_av[abbreviation].'CSD'
+-[-].€cmns_av[adaptedFrom].'http://ecsda.eu/facts/faq'~V
+-[-].€cmns_av[explanatoryNote]."CSDs' clients are typically financial institutions themselves (such as custodian banks and brokers) rather than individual investors."
+€fibo_fbc_fct_fse[ClearingBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[ClearingHouse], €fibo_fbc_fct_fse[CommercialBank]}
+-[-].€rdfs[label].'clearing bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'commercial bank that facilitates payment and settlement of financial transactions, such as check clearing or facilitating trades between the sellers and buyers of securities or other financial instruments or contracts'
+-[-].€fibo_fnd_utl_av[definitionOrigin].'Office of Financial Research (OFR) Annual Report, 2012, Glossary'
+€fibo_fbc_fct_fse[ClearingCorporation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[ClearingHouse]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].€fibo_be_le_cb[Corporation],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_fse[ClearingCorporation].€rdfs[label].'clearing corporation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'clearing house that is organized as a corporation'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Finance and Investment Terms, Ninth Edition, 2014"
+€fibo_fbc_fct_fse[ClearingHouse].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[provides],
+	€owl[someValuesFrom].€fibo_fbc_fct_fse[ClearingService]
+	})
+€fibo_fbc_fct_fse[ClearingHouse].€rdfs[label].'clearing house'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'financial service provider that is exchange affiliated and provides clearing services, including the validation, delivery, and settlement of financial transactions, for financial intermediaries'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Finance and Investment Terms, Ninth Edition, 2014"
+€fibo_fbc_fct_fse[ClearingService].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialService]
+-[-].€rdfs[label].'clearing service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€rdfs[seeAlso].'https://dtcclearning.com/helpfiles/cross_bus/glossary/Content/Topics/gloss.htm'~V
+-[-].€skos[definition].'service provided on behalf of an institutional market participant by a clearing services provider following a trade that finalizes the transfer of security ownership'
+-[-].€cmns_av[adaptedFrom].'EDM Council / Quarule'
+€fibo_fbc_fct_fse[CommercialBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[Bank]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].€fibo_be_le_cb[Corporation],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_fse[CommercialBank].€rdfs[label].'commercial bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€rdfs[seeAlso].'http://www.ffiec.gov/nicpubweb/Content/HELP/Institution%20Type%20Description.htm'~V
+-[-].€skos[definition].'depository institution that engages in various financial services, such as accepting deposits and making loans'
+-[-].€cmns_av[explanatoryNote].{'A commercial bank is a financial institution that is owned by stockholders, operates for a profit, and engages in various lending activities. Commercial banks provide services, such as accepting deposits, giving business loans and auto loans, mortgage lending, and basic investment products like savings accounts and certificates of deposit.'~X, 'The traditional commercial bank is a brick and mortar institution with tellers, safe deposit boxes, vaults and ATMs. However, some commercial banks do not have any physical branches and require consumers to complete all transactions by phone or Internet. In exchange, they generally pay higher interest rates on investments and deposits, and charge lower fees.'~X}
+€fibo_fbc_fct_fse[CommercialFinanceCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[FinanceCompany]
+-[-].€rdfs[label].'commercial finance company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'finance company that makes loans to manufacturers and wholesalers, secured by accounts receivable, inventories, and equipment'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Finance and Investment Terms, Ninth Edition, 2014"
+-[-].€cmns_av[synonym].'commercial credit company'
+€fibo_fbc_fct_fse[CommodityTradingAdvisor].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[NonDepositoryInstitution]
+-[-].€rdfs[label].'commodity trading advisor'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'party that directly or indirectly advises others as to the value or advisability of buying or selling futures contracts or options'
+-[-].€cmns_av[abbreviation].'CTA'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Finance and Investment Terms, Ninth Edition, 2014"
+-[-].€cmns_av[explanatoryNote]."Indirect advice includes exercising trading authority over a customer's account. In the U.S., registered CTAs are registered with the Commodities Futures Trading Commission (CFTC) and are generally required to be members of the National Futures Association (NFA)."~X
+€fibo_fbc_fct_fse[ConsumerFinanceCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[FinanceCompany]
+-[-].€rdfs[label].'consumer finance company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'finance company that lends to individuals under the small loans laws of the jurisdiction in which they operate'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Finance and Investment Terms, Ninth Edition, 2014"
+-[-].€cmns_av[synonym].{'direct loan company', 'small loan company'}
+€fibo_fbc_fct_fse[ContractualSavingsInstitution].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_oac_opty[Investor], €fibo_fbc_fct_fse[NonDepositoryInstitution]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_be_le_lp[SpecialPurposeVehicle], €fibo_be_plc_plc[PrivateCompanyWithLimitedLiability], €fibo_be_ptr_ptr[Partnership]}
+		}),
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_fse[ContractualSavingsInstitution].€rdfs[label].'contractual savings institution'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'financial institution that provides the opportunity for individuals to invest in collective investment vehicles in a fiduciary rather than a principle role'
+-[-].€skos[example].'Example institutional investors include banks, insurance companies, mutual funds, pension funds, and other similar large funds.'
+-[-].€cmns_av[adaptedFrom].'https://www.worldbank.org/en/publication/gfdr/gfdr-2016/background/nonbank-financial-institution'~V
+-[-].€cmns_av[explanatoryNote].{'Collective investment vehicles invest the pooled resources of the individuals and firms into numerous equity, debt, and derivatives promises. The individual, however, holds equity in the CIV itself rather what the CIV invests in specifically. The two most popular examples of contractual savings institutions are mutual funds and private pension plans.'~X, 'Typically more than 70 percent of the daily trading on the New York Stock Exchange is conducted on behalf of institutional investors.'}
+-[-].€cmns_av[synonym].{('institutional investment firm'.Langue.en_US), ('institutional investor'.Langue.en_US), ('investisseur institutionnel'.Langue.fr_FR)}
+€fibo_fbc_fct_fse[CreditUnion].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_fct_fct[CooperativeSociety], €fibo_fbc_fct_fse[DepositoryInstitution]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].€fibo_be_le_fbo[NotForProfitOrganization],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_fse[CreditUnion].€rdfs[label].'credit union'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'not-for-profit depository institution that makes personal loans and offers other consumer banking services, organized for the purpose of promoting thrift among its members and creating a source of credit for provident or productive purposes'
+€fibo_fbc_fct_fse[DataProcessingService].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialService]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isProvidedBy],
+	€owl[someValuesFrom].€fibo_fbc_fct_fse[DataProcessingServicer]
+	})
+€fibo_fbc_fct_fse[DataProcessingService].€rdfs[label].'data processing service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'financial service offered by an entity primarily engaged in providing infrastructure for hosting or data processing services'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_fse[DataProcessingServicer].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+-[-].€rdfs[label].'data processing servicer'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'finance services provider primarily engaged in providing infrastructure for hosting or data processing services'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+-[-].€cmns_av[explanatoryNote].'These establishments may provide specialized hosting activities, such as web hosting, streaming services or application hosting, provide application service provisioning, or may provide general time-share mainframe facilities to clients. Data processing establishments provide complete processing and specialized reports from data supplied by clients or provide automated data processing and data entry services.'~X
+€fibo_fbc_fct_fse[DepositoryInstitution].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[FinancialInstitution]
+-[-].€rdfs[label].'depository institution'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'any financial institution engaged in the business of receiving demand deposits from the public or other institutions'
+-[-].€cmns_av[adaptedFrom].{'12 U.S. Code Section 1813 - Definitions, see, for example, http://www.law.cornell.edu/uscode/text/12/1813', 'https://www.fdic.gov/regulations/laws/rules/1000-400.html#fdic1000sec.3a'~V}
+€fibo_fbc_fct_fse[DevelopmentBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[FinancialInstitution]
+-[-].€rdfs[label].'development bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'national or regional financial institution designed to provide medium- and long-term capital for productive investment, often accompanied by technical assistance, in poor countries'
+-[-].€cmns_av[synonym].{'development finance company (DFC)', 'development financial institution (DFI)'}
+€fibo_fbc_fct_fse[ElectronicFundsTransferService].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialService]
+-[-].€rdfs[label].'electronic funds transfer service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€rdfs[seeAlso].'https://www.federalreserve.gov/boarddocs/caletters/2008/0807/08-07_attachment.pdf'~V
+-[-].€skos[definition].'service involving any transfer of funds other than a transaction involving a paper instrument, that is initiated through an electronic terminal, telephone, or computer and that orders or authorizes a financial institution to debit or credit an account'
+-[-].€skos[example].'EFT services include transfers through automated teller machines, point-of-sale terminals, automated clearinghouse systems, telephone bill-payment plans in which periodic or recurring transfers are contemplated, and remote banking programs.'
+-[-].€cmns_av[abbreviation].'EFT'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Finance and Investment Terms, Ninth Edition, 2014"
+-[-].€cmns_av[synonym].'wire transfer service'
+€fibo_fbc_fct_fse[FaceAmountCertificateCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[InvestmentCompany]
+-[-].€rdfs[label].'face amount certificate company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€owl[disjointWith].€fibo_fbc_fct_fse[ManagementCompany]
+-[-].€skos[definition].'investment company which is engaged or proposes to engage in the business of issuing face-amount certificates of the installment type, or which has been engaged in such business and has any such certificate outstanding'
+-[-].€fibo_fnd_utl_av[definitionOrigin].'Section 4, definition of investment companies, Investment Company Act of 1940 as amended and approved as of 3 January 2012, see https://www.sec.gov/about/laws/ica40.pdf'
+-[-].€cmns_av[explanatoryNote].'An investor may enter into a contract with an issuer of a face amount certificate to contract to receive a stated or fixed amount of money (the face amount) at a stated date in the future. In exchange for this future sum, the investor must deposit an agreed lump sum or make scheduled installment payments over time. Face amount certificates are rarely issued these days, as most of the tax advantages that the investment once offered have been lost through changes in the tax laws.'~X
+€fibo_fbc_fct_fse[FinanceCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[NonDepositoryInstitution]
+-[-].€rdfs[label].'finance company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'financial intermediary in the business of making loans that obtains its financing from banks, institutions, and other money market sources rather than from deposits'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Finance and Investment Terms, Ninth Edition, 2014"
+€fibo_fbc_fct_fse[FinancialInstitution].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[provides],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[FinancialService]
+	})
+€fibo_fbc_fct_fse[FinancialInstitution].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[isRegulatedBy],
+	€owl[someValuesFrom].€cmns_rga[RegulatoryAgency]
+	})
+€fibo_fbc_fct_fse[FinancialInstitution].€rdfs[label].'financial institution'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'financial service provider identified as either a government agency or privately owned entity that collects funds from the public and from other institutions, and invests those funds in financial assets, such as loans, securities, bank deposits, and income-generating property'~X
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Banking Terms, Sixth Edition, 2012"
+-[-].€cmns_av[explanatoryNote].'Financial institutions are differentiated by the way they obtain and invest funds. Depository institutions accept public deposits, which are insured by the government against loss, and channel those deposits into lending activities. Non-depository institutions, such as brokerage firms, life insurance companies, pension funds, and investment companies, fund their investment activities directly from financial markets by selling securities to the public or by selling insurance policies, in the case of insurance companies.'~X
+-[-].€cmns_av[synonym].'financial intermediary'
+€fibo_fbc_fct_fse[FinancialServiceProviderIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pty_pty[PartyRoleIdentifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[isGovernedBy],
+	€owl[onClass].€cmns_rga[Jurisdiction],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_fse[FinancialServiceProviderIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isMemberOf],
+	€owl[onClass].€fibo_fbc_fct_fse[FinancialServiceProviderIdentifierScheme],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_fse[FinancialServiceProviderIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fbc_pas_fpas[FinancialServiceProvider],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_fse[FinancialServiceProviderIdentifier].€rdfs[label].'financial service provider identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'identifier that is officially allocated to a financial service provider based on a function that they provide, typically in a jurisdiction over which a regulatory agency has some jurisdiction'
+€fibo_fbc_fct_fse[FinancialServiceProviderIdentifierScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[IdentificationScheme]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_fbc_fct_fse[FinancialServiceProviderIdentifier]
+	})
+€fibo_fbc_fct_fse[FinancialServiceProviderIdentifierScheme].€rdfs[label].'financial service provider identifier scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'scheme that defines the financial service provider identifier per the issuing registration authority or regulatory agency'
+€fibo_fbc_fct_fse[FuturesCommissionMerchant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[NonDepositoryInstitution]
+-[-].€rdfs[label].'futures commission merchant'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'party that does both of the following: (1) solicits or accepts orders to buy or sell futures contracts, options on futures, retail off-exchange forex contracts, or swaps and (2) accepts money or other assets from customers to support such orders'
+-[-].€cmns_av[abbreviation].'FCM'
+-[-].€cmns_av[adaptedFrom].'National Futures Association'
+€fibo_fbc_fct_fse[HoldingCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_fct_fct[FunctionalBusinessEntity]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_fse[hasPortfolioCompany],
+	€owl[onClass].€fibo_be_oac_cpty[ControlledParty],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_fse[HoldingCompany].€rdfs[label].'holding company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition]."business entity established to own stock in another company, typically to own enough voting shares to have some level of control over that company's policies and management"
+-[-].€cmns_av[explanatoryNote].'Holding companies protect their owners from losses to some degree, protecting assets, for example, in case of bankruptcy. They can also be set up to own property such as real estate, patents, trademarks, stocks and other assets to limit financial and legal liability'~X
+€fibo_fbc_fct_fse[InsuranceCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[RiskPoolingInstitution]
+-[-].€rdfs[label].'insurance company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'non-depository institution whose primary and predominant business activity is the writing of insurance or the reinsuring of risks underwritten by insurance companies, and that provides compensation based on the happening of at least one contingency'
+-[-].€cmns_av[adaptedFrom].{'http://www.ffiec.gov/nicpubweb/Content/HELP/Institution%20Type%20Description.htm'~V, 'https://www.sec.gov/about/laws/ica40.pdf'~V}
+-[-].€cmns_av[explanatoryNote].'In the US, insurance companies are subject to supervision by the insurance commissioner or a similar official or agency of a State; or any receiver or similar official or any liquidating agent for such a company, in his capacity as such. Common forms of insurance include life, property and casualty, and health insurance. In addition to insuring against hazards, many insurance companies also sell investments or investment-like products. The most prevalent investment products offered by insurers are annuities and life insurance policies that also feature investment elements.
+
+A number of insurance companies operate brokerage arms that trade securities on behalf of clients.'~X
+€fibo_fbc_fct_fse[InsuranceService].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialService]
+-[-].€rdfs[label].'insurance service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'financial service in which the insurer promises to provide compensation for specific potential future losses in exchange for a periodic payment'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Finance and Investment Terms, Ninth Edition, 2014"
+-[-].€cmns_av[explanatoryNote].'Insurance providers invest the compensation they receive in order to make a profit. In general, insurance transfers risk from individuals or organizations to a larger pool of individuals or organizations that are better able to mitigate that risk.'
+€fibo_fbc_fct_fse[InvestmentBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[FinancialInstitution]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_fbc_fct_fse[Bank], €fibo_fbc_fct_fse[BrokerageFirm]}
+	})
+€fibo_fbc_fct_fse[InvestmentBank].€rdfs[label].'investment bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'financial service provider that acts as an underwriter or agent that serves as intermediary between the issuer of securities and the investing public'
+-[-].€cmns_av[explanatoryNote].'Major investment banks include Barclays, BofA Merrill Lynch, Warburgs, Goldman Sachs, Deutsche Bank, JP Morgan, Morgan Stanley, Salomon Brothers, UBS, Credit Suisse, Citibank and Lazard. Some investment banks specialize in particular industry sectors. Many investment banks also have retail operations that serve small, individual customers.'~X
+€fibo_fbc_fct_fse[InvestmentCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[NonDepositoryInstitution]
+-[-].€rdfs[label].'investment company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'any issuer which: (a) is or holds itself out as being engaged primarily, or proposes to engage primarily, in the business of investing, reinvesting, or trading in securities; (b) is engaged or proposes to engage in the business of issuing face-amount certificates of the installment type, or has been engaged in such business and has any such certificate outstanding; or (c) is engaged or proposes to engage in the business of investing, reinvesting, owning, holding, or trading in securities, and owns or proposes to acquire investment securities having a value exceeding 40 per centum of the value of such issuer&apos;s total assets (exclusive of Government securities and cash items) on an unconsolidated basis'~X
+-[-].€fibo_fnd_utl_av[definitionOrigin].'Section 3a of the Investment Company Act of 1940 as amended in January, 2012, https://www.sec.gov/about/laws/ica40.pdf'
+-[-].€cmns_av[explanatoryNote].{"An investment company is organized as either a corporation or as a trust. Individual investors' money is then pooled together in a single account and used to purchase securities that will have the greatest chance of helping the investment company reach its objectives. All investors jointly own the portfolio that is created through these pooled funds, and each investor has an undivided interest in the securities."~X, 'In the US, all investment company offerings are subject to the Securities Act of 1933, which requires the investment company to register with the Securities Exchange Commission (SEC) and to give all purchasers a prospectus. Investment companies are also subject to the Investment Company Act of 1940, which sets forth guidelines on how investment companies must operate.'~X}
+€fibo_fbc_fct_fse[InvestmentService].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialService]
+-[-].€rdfs[label].'investment service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'financial service designed to assist investors in using capital to create more money, either through income-producing vehicles or through more risk-oriented ventures to result in capital gains, including but not limited to providing investment advice, asset and portfolio management, and brokerage services'~X
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Finance and Investment Terms, Ninth Edition, 2014"
+€fibo_fbc_fct_fse[ManagementCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[InvestmentCompany]
+-[-].€rdfs[label].'management company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€owl[disjointWith].€fibo_fbc_fct_fse[UnitInvestmentTrust]
+-[-].€skos[definition].'investment company that sells and manages a portfolio of securities other than a face-amount certificate company or unit investment fund'
+-[-].€fibo_fnd_utl_av[definitionOrigin].'Section 4, definition of investment companies, Investment Company Act of 1940 as amended and approved as of 3 January 2012, see https://www.sec.gov/about/laws/ica40.pdf'
+-[-].€cmns_av[explanatoryNote].'Management companies allow investors to pool their capital with that of other investors in order to purchase professionally-managed groups of diversified securities.'
+€fibo_fbc_fct_fse[MerchantService].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialService]
+-[-].€rdfs[label].'merchant service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'financial service provided by a financial institution to a merchant or other business, including but not limited to managing financial transactions via a secure channel'
+-[-].€skos[example].'Example merchant services include credit and debit card processing, check guarantee and conversion services, point of sale (PoS) systems, gift card and loyalty programs, online transaction processing, etc.'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Finance and Investment Terms, Ninth Edition, 2014"
+€fibo_fbc_fct_fse[MonetaryAuthority].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_rga[RegulatoryAgency]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_fse[regulatesSupplyOf],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[Currency]
+	})
+€fibo_fbc_fct_fse[MonetaryAuthority].€rdfs[label].'monetary authority'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'regulatory agency that controls the monetary policy, regulation and supply of money in some country or group of countries'
+-[-].€skos[example].'a central bank, the executive branch of a government, a central bank for several nations, a currency board'
+-[-].€cmns_av[adaptedFrom].'http://www.investordictionary.com/definition/monetary-authority'~V
+€fibo_fbc_fct_fse[MoneyServicesBusiness].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[NonDepositoryInstitution]
+-[-].€rdfs[label].'money services business'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€rdfs[seeAlso].'https://www.fincen.gov/money-services-business-definition'~V
+-[-].€skos[definition]."any person doing business, whether or not on a regular basis or as an organized business concern, in one of the following capacities: (1) currency dealer or exchanger, (2) check casher, (3) issuer of traveler's checks, money orders, or stored value, (4) seller or redeemer of traveler's checks, money orders, or stored value, (5) money transmitter, or (6) postal service"~X
+-[-].€cmns_av[abbreviation].'MSB'
+-[-].€cmns_av[explanatoryNote].'This definition excludes banks and persons registered with or examined by the Securities and Exchange Commission or the Commodities Futures Trading Commission.'
+€fibo_fbc_fct_fse[MortgageCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+-[-].€rdfs[label].'mortgage company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'financial service provider that originates and/or funds mortgages for residential or commercial property'
+€fibo_fbc_fct_fse[NonDepositoryInstitution].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[FinancialInstitution]
+-[-].€rdfs[label].'non-depository institution'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'financial institution that does not have a full banking license and typically is not supervised by a national or international banking regulatory agency'
+-[-].€skos[historyNote]."The term 'non-bank' may have been derived from 'non-deposit taking banking institution'. To be clearer, in the United States, non-depository institutions are explicitly disjoint with depository institutions (financial institutions that take deposits of some sort, potentially including securities) in FIBO. Banks are defined as financial institutions that take demand deposits from the public and that also provide commercial lending services. Many 'non-bank' institutions take deposits or provide commercial lending services, but they may not do both."~X
+-[-].€cmns_av[adaptedFrom].{"Barron's Dictionary of Banking Terms, Sixth Edition, 2012", 'https://www.worldbank.org/en/publication/gfdr/gfdr-2016/background/nonbank-financial-institution'~V}
+-[-].€cmns_av[explanatoryNote].'A non-depository financial institution acts as a middleman between two parties in a financial transaction, and does not provide traditional depository services, such as brokerage firms, insurance companies, and investment companies. These kinds of institutions facilitate alternative financial services, such as investment (both collective and individual), risk pooling, financial consulting, brokering, money transmission, and check cashing. NBFIs are a source of consumer credit (along with licensed banks). Examples of nonbank financial institutions include insurance firms, venture capitalists, currency exchanges, some microloan organizations, and pawn shops. These non-bank financial institutions provide services that are not necessarily suited to banks, serve as competition to banks, and specialize in sectors or groups. Note, however, that there are exceptions in Europe, for example, where the same firm may have banking, insurance, and brokerage functions.'~X
+-[-].€cmns_av[synonym].{'non-bank financial company (NBFC)', 'non-bank financial institution (NBFI)', 'non-banking financial institution (NBFI)'}
+€fibo_fbc_fct_fse[PaymentService].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[MerchantService]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[involves],
+	€owl[someValuesFrom].€fibo_fnd_pas_psch[PaymentObligation]
+	})
+€fibo_fbc_fct_fse[PaymentService].€rdfs[label].'payment service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€rdfs[seeAlso].'https://ec.europa.eu/info/business-economy-euro/banking-and-finance/consumer-finance-and-payments/payment-services/payment-services_en'~V
+-[-].€skos[definition].'financial service that involves acceptance of electronic payments by a variety of payment methods including credit card, bank-based payments such as direct debit, bank transfer, and real-time bank transfer based on online banking'
+€fibo_fbc_fct_fse[PayrollService].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialService]
+-[-].€rdfs[label].'payroll service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'financial service, typically provided to small businesses that are not large enough to have an internal finance organization, that involves managing payment of wages to employees'
+-[-].€cmns_av[explanatoryNote]."Payroll services typically include printing of employee pay checks, direct deposit of wages to employee bank accounts, calculation and withholding of employee taxes, calculation and payment of corporate payroll taxes and fees with appropriate government authorities (such as Social Security in the US), filing government quarterly and annual reports, and so forth. They may also include management of retirement and savings plans, health benefits, timekeeping, automated integration with the business' accounting system, etc."~X
+€fibo_fbc_fct_fse[PrincipalUnderwriter].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[Underwriter]
+-[-].€rdfs[label].'principal underwriter'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'underwriter who, as principal, purchases from an investment company, or pursuant to some contract has the right to purchase from such company, any security for distribution, or who as agent for such company sells or has the right to sell any security to a dealer or to the public, excluding any dealer who purchases from such company through sn underwriter acting as an agent for such company'~X
+-[-].€cmns_av[adaptedFrom].'Section 3a of the Investment Company Act of 1940 as amended in January, 2012, https://www.sec.gov/about/laws/ica40.pdf'
+-[-].€cmns_av[explanatoryNote].'Principal underwriter of or for a closed-end company or any issuer which is not an investment company, or of any security issued by such a company or issuer, means any underwriter who, in connection with a primary distribution of securities, (a) is in privity of contract with the issuer or an affiliated person of the issuer; (b) acting alone or in concert with one or more other persons, initiates or directs the formation of an underwriting syndicate; or (c) is allowed a rate of gross commission, spread, or other profit greater than the rate allowed another underwriter participating in the distribution.'~X
+€fibo_fbc_fct_fse[RegisteredInvestmentAdvisor].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[FinancialServiceProvider], €fibo_fbc_pas_fpas[RegisteredAgent]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_oac_cpty[advises],
+	€owl[someValuesFrom].€fibo_be_oac_cpty[ControlledParty]
+	})
+€fibo_fbc_fct_fse[RegisteredInvestmentAdvisor].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegisteredBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€cmns_ra[RegistrationAuthority], €cmns_rga[RegulatoryAgency]}
+		})
+	})
+€fibo_fbc_fct_fse[RegisteredInvestmentAdvisor].€rdfs[label].'registered investment advisor'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'registered agent and financial service provider that advises high net worth individuals on investments and manages their portfolios'
+-[-].€cmns_av[abbreviation].'RIA'
+€fibo_fbc_fct_fse[RiskPoolingInstitution].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[NonDepositoryInstitution]
+-[-].€rdfs[label].'risk pooling institution'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'financial institution that provides some financial service while spreading the financial risk inherent in that service to lower the probability of a catastrophic financial event by aggregating customers across diverse dimensions as a risk management practice'~X
+-[-].€skos[example].'Insurance companies are the most common form of risk pooling institution.'
+-[-].€cmns_av[adaptedFrom].'https://www.worldbank.org/en/publication/gfdr/gfdr-2016/background/nonbank-financial-institution'~V
+€fibo_fbc_fct_fse[SalesFinanceCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[FinanceCompany]
+-[-].€rdfs[label].'sales finance company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'finance company that purchases retail and wholesale paper from automobile and other consumer and commercial goods dealers'
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Finance and Investment Terms, Ninth Edition, 2014"
+-[-].€cmns_av[synonym].'acceptance company'
+€fibo_fbc_fct_fse[SavingsAssociation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[DepositoryInstitution]
+-[-].€rdfs[label].'savings association'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'depository institution that is (a) any federal savings bank or association chartered under section 1464 of the Federal Deposit Insurance Act; (b) any state chartered building and loan association, savings and loan association, or homestead association; or (c) any cooperative bank (other than a cooperative bank which is a state bank as defined in subsection (a)(2)) of the Federal Deposit Insurance Act, which is organized and operating according to the laws of the State (as defined in subsection (a)(3)) in which it is chartered or organized; and (c) any corporation (other than a bank) that the board of directors and the comptroller of the currency jointly determine to be operating in substantially the same manner as such a depository institution'~X
+-[-].€cmns_av[adaptedFrom].'https://www.fdic.gov/regulations/laws/rules/1000-400.html#fdic1000sec.3a'~V
+€fibo_fbc_fct_fse[SelfRegulatingOrganization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_rga[RegulatoryAgency]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].€fibo_be_le_fbo[NonGovernmentalOrganization]
+	})
+€fibo_fbc_fct_fse[SelfRegulatingOrganization].€rdfs[label].'self-regulating organization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'non-governmental organization that has the power to create and exercise some degree of regulatory authority over an industry or profession in some country or group of countries'
+-[-].€cmns_av[abbreviation].'SRO'
+€fibo_fbc_fct_fse[TrustCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[FinancialInstitution]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].€fibo_be_le_cb[Corporation],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_fse[TrustCompany].€rdfs[label].'trust company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'financial institution that acts as a fiduciary, trustee or agent of trusts and agencies'
+-[-].€cmns_av[explanatoryNote].'A professional trust company may be independently owned or owned by, for example, a bank or a law firm, and which specializes in being a trustee of various kinds of trusts. The trust company oversees the management of assets covered by the trust agreement. Such companies often are used when a grantor feels the trust company can do an equal or better job managing the assets than an individual person, or if the grantor does not know of anyone else who can act as trustee. Trust companies sometimes act as fiscal agents for corporations by attending to the registration and transfer of their stocks and bonds, serving as a trustee for their bond and mortgage creditors, and transacting general banking and loan business.'~X
+€fibo_fbc_fct_fse[Underwriter].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[someValuesFrom].€fibo_fbc_fct_fse[UnderwritingArrangement]
+		})
+	})
+€fibo_fbc_fct_fse[Underwriter].€rdfs[label].'underwriter'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition]."financial service provider that evaluates and assumes another party's risk for a fee, such as a commission, premium, spread or interest"
+€fibo_fbc_fct_fse[UnderwritingArrangement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[WrittenContract]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[hasPartyRole],
+	€owl[someValuesFrom].€fibo_fbc_fct_fse[Underwriter]
+	})
+€fibo_fbc_fct_fse[UnderwritingArrangement].€rdfs[label].'underwriting arrangement'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'written contract between parties that commits the underwriter to assuming risk'
+€fibo_fbc_fct_fse[UnitInvestmentTrust].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[InvestmentCompany]
+-[-].€rdfs[label].'unit investment trust'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'investment company which (a) is organized under a trust indenture, contract of custodianship or agency, or similar instrument, (b) does not have a board of directors, and (c) issues only redeemable securities, each of which represents an undivided interest in a unit of specified securities; but does not include a voting trust'~X
+-[-].€fibo_fnd_utl_av[definitionOrigin].'Section 4, definition of investment companies, Investment Company Act of 1940 as amended and approved as of 3 January 2012, see https://www.sec.gov/about/laws/ica40.pdf'
+-[-].€cmns_av[abbreviation].'UIT'
+-[-].€cmns_av[synonym].'unit investment company'
+€fibo_fbc_fct_fse[WealthManagementService].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialService]
+-[-].€rdfs[label].'wealth management service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'financial service that combines financial and investment advice, accounting and tax services, retirement planning and legal or estate planning for one set fee'
+€fibo_fbc_fct_fse[hasDateEstablished].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€cmns_dt[hasExplicitDate], €cmns_dt[hasStartDate]}
+-[-].€rdfs[label].'has date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].'the date that the financial service provider was formally established'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/nicpubweb/Content/DataDownload/NPW%20Data%20Dictionary.pdf'~V
+-[-].€cmns_av[explanatoryNote].'This may be the date on its papers of incorporation or formation document, or the date on which it was granted a license.'
+-[-].€cmns_av[synonym].'date of commencement of existence'
+€fibo_fbc_fct_fse[hasDateEstablishmentTerminated].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€fibo_fnd_arr_doc[hasExpirationDate], €fibo_fnd_arr_doc[hasTerminationDate], €cmns_dt[hasExplicitDate]}
+-[-].€rdfs[label].'has date establishment terminated'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].'last full day that the entity existed'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/nicpubweb/Content/DataDownload/NPW%20Data%20Dictionary.pdf'~V
+€fibo_fbc_fct_fse[hasDateInsured].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€cmns_dt[hasExplicitDate], €cmns_dt[hasStartDate]}
+-[-].€rdfs[label].'has date insured'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].'date on which insurance became effective'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/nicpubweb/Content/DataDownload/NPW%20Data%20Dictionary.pdf'~V
+€fibo_fbc_fct_fse[hasPortfolioCompany].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_oac_ctl[isPartyControlling]
+-[-].€rdfs[label].'has portfolio company'
+-[-].€rdfs[domain].€fibo_fnd_oac_ctl[ControllingParty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€rdfs[range].€fibo_be_oac_cpty[ControlledParty]
+-[-].€owl[inverseOf].€fibo_fbc_fct_fse[isPortfolioCompanyOf]
+-[-].€skos[definition].'indicates a party in which a venture capital firm, a buyout firm, or a holding company has invested'
+€fibo_fbc_fct_fse[isPortfolioCompanyOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_oac_ctl[hasControllingParty]
+-[-].€rdfs[label].'is portfolio company of'
+-[-].€rdfs[domain].€fibo_be_oac_cpty[ControlledParty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€rdfs[range].€fibo_fnd_oac_ctl[ControllingParty]
+-[-].€skos[definition].'indicates a venture capital firm, a buyout firm, or a holding company that is a financial sponsor (i.e. investor in) of the party'
+€fibo_fbc_fct_fse[regulatesSupplyOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rga[governs]
+-[-].€rdfs[label].'regulates supply of'
+-[-].€rdfs[domain].€cmns_rga[RegulatoryAgency]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/'~V
+-[-].€skos[definition].'relates a regulatory agency to something it controls or supervises the availability of in some market by means of rules and regulations'
+-[-].€skos[example].'The Federal Reserve System, whose banks together comprise the central bank of the United States, supervises banking system and regulates the money supply in the US.'

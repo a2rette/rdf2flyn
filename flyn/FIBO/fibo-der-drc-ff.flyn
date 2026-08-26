@@ -1,0 +1,377 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/
+
+$fibo_der_drc_ff[€_Lie]=Site.Ontology.'fibo-der-drc-ff'~T
+$fibo_der_drc_ff[€_Lie]='fibo-der-drc-ff'~T.Class.{BasketFuture, BondFuture, CurrencyFuture, DebtInstrumentFuture, DividendAdjustmentPeriod, DividendFuture, EquityForward, EquityFuture, FinancialFuture, Forward, ForwardContractAdjustmentMethod, FutureOnFuture, FutureOnOption, FutureOnSwap, IndexFuture, InterestRateFuture, MoneyMarketFuture, StandardizedFuturesListingTerms, StandardizedFuturesTerms}
+$fibo_der_drc_ff[€_Lie]='fibo-der-drc-ff'~T.Property.{hasConversionFactor, hasDividendAdjustmentPeriod, hasMethodOfAdjustment, hasMultiple}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-sec-sec-bsk'~T.$type~T.$nom~T, $fibo_sec_sec_bsk[€nom]=€id}
+{$id='fibo-sec-dbt-bnd'~T.$type~T.$nom~T, $fibo_sec_dbt_bnd[€nom]=€id}
+{$id='fibo-der-sbd-sbd'~T.$type~T.$nom~T, $fibo_der_sbd_sbd[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-sec-eq-eq'~T.$type~T.$nom~T, $fibo_sec_eq_eq[€nom]=€id}
+{$id='fibo-ind-mkt-bas'~T.$type~T.$nom~T, $fibo_ind_mkt_bas[€nom]=€id}
+{$id='fibo-der-drc-opt'~T.$type~T.$nom~T, $fibo_der_drc_opt[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-der-drc-bsc'~T.$type~T.$nom~T, $fibo_der_drc_bsc[€nom]=€id}
+{$id='fibo-fnd-gao-obj'~T.$type~T.$nom~T, $fibo_fnd_gao_obj[€nom]=€id}
+{$id='fibo-der-drc-swp'~T.$type~T.$nom~T, $fibo_der_drc_swp[€nom]=€id}
+{$id='fibo-ind-ei-ei'~T.$type~T.$nom~T, $fibo_ind_ei_ei[€nom]=€id}
+{$id='fibo-sec-dbt-dbti'~T.$type~T.$nom~T, $fibo_sec_dbt_dbti[€nom]=€id}
+{$id='fibo-sec-dbt-tstd'~T.$type~T.$nom~T, $fibo_sec_dbt_tstd[€nom]=€id}
+{$id='fibo-be-fct-pub'~T.$type~T.$nom~T, $fibo_be_fct_pub[€nom]=€id}
+{$id='fibo-fbc-fct-mkt'~T.$type~T.$nom~T, $fibo_fbc_fct_mkt[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='fibo-sec-sec-lst'~T.$type~T.$nom~T, $fibo_sec_sec_lst[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-fbc-fi-ip'~T.$type~T.$nom~T, $fibo_fbc_fi_ip[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-der-drc-ff'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].('Futures and Forwards Ontology'.Langue.en)
+-.€dcterms[abstract].'This ontology defines concepts for derivative contracts, including forwards and futures, representing a commitment to sell or purchase the underlier at a defined price at a given time in the future.'
+-.€dcterms[license]."Copyright (c) 2015-2025 EDM Council, Inc.
+Copyright (c) 2015-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/Publishers/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/DerivativesBasics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/Options/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/Swaps/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/InstrumentPricing/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/Markets/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/GoalsAndObjectives/Objectives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/EconomicIndicators/EconomicIndicators/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/MarketIndices/BasketIndices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Debt/Bonds/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Debt/DebtInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Debt/TradedShortTermDebt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Equities/EquityInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/Baskets/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/SecuritiesListings/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/FuturesAndForwards/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards.rdf version of this ontology was modified to better integrate adjustment method.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards.rdf version of this ontology was modified to clarify the distinction between a future and a forward (DER-148).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards.rdf version of this ontology was modified to eliminate references to hasContractSize, clean up unnecessary restrictions on Future and Forward, and eliminate the redundant listing class.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards.rdf version of this ontology was modified to incorporate the concepts that were originally in a separate, very small equity forwards ontology.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards.rdf version of this ontology was modified to move designated contract market to the markets ontology in FBC and revise the definition of a CurrencyFuture to eliminate an unnecessary superclass and restriction due to the release of CurrencyContracts and to revise the definition of a dividend future to reference the listed share that it tracks rather than the dividend itself.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards.rdf version of this ontology was modified to simplify and refine definitions related to underliers (DER-112).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards.rdf version of this ontology was modified to support details of ISO 4914, Financial services - Unique Product Identifier (UPI), (DER-146).', "The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary, and to move the definition of an underlier and the related property, has underlier, to financial instruments so that these concepts are also available for use in relation to pool-backed securities."~X, "The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate and to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380)."~X, "The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2015-2025 EDM Council, Inc.', 'Copyright (c) 2015-2025 Object Management Group, Inc.'}
+€fibo_der_drc_ff[BasketFuture].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_ff[FinancialFuture]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_sec_sec_bsk[MixedBasket]
+		})
+	})
+€fibo_der_drc_ff[BasketFuture].€rdfs[label].('basket future'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('futures contract whose underlying asset is a basket of securities and/or indices'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_ff[BondFuture].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_ff[DebtInstrumentFuture]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_sec_dbt_bnd[Bond]
+		})
+	})
+€fibo_der_drc_ff[BondFuture].€rdfs[label].('bond future'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('futures contract whose underlying asset is at least one bond'.Langue.en)
+€fibo_der_drc_ff[CurrencyFuture].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_ff[FinancialFuture]
+-[-].€rdfs[label].('currency future'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('futures contract whose underlying asset is an agreement to exchange a specified amount of one currency for another at some point in the future based on pricing stated in the contract'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+-[-].€cmns_av[synonym].{('foreign exchange future'.Langue.en), ('forex future'.Langue.en)}
+€fibo_der_drc_ff[DebtInstrumentFuture].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_ff[FinancialFuture], €fibo_der_sbd_sbd[DebtInstrumentDerivative]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_fbc_fi_fi[DebtInstrument]
+		})
+	})
+€fibo_der_drc_ff[DebtInstrumentFuture].€rdfs[label].('debt instrument future'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('futures contract whose underlying asset is at least one debt instrument'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_ff[DividendAdjustmentPeriod].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_dt[DatePeriod]
+-[-].€rdfs[label].('dividend adjustment period'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('date period used to calculate the difference, if any between an anticipated dividend and the actual dividend distributed in that period'.Langue.en)
+€fibo_der_drc_ff[DividendFuture].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_ff[FinancialFuture], €fibo_der_sbd_sbd[EquityDerivative]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_sec_eq_eq[ListedShare]
+		})
+	})
+€fibo_der_drc_ff[DividendFuture].€rdfs[label].('dividend future'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('futures contract whose underlying asset is at least one stock dividend'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_ff[EquityForward].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_ff[Forward]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_ff[hasDividendAdjustmentPeriod],
+	€owl[someValuesFrom].€fibo_der_drc_ff[DividendAdjustmentPeriod]
+	})
+€fibo_der_drc_ff[EquityForward].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_ff[hasMethodOfAdjustment],
+	€owl[someValuesFrom].€fibo_der_drc_ff[ForwardContractAdjustmentMethod]
+	})
+€fibo_der_drc_ff[EquityForward].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].(^;{
+			€rdf[type].€owl[Class],
+			€owl[unionOf].{€fibo_ind_mkt_bas[BasketOfEquities], €fibo_sec_eq_eq[ListedShare], €fibo_ind_mkt_bas[EquityIndex], €fibo_der_drc_ff[EquityFuture], €fibo_der_drc_opt[EquityOption]}
+			})
+		})
+	})
+€fibo_der_drc_ff[EquityForward].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractualElement],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[SettlementTerms]
+	})
+€fibo_der_drc_ff[EquityForward].€rdfs[label].('equity forward'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('forward contract to buy or sell the underlying equity stock, equity index, basket of equity stock, equity futures contract, or equity option at a specified future date at the price specified at the outset of the contract'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_ff[EquityFuture].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_ff[FinancialFuture], €fibo_der_sbd_sbd[EquityDerivative]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_sec_eq_eq[ListedShare]
+		})
+	})
+€fibo_der_drc_ff[EquityFuture].€rdfs[label].('equity future'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('futures contract whose underlying asset is at least one equity security, specifically a publicly issued and traded share'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_ff[FinancialFuture].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[Future]
+-[-].€rdfs[label].('financial future'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('futures contract based on underlying assets excluding commodities'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_ff[Forward].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_bsc[OverTheCounterDerivativeInstrument], €fibo_fbc_fi_fi[DerivativeInstrument]}
+-[-].€rdfs[label].('forward'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('derivative instrument that is privately negotiated between parties to buy the underlier at a specified future date at the price specified in the contract'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+-[-].€cmns_av[explanatoryNote].{("Certain contracts labeled 'forwards', such as London Metal Exchange (LME) Forwards, are actually futures and are exchange-traded. Some power and gas markets, such as Nord Pool, trade electricity forwards with clearinghouse support. Per the ontology, both would be classified as futures by definition, but naming blurs the lines."~X.Langue.en), ('Since forward contracts are not exchange traded, there is no mark-to-market requirement, which allows a buyer to avoid almost all capital outflow initially (though some counterparties might set collateral requirements). The forward price makes the forward contract have no value when the contract is written. However, if the value of the underlying commodity changes, the value of the forward contract becomes positive or negative, depending on the position held. Forwards are priced in a manner similar to futures. Like in the case of a futures contract, the first step in pricing a forward is to add the spot price to the cost of carry (interest forgone, convenience yield, storage costs and interest/dividend received on the underlying). Unlike a futures contract though, the price may also include a premium for counterparty credit risk, and the fact that there is not daily marking to market process to minimize default risk. If there is no allowance for these credit risks, then the forward price will equal the futures price.'~X.Langue.en), ('The primary distinctions between futures and forwards are (1) forwards are bilateral and privately negotiated, (2) forwards are over-the-counter instruments rather than exchange traded, (3) forwards are fully customizable whereas futures are typically standardized, (4) the risk associated with a forward is assumed by the counterparties whereas it is mitigated via central clearing for futures, and (5) there is typically no margin requirement for a forward whereas futures require margin posting.'~X.Langue.en)}
+-[-].€cmns_av[synonym].('forward contract'.Langue.en)
+€fibo_der_drc_ff[ForwardContractAdjustmentMethod].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_gao_obj[Strategy]
+-[-].€rdfs[label].('forward contract adjustment method'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('method by which adjustments will be made to the contract should one or more of a number of extraordinary events occur'.Langue.en)
+€fibo_der_drc_ff[FutureOnFuture].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_ff[FinancialFuture]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_fbc_fi_fi[Future]
+		})
+	})
+€fibo_der_drc_ff[FutureOnFuture].€rdfs[label].('future on future'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('futures contract whose underlying asset is at least one (other) futures contract'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_ff[FutureOnOption].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_ff[FinancialFuture]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_fbc_fi_fi[Option]
+		})
+	})
+€fibo_der_drc_ff[FutureOnOption].€rdfs[label].('future on option'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('futures contract whose underlying asset is at least one option contract'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_ff[FutureOnSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_ff[FinancialFuture]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_der_drc_swp[Swap]
+		})
+	})
+€fibo_der_drc_ff[FutureOnSwap].€rdfs[label].('future on swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('futures contract whose underlying asset is at least one swap contract'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_ff[IndexFuture].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_ff[FinancialFuture]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].(^;{
+			€rdf[type].€owl[Class],
+			€owl[unionOf].{€fibo_ind_ei_ei[EconomicIndicator], €fibo_ind_mkt_bas[ReferenceIndex]}
+			})
+		})
+	})
+€fibo_der_drc_ff[IndexFuture].€rdfs[label].('index future'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('futures contract whose underlying asset is at least one reference index or economic indicator'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('For each index there may be a different multiple for determining the price of the futures contract.'.Langue.en)
+€fibo_der_drc_ff[InterestRateFuture].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_ff[FinancialFuture]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].(^;{
+			€rdf[type].€owl[Class],
+			€owl[unionOf].{€fibo_fbc_fi_fi[CashInstrument], €fibo_sec_dbt_dbti[FixedIncomeSecurity]}
+			})
+		})
+	})
+€fibo_der_drc_ff[InterestRateFuture].€rdfs[label].('interest rate future'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('futures contract with an interest-bearing instrument as the underlying asset'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Most interest rate futures that trade on American exchanges use U.S. Treasury securities, such as Treasury bills, Treasury bonds, certificates of deposit, Treasury notes, and Ginnie Mae securities, as the underlying asset.'.Langue.en)
+€fibo_der_drc_ff[MoneyMarketFuture].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_ff[DebtInstrumentFuture]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_sec_dbt_tstd[MoneyMarketInstrument]
+		})
+	})
+€fibo_der_drc_ff[MoneyMarketFuture].€rdfs[label].('money market future'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('futures contract with a money market instrument as the underlying asset'.Langue.en)
+€fibo_der_drc_ff[StandardizedFuturesListingTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_bsc[DerivativeTerms], €fibo_fbc_fi_fi[StandardizedTerms]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_fct_pub[hasPublisher],
+	€owl[someValuesFrom].€fibo_fbc_fct_mkt[DesignatedContractMarket]
+	})
+€fibo_der_drc_ff[StandardizedFuturesListingTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_sec_sec_lst[Listing]
+	})
+€fibo_der_drc_ff[StandardizedFuturesListingTerms].€rdfs[label].('standardized futures listing terms'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('contract terms established by a derivatives exchange that apply to any listing of a futures contract on that exchange.'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Individual listings will take on these standard terms but they are not contractual terms of the futures contract, they are facts about that listing on that exchange.'.Langue.en)
+€fibo_der_drc_ff[StandardizedFuturesTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_bsc[DerivativeTerms], €fibo_fbc_fi_fi[StandardizedTerms]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[Future]
+	})
+€fibo_der_drc_ff[StandardizedFuturesTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[specifies],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[SettlementTerms]
+	})
+€fibo_der_drc_ff[StandardizedFuturesTerms].€rdfs[label].('standardized futures terms'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€skos[definition].('contract terms established by a derivatives exchange that apply to any futures contract traded on that exchange'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Standard symbology for the commodities are standardized by the exchanges as part of their standard contracts, for example trading in standard bushels, commonly defined kinds of oil and so on. These give the units in which lot sizes are described and defined.'~X.Langue.en)
+€fibo_der_drc_ff[hasConversionFactor].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[hasNumericValue]
+-[-].€rdfs[label].('has conversion factor'.Langue.en)
+-[-].€rdfs[domain].€fibo_der_drc_ff[BondFuture]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€skos[definition].('indicates the price of the delivered bond/note ($1 par value) to yield a fixed rate. The conversion factor is used to calculate a final delivery price.'.Langue.en)
+€fibo_der_drc_ff[hasDividendAdjustmentPeriod].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDatePeriod]
+-[-].€rdfs[label].('has dividend adjustment period'.Langue.en)
+-[-].€rdfs[domain].€fibo_der_drc_ff[EquityForward]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€rdfs[range].€fibo_der_drc_ff[DividendAdjustmentPeriod]
+-[-].€skos[definition].('indicates at least one date period used to calculate the deviation between an anticipated/expected dividend and the actual dividend issued during that period'.Langue.en)
+€fibo_der_drc_ff[hasMethodOfAdjustment].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_gao_obj[hasStrategy]
+-[-].€rdfs[label].('has method of adjustment'.Langue.en)
+-[-].€rdfs[domain].€fibo_der_drc_ff[EquityForward]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€rdfs[range].€fibo_der_drc_ff[ForwardContractAdjustmentMethod]
+-[-].€skos[definition].('indicates the method used to address any changes to the contract based on events that occur over the contract lifecycle'.Langue.en)
+€fibo_der_drc_ff[hasMultiple].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[hasNumericValue]
+-[-].€rdfs[label].('has multiple'.Langue.en)
+-[-].€rdfs[domain].€fibo_der_drc_ff[IndexFuture]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/'~V
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€skos[definition].('indicates the multiple for determining the price of the futures contract in relation to the underlying index rate'.Langue.en)
+€fibo_fbc_fi_fi[Future].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_ip[hasLotSize],
+	€owl[someValuesFrom].€xsd[decimal]
+	})
+€fibo_fbc_fi_fi[Future].€cmns_av[explanatoryNote].('A futures contract obligates the buyer to pay the seller a predetermined price based on the market value of the underlier, unless the contract is sold before settlement date which may happen if a trader waits to take a profit or cut a loss. This contrasts with options trading in which the option buyer may choose whether or not to exercise the option. Futures are distinguished from generic forward contracts in that they contain standardized terms, trade on a formal exchange, are regulated by overseeing agencies, and are guaranteed by clearing houses. Also, in order to insure that payment will occur, futures have a margin requirement that must be settled daily. Finally, by making an offsetting trade, taking delivery of goods, or arranging for an exchange of goods, futures contracts can be closed. Hedgers often trade futures for the purpose of keeping price risk in check.'~X.Langue.en)
+-[-].€cmns_av[synonym].('futures contract'.Langue.en)

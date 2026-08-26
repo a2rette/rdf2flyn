@@ -1,0 +1,785 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/
+
+$fibo_fbc_fct_usfse[€_Lie]=Site.Ontology.'fibo-fbc-fct-usfse'~T
+$fibo_fbc_fct_usfse[€_Lie]='fibo-fbc-fct-usfse'~T.Class.{AgencyOfAForeignBankingOrganization, AgreementCorporation, 'AgreementCorporation-Banking'~T, 'AgreementCorporation-Investment'~T, BankersBank, BankersBankNotSubjectToReserveRequirements, BankersBankSubjectToReserveRequirements, BranchOfADepositoryInstitution, CommercialLendingCompany, CooperativeBank, DomesticBranchOfAForeignBank, DomesticBranchOfDomesticBank, DomesticEntity, DomesticEntityOther, DomesticNonBankSubsidiaryOfADomesticEntity, EdgeCorporation, 'EdgeCorporation-Banking'~T, 'EdgeCorporation-DomesticBranch'~T, 'EdgeCorporation-Investment'~T, FarmCreditSystemInstitution, FederalAgencyOfForeignBankingOrganization, FederalBranchOfForeignBankingOrganization, FederalCreditUnion, FederalSavingsBank, FinancialHoldingCompany, ForeignBank, ForeignBankingOrganization, ForeignBankingOrganizationAsABankHoldingCompany, ForeignBankingOrganizationOfABankHoldingCompany, ForeignBranchOfForeignBank, ForeignBranchOfForeignBankManagedByUSOffice, ForeignBranchOfUSBank, ForeignEntityOther, IndustrialBank, InsuredFederalBranchOfForeignBankingOrganization, InsuredStateBranchOfForeignBankingOrganization, IntermediateHoldingCompany, InternationalBankOfUSDepositoryEdgeTrustCompany, InternationalNonBankSubsidiaryOfADomesticEntity, LimitedBranchOfAForeignBank, MutualSavingsBank, NationalBank, NewYorkArticleXIIInvestmentCompany, NonBankSubsidiaryOfADomesticEntity, NonDepositoryTrustCompany, OfficeOfAForeignBank, RegionalAdministrativeOfficeOfAForeignBank, RepresentativeOfficeOfAForeignBank, SavingsBank, SavingsLoanAssociation, SavingsLoanHoldingCompany, StateAgencyOfForeignBankingOrganization, StateBranchOfForeignBankingOrganization, StateCharteredBank, StateCreditUnion, StateSavingsBank, SubsidiaryOfADomesticEntity, ThriftInstitution, USBank, USBankHoldingCompany, USCreditUnion, UninsuredFederalAgencyOfForeignBankingOrganization, UninsuredFederalBranchOfForeignBankingOrganization, UninsuredStateAgencyOfForeignBankingOrganization, UninsuredStateBranchOfForeignBankingOrganization}
+$fibo_fbc_fct_usfse[€_Lie]='fibo-fbc-fct-usfse'~T.Property.{hasHomeCountry, hasHomeCountrySupervisor, isSubjectToReserveRequirements}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fbc-fct-fse'~T.$type~T.$nom~T, $fibo_fbc_fct_fse[€nom]=€id}
+{$id='fibo-fnd-oac-ctl'~T.$type~T.$nom~T, $fibo_fnd_oac_ctl[€nom]=€id}
+{$id='fibo-fnd-oac-own'~T.$type~T.$nom~T, $fibo_fnd_oac_own[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='fibo-be-le-cb'~T.$type~T.$nom~T, $fibo_be_le_cb[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-be-le-fbo'~T.$type~T.$nom~T, $fibo_be_le_fbo[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-be-ge-usj'~T.$type~T.$nom~T, $fibo_be_ge_usj[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='fibo-be-oac-cctl'~T.$type~T.$nom~T, $fibo_be_oac_cctl[€nom]=€id}
+{$id='cmns-sfc'~T.$type~T.$nom~T, $cmns_sfc[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fbc-fct-usfse'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'US Financial Services Entities Ontology'
+-.€dcterms[abstract].'This ontology extends the primary financial services entities ontology in FBC with additional kinds of entities that are specific to the United States.'
+-.€dcterms[license]."Copyright (c) 2015-2025 EDM Council, Inc.
+Copyright (c) 2015-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/CorporateBodies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/FormalBusinessOrganizations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/CorporateControl/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/FinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Control/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Ownership/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/Commons/SitesAndFacilities/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities.rdf version of the ontology was modified to to reuse concepts from the Commons 1.3 sites and facilities ontology (FND-401).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities.rdf version of this ontology was modified per the issue resolutions identified in the FIBO FBC 1.0 FTF report.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities.rdf version of this ontology was modified to augment the representation of institutions based on their definitions in the law, in order to answer competency questions using the National Information Center (NIC) repository'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities.rdf version of this ontology was modified to eliminate circular definitions and revise names such that concepts don't appear to refer to multiple things."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities.rdf version of this ontology was modified to eliminate dead links and address text formatting issues identified through hygiene testing.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities.rdf version of this ontology was modified to eliminate deprecated elements.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities.rdf version of this ontology was modified to generalize the definition of credit union.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary, add additional kinds of institutions in order to answer competency questions using the National Information Center (NIC) repository, leverage the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) to eliminate redundancies in FIBO, and clean up a couple of definitions to be ISO 704 compliant."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2015-2025 EDM Council, Inc.', 'Copyright (c) 2015-2025 Object Management Group, Inc.'}
+€fibo_fbc_fct_usfse[AgencyOfAForeignBankingOrganization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[FinancialInstitution]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_ctl[isControlledPartyOf],
+	€owl[someValuesFrom].€fibo_fbc_fct_usfse[ForeignBank]
+	})
+€fibo_fbc_fct_usfse[AgencyOfAForeignBankingOrganization].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_own[isOwnedAsset],
+	€owl[someValuesFrom].€fibo_fbc_fct_usfse[ForeignBank]
+	})
+€fibo_fbc_fct_usfse[AgencyOfAForeignBankingOrganization].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].€fibo_fbc_fct_usfse[OfficeOfAForeignBank]
+	})
+€fibo_fbc_fct_usfse[AgencyOfAForeignBankingOrganization].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_org[isDomiciledIn],
+		€owl[hasValue].€lcc_3166_1[UnitedStatesOfAmerica]
+		})
+	})
+€fibo_fbc_fct_usfse[AgencyOfAForeignBankingOrganization].€rdfs[label].'agency of a foreign banking organization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'place of business of a foreign bank, located in any state, at which credit balances are maintained, checks are paid, money is lent, or, to the extent not prohibited by state or federal law, deposits are accepted from a person or entity that is not a citizen or resident of the United States'~X
+-[-].€cmns_av[adaptedFrom].{'https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-211/subpart-B/section-211.21'~V, 'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V, 'https://www.govinfo.gov/content/pkg/COMPS-275/pdf/COMPS-275.pdf'~V}
+-[-].€cmns_av[explanatoryNote].'Obligations shall not be considered credit balances unless they are: 
+(1) Incidental to, or arise out of the exercise of, other lawful banking powers; 
+(2) To serve a specific purpose; 
+(3) Not solicited from the general public; 
+(4) Not used to pay routine operating expenses in the United States such as salaries, rent, or taxes; 
+(5) Withdrawn within a reasonable period of time after the specific purpose for which they were placed has been accomplished; and 
+(6) Drawn upon in a manner reasonable in relation to the size and nature of the account.'~X
+€fibo_fbc_fct_usfse[AgreementCorporation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[FinancialInstitution]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].€fibo_be_le_cb[Corporation],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_usfse[AgreementCorporation].€rdfs[label].'agreement corporation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition]."corporation chartered by a state to engage in international banking, so named because the corporation enters into an 'agreement' with the Fed's Board of Governors that it will limit its activities to those permitted"
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usfse['AgreementCorporation-Banking'~T].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[DepositoryInstitution], €fibo_fbc_fct_usfse[AgreementCorporation]}
+-[-].€rdfs[label].'agreement corporation - banking'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'agreement corporation whose charter allows the corporation to engage in international banking'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usfse['AgreementCorporation-Investment'~T].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[InvestmentBank], €fibo_fbc_fct_usfse[AgreementCorporation]}
+-[-].€rdfs[label].'agreement corporation - investment'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'agreement corporation whose charter allows the corporation to engage in international investment banking'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usfse[BankersBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[CommercialBank], €fibo_fbc_fct_usfse[USBank]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_usfse[isSubjectToReserveRequirements],
+	€owl[onDataRange].€xsd[boolean],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_usfse[BankersBank].€rdfs[label]."bankers' bank"
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition]."commercial bank owned exclusively (except to the extent directors' qualifying shares are required by law) by other depository institutions or depository institution holding companies, the activities of which are limited by its articles of association exclusively to providing services to or for other depository institutions, their holding companies, and the officers, directors, and employees of such institutions and companies, and to providing correspondent banking services at the request of other depository institutions or their holding companies"~X
+-[-].€cmns_av[adaptedFrom].'Depository Institutions Deregulation and Monetary Control Act of 1980, available at https://www.govinfo.gov/content/pkg/STATUTE-94/pdf/STATUTE-94-Pg132.pdf, section 711'
+-[-].€cmns_av[explanatoryNote]."Bankers' banks are typically (1) organized solely to do business with other financial institutions (with the exceptions defined herein), (2) owned primarily by the financial institutions with which they conduct business, and (3) do not do business with the general public."~X
+€fibo_fbc_fct_usfse[BankersBankNotSubjectToReserveRequirements].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[BankersBank]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_usfse[isSubjectToReserveRequirements],
+	€owl[hasValue].'false'~B
+	})
+€fibo_fbc_fct_usfse[BankersBankNotSubjectToReserveRequirements].€rdfs[label]."bankers' bank that is not subject to reserve requirements"
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition]."bankers' bank whose activities are not limited by specific requirements of the Federal Reserve"
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/nicpubweb/Content/DataDownload/NPW%20Data%20Dictionary.pdf'~V
+€fibo_fbc_fct_usfse[BankersBankSubjectToReserveRequirements].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[BankersBank]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_usfse[isSubjectToReserveRequirements],
+	€owl[hasValue].'true'~B
+	})
+€fibo_fbc_fct_usfse[BankersBankSubjectToReserveRequirements].€rdfs[label]."bankers' bank subject to reserve requirements"
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition]."bankers' bank whose activities are limited by specific requirements of the Federal Reserve"
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/nicpubweb/Content/DataDownload/NPW%20Data%20Dictionary.pdf'~V
+€fibo_fbc_fct_usfse[BranchOfADepositoryInstitution].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_le_fbo[Branch]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isPartOf],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[playsRole],
+		€owl[someValuesFrom].€fibo_fbc_fct_fse[DepositoryInstitution]
+		})
+	})
+€fibo_fbc_fct_usfse[BranchOfADepositoryInstitution].€rdfs[label].'branch of a depository institution'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'any office or any place of business located in any State of the United States at which deposits are received'
+-[-].€cmns_av[adaptedFrom].'https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-211/subpart-B/section-211.21'~V
+€fibo_fbc_fct_usfse[CommercialLendingCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[NonDepositoryInstitution]
+-[-].€rdfs[label].'commercial lending company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'any institution, other than a bank or an organization operating under section 25 of the Federal Reserve Act [12 U.S.C. 601 et seq.], organized under the laws of any State of the United States, or the District of Columbia which maintains credit balances incidental to or arising out of the exercise of banking powers and engages in the business of making commercial loans'~X
+-[-].€cmns_av[adaptedFrom].'https://www.govinfo.gov/content/pkg/USCODE-2021-title12/pdf/USCODE-2021-title12-chap32-sec3101.pdf'~V
+€fibo_fbc_fct_usfse[CooperativeBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[ThriftInstitution]
+-[-].€rdfs[label].'cooperative bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'state-chartered savings association that is organized and operates according to the laws of the state in which it is chartered or organized, including Massachusetts, New Hampshire, Rhode Island or Vermont'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usfse[DomesticBranchOfAForeignBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_usfse[BranchOfADepositoryInstitution], €fibo_fbc_fct_usfse[OfficeOfAForeignBank]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isDomiciledIn],
+	€owl[hasValue].€lcc_3166_1[UnitedStatesOfAmerica]
+	})
+€fibo_fbc_fct_usfse[DomesticBranchOfAForeignBank].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isPartOf],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[playsRole],
+		€owl[someValuesFrom].€fibo_fbc_fct_usfse[ForeignBank]
+		})
+	})
+€fibo_fbc_fct_usfse[DomesticBranchOfAForeignBank].€rdfs[label].'domestic branch of a foreign bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€owl[disjointWith].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[playsRole],
+	€owl[allValuesFrom].€fibo_fbc_fct_usfse[AgencyOfAForeignBankingOrganization]
+	})
+€fibo_fbc_fct_usfse[DomesticBranchOfAForeignBank].€skos[definition].'place of business of a foreign bank, located in any state, at which deposits are received, and that is not an agency as defined in https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-211/subpart-B/section-211.21'
+-[-].€cmns_av[adaptedFrom].{'https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-211/subpart-B/section-211.21'~V, 'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V}
+€fibo_fbc_fct_usfse[DomesticBranchOfDomesticBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[BranchOfADepositoryInstitution]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isDomiciledIn],
+	€owl[hasValue].€lcc_3166_1[UnitedStatesOfAmerica]
+	})
+€fibo_fbc_fct_usfse[DomesticBranchOfDomesticBank].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isPartOf],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[playsRole],
+		€owl[someValuesFrom].€fibo_fbc_fct_usfse[USBank]
+		})
+	})
+€fibo_fbc_fct_usfse[DomesticBranchOfDomesticBank].€rdfs[label].'domestic branch of domestic bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'branch that resides in the United States, and whose parent is also located in the United States'
+-[-].€cmns_av[adaptedFrom].{'https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-211/subpart-B/section-211.21'~V, 'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V}
+€fibo_fbc_fct_usfse[DomesticEntity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[intersectionOf].(^;{
+			€rdf[type].€owl[Restriction],
+			€owl[onProperty].€cmns_org[isDomiciledIn],
+			€owl[hasValue].€lcc_3166_1[UnitedStatesOfAmerica]
+			}),
+		€owl[intersectionOf].(^;{
+			€rdf[type].€owl[Restriction],
+			€owl[onProperty].€fibo_be_le_cb[isIncorporatedIn],
+			€owl[hasValue].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+			})
+		})
+	})
+€fibo_fbc_fct_usfse[DomesticEntity].€rdfs[label].'domestic entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'financial service provider that is incorporated and domiciled in the United States'
+€fibo_fbc_fct_usfse[DomesticEntityOther].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[DomesticEntity]
+-[-].€rdfs[label].'domestic entity other'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'domestic institution that engages in banking activities usually in connection with the business of banking in the United States'
+-[-].€cmns_av[abbreviation].'DEO'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+-[-].€cmns_av[explanatoryNote].'This classification is used primarily to cover organizations acting as financial institutions in the US that are not otherwise classified in the context of the National Information Center (NIC).'
+€fibo_fbc_fct_usfse[DomesticNonBankSubsidiaryOfADomesticEntity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_usfse[DomesticEntity], €fibo_fbc_fct_usfse[NonBankSubsidiaryOfADomesticEntity]}
+-[-].€rdfs[label].'domestic non-bank subsidiary of a domestic entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€rdfs[seeAlso].'https://fraser.stlouisfed.org/title/bank-holding-company-act-1956-984/fulltext'~V
+-[-].€skos[definition].'non-bank financial service provider based in the United States of which 25 percent or more of whose voting shares are owned or controlled by an entity that is also based in the United States, or of which a majority of its directors are controlled by such domestic entity, or of which 25 percent or more of whose voting shares are held by trustees for the benefit of the shareholders or members of such domestic entity'~X
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usfse[EdgeCorporation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[FinancialInstitution]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].€fibo_be_le_cb[Corporation],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_usfse[EdgeCorporation].€rdfs[label].'edge corporation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'corporation chartered by the Federal Reserve to engage in international banking and financial operations'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usfse['EdgeCorporation-Banking'~T].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[DepositoryInstitution], €fibo_fbc_fct_usfse[EdgeCorporation]}
+-[-].€rdfs[label].'edge corporation - banking'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'edge corporation whose charter allows the corporation to engage in international banking'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usfse['EdgeCorporation-DomesticBranch'~T].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_le_fbo[Branch]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isDomiciledIn],
+	€owl[hasValue].€lcc_3166_1[UnitedStatesOfAmerica]
+	})
+€fibo_fbc_fct_usfse['EdgeCorporation-DomesticBranch'~T].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isPartOf],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[playsRole],
+		€owl[someValuesFrom].€fibo_fbc_fct_usfse[EdgeCorporation]
+		})
+	})
+€fibo_fbc_fct_usfse['EdgeCorporation-DomesticBranch'~T].€rdfs[label].'edge corporation - domestic branch'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'branch of an edge corporation that is located in the United States'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usfse['EdgeCorporation-Investment'~T].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[InvestmentBank], €fibo_fbc_fct_usfse[EdgeCorporation]}
+-[-].€rdfs[label].'edge corporation - investment'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'edge corporation whose charter allows the corporation to engage in international investment banking'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usfse[FarmCreditSystemInstitution].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[FinancialInstitution], €fibo_fbc_fct_usfse[DomesticEntity]}
+-[-].€rdfs[label].'farm credit system institution'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'federally-chartered financial institution that is supervised, examined, and regulated by the Farm Credit Administration and operates in accordance with the Farm Credit Act of 1971, as amended, 12 U.S.C. 2001 et seq'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+-[-].€cmns_av[explanatoryNote].'All Farm Credit System institutions are federally-chartered instrumentalities of the United States.'
+€fibo_fbc_fct_usfse[FederalAgencyOfForeignBankingOrganization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[AgencyOfAForeignBankingOrganization]
+-[-].€rdfs[label].'federal agency of foreign banking organization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'agency of a foreign bank established and operating under section 3102 of CFR Title 12, Chapter 32 and section 4 of the International Banking Act of 1978'
+-[-].€cmns_av[adaptedFrom].{'https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-211/subpart-B/section-211.21'~V, 'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V, 'https://www.govinfo.gov/content/pkg/COMPS-275/pdf/COMPS-275.pdf'~V, 'https://www.govinfo.gov/content/pkg/USCODE-2021-title12/pdf/USCODE-2021-title12-chap32-sec3101.pdf'~V}
+€fibo_fbc_fct_usfse[FederalBranchOfForeignBankingOrganization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[DomesticBranchOfAForeignBank]
+-[-].€rdfs[label].'federal branch of foreign banking organization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'branch of a foreign bank established and operating under section 3102 of CFR Title 12, Chapter 32 and section 4 of the International Banking Act of 1978'
+-[-].€cmns_av[adaptedFrom].{'https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-211/subpart-B/section-211.21'~V, 'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V, 'https://www.govinfo.gov/content/pkg/COMPS-275/pdf/COMPS-275.pdf'~V, 'https://www.govinfo.gov/content/pkg/USCODE-2021-title12/pdf/USCODE-2021-title12-chap32-sec3101.pdf'~V}
+€fibo_fbc_fct_usfse[FederalCreditUnion].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[USCreditUnion]
+-[-].€rdfs[label].'federal credit union'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'credit union that has a federal affiliation'
+€fibo_fbc_fct_usfse[FederalSavingsBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[SavingsBank]
+-[-].€rdfs[label].'federal savings bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'savings bank that has a federal affiliation'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usfse[FinancialHoldingCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[BankHoldingCompany]
+-[-].€rdfs[label].'financial holding company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'financial entity engaged in a broad range of banking-related activities as permitted under the Gramm-Leach-Bliley Act of 1999'
+-[-].€skos[note].'Can be a domestic or foreign domiciled holding company'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+-[-].€cmns_av[explanatoryNote].'These activities include: insurance underwriting, securities dealing and underwriting, financial and investment advisory services, merchant banking, issuing or selling securitized interests in bank-eligible assets, and generally engaging in any non-banking activity authorized by the Bank Holding Company Act. The Federal Reserve Board is responsible for supervising the financial condition and activities of financial holding companies. Similarly, any non-bank commercial company that is predominantly engaged in financial activities, earning 85 percent or more of its gross revenues from financial services, may choose to become a financial holding company. These companies are required to sell any non-financial (commercial) businesses within ten years.'~X
+-[-].€cmns_av[synonym].'Financial Holding Company / BHC'
+€fibo_fbc_fct_usfse[ForeignBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[Bank]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_usfse[hasHomeCountrySupervisor],
+	€owl[onClass].€cmns_rga[RegulatoryAgency],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_usfse[ForeignBank].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_usfse[hasHomeCountry],
+	€owl[someValuesFrom].€cmns_loc[Country]
+	})
+€fibo_fbc_fct_usfse[ForeignBank].€rdfs[label].'foreign bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€owl[disjointWith].{€fibo_fbc_fct_fse[CentralBank], €fibo_fbc_fct_usfse[USBank]}
+-[-].€skos[definition].'financial institution organized under the laws of a foreign country, a territory of the United States, Puerto Rico, Guam, American Samoa, or the Virgin Islands, which engages in the business of banking, or any subsidiary or affiliate, organized under such laws, of any such institution'~X
+-[-].€cmns_av[adaptedFrom].{'https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-211/subpart-B/section-211.21'~V, 'https://www.ffiec.gov/nicpubweb/Content/HELP/Institution%20Type%20Description.htm'~V, 'https://www.govinfo.gov/content/pkg/COMPS-275/pdf/COMPS-275.pdf'~V}
+-[-].€cmns_av[explanatoryNote].{"For the purposes of the International Banking Act of 1978, the term 'foreign bank' includes, without limitation, foreign commercial banks, foreign merchant banks and other foreign institutions that engage in banking activities usual in connection with the business of banking in the countries where such foreign institutions are organized or operating."~X, 'Foreign bank means an organization that is organized under the laws of a foreign country and that engages directly in the business of banking outside the United States. The term foreign bank does not include a central bank of a foreign country that does not engage or seek to engage in a commercial banking business in the United States through an office.'~X}
+€fibo_fbc_fct_usfse[ForeignBankingOrganization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_usfse[hasHomeCountrySupervisor],
+	€owl[onClass].€cmns_rga[RegulatoryAgency],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_usfse[ForeignBankingOrganization].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_usfse[hasHomeCountry],
+	€owl[someValuesFrom].€cmns_loc[Country]
+	})
+€fibo_fbc_fct_usfse[ForeignBankingOrganization].€rdfs[label].'foreign banking organization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'financial service provider that is headquartered outside the United States and that can acquire or establish freestanding banks or bank holding companies in the United States'
+-[-].€cmns_av[abbreviation].'FBO'
+-[-].€cmns_av[adaptedFrom].{'https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-211/subpart-B/section-211.21'~V, 'https://www.ffiec.gov/nicpubweb/Content/HELP/Institution%20Type%20Description.htm'~V}
+-[-].€cmns_av[explanatoryNote].{'Foreign banking organization means: 
+(1) A foreign bank, as defined in section 1(b)(7) of the International Banking Act of 1978 (12 U.S.C. 3101(7)), that: 
+	(i) Operates a branch, agency, or commercial lending company subsidiary in the United States; 
+	(ii) Controls a bank in the United States; or 
+	(iii) Controls an Edge corporation acquired after March 5, 1987; and 
+(2) Any company of which the foreign bank is a subsidiary.'~X, 'These entities are regulated and supervised as domestic institutions.'}
+€fibo_fbc_fct_usfse[ForeignBankingOrganizationAsABankHoldingCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[BankHoldingCompany], €fibo_fbc_fct_usfse[ForeignBankingOrganization]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_org[isDomiciledIn],
+		€owl[hasValue].€lcc_3166_1[UnitedStatesOfAmerica]
+		})
+	})
+€fibo_fbc_fct_usfse[ForeignBankingOrganizationAsABankHoldingCompany].€rdfs[label].'foreign banking organization as a bank holding company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'foreign banking organization that is a bank holding company in the United States'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/nicpubweb/Content/HELP/Institution%20Type%20Description.htm'~V
+-[-].€cmns_av[explanatoryNote].'A foreign banking organization that also acts as a bank holding company is thus supervised by the Board of Governors of the Federal Reserve.'
+-[-].€cmns_av[synonym].'Financial Holding Company / FBO'
+€fibo_fbc_fct_usfse[ForeignBankingOrganizationOfABankHoldingCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[ForeignBankingOrganization]
+-[-].€rdfs[label].'foreign banking organization of a bank holding company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'foreign banking organization that is owned or controlled by a bank holding company'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/nicpubweb/Content/HELP/Institution%20Type%20Description.htm'~V
+€fibo_fbc_fct_usfse[ForeignBranchOfForeignBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[BranchOfADepositoryInstitution]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isPartOf],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[playsRole],
+		€owl[someValuesFrom].€fibo_fbc_fct_usfse[ForeignBank]
+		})
+	})
+€fibo_fbc_fct_usfse[ForeignBranchOfForeignBank].€rdfs[label].'foreign branch of foreign bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€owl[disjointWith].{€fibo_fbc_fct_usfse[DomesticBranchOfDomesticBank], €fibo_fbc_fct_usfse[ForeignBranchOfUSBank]}
+-[-].€owl[disjointWith].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isDomiciledIn],
+	€owl[hasValue].€lcc_3166_1[UnitedStatesOfAmerica]
+	})
+€fibo_fbc_fct_usfse[ForeignBranchOfForeignBank].€skos[definition].'branch that resides outside of the United States whose parent is located outside of the United States'
+€fibo_fbc_fct_usfse[ForeignBranchOfForeignBankManagedByUSOffice].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[ForeignBranchOfForeignBank]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isManagedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].(^;{
+			€rdf[type].€owl[Restriction],
+			€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+			€owl[someValuesFrom].€fibo_fbc_fct_usfse[DomesticBranchOfAForeignBank]
+			}),
+		€owl[unionOf].€fibo_fbc_fct_usfse[AgencyOfAForeignBankingOrganization]
+		})
+	})
+€fibo_fbc_fct_usfse[ForeignBranchOfForeignBankManagedByUSOffice].€rdfs[label].'foreign branch of foreign bank managed by US office'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'branch that resides outside of the United States whose parent is located outside of the United States that is managed by a US branch or agency of the foreign bank'
+€fibo_fbc_fct_usfse[ForeignBranchOfUSBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[BranchOfADepositoryInstitution]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isPartOf],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[playsRole],
+		€owl[someValuesFrom].€fibo_fbc_fct_usfse[USBank]
+		})
+	})
+€fibo_fbc_fct_usfse[ForeignBranchOfUSBank].€rdfs[label].'foreign branch of US bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€owl[disjointWith].€fibo_fbc_fct_usfse[DomesticBranchOfDomesticBank]
+-[-].€owl[disjointWith].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isDomiciledIn],
+	€owl[hasValue].€lcc_3166_1[UnitedStatesOfAmerica]
+	})
+€fibo_fbc_fct_usfse[ForeignBranchOfUSBank].€skos[definition].'branch that resides outside of the United States, but has a parent that is located in the United States'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usfse[ForeignEntityOther].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[FinancialInstitution]
+-[-].€rdfs[label].'foreign entity other'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€owl[disjointWith].€fibo_fbc_fct_usfse[DomesticEntity]
+-[-].€skos[definition].'foreign institution that engages in banking activities usually in connection with the business of banking in the countries where such foreign institutions are organized or operating'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usfse[IndustrialBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[Bank]
+-[-].€rdfs[label].'industrial bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition]."limited service financial institution that raises funds by selling certificates called 'investment shares' and by accepting deposits"
+-[-].€cmns_av[explanatoryNote].'Often called Morris Plan banks or industrial loan companies, industrial banks are distinguished from commercial loan companies because industrial banks accept deposits in addition to making consumer loans. Industrial banks differ from commercial banks because they do not offer demand deposit (checking) accounts. Industrial banks are not regulated by the Federal Reserve.'~X
+€fibo_fbc_fct_usfse[InsuredFederalBranchOfForeignBankingOrganization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[FederalBranchOfForeignBankingOrganization]
+-[-].€rdfs[label].'insured federal branch of foreign banking organization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'any office or any place of business of a foreign bank located in any State of the United States at which deposits are received established and operating under section 4 of the International Banking Act of 1978 that is insured and regulated by the Federal Deposit Insurance Corporation (FDIC)'~X
+-[-].€cmns_av[adaptedFrom].{'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V, 'https://www.govinfo.gov/content/pkg/COMPS-275/pdf/COMPS-275.pdf'~V}
+€fibo_fbc_fct_usfse[InsuredStateBranchOfForeignBankingOrganization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[StateBranchOfForeignBankingOrganization]
+-[-].€rdfs[label].'insured state branch of foreign banking organization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'any office or any place of business of a foreign bank located in any State of the United States at which deposits are received, established and operating under the laws of that State that is insured and regulated by the Federal Deposit Insurance Corporation (FDIC)'~X
+-[-].€cmns_av[adaptedFrom].{'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V, 'https://www.govinfo.gov/content/pkg/COMPS-275/pdf/COMPS-275.pdf'~V}
+€fibo_fbc_fct_usfse[IntermediateHoldingCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[BankHoldingCompany]
+-[-].€rdfs[label].'intermediate holding company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition]."bank holding company established or designated by a foreign banking organization under subpart O of the Federal Reserve Board's Regulation YY (12 CFR part 252)"
+€fibo_fbc_fct_usfse[InternationalBankOfUSDepositoryEdgeTrustCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[Bank]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isPartOf],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[playsRole],
+		€owl[someValuesFrom].(^;{
+			€rdf[type].€owl[Class],
+			€owl[unionOf].{€fibo_fbc_fct_fse[DepositoryInstitution], €fibo_fbc_fct_usfse[EdgeCorporation], €fibo_fbc_fct_fse[TrustCompany]}
+			})
+		})
+	})
+€fibo_fbc_fct_usfse[InternationalBankOfUSDepositoryEdgeTrustCompany].€rdfs[label].'international bank of US depositary, edge, trust company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'bank that is owned or controlled by a US depository institution, Edge Act corporation or trust company'
+€fibo_fbc_fct_usfse[InternationalNonBankSubsidiaryOfADomesticEntity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[NonBankSubsidiaryOfADomesticEntity]
+-[-].€rdfs[label].'international non-bank subsidiary of a domestic entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€rdfs[seeAlso].'https://fraser.stlouisfed.org/title/bank-holding-company-act-1956-984/fulltext'~V
+-[-].€owl[disjointWith].€fibo_fbc_fct_usfse[DomesticNonBankSubsidiaryOfADomesticEntity]
+-[-].€skos[definition].'non-bank financial service provider based outside of the United States of which 25 percent or more of whose voting shares are owned or controlled by an entity that is based in the United States, or of which a majority of its directors are controlled by such domestic entity, or of which 25 percent or more of whose voting shares are held by trustees for the benefit of the shareholders or members of such domestic entity'~X
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usfse[LimitedBranchOfAForeignBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[DomesticBranchOfAForeignBank]
+-[-].€rdfs[label].'limited branch of a foreign bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'branch of a foreign bank that receives only such deposits as would be permitted for a corporation organized under section 25A of the Federal Reserve Act (12 U.S.C. 611-631)'
+-[-].€cmns_av[adaptedFrom].'https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-211/subpart-B/section-211.21'~V
+€fibo_fbc_fct_usfse[MutualSavingsBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[SavingsBank]
+-[-].€rdfs[label].'mutual savings bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'financial institution that accepts deposits primarily from individuals and places a large portion of its funds into mortgage loans'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usfse[NationalBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[CommercialBank], €fibo_fbc_fct_usfse[USBank]}
+-[-].€rdfs[label].'national bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'commercial bank whose charter is approved by the Office of the Comptroller of the Currency (OCC) rather than by a state banking agency'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes#non-mem-banks'~V
+-[-].€cmns_av[explanatoryNote].'National Banks are required to be members of the Federal Reserve System and belong to the Federal Deposit Insurance Corporation.'
+€fibo_fbc_fct_usfse[NewYorkArticleXIIInvestmentCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[NonDepositoryInstitution]
+-[-].€rdfs[label].'New York Article XII investment company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€owl[disjointWith].€fibo_fbc_fct_fse[InvestmentCompany]
+-[-].€skos[definition].'specialized non-depository lending institution that has broad borrowing and lending powers and may invest in stocks and bonds'
+-[-].€cmns_av[adaptedFrom].'https://www.dfs.ny.gov/institution_definition'~V
+-[-].€cmns_av[explanatoryNote]."An Article XII Investment Company is not an 'investment company' subject to registration under the Investment Company Act of 1940. An Article XII Investment Company may accept credit balances in New York that are incidental to the exercise of its other powers and may accept deposits outside New York with the approval of the Superintendent. Article XII Investment Companies may specialize in commercial or retail sales finance; others are involved in domestic and international commercial and merchant banking."~X
+€fibo_fbc_fct_usfse[NonBankSubsidiaryOfADomesticEntity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[SubsidiaryOfADomesticEntity]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_oac_cctl[isSubsidiaryOf],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_fbc_fct_fse[FinancialInstitution]
+		})
+	})
+€fibo_fbc_fct_usfse[NonBankSubsidiaryOfADomesticEntity].€rdfs[label].'non-bank subsidiary of a domestic entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€rdfs[seeAlso].'https://fraser.stlouisfed.org/title/bank-holding-company-act-1956-984/fulltext'~V
+-[-].€owl[disjointWith].€fibo_fbc_fct_fse[Bank]
+-[-].€skos[definition].'non-bank entity of which 25 percent or more of whose voting shares are owned or controlled by an entity that is based in the United States, or of which a majority of its directors are controlled by such domestic entity, or of which 25 percent or more of whose voting shares are held by trustees for the benefit of the shareholders or members of such domestic entity'~X
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usfse[NonDepositoryTrustCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[NonDepositoryInstitution], €fibo_fbc_fct_fse[TrustCompany]}
+-[-].€rdfs[label].'non-depository trust company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'trust company that accepts and executes trusts, but does not issue currency; non-depository trust companies can either be Federal Reserve Members or Federal Reserve Non-members'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usfse[OfficeOfAForeignBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_sfc[Facility]
+-[-].€rdfs[label].'office of a foreign bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'facility that is any branch, agency, representative office, or commercial lending company subsidiary of a foreign bank in the United States'
+-[-].€cmns_av[adaptedFrom].'https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-211/subpart-B/section-211.21'~V
+€fibo_fbc_fct_usfse[RegionalAdministrativeOfficeOfAForeignBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[RepresentativeOfficeOfAForeignBank]
+-[-].€rdfs[label].'regional administrative office of a foreign bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition]."representative office that 
+(1) Is established by a foreign bank that operates two or more branches, agencies, commercial lending companies, or banks in the United States; 
+(2) Is located in the same city as one or more of the foreign bank's branches, agencies, commercial lending companies, or banks in the United States; 
+(3) Manages, supervises, or coordinates the operations of the foreign bank or its affiliates, if any, in a particular geographic area that includes the United States or a region thereof, including by exercising credit approval authority in that area pursuant to written standards, credit policies, and procedures established by the foreign bank; and 
+(4) Does not solicit business from actual or potential customers of the foreign bank or its affiliates."~X
+-[-].€cmns_av[adaptedFrom].'https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-211/subpart-B/section-211.21'~V
+-[-].€cmns_av[synonym].'regional administrative office'
+€fibo_fbc_fct_usfse[RepresentativeOfficeOfAForeignBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[OfficeOfAForeignBank]
+-[-].€rdfs[label].'representative office of a foreign bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€owl[disjointWith].€fibo_fbc_fct_usfse[DomesticBranchOfAForeignBank]
+-[-].€owl[disjointWith].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[playsRole],
+	€owl[someValuesFrom].€fibo_fbc_fct_usfse[AgencyOfAForeignBankingOrganization]
+	})
+€fibo_fbc_fct_usfse[RepresentativeOfficeOfAForeignBank].€owl[disjointWith].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[playsRole],
+	€owl[someValuesFrom].€fibo_fbc_fct_usfse[CommercialLendingCompany]
+	})
+€fibo_fbc_fct_usfse[RepresentativeOfficeOfAForeignBank].€skos[definition].'office of a foreign bank which is located in any state and is not a federal branch, federal agency, state branch, state agency, or commercial lending company subsidiary'
+-[-].€cmns_av[adaptedFrom].'https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-211/subpart-B/section-211.21'~V
+-[-].€cmns_av[synonym].'representative office'
+€fibo_fbc_fct_usfse[SavingsBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[ThriftInstitution]
+-[-].€rdfs[label].'savings bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'banking institution organized to accept savings deposits and pay interest on those savings deposits'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+-[-].€cmns_av[explanatoryNote].'Savings banks can have state and federal affiliations, for example, State Savings Banks and Federal Savings Banks'
+€fibo_fbc_fct_usfse[SavingsLoanAssociation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[ThriftInstitution]
+-[-].€rdfs[label].'savings loan association'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'financial institution that accepts deposits primarily from individuals and channels its funds primarily into residential mortgage loans'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+-[-].€cmns_av[synonym].'savings and loan association'
+€fibo_fbc_fct_usfse[SavingsLoanHoldingCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[HoldingCompany], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_fse[hasPortfolioCompany],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fbc_fct_usfse[SavingsLoanAssociation], €fibo_fbc_fct_usfse[SavingsLoanHoldingCompany]}
+		})
+	})
+€fibo_fbc_fct_usfse[SavingsLoanHoldingCompany].€rdfs[label].'savings loan holding company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€owl[disjointWith].€fibo_fbc_fct_fse[BankHoldingCompany]
+-[-].€skos[definition].'company that directly or indirectly controls a savings association or related holding company, and explicitly excludes any company that is also a bank holding company'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+-[-].€cmns_av[synonym].'savings and loan holding company'
+€fibo_fbc_fct_usfse[StateAgencyOfForeignBankingOrganization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[AgencyOfAForeignBankingOrganization]
+-[-].€rdfs[label].'state agency of foreign banking organization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'agency of a foreign bank established and operating under the laws of any state, where state means any State of the United States or the District of Columbia'
+-[-].€cmns_av[adaptedFrom].{'https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-211/subpart-B/section-211.21'~V, 'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V, 'https://www.govinfo.gov/content/pkg/COMPS-275/pdf/COMPS-275.pdf'~V, 'https://www.govinfo.gov/content/pkg/USCODE-2021-title12/pdf/USCODE-2021-title12-chap32-sec3101.pdf'~V}
+€fibo_fbc_fct_usfse[StateBranchOfForeignBankingOrganization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[DomesticBranchOfAForeignBank]
+-[-].€rdfs[label].'state branch of foreign banking organization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€owl[disjointWith].€fibo_fbc_fct_usfse[FederalBranchOfForeignBankingOrganization]
+-[-].€skos[definition].'branch of a foreign bank located in any State of the United States at which deposits are received, established and operating under the laws of that State, where state means any State of the United States or the District of Columbia'
+-[-].€cmns_av[adaptedFrom].{'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V, 'https://www.govinfo.gov/content/pkg/COMPS-275/pdf/COMPS-275.pdf'~V}
+€fibo_fbc_fct_usfse[StateCharteredBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[CommercialBank], €fibo_fbc_fct_usfse[USBank]}
+-[-].€rdfs[label].'state-chartered bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'commercial bank whose charter is approved by a state banking regulator'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+-[-].€cmns_av[explanatoryNote].{'A state bank is defined as any bank, banking association, trust company, savings bank, industrial bank (or similar depository institution operating substantially in the same manner as an industrial bank), or other banking institution which is engaged in the business of receiving deposits other than trust funds, and in the US, is incorporated under the laws of any State or which is operating under the Code of Law for the District of Columbia, including any cooperative bank or other unincorporated bank the deposits of which were insured by the Federal Deposit Insurance Corporation on the day before the date of the enactment of the Financial Institutions Reform, Recovery, and Enforcement Act of 1989.'~X, 'State-chartered banks may or may not be members of the Federal Reserve System, but typically belong to the Federal Deposit Insurance Corporation, who may be their primary federal regulator for those that are not FRS members.'}
+€fibo_fbc_fct_usfse[StateCreditUnion].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[USCreditUnion]
+-[-].€rdfs[label].'state credit union'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'credit union that has a state affiliation'
+€fibo_fbc_fct_usfse[StateSavingsBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[SavingsBank]
+-[-].€rdfs[label].'state savings bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€owl[disjointWith].€fibo_fbc_fct_usfse[FederalSavingsBank]
+-[-].€skos[definition].'savings bank that has a state affiliation'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usfse[SubsidiaryOfADomesticEntity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_oac_cctl[Subsidiary]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_oac_cctl[isSubsidiaryOf],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_fbc_fct_usfse[DomesticEntity]
+		})
+	})
+€fibo_fbc_fct_usfse[SubsidiaryOfADomesticEntity].€rdfs[label].'subsidiary of a domestic entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€rdfs[seeAlso].'https://fraser.stlouisfed.org/title/bank-holding-company-act-1956-984/fulltext'~V
+-[-].€skos[definition].'entity of which 25 percent or more of whose voting shares are owned or controlled by an entity that is based in the United States, or of which a majority of its directors are controlled by such domestic entity, or of which 25 percent or more of whose voting shares are held by trustees for the benefit of the shareholders or members of such domestic entity'~X
+-[-].€cmns_av[explanatoryNote].{"From the perspective of the International Banking Act of 1978, the definition of subsidiary is the definition from the Bank Holding Act of 1956. Thus, the meaining of the term 'subsidiary' with respect to the NIC repository and, specifically, with respect to the definition of an 'international non-bank subsidiary of a domestic entity', is the definition from the Bank Holding Company Act of 1956."~X, "The Bank Holding Company Act of 1956 defines a 'Subsidiary', with respect to a specified bank holding company, means (1) any company 25 per centum or more of whose voting shares (excluding shares owned by the United States or by any company wholly owned by the United States) is owned or controlled by such bank holding company; or (2) any company the election of a majority of whose directors is controlled in any manner by such bank holding company; or (3) any company 25 per centum or more of whose voting shares are held by trustees for the benefit of the shareholders or members of such bank holding company."~X}
+€fibo_fbc_fct_usfse[ThriftInstitution].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[SavingsAssociation], €fibo_fbc_fct_usfse[DomesticEntity]}
+-[-].€rdfs[label].'thrift institution'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'savings association that primarily accepts savings account deposits and invests most of the proceeds in mortgages'
+-[-].€skos[example].'Savings banks and savings and loan associations and credit unions are examples of thrift institutions.'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usfse[USBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[Bank], €fibo_fbc_fct_usfse[DomesticEntity]}
+-[-].€rdfs[label].'U.S. bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€rdfs[seeAlso].'https://www.sec.gov/about/laws/ica40.pdf'~V
+-[-].€skos[definition].'bank that is licensed to conduct business in the United States'
+-[-].€cmns_av[adaptedFrom].'As defined in the Federal Deposit Insurance Act, https://www.fdic.gov/regulations/laws/rules/1000-400.html#fdic1000sec.3a'
+-[-].€cmns_av[explanatoryNote].{'A bank, as specified in the Investment Company Act of 1940, is a financial intermediary that is (a) a depository institution (as defined in section 3 of the Federal Deposit Insurance Act) or a branch or agency of a foreign bank (as such terms are defined in section 1(b) of the International Banking Act of 1978), (b) a member bank of the Federal Reserve System, (c) any other banking institution or trust company, whether incorporated or not, doing business under the laws of any State or of the United States, a substantial portion of the business of which consists of receiving deposits or exercising fiduciary powers similar to those permitted to national banks under the authority of the Comptroller of the Currency, and which is supervised and examined by State or Federal authority having supervision over banks, and which is not operated for the purpose of evading the provisions of this title, and (d) a receiver, conservator, or other liquidating agent of any institution or firm included in clause (a), (b), or (c) of this paragraph.'~X, 'The Bank Holding Company Act of 1956 defines a bank as any depository financial intermediary that accepts checking accounts (checks) or makes commercial loans, and its deposits are insured by a federal deposit insurance agency. A bank acts as a middleman between suppliers of funds and users of funds, substituting its own credit judgement for that of the ultimate suppliers of funds, collecting those funds from three sources: checking accounts, savings and time deposits; short-term borrowings from other banks; and equity capital. A bank earns money by reinvesting these funds in longer-term assets.'~X}
+€fibo_fbc_fct_usfse[USBankHoldingCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[BankHoldingCompany], €fibo_fbc_fct_usfse[DomesticEntity]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_fse[hasPortfolioCompany],
+	€owl[someValuesFrom].€fibo_fbc_fct_usfse[USBank]
+	})
+€fibo_fbc_fct_usfse[USBankHoldingCompany].€rdfs[label].'U.S. bank holding company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'bank holding company that is licensed to conduct business in the United States and is regulated and supervised by the Federal Reserve in accordance with the Bank Holding Company Act of 1956'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+-[-].€cmns_av[explanatoryNote].{'According to the FFIEC, a bank holding company is a company that owns and/or controls one or more U.S. banks or one that owns, or has controlling interest in, one or more banks. A bank holding company may also own another bank holding company, which in turn owns or controls a bank; the company at the top of the ownership chain is called the top holder. The Board of Governors is responsible for regulating and supervising bank holding companies, even if the bank owned by the holding company is under the primary supervision of a different federal agency (OCC or FDIC).'~X, "From the Bank Holding Company Act of 1956, a 'bank holding company' means any company (1) which directly or indirectly owns, controls, or holds with power to vote, 25 per centum or more of the voting shares of each of two or more banks or of a company which is or becomes a bank holding company by virtue of this Act, or (2) which controls in any manner the election of a majority of the directors of each of two or more banks, or (3) for the benefit of whose shareholders or members 25 per centum or more of the voting shares of each of two or more banks or a bank holding company is held by trustees; and for the purposes of this Act, any successor to any such company shall be deemed to be a bank holding company from the date as of which such predecessor company became a bank holding company. Notwithstanding the foregoing, (A) no bank shall be a bank holding company by virtue of its ownership or control of shares in a fiduciary capacity, except where such shares are held for the benefit of the shareholders of such bank, (B) no company shall be a bank holding company which is registered under the Investment Company Act of 1940, and was so registered prior to May 15, 1955 (or which is affiliated with any such company in such manner as to constitute an affiliated company within the meaning of such Act), unless such company (or such affiliated company), as the case may be, directly owns 25 per centum or more of the voting shares of each of two or more banks, (C) no company shall be a bank holding company by virtue of its ownership or control of shares acquired by it in connection with its underwriting of securities and which are held only for such period of time as will permit the sale thereof upon a reasonable basis, (D) no company formed for the sole purpose of participating in a proxy solicitation shall be a bank holding company by virtue of its control of voting rights of shares acquired in the course of such solicitation, and (E) no company shall be a bank holding company if at least 80 per centum of its total assets are composed of holdings in the field of agriculture."~X}
+€fibo_fbc_fct_usfse[USCreditUnion].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[CreditUnion], €fibo_fbc_fct_usfse[ThriftInstitution]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].€fibo_be_le_cb[NotForProfitCorporation],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_usfse[USCreditUnion].€rdfs[label].'U.S. credit union'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'cooperative association organized for the purpose of promoting thrift among its members and creating a source of credit for provident or productive purposes'
+-[-].€cmns_av[explanatoryNote]."As soon as you deposit funds into a credit union account, you become a partial owner and participate in the union's profitability. Credit unions may be formed by large corporations and organizations for their employees and members."
+€fibo_fbc_fct_usfse[UninsuredFederalAgencyOfForeignBankingOrganization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[FederalAgencyOfForeignBankingOrganization]
+-[-].€rdfs[label].'uninsured federal agency of foreign banking organization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'agency of a foreign bank established and operating under section 3102 of CFR Title 12, Chapter 32 and section 4 of the International Banking Act of 1978 that is not insured or regulated by the Federal Deposit Insurance Corporation (FDIC)'
+-[-].€cmns_av[adaptedFrom].{'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V, 'https://www.govinfo.gov/content/pkg/COMPS-275/pdf/COMPS-275.pdf'~V}
+€fibo_fbc_fct_usfse[UninsuredFederalBranchOfForeignBankingOrganization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[FederalBranchOfForeignBankingOrganization]
+-[-].€rdfs[label].'uninsured federal branch of foreign banking organization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€owl[disjointWith].€fibo_fbc_fct_usfse[InsuredFederalBranchOfForeignBankingOrganization]
+-[-].€skos[definition].'any office or any place of business of a foreign bank located in any State of the United States at which deposits are received established and operating under section 4 of the International Banking Act of 1978 that is not insured or regulated by the Federal Deposit Insurance Corporation (FDIC)'~X
+-[-].€cmns_av[adaptedFrom].{'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V, 'https://www.govinfo.gov/content/pkg/COMPS-275/pdf/COMPS-275.pdf'~V}
+-[-].€cmns_av[explanatoryNote].'An uninsured branch does not accept retail deposits and need not apply for federal deposit insurance.'
+€fibo_fbc_fct_usfse[UninsuredStateAgencyOfForeignBankingOrganization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[StateAgencyOfForeignBankingOrganization]
+-[-].€rdfs[label].'uninsured state agency of foreign banking organization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€skos[definition].'agency of a foreign bank established and operating under the laws of any state that is not insured or regulated by the Federal Deposit Insurance Corporation (FDIC)'
+-[-].€cmns_av[adaptedFrom].{'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V, 'https://www.govinfo.gov/content/pkg/COMPS-275/pdf/COMPS-275.pdf'~V}
+€fibo_fbc_fct_usfse[UninsuredStateBranchOfForeignBankingOrganization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[StateBranchOfForeignBankingOrganization]
+-[-].€rdfs[label].'uninsured state branch of foreign banking organization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€owl[disjointWith].€fibo_fbc_fct_usfse[InsuredStateBranchOfForeignBankingOrganization]
+-[-].€skos[definition].'any office or any place of business of a foreign bank located in any State of the United States at which deposits are received, established and operating under the laws of that State that is not insured or regulated by the Federal Deposit Insurance Corporation (FDIC)'~X
+-[-].€cmns_av[adaptedFrom].{'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V, 'https://www.govinfo.gov/content/pkg/COMPS-275/pdf/COMPS-275.pdf'~V}
+-[-].€cmns_av[explanatoryNote].'An uninsured branch does not accept retail deposits and need not apply for federal deposit insurance.'
+€fibo_fbc_fct_usfse[hasHomeCountry].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_loc[hasCountry]
+-[-].€rdfs[label].'has home country'
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€rdfs[range].€cmns_loc[Country]
+-[-].€skos[definition].'indicates, with respect to a foreign bank, the country in which the foreign bank is chartered or incorporated'
+-[-].€cmns_av[adaptedFrom].'https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-211/subpart-B/section-211.21'~V
+€fibo_fbc_fct_usfse[hasHomeCountrySupervisor].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rga[isRegulatedBy]
+-[-].€rdfs[label].'has home country supervisor'
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€rdfs[range].€cmns_rga[RegulatoryAgency]
+-[-].€skos[definition]."indicates, with respect to a foreign bank, the governmental entity or entities in the foreign bank's home country with responsibility for the supervision and regulation of the foreign bank"
+-[-].€cmns_av[adaptedFrom].'https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-211/subpart-B/section-211.21'~V
+€fibo_fbc_fct_usfse[isSubjectToReserveRequirements].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'is subject to reserve requirements'
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates whether some capability of a financial service provider is contingent on conformance with certain Federal Reserve policies, regulations, or other requirements'

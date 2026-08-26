@@ -1,0 +1,159 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/Commons/Documents/
+
+$cmns_doc[€_Lie]=Site.Ontology.'cmns-doc'~T
+$cmns_doc[€_Lie]='cmns-doc'~T.Class.{Certificate, Document, DocumentPart, LegalDocument, Notice, Record, Reference, ReferenceDocument, Specification, TechnicalSpecificationDocument}
+$cmns_doc[€_Lie]='cmns-doc'~T.Property.{hasDataSource, isAbout, isReferredToBy, isSpecifiedIn, records, refersTo, specifies}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'cmns-doc'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Commons Documents Ontology'
+-.€dcterms[abstract].'This ontology defines high-level concepts for representation of documents, including legal documents and records, such as a transaction record, purchase history, or payment history. It is deliberately lightweight in order to accommodate mappings to other document and bibliographic ontologies.'~X
+-.€dcterms[contributor].{'Davide Sottara, Mayo Clinic', 'Elisa Kendall, Thematix Partners LLC', 'Evan Wallace, U.S. National Institute of Standards and Technology (NIST)', 'Pete Rivett, Federated Knowledge LLC'}
+-.€dcterms[license]."Copyright (c) 2014-2025 EDM Council, Inc.
+		Copyright (c) 2022-2025 Federated Knowledge LLC
+		Copyright (c) 2022-2025 Mayo Clinic
+		Copyright (c) 2022-2025 Thematix Partners LLC
+		Copyright (c) 2023-2025 Object Management Group, Inc.
+		
+		Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V}
+-.€owl[versionIRI].'https://www.omg.org/spec/Commons/20250801/Documents/'~V
+-.€skos[changeNote].'https://www.omg.org/spec/Commons/20230801/Documents.rdf version of this ontology was revised to add the concept of a document part (COMMONS-13-11).'
+-.€skos[note].'This ontology was derived from the Financial Industry Business Ontology (FIBO), and generalized for use in other domain areas.'
+-.€cmns_av[copyright].{'Copyright (c) 2014-2025 EDM Council, Inc.', 'Copyright (c) 2022-2025 Federated Knowledge LLC', 'Copyright (c) 2022-2025 Mayo Clinic', 'Copyright (c) 2022-2025 Thematix Partners LLC', 'Copyright (c) 2023-2025 Object Management Group, Inc.'}
+€cmns_doc[Certificate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_doc[Document]
+-[-].€rdfs[label].'certificate'
+-[-].€skos[definition].'document attesting to the truth of some fact or set of facts'
+-[-].€cmns_av[adaptedFrom].'ISO 5127 - Information and documentation - Foundation and vocabulary, Second edition, 2017-05, clause 3.1.1.38'
+-[-].€cmns_av[explanatoryNote].{'A certificate may or may not also be a legal document, depending on the issuing authority and how it can be used.', 'Certificates, such as electronic certificates, including public keys, may be issued by some certificate authority.'}
+€cmns_doc[Document].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[isAbout],
+	€owl[minCardinality].'0'~E
+	})
+€cmns_doc[Document].€rdfs[label].'document'
+-[-].€rdfs[seeAlso].'https://www.ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbr/frbroo_v2.2.pdf'~V
+-[-].€skos[definition].'unitary expression of some realization of an intellectual or artistic work'
+-[-].€skos[note].{'See also ISO 25964–1:2011, definition 2.15; ISO 11005:2010, definition 3.1; ISO 15489–1:2016, definition 3.10; IEC 82045–1:2001, definition 3.2.3; ISO 9000:2015, definition 3.7.2', 'The definition of document provided herein roughly corresponds to the concept of an expression in FRBR. A document is a realization of something that typically takes the form of alpha-numeric, musical, or choreographic notation, sound, image, etc., or any combination of such forms. A manifestation of the document must be inscribed, encoded, engraved, recorded, or otherwise imprinted in some medium. The concept of a manifestation of an expression corresponds to the ISO 5127 notion of a document. Documents can differ extensively in form and characteristics.'~X, 'The manifestation of a document (FRBR expression) refers not only to written and printed materials in paper or microform versions (for example, conventional books, journals, diagrams, maps), but also to non-printed media such as machine-readable and digitized records, Internet and intranet resources, films, sound recordings, buildings, sites, monuments, three-dimensional objects or realia [when used to carry some sort of engraving]; and to collections of such items or parts of such items. (Note taken from ISO 25964–1:2011, definition 2.15.) Also, software, since recorded, can be considered a document.'~X}
+-[-].€cmns_av[adaptedFrom].{"'Functional Requirements for Bibliographic Records', Final Report, IFLA (International Federation of Library Associations and Institutions) Study Group on the Functional Requirements for Bibliographic Records, September 1997 - see https://repository.ifla.org/bitstream/123456789/811/2/ifla-functional-requirements-for-bibliographic-records-frbr.pdf"~X, 'ISO 5127 - Information and documentation - Foundation and vocabulary, Second edition, 2017-05, clause 3.1.1.38'}
+-[-].€cmns_av[explanatoryNote].'A document, especially a legal document, may serve to establish one or several facts, and can be relied upon as a proof thereof.'
+-[-].€cmns_av[usageNote].'This definition of document corresponds to a subclass of expression in FRBR. The notion of being a unitary expression is the differentiator between an FRBR expression and document in this sense.'
+€cmns_doc[DocumentPart].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_doc[Document]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isMemberOf],
+	€owl[someValuesFrom].€cmns_doc[Document]
+	})
+€cmns_doc[DocumentPart].€rdfs[label].'document part'
+-[-].€skos[definition].'structurally distinct subdivision of a document'
+-[-].€skos[note].'Parts of documents are typically identified separately based on the function they serve in conveying, organizing, or supporting the content.'
+€cmns_doc[LegalDocument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_doc[Document]
+-[-].€rdfs[label].'legal document'
+-[-].€skos[definition].'document specifying the terms of, or provides evidence for, an agreement, attestation, certification, conditions, permissions, and/or decisions of legal persons, government entities, or courts of law, drawn up in accordance with certain rules that apply in the relevant jurisdiction(s)'~X
+-[-].€skos[example].'Examples include some certificates, deeds, bonds, business documents (such as articles of incorporation, bylaws, partnership agreements), contracts, certain identity documents, wills, trusts, legislative acts, notarial acts, court writs or processes (such as related complaints and pleadings in the context of litigation as well as other documents relevant to some legal issue), and any law passed by a competent legislative body in municipal (domestic) or international law.'~X
+-[-].€skos[note].{'A legal document bears the original, official, or legal form of something, that can be fully attributed to its author(s), that records and formally expresses a legally enforceable act, process, or contractual duty, obligation, or right and that can be used to furnish decisive evidence for that act, process, or agreement.'~X, "Many legal documents only become 'legal' once they are signed and dated, and possibly notarized."}
+-[-].€cmns_av[adaptedFrom].'ISO 5127 - Information and documentation - Foundation and vocabulary, Second edition, 2017-05, clause 3.4.6.02'
+€cmns_doc[Notice].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_doc[Document]
+-[-].€rdfs[label].'notice'
+-[-].€skos[definition].'announcement, communication, intimation, or advance warning of something, usually, but not necessarily, to allow preparations to be made'
+-[-].€skos[example].'registered trademark notice, disclaimer, copyright notice, overdue notice, recall notice'
+-[-].€skos[note].'Although many notices are delivered electronically, certain legal notices must be given given in writing, often by regular mail or hand delivery, with the sender retaining sufficient proof of having given such notice (e.g., through a certificate of service).'~X
+-[-].€cmns_av[adaptedFrom].'ISO 5127 - Information and documentation - Foundation and vocabulary, Second edition, 2017-05'
+€cmns_doc[Record].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_doc[Document]
+-[-].€rdfs[label].'record'
+-[-].€skos[definition].'memorialization and objective evidence of activities performed, events occurred, results achieved, or statements made, regardless of its characteristics, media, physical form, or the manner in which it is recorded or stored'
+-[-].€skos[note].'Records are created or received by an organization in routine transaction of its business or in pursuance of its legal obligations.'
+€cmns_doc[Reference].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'reference'
+-[-].€skos[definition].'source that may be used to ascertain, interpret, or understand something'
+-[-].€cmns_av[explanatoryNote].{'In linguistics, a reference characterizes, provides context for, or specifies the relationship of one linguistic expression to another, i.e., provides the information necessary to interpret the dependent expression.', 'References may be rendered in the form of a document, but may also take other forms, such as reference materials, scientific equations, and constants, including in some cases physical things, used as the basis for units of measure.'}
+€cmns_doc[ReferenceDocument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_doc[Document], €cmns_doc[Reference]}
+-[-].€rdfs[label].'reference document'
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€owl[Class],
+	€owl[intersectionOf].€cmns_doc[Document],
+	€owl[intersectionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_doc[isReferredToBy],
+		€owl[someValuesFrom].€owl[Thing]
+		})
+	})
+€cmns_doc[ReferenceDocument].€skos[definition].'document that is used as a reference for something'
+-[-].€cmns_av[adaptedFrom].'ISO/IEC 11179-3 Information technology - Metadata registries (MDR) - Part 3: Registry metamodel and basic attributes, Third edition, 2013-02-15'
+-[-].€cmns_av[explanatoryNote].'A reference document is typically one that provides pertinent details for consultation about a subject.'
+€cmns_doc[Specification].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'specification'
+-[-].€skos[definition].'explicit requirement or set of requirements to be satisfied by something, such as a product, material, model, process or system'
+-[-].€cmns_av[abbreviation].('spec'.Langue.en)
+-[-].€cmns_av[adaptedFrom].'ISO 6707-2:2017 Buildings and civil engineering works - Vocabulary - Part 2: Contract and communication terms, clause 3.2.22'
+€cmns_doc[TechnicalSpecificationDocument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_doc[ReferenceDocument], €cmns_doc[Specification]}
+-[-].€rdfs[label].'technical specification document'
+-[-].€skos[definition].'document that sets out detailed requirements to be satisfied by a product, material, process or system and the procedures for checking conformity to these requirements'
+-[-].€skos[note].'Technical specifications may evolve from a functional specification and define the technical requirements for the selected solution as part of a business agreement.'
+-[-].€cmns_av[adaptedFrom].{'ISO 10795:2019 Space systems - Programme management and quality - Vocabulary, clause 3.238', 'ISO 6707-2:2017 Buildings and civil engineering works - Vocabulary - Part 2: Contract and communication terms, clause 3.2.22'}
+-[-].€cmns_av[explanatoryNote].'A technical specification is a specification expressing technical requirements, such as one for designing and developing a solution to be implemented.'
+€cmns_doc[hasDataSource].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_doc[refersTo]
+-[-].€rdfs[label].'has data source'
+-[-].€skos[definition].'relates something, such as an agreement, contract, document, record, report, or process, to a source of data used to analyze, develop, explain, produce, or otherwise create it'
+-[-].€cmns_av[usageNote].'Although in many cases an annotation property, such as dct:source, is sufficient for this purpose, there are occasions when a more complete description of a source is required, such as to meet data lineage requirements, for which this property may be used.'
+€cmns_doc[isAbout].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is about'
+-[-].€skos[definition].'indicates the subject or topic of something, such as a document'
+€cmns_doc[isReferredToBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is referred to by'
+-[-].€owl[inverseOf].€cmns_doc[refersTo]
+-[-].€skos[definition].'indicates something that is referenced as a source for information or explanation'
+€cmns_doc[isSpecifiedIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_doc[refersTo]
+-[-].€rdfs[label].'is specified in'
+-[-].€owl[inverseOf].€cmns_doc[specifies]
+-[-].€skos[definition].'indicates the explicit source for some requirement, fact, or set of facts'
+€cmns_doc[records].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'records'
+-[-].€skos[definition].'documents for later reference'
+€cmns_doc[refersTo].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'refers to'
+-[-].€skos[definition].'makes reference to as a source for information or explanation'
+€cmns_doc[specifies].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'specifies'
+-[-].€skos[definition].'mentions, names or states something clearly and definitively'
+-[-].€cmns_av[explanatoryNote].'Specifies may be used to refer to a requirement, fact, or set of facts.'

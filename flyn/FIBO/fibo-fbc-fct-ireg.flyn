@@ -1,0 +1,291 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/
+
+$fibo_fbc_fct_ireg[€_Lie]=Site.Ontology.'fibo-fbc-fct-ireg'~T
+$fibo_fbc_fct_ireg[€_Lie]='fibo-fbc-fct-ireg'~T.Individual.{BankForInternationalSettlements, BankForInternationalSettlementsAddress, BankForInternationalSettlementsAsBankingServicesProvider, BankForInternationalSettlementsDateEstablished, BankForInternationalSettlementsLegalEntityIdentifierRegistryEntry, BusinessIdentifierCodeRegistrationAuthority, BusinessIdentifierCodeRegistry, GLEIFLegalEntityIdentifierRegistryEntry, GlobalLEIIndex, GlobalLegalEntityIdentifierFoundation, GlobalLegalEntityIdentifierFoundationAddress, IBANRegistrationAuthority, LegalEntityIdentfierRegistrationAuthority, MICRegistrationAuthority, MarketIdentifierCodeRegistry, SWIFTLegalEntityIdentifierRegistryEntry, SocietyForWorldwideInterbankFinancialTelecommunication, SocietyForWorldwideInterbankFinancialTelecommunicationAddress}
+$fibo_fbc_fct_ireg[€_Lie]='fibo-fbc-fct-ireg'~T.Class.{BusinessIdentifierCodeDataRecord, MarketIdentifierCodeRegistryEntry}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='gleif-L1-data'~T.$type~T.$nom~T, $gleif_L1_data[€nom]=€id}
+{$id='fibo-be-le-lei'~T.$type~T.$nom~T, $fibo_be_le_lei[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-ra'~T.$type~T.$nom~T, $cmns_ra[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='fibo-be-le-fbo'~T.$type~T.$nom~T, $fibo_be_le_fbo[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-fnd-plc-adr'~T.$type~T.$nom~T, $fibo_fnd_plc_adr[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='fibo-fbc-fct-bci'~T.$type~T.$nom~T, $fibo_fbc_fct_bci[€nom]=€id}
+{$id='fibo-fbc-fct-fse'~T.$type~T.$nom~T, $fibo_fbc_fct_fse[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-fbc-fct-breg'~T.$type~T.$nom~T, $fibo_fbc_fct_breg[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-fbc-fct-mkt'~T.$type~T.$nom~T, $fibo_fbc_fct_mkt[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fbc-fct-ireg'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'International Registries and Authorities Ontology'
+-.€dcterms[abstract].'This ontology extends the Business Registries ontology to define commonly referenced international registration authorities and related registry details, where the multi-national responsibilities for registering and/or managing various identifiers needed in banking applications occur, such as SWIFT. These individuals and in some cases, such as registry entries, are managed independently to reduce the import footprint for applications that do not require them, in other words, to support modularity needs of FIBO users.'~X
+-.€dcterms[license]."Copyright (c) 2015-2025 EDM Council, Inc.
+Copyright (c) 2015-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/FormalBusinessOrganizations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/LEIEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/BusinessRegistries/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/FinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/Markets/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/Addresses/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities.rdf version of this ontology was revised to add details for the Global LEI Foundation and fix spelling errors.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities.rdf version of this ontology was revised to address text formatting issues uncovered via hygiene testing.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2015-2025 EDM Council, Inc.', 'Copyright (c) 2015-2025 Object Management Group, Inc.'}
+€gleif_L1_data['L-506700GE1G29325QX363-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Global Legal Entity Identifier Foundation legal entity identifier'
+-[-].€skos[definition].'identifier and link to the official legal entity identifier registry entry for the Global Legal Entity Identifier Foundation as published in the Global LEI Index'
+-[-].€fibo_fnd_rel_rel[hasTag].'506700GE1G29325QX363'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_ireg[GlobalLegalEntityIdentifierFoundation]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_ireg[GlobalLEIIndex]
+€gleif_L1_data['L-HB7FFAZI0OMZ8PP8OE26-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Society for Worldwide Interbank Financial Telecommunication (SWIFT) legal entity identifier'
+-[-].€skos[definition].'identifier and link to the official legal entity identifier registry entry for the Society for Worldwide Interbank Financial Telecommunication (SWIFT)'
+-[-].€fibo_fnd_rel_rel[hasTag].'HB7FFAZI0OMZ8PP8OE26'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_ireg[SocietyForWorldwideInterbankFinancialTelecommunication]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_ireg[GlobalLEIIndex]
+€gleif_L1_data['L-UXIATLMNPCXXT5KR1S08-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Bank for International Settlements legal entity identifier'
+-[-].€skos[definition].'identifier and link to the official legal entity identifier registry entry for the Bank for International Settlements'
+-[-].€fibo_fnd_rel_rel[hasTag].'UXIATLMNPCXXT5KR1S08'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_ireg[BankForInternationalSettlements]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_ireg[GlobalLEIIndex]
+€fibo_fbc_fct_ireg[BankForInternationalSettlements].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[Instrumentality]}
+-[-].€rdfs[label].{('Bank for International Settlements'.Langue.en), ('Bank für Internationalen Zahlungsausgleich'.Langue.de), ('Banque Des Reglements Internationaux'.Langue.fr)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition].'international financial organization that serves central banks in their pursuit of monetary and financial stability, helping to foster international cooperation in those areas and acting as a bank for central banks'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_ireg[BankForInternationalSettlementsAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_fbc_fct_ireg[BankForInternationalSettlementsAddress]
+-[-].€fibo_fnd_rel_rel[hasLegalName].('Bank für Internationalen Zahlungsausgleich'.Langue.de)
+-[-].€cmns_av[abbreviation].'BIS'
+-[-].€cmns_av[adaptedFrom].'Office of Financial Research (OFR) Annual Report, 2012, Glossary'
+-[-].€cmns_av[explanatoryNote].'Established in 1930, the BIS is owned by 63 central banks, representing countries from around the world that together account for about 95 percent of world GDP. Its head office is in Basel, Switzerland and it has two representative offices: in Hong Kong SAR and in Mexico City, as well as Innovation Hub Centres around the world.'~X
+-[-].€cmns_org[hasWebsite].'https://www.bis.org/'~V
+€fibo_fbc_fct_ireg[BankForInternationalSettlementsAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Bank for International Settlements address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition].'Tower building address for the Bank for International Settlements (BIS)'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'Centralbahnplatz 2'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'4051'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Switzerland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Basel]
+€fibo_fbc_fct_ireg[BankForInternationalSettlementsAsBankingServicesProvider].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[Bank]}
+-[-].€rdfs[label].('Bank for International Settlements as banking services provider'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€rdfs[seeAlso].'https://www.bis.org/'~V
+-[-].€skos[definition].'Bank for International Settlements role as a banking services provider to central banks and other monetary authorities'
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_fbc_fct_ireg[BankForInternationalSettlementsDateEstablished]
+-[-].€cmns_av[adaptedFrom].'Office of Financial Research (OFR) Annual Report, 2012, Glossary'
+-[-].€cmns_av[explanatoryNote].'The Bank for International Settlements offers a wide range of financial services specifically designed to assist central banks and other official monetary institutions in the management of their foreign exchange reserves. BIS facilitates international financial cooperation and endeavors to make monetary policy more predictable and transparent. Its customers are central banks and international organizations; they do not accept deposits from, or provide financial services to, private individuals or corporate entities.'~X
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_ireg[BankForInternationalSettlements]
+€fibo_fbc_fct_ireg[BankForInternationalSettlementsDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Bank for International Settlements date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition].'date that Bank for International Settlements was established to offer financial services to BIS member central banks'
+-[-].€cmns_dt[hasDateValue].'1930-05-01'~D
+€fibo_fbc_fct_ireg[BankForInternationalSettlementsLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Bank for International Settlements legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition].'Global LEI Index registry entry for Bank for International Settlements (BIS)'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T08:55:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2021-06-29T14:31:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2022-06-25T07:42:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-UXIATLMNPCXXT5KR1S08-LEI'~T]
+€fibo_fbc_fct_ireg[BusinessIdentifierCodeDataRecord].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_breg[BusinessRegistryEntry]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isIncludedIn],
+	€owl[hasValue].€fibo_fbc_fct_ireg[BusinessIdentifierCodeRegistry]
+	})
+€fibo_fbc_fct_ireg[BusinessIdentifierCodeDataRecord].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_breg[isSelfMaintained],
+	€owl[someValuesFrom].€xsd[string]
+	})
+€fibo_fbc_fct_ireg[BusinessIdentifierCodeDataRecord].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_fbc_fct_fse[BusinessIdentifierCode]
+	})
+€fibo_fbc_fct_ireg[BusinessIdentifierCodeDataRecord].€rdfs[label].'business identifier code data record'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition].'entry in a registry that conforms to ISO 9362 for the management of BIC codes and related registration information'
+-[-].€cmns_av[abbreviation].'BIC data record'
+-[-].€cmns_av[adaptedFrom].'https://www.swift.com/standards/data-standards/bic'~V
+€fibo_fbc_fct_ireg[BusinessIdentifierCodeRegistrationAuthority].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistrationAuthority], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€rdfs[label].'Business Identifier Code registration authority'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition].'registration authority and financial service provider, appointed by the International Standards Organization (ISO), that is the official registration authority (RA) for ISO 9362, Banking - Banking telecommunication messages - Business identifier code (BIC)'
+-[-].€cmns_av[abbreviation].{'BIC RA', 'BIC registration authority'}
+-[-].€cmns_av[adaptedFrom].'https://www.swift.com/standards/data-standards/bic'~V
+-[-].€cmns_av[synonym].'BIC code registrar'
+-[-].€cmns_org[manages].€fibo_fbc_fct_ireg[BusinessIdentifierCodeRegistry]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_ireg[SocietyForWorldwideInterbankFinancialTelecommunication]
+€fibo_fbc_fct_ireg[BusinessIdentifierCodeRegistry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistry]}
+-[-].€rdfs[label].'business identifier code registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition].'registry for registering and maintaining information about bank and other business identifier codes that conform to ISO 9362'
+-[-].€cmns_av[abbreviation].'BIC registry'
+-[-].€cmns_av[adaptedFrom].'https://www.swift.com/standards/data-standards/bic'~V
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_ireg[BusinessIdentifierCodeRegistrationAuthority]
+€fibo_fbc_fct_ireg[GLEIFLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Global Legal Entity Identifier Foundation (GLEIF) legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition].'Global LEI Index registry entry for Global Legal Entity Identifier Foundation (GLEIF)'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2018-03-15T22:13:33-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2021-07-15T05:29:06-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2022-03-15T16:00:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-506700GE1G29325QX363-LEI'~T]
+€fibo_fbc_fct_ireg[GlobalLEIIndex].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistry]}
+-[-].€rdfs[label].'Global LEI Index'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition].'registry that contains historical and current LEI records including related reference data in one authoritative, central repository'
+-[-].€cmns_av[explanatoryNote].'The reference data provides the information on a legal entity identifiable with an LEI. The Global LEI Index is the only global online source that provides open, standardized and high quality legal entity reference data.'
+€fibo_fbc_fct_ireg[GlobalLegalEntityIdentifierFoundation].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_fbo[NotForProfitOrganization]}
+-[-].€rdfs[label].'Global Legal Entity Identifier Foundation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition].'Global Legal Entity Identifier Foundation (GLEIF) legal entity, tasked to support the implementation and use of the Legal Entity Identifier (LEI)'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_ireg[GlobalLegalEntityIdentifierFoundationAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_fbc_fct_ireg[GlobalLegalEntityIdentifierFoundationAddress]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Global Legal Entity Identifier Foundation'
+-[-].€cmns_av[abbreviation].'GLEIF'
+-[-].€cmns_org[hasWebsite].'https://www.gleif.org/en/'~V
+€fibo_fbc_fct_ireg[GlobalLegalEntityIdentifierFoundationAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Global Legal Entity Identifier Foundation address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition].'physical address of the Global Legal Entity Identifier Foundation (GLEIF)'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'St. Alban-Vorstadt 5'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'4052'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Switzerland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Basel]
+€fibo_fbc_fct_ireg[IBANRegistrationAuthority].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[FinancialServiceProvider], €cmns_ra[RegistrationAuthority]}
+-[-].€rdfs[label].'IBAN registration authority'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition].'ISO 13616:2007, International Bank Account Number (IBAN) Registration Authority (RA) and financial service provider, appointed by the International Standards Organization (ISO), that is the official registration authority (RA) for ISO 13616:2007, Financial services - International bank account number (IBAN)'~X
+-[-].€cmns_av[adaptedFrom].'https://www.swift.com/standards/data-standards/iban'~V
+-[-].€cmns_org[manages].€fibo_fbc_fct_ireg[BusinessIdentifierCodeRegistry]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_ireg[SocietyForWorldwideInterbankFinancialTelecommunication]
+€fibo_fbc_fct_ireg[LegalEntityIdentfierRegistrationAuthority].€rdf[type].{€owl[NamedIndividual], €cmns_ra[RegistrationAuthority]}
+-[-].€rdfs[label].'Legal Entity Identifier registration authority'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition].'registration authority appointed by the International Standards Organization (ISO) that is the official registration authority (RA) for ISO 17442, Financial services - Legal entity identifier (LEI)'
+-[-].€cmns_org[manages].€fibo_fbc_fct_ireg[GlobalLEIIndex]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_ireg[GlobalLegalEntityIdentifierFoundation]
+€fibo_fbc_fct_ireg[MICRegistrationAuthority].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[FinancialServiceProvider], €cmns_ra[RegistrationAuthority]}
+-[-].€rdfs[label].'MIC registration authority'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition].'ISO 10383, Market Identifier Code (MIC) Registration Authority (RA) and financial service provider, appointed by the International Standards Organization (ISO), that is the official registration authority (RA) for ISO 10383, Codes for exchanges and market identification (MIC)'~X
+-[-].€cmns_av[abbreviation].'MIC RA'
+-[-].€cmns_av[adaptedFrom].{'https://www.anna-web.org/standards/mic-iso-10383/'~V, 'https://www.iso20022.org/10383/iso-10383-market-identifier-codes'~V}
+-[-].€cmns_av[synonym].'ISO 10383 Registration Authority'
+-[-].€cmns_org[manages].€fibo_fbc_fct_ireg[MarketIdentifierCodeRegistry]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_ireg[SocietyForWorldwideInterbankFinancialTelecommunication]
+€fibo_fbc_fct_ireg[MarketIdentifierCodeRegistry].€rdf[type].{€owl[NamedIndividual], €cmns_ra[Registry]}
+-[-].€rdfs[label].'market identifier code registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition].'registry for registering and maintaining information for market identifier codes that conform to ISO 10383'
+-[-].€cmns_av[abbreviation].'MIC registry'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/10383/iso-10383-market-identifier-codes'~V
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_ireg[MICRegistrationAuthority]
+€fibo_fbc_fct_ireg[MarketIdentifierCodeRegistryEntry].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_ra[RegistryEntry]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isIncludedIn],
+	€owl[hasValue].€fibo_fbc_fct_ireg[MarketIdentifierCodeRegistry]
+	})
+€fibo_fbc_fct_ireg[MarketIdentifierCodeRegistryEntry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_breg[hasRegistrationRevisionDate],
+	€owl[maxQualifiedCardinality].'1'~E,
+	€owl[onDataRange].€xsd[string]
+	})
+€fibo_fbc_fct_ireg[MarketIdentifierCodeRegistryEntry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_mkt[hasMarketIdentifierCodeStatus],
+	€owl[onClass].€fibo_fbc_fct_mkt[MarketIdentifierCodeStatus],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_ireg[MarketIdentifierCodeRegistryEntry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_breg[hasInitialRegistrationDate],
+	€owl[onDataRange].€xsd[string],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_ireg[MarketIdentifierCodeRegistryEntry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_fbc_fct_mkt[MarketIdentifier]
+	})
+€fibo_fbc_fct_ireg[MarketIdentifierCodeRegistryEntry].€rdfs[label].'market identifier code registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition].'entry in a market identifier code registry that conforms to ISO 10383'
+-[-].€cmns_av[abbreviation].'MIC registry entry'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/10383/iso-10383-market-identifier-codes'~V
+€fibo_fbc_fct_ireg[SWIFTLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Society for Worldwide Interbank Financial Telecommunication (SWIFT) legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition].'Global LEI Index registry entry for the Society for Worldwide Interbank Financial Telecommunication (SWIFT)'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T08:54:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2021-02-12T13:35:00-08:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2022-01-20T00:21:00-08:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-HB7FFAZI0OMZ8PP8OE26-LEI'~T]
+€fibo_fbc_fct_ireg[SocietyForWorldwideInterbankFinancialTelecommunication].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_fbo[NotForProfitOrganization]}
+-[-].€rdfs[label].'Society for Worldwide Interbank Financial Telecommunication'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition]."Society for Worldwide Interbank Financial Telecommunication (SWIFT) legal entity, which is a global member-owned cooperative and the world's leading provider of secure financial messaging services"
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_ireg[SocietyForWorldwideInterbankFinancialTelecommunicationAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_fbc_fct_ireg[SocietyForWorldwideInterbankFinancialTelecommunicationAddress]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Society for Worldwide Interbank Financial Telecommunication SCRL/CVBA'
+-[-].€cmns_av[abbreviation].'SWIFT'
+-[-].€cmns_org[hasWebsite].'https://www.swift.com/'~V
+€fibo_fbc_fct_ireg[SocietyForWorldwideInterbankFinancialTelecommunicationAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Society for Worldwide Interbank Financial Telecommunication address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/'~V
+-[-].€skos[definition].'corporate address for the Society for Worldwide Interbank Financial Telecommunication (SWIFT)'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'Avenue Adèle 1'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'1310'
+-[-].€cmns_loc[hasCityName].'La Hulpe'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Belgium]

@@ -1,0 +1,178 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/
+
+$fibo_be_ge_ctlaj[€_Lie]=Site.Ontology.'fibo-be-ge-ctlaj'~T
+$fibo_be_ge_ctlaj[€_Lie]='fibo-be-ge-ctlaj'~T.Individual.{BelizeanEntity, CostaRicanEntity, GovernmentOfBelize, GovernmentOfTheRepublicOfCostaRica, GovernmentOfTheRepublicOfElSalvador, GovernmentOfTheRepublicOfGuatemala, GovernmentOfTheRepublicOfHonduras, GovernmentOfTheRepublicOfNicaragua, GovernmentOfTheRepublicOfPanama, GuatemalanEntity, HonduranEntity, JurisdictionOfBelize, JurisdictionOfCostaRica, JurisdictionOfElSalvador, JurisdictionOfGuatemala, JurisdictionOfHonduras, JurisdictionOfNicaragua, JurisdictionOfPanama, NicaraguanEntity, PanamanianEntity, SalvadorianEntity}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-ge-ctlaj'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Central American Government Entities and Jurisdictions Ontology'
+-.€dcterms[abstract].'This ontology provides the set of basic government-level entities and jurisdictions for independent countries identified as part of Central America in the U.N. M49 classification.'
+-.€dcterms[license]."Copyright (c) 2020-2025 EDM Council, Inc.
+Copyright (c) 2020-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389) and to correct the prefix for the elements in the ontology.'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X}
+-.€skos[scopeNote].'The initial version of this ontology reflects the highest national level only.'
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 EDM Council, Inc.', 'Copyright (c) 2020-2025 Object Management Group, Inc.'}
+€fibo_be_ge_ctlaj[BelizeanEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Belizean entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is a Caribbean country located on the northeastern coast of Central America'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Belize]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_ctlaj[GovernmentOfBelize]
+€fibo_be_ge_ctlaj[CostaRicanEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Costa Rican entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is a Central American country bordered by Nicaragua to the north, the Caribbean Sea to the northeast, Panama to the southeast, the Pacific Ocean to the southwest, and Ecuador to the south of Cocos Island'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[CostaRica]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_ctlaj[GovernmentOfTheRepublicOfCostaRica]
+€fibo_be_ge_ctlaj[GovernmentOfBelize].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].('Government of Belize'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary parliamentary constitutional monarchy, with the queen (Elizabeth II) as head of state represented locally by a governor-general'
+-[-].€cmns_rga[governs].€lcc_3166_1[Belize]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_ctlaj[JurisdictionOfBelize]
+€fibo_be_ge_ctlaj[GovernmentOfTheRepublicOfCostaRica].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Costa Rica'.Langue.en), ('República de Costa Rica'.Langue.es)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary presidential constitutional republic known for its long-standing and stable democracy'
+-[-].€cmns_rga[governs].€lcc_3166_1[CostaRica]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_ctlaj[JurisdictionOfCostaRica]
+€fibo_be_ge_ctlaj[GovernmentOfTheRepublicOfElSalvador].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of El Salvador'.Langue.en), ('República de El Salvador'.Langue.es)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'Unitary presidential, constitutional and representative democratic republic whose president is both head of state and head of government'
+-[-].€cmns_rga[governs].€lcc_3166_1[ElSalvador]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_ctlaj[JurisdictionOfElSalvador]
+€fibo_be_ge_ctlaj[GovernmentOfTheRepublicOfGuatemala].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Guatemala'.Langue.en), ('República de Guatemala'.Langue.es)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary presidential and democratic republic that is the most populous country in Central America'
+-[-].€cmns_rga[governs].€lcc_3166_1[Guatemala]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_ctlaj[JurisdictionOfGuatemala]
+€fibo_be_ge_ctlaj[GovernmentOfTheRepublicOfHonduras].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Honduras'.Langue.en), ('República de Honduras'.Langue.es)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'presidential representative democratic republic whose president is both head of state and head of government'
+-[-].€cmns_rga[governs].€lcc_3166_1[Honduras]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_ctlaj[JurisdictionOfHonduras]
+€fibo_be_ge_ctlaj[GovernmentOfTheRepublicOfNicaragua].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Nicaragua'.Langue.en), ('República de Nicaragua'.Langue.es)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'Unitary dominant-party presidential constitutional republic whose president is both head of state and head of government'
+-[-].€cmns_rga[governs].€lcc_3166_1[Nicaragua]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_ctlaj[JurisdictionOfNicaragua]
+€fibo_be_ge_ctlaj[GovernmentOfTheRepublicOfPanama].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Panama'.Langue.en), ('República de Panamá'.Langue.es)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'Unitary presidential, constitutional and representative democratic republic whose president is both head of state and head of government'
+-[-].€cmns_rga[governs].€lcc_3166_1[Panama]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_ctlaj[JurisdictionOfPanama]
+€fibo_be_ge_ctlaj[GuatemalanEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Guatemalan entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is a Central American country bordered by Mexico to the north and west, Belize and the Caribbean to the northeast, Honduras to the east, El Salvador to the southeast and the Pacific Ocean to the south'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Guatemala]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_ctlaj[GovernmentOfTheRepublicOfGuatemala]
+€fibo_be_ge_ctlaj[HonduranEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Honduran entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is a Central American country bordered to the west by Guatemala, to the southwest by El Salvador, to the southeast by Nicaragua, to the south by the Pacific Ocean at the Gulf of Fonseca, and to the north by the Gulf of Honduras, a large inlet of the Caribbean Sea'~X
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Honduras]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_ctlaj[GovernmentOfTheRepublicOfHonduras]
+€fibo_be_ge_ctlaj[JurisdictionOfBelize].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Belize'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the Supreme Court and Court of Appeals in Belize, with the Caribbean Court of Justice as the highest level of appeal for certain cases'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Belize]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_ctlaj[GovernmentOfBelize]
+€fibo_be_ge_ctlaj[JurisdictionOfCostaRica].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Costa Rica'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Costa Rica, which is the system of courts that interprets and applies the law in Costa Rica'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[CostaRica]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_ctlaj[GovernmentOfTheRepublicOfCostaRica]
+€fibo_be_ge_ctlaj[JurisdictionOfElSalvador].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of ElSalvador'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the Salvadorian judiciary, headed by the Supreme Court, which is composed of 15 judges, one of them being elected as President of the Judiciary'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[ElSalvador]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_ctlaj[GovernmentOfTheRepublicOfElSalvador]
+€fibo_be_ge_ctlaj[JurisdictionOfGuatemala].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Guatemala'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Guatemala, which is the system of courts that interprets and applies the law in Guatemala'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Guatemala]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_ctlaj[GovernmentOfTheRepublicOfGuatemala]
+€fibo_be_ge_ctlaj[JurisdictionOfHonduras].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Honduras'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Honduras, which is the system of courts that interprets and applies the law in Honduras'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Honduras]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_ctlaj[GovernmentOfTheRepublicOfHonduras]
+€fibo_be_ge_ctlaj[JurisdictionOfNicaragua].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Nicaragua'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Nicaragua, which is the system of courts that interprets and applies the law in Nicaragua'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Nicaragua]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_ctlaj[GovernmentOfTheRepublicOfNicaragua]
+€fibo_be_ge_ctlaj[JurisdictionOfPanama].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Panama'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the Panamanian judiciary, which is the system of courts that interprets and applies the law in Panama'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Panama]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_ctlaj[GovernmentOfTheRepublicOfPanama]
+€fibo_be_ge_ctlaj[NicaraguanEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Nicaraguan entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is the largest country in the Central American isthmus, bordered by Honduras to the northwest, the Caribbean to the east, Costa Rica to the south, and the Pacific Ocean to the southwest'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Nicaragua]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_ctlaj[GovernmentOfTheRepublicOfNicaragua]
+€fibo_be_ge_ctlaj[PanamanianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Panamanian entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is a transcontinental country in Central America and South America, bordered by Costa Rica to the west, Colombia to the southeast, the Caribbean Sea to the north, and the Pacific Ocean to the south'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Panama]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_ctlaj[GovernmentOfTheRepublicOfPanama]
+€fibo_be_ge_ctlaj[SalvadorianEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'Salvadorian entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is bordered on the northeast by Honduras, on the northwest by Guatemala, and on the south by the Pacific Ocean'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[ElSalvador]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_ctlaj[GovernmentOfTheRepublicOfElSalvador]

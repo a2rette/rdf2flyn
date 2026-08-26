@@ -1,0 +1,136 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/Commons/Collections/
+
+$cmns_col[€_Lie]=Site.Ontology.'cmns-col'~T
+$cmns_col[€_Lie]='cmns-col'~T.Class.{Arrangement, Collection, Constituent, StructuredCollection}
+$cmns_col[€_Lie]='cmns-col'~T.Property.{compliesWith, comprises, hasArrangement, hasConstituent, hasDirectPart, hasMember, hasMethod, hasPart, isConstituentOf, isDirectPartOf, isIncludedIn, isMemberOf, isPartOf}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-txt'~T.$type~T.$nom~T, $cmns_txt[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'cmns-col'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Commons Collections Ontology'
+-.€dcterms[abstract].'The collections ontology defines commonly used concepts for arrangements and schemes for organizing information and collections of things, such as structured collections that may be organized according to some scheme, and related very high level mereology relations to enable association of things with such collections and schemes.'~X
+-.€dcterms[contributor].{'Davide Sottara, Mayo Clinic', 'Elisa Kendall, Thematix Partners LLC', 'Pete Rivett, agnos.ai'}
+-.€dcterms[license].'http://opensource.org/licenses/MIT'~V
+-.€owl[imports].{'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/TextDatatype/'~V}
+-.€owl[versionIRI].'https://www.omg.org/spec/Commons/20221101/Collections/'~V
+-.€skos[changeNote].'The https://www.omg.org/spec/Commons/20220501/Collections.rdf version of this ontology was modified to better differentiate some of the properties that are subproperties of comprises to aid in user understanding, add new properties that allow for taxonomic parthood, and add a property allowing users to describe the intended method used with respect to arrangement (COMMONS-12).'~X
+-.€skos[note].{'The collections ontology conforms with the OWL 2 DL semantics, and is outside of OWL 2 RL due to the inclusion of a min 0 cardinality constraint. This restriction may be removed as needed to support OWL RL rule-based applications that cannot be extended to support it.'~X, 'This ontology was originally designed for use in the OMG Languages, Countries and Codes (LCC) specification as part of the broader LanguageRepresentation ontology. The concepts have also been used in the Financial Industry Business Ontology (FIBO) for representing collections such as baskets, portfolios records, statistical universes and populations.'~X}
+-.€cmns_av[copyright].{'Copyright (c) 2019-2022 Thematix Partners LLC', 'Copyright (c) 2021-2022 EDM Council, Inc.', 'Copyright (c) 2021-2022 Mayo Clinic', 'Copyright (c) 2021-2022 agnos.ai U.K. Ltd', 'Copyright (c) 2022 Object Management Group, Inc.'}
+€cmns_col[Arrangement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMethod],
+	€owl[minCardinality].'0'~E
+	})
+€cmns_col[Arrangement].€rdfs[label].'arrangement'
+-[-].€skos[definition].'systematic plan, manner, or method for making, doing, achieving, or organizing something'
+-[-].€skos[example].'Examples include designs, schema, models, methodologies, alphabetical or numeric ordering, and the like.'
+€cmns_col[Collection].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'collection'
+-[-].€skos[definition].'grouping of things (may be zero) that have some shared significance'
+-[-].€cmns_av[usageNote].'Users should use either comprises or hasPart, or one of their respective subproperties, to include things in a collection.'
+€cmns_col[Constituent].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'constituent'
+-[-].€skos[definition].'component of a collection or combination of things'
+-[-].€cmns_av[usageNote].'Users should use either isIncludedIn or isPartOf, or one of their respective subproperties, to include a constituent in a collection.'
+€cmns_col[StructuredCollection].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[Collection]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasArrangement],
+	€owl[allValuesFrom].€cmns_col[Arrangement]
+	})
+€cmns_col[StructuredCollection].€rdfs[label].'structured collection'
+-[-].€skos[definition].'collection that has a clearly defined structure or organization'
+-[-].€skos[example].'Examples include collections organized thematically, alphabetically, by method used to develop them, according to time and/or version, or based on encoding schemes such as the Dewey Decimal System or Library of Congress Subject Headings.'
+-[-].€cmns_av[usageNote].'Users should use the hasMethod property on arrangement to describe the methodology for structuring the collection.'
+€cmns_col[compliesWith].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[hasArrangement]
+-[-].€rdfs[label].'complies with'
+-[-].€rdfs[range].€cmns_col[Arrangement]
+-[-].€skos[definition].'adheres to policies or rules specified in'
+€cmns_col[comprises].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'comprises'
+-[-].€skos[definition].'includes, consists of, or contains, especially within a particular scope'
+-[-].€skos[note].'Note that something can be comprised of something(s) that may or may not be understood as separable parts. In other words, comprises does not imply countability or uniqueness. Whole-part relations are transitive, whereas comprises is not defined to be transitive, so this property is useful in cases where cardinality constraints are needed. comprises and hasPart are not explicitly declared as disjoint to avoid reasoning issues, but should be considered as such.'~X
+€cmns_col[hasArrangement].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has arrangement'
+-[-].€rdfs[range].€cmns_col[Arrangement]
+-[-].€skos[definition].'is structured or organized according to'
+€cmns_col[hasConstituent].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[comprises]
+-[-].€rdfs[label].'has constituent'
+-[-].€owl[propertyDisjointWith].€cmns_col[hasMember]
+-[-].€skos[definition].'consists of or contains'
+-[-].€cmns_av[usageNote].'This property is disjoint with hasMember, and should be used in cases where the constituents of something are not considered discrete elements of whatever they are included in, such as a substance or composite.'
+€cmns_col[hasDirectPart].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[hasPart]
+-[-].€rdfs[label].'has direct part'
+-[-].€skos[definition]."indicates an immediate 'child' part of something"
+-[-].€cmns_av[usageNote].'This property is useful in cases where one is interested in the direct relationships between parts of things, for example to build a tree view.'
+€cmns_col[hasMember].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[comprises]
+-[-].€rdfs[label].'has member'
+-[-].€skos[definition].'includes, as a discrete element'
+-[-].€skos[note].'Note that the domain of hasMember should be some sort of collection, aggregate, or group. In the Financial Industry Business Ontology (FIBO), hasMember is used in the case of parties (people and organizations), whereas comprises can have anything in its range.'~X
+€cmns_col[hasMethod].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_txt[hasTextValue]
+-[-].€rdfs[label].'has method'
+-[-].€skos[definition].'provides a text description of an approach or method used to accomplish something'
+-[-].€skos[example].'This property can be used to describe an arrangement or ordering applied to a collection.'
+€cmns_col[hasPart].€rdf[type].{€owl[ObjectProperty], €owl[TransitiveProperty]}
+-[-].€rdfs[label].'has part'
+-[-].€dcterms[source].'Stanford Encyclopedia of Philosophy at http://plato.stanford.edu/entries/mereology/'
+-[-].€skos[definition].'indicates any portion of something, regardless of whether the portion itself is attached to the remainder or detached; cognitively salient or arbitrarily demarcated; self-connected or disconnected; homogeneous or gerrymandered; material or immaterial; extended or unextended; spatial or temporal'~X
+-[-].€skos[note]."Note that 'has part' is not a subproperty of 'comprises' in order to enable transitivity for whole-part relationships without limiting the use of cardinality constraints on comprises and membership."
+€cmns_col[isConstituentOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[isIncludedIn]
+-[-].€rdfs[label].'is constituent of'
+-[-].€owl[inverseOf].€cmns_col[hasConstituent]
+-[-].€owl[propertyDisjointWith].€cmns_col[isMemberOf]
+-[-].€skos[definition].'is a component of something else'
+€cmns_col[isDirectPartOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[isPartOf]
+-[-].€rdfs[label].'is direct part of'
+-[-].€owl[inverseOf].€cmns_col[hasDirectPart]
+-[-].€skos[definition]."indicates an immediate 'parent' of this part"
+-[-].€cmns_av[usageNote].'This property is useful in cases where one is interested in the direct relationships between parts of things, for example to build a tree view.'
+€cmns_col[isIncludedIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is included in'
+-[-].€owl[inverseOf].€cmns_col[comprises]
+-[-].€skos[definition].'is contained in or an element of'
+-[-].€skos[note].'Something that is included in something else may be an independently identifiable, discrete element or may be an indistinguishable element once it is combined with the target.'
+€cmns_col[isMemberOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[isIncludedIn]
+-[-].€rdfs[label].'is member of'
+-[-].€owl[inverseOf].€cmns_col[hasMember]
+-[-].€skos[definition].'is a discrete element of'
+€cmns_col[isPartOf].€rdf[type].{€owl[ObjectProperty], €owl[TransitiveProperty]}
+-[-].€rdfs[label].'is part of'
+-[-].€dcterms[source].'Stanford Encyclopedia of Philosophy at http://plato.stanford.edu/entries/mereology/'
+-[-].€owl[inverseOf].€cmns_col[hasPart]
+-[-].€skos[definition].'relates something to another thing that it is some component or portion of, regardless of how that whole-part relationship is manifested'
+-[-].€skos[note]."Note that 'is part of' is not a subproperty of 'isIncludedIn' in order to enable transitivity for whole-part relationships without limiting the use of cardinality constraints on inclusion and membership."

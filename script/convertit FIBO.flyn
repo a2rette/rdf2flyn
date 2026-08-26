@@ -1,0 +1,24 @@
+// genaitrix V0.73 Copyright Arnaud De Rette 2019-2026. Tous droits réservés
+
+// Module Flynn
+// conversion de fichiers RDF de l'ontologie FIBO en flyn
+// source dans /prive/commun/Flynn/WebSem = lien symbolique vers le dossier contenant les fichiers RDF (...\github\rdf2flyn\WebSem)
+// cible générée dans /prive/<site>/<€CheminFichierCible>
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\GovernmentEntities.rdf'
+$Prefixe~P=		'fibo-be-ge-ge'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-ge.flyn'
+
+(Convertisseur.Srv.lit)%lit{CheminFichier, Donnee}						// Donnee = contenu du fichier, envoyé par Srv.lit et reçu par le Convertisseur
+(Convertisseur.Srv.obtient)%obtient{Url, Donnee}						// Donnee = contenu de la page pointée par l'Url
+(Convertisseur.Maj.execute)%convertit{Code, Parametre[], Genere, Titre}	// Paramètres : Prefixe, NomFichier. Genere et Titre en sortie
+(Convertisseur.Srv.ecrit)%ecrit{CheminFichier, Genere, Titre} 			// Genere et Titre en entrée
+(Convertisseur.Srv.telecharge)%telecharge{NomFichier, Genere, Titre}	// Idem
+(Convertisseur.Aff.journal)%journal{}									// récupère Genere et Titre de la tâche précédente
+
+	^lit{€CheminFichierSource, $Donnee}									// si le fichier est présent en local
+	//^obtient{€Url, $Donnee}											// ou si le fichier est à récupérer sur internet												
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}						
+	//^telecharge{'dcterms.flyn', €Genere, €Titre}
+	//^journal{}															// affiche Titre et Genere de la tâche précédente

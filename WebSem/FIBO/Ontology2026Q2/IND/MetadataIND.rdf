@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rdf:RDF [
+	<!ENTITY cmns-av "https://www.omg.org/spec/Commons/AnnotationVocabulary/">
+	<!ENTITY dcterms "http://purl.org/dc/terms/">
+	<!ENTITY fibo-fnd-utl-av "https://spec.edmcouncil.org/fibo/ontology/FND/Utilities/AnnotationVocabulary/">
+	<!ENTITY fibo-ind-ei-mod "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/MetadataINDEconomicIndicators/">
+	<!ENTITY fibo-ind-fx-mod "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/MetadataINDForeignExchange/">
+	<!ENTITY fibo-ind-ind-mod "https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/MetadataINDIndicators/">
+	<!ENTITY fibo-ind-ir-mod "https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MetadataINDInterestRates/">
+	<!ENTITY fibo-ind-mkt-mod "https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/MetadataINDMarketIndices/">
+	<!ENTITY fibo-ind-mod "https://spec.edmcouncil.org/fibo/ontology/IND/MetadataIND/">
+	<!ENTITY owl "http://www.w3.org/2002/07/owl#">
+	<!ENTITY rdf "http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+	<!ENTITY rdfs "http://www.w3.org/2000/01/rdf-schema#">
+	<!ENTITY skos "http://www.w3.org/2004/02/skos/core#">
+	<!ENTITY xsd "http://www.w3.org/2001/XMLSchema#">
+]>
+<rdf:RDF xml:base="https://spec.edmcouncil.org/fibo/ontology/IND/MetadataIND/"
+	xmlns:cmns-av="https://www.omg.org/spec/Commons/AnnotationVocabulary/"
+	xmlns:dcterms="http://purl.org/dc/terms/"
+	xmlns:fibo-fnd-utl-av="https://spec.edmcouncil.org/fibo/ontology/FND/Utilities/AnnotationVocabulary/"
+	xmlns:fibo-ind-ei-mod="https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/MetadataINDEconomicIndicators/"
+	xmlns:fibo-ind-fx-mod="https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/MetadataINDForeignExchange/"
+	xmlns:fibo-ind-ind-mod="https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/MetadataINDIndicators/"
+	xmlns:fibo-ind-ir-mod="https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MetadataINDInterestRates/"
+	xmlns:fibo-ind-mkt-mod="https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/MetadataINDMarketIndices/"
+	xmlns:fibo-ind-mod="https://spec.edmcouncil.org/fibo/ontology/IND/MetadataIND/"
+	xmlns:owl="http://www.w3.org/2002/07/owl#"
+	xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+	xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+	xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+	xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+	
+	<owl:Ontology rdf:about="https://spec.edmcouncil.org/fibo/ontology/IND/MetadataIND/">
+		<rdfs:label>Metadata about the FIBO Indices and Indicators (IND) Domain</rdfs:label>
+		<dcterms:abstract>This ontology provides metadata about the FIBO Indices and Indicators (IND) Domain, which covers market indices and reference rates including economic indicators, foreign exchange, interest rates, and other benchmarks.</dcterms:abstract>
+		<dcterms:issued rdf:datatype="&xsd;dateTime">2018-08-27T18:00:00</dcterms:issued>
+		<dcterms:license>Copyright (c) 2014-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2014-2026 Object Management Group
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &apos;Software&apos;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &apos;AS IS&apos;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT.</dcterms:license>
+		<dcterms:modified rdf:datatype="&xsd;dateTime">2026-04-15T18:00:00</dcterms:modified>
+		<owl:imports rdf:resource="https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/"/>
+		<owl:imports rdf:resource="https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/EconomicIndicators/MetadataINDEconomicIndicators/"/>
+		<owl:imports rdf:resource="https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/ForeignExchange/MetadataINDForeignExchange/"/>
+		<owl:imports rdf:resource="https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/Indicators/MetadataINDIndicators/"/>
+		<owl:imports rdf:resource="https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/InterestRates/MetadataINDInterestRates/"/>
+		<owl:imports rdf:resource="https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/MarketIndices/MetadataINDMarketIndices/"/>
+		<owl:imports rdf:resource="https://www.omg.org/spec/Commons/AnnotationVocabulary/"/>
+		<owl:versionIRI rdf:resource="https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/MetadataIND/"/>
+		<cmns-av:copyright>Copyright (c) 2014-2026 EDM Association dba EDM Council, Inc.</cmns-av:copyright>
+		<cmns-av:copyright>Copyright (c) 2014-2026 Object Management Group</cmns-av:copyright>
+	</owl:Ontology>
+	
+	<owl:NamedIndividual rdf:about="&fibo-ind-mod;INDDomain">
+		<rdf:type rdf:resource="&fibo-fnd-utl-av;Module"/>
+		<rdfs:label>indices and indicators module</rdfs:label>
+		<dcterms:abstract>The FIBO Indices and Indicators (IND) Domain covers market indices and reference rates including economic indicators, foreign exchange, interest rates, and other benchmarks. The ontologies cover quoted interest rates, economic measures such as employment rates, and quoted indices required to support baskets of securities, including specific kinds of securities in share indices or bond indices, as well as credit indices.</dcterms:abstract>
+		<dcterms:contributor>88 Solutions</dcterms:contributor>
+		<dcterms:contributor>Adaptive Analytics, Inc.</dcterms:contributor>
+		<dcterms:contributor>Bank of New York Mellon</dcterms:contributor>
+		<dcterms:contributor>Bloomberg LP</dcterms:contributor>
+		<dcterms:contributor>Bureau of Economic Analysis (BEA, US Department of Commerce)</dcterms:contributor>
+		<dcterms:contributor>Bureau of Labor Statistics (BLS, US Department of Commerce)</dcterms:contributor>
+		<dcterms:contributor>Census Bureau (US Department of Commerce)</dcterms:contributor>
+		<dcterms:contributor>Citigroup</dcterms:contributor>
+		<dcterms:contributor>Dassault Systemes/No Magic</dcterms:contributor>
+		<dcterms:contributor>Deutsche Bank</dcterms:contributor>
+		<dcterms:contributor>Federal Reserve Bank of Kansas City</dcterms:contributor>
+		<dcterms:contributor>Federated Knowledge, LLC</dcterms:contributor>
+		<dcterms:contributor>HP Enterprise / Mphasis</dcterms:contributor>
+		<dcterms:contributor>Intuitive Technology Partners, Inc.</dcterms:contributor>
+		<dcterms:contributor>John F. Gemski</dcterms:contributor>
+		<dcterms:contributor>John F. Tierney</dcterms:contributor>
+		<dcterms:contributor>Nordea Bank AB</dcterms:contributor>
+		<dcterms:contributor>Office of Financial Research (OFR), U.S. Department of the Treasury</dcterms:contributor>
+		<dcterms:contributor>Pinnacle Bank (Morgan Hill, California)</dcterms:contributor>
+		<dcterms:contributor>State Street Bank and Trust</dcterms:contributor>
+		<dcterms:contributor>Statistics Canada</dcterms:contributor>
+		<dcterms:contributor>Tahoe Blue Ltd</dcterms:contributor>
+		<dcterms:contributor>Thematix Partners, LLC</dcterms:contributor>
+		<dcterms:contributor>Wells Fargo Bank, N. A.</dcterms:contributor>
+		<dcterms:contributor>agnos.ai UK Ltd</dcterms:contributor>
+		<dcterms:creator rdf:datatype="&xsd;anyURI">https://wiki.edmcouncil.org/display/IND/FIBO+-+FCT+-+Indices+and+Indicators+Home</dcterms:creator>
+		<dcterms:hasPart rdf:resource="&fibo-ind-ei-mod;EconomicIndicatorsModule"/>
+		<dcterms:hasPart rdf:resource="&fibo-ind-fx-mod;ForeignExchangeModule"/>
+		<dcterms:hasPart rdf:resource="&fibo-ind-ind-mod;IndicatorsModule"/>
+		<dcterms:hasPart rdf:resource="&fibo-ind-ir-mod;InterestRatesModule"/>
+		<dcterms:hasPart rdf:resource="&fibo-ind-mkt-mod;MarketIndicesModule"/>
+		<dcterms:issued rdf:datatype="&xsd;dateTime">2018-08-27T18:00:00</dcterms:issued>
+		<dcterms:license>Copyright (c) 2014-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2014-2026 Object Management Group
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &apos;Software&apos;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &apos;AS IS&apos;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT.</dcterms:license>
+		<dcterms:modified rdf:datatype="&xsd;dateTime">2026-04-15T18:00:00</dcterms:modified>
+		<dcterms:title>FIBO IND Domain</dcterms:title>
+		<dcterms:title>Financial Industry Business Ontology (FIBO) Indices and Indicators (IND) Domain</dcterms:title>
+		<rdfs:isDefinedBy rdf:resource="https://spec.edmcouncil.org/fibo/ontology/IND/MetadataIND/"/>
+		<rdfs:seeAlso rdf:resource="https://www.edmcouncil.org/fibo/"/>
+		<skos:altLabel>Indices and Indicators (IND)</skos:altLabel>
+		<cmns-av:copyright>Copyright (c) 2014-2026 EDM Association dba EDM Council, Inc.</cmns-av:copyright>
+		<cmns-av:copyright>Copyright (c) 2014-2026 Object Management Group</cmns-av:copyright>
+	</owl:NamedIndividual>
+
+</rdf:RDF>

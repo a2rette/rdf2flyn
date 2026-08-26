@@ -1,0 +1,66 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/Commons/AboutCommons/
+
+$cmns_abt[€_Lie]=Site.Ontology.'cmns-abt'~T
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'cmns-abt'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'About the Commons Ontology Library'
+-.€dcterms[abstract].'This ontology is provided for the convenience of Commons users. It can be used to load all of the current Commons ontologies, using a relative catalog, as needed in Protege or other tools.'
+-.€dcterms[license]."Copyright (c) 2014-2025 EDM Council, Inc.
+		Copyright (c) 2014-2025 Thematix Partners LLC
+		Copyright (c) 2020-2025 Stardog Union
+		Copyright (c) 2020-2025 Working Ontologist LLC
+		Copyright (c) 2021-2025 agnos.ai U.K. Ltd
+		Copyright (c) 2021-2025 Federated Knowledge, LLC
+		Copyright (c) 2021-2025 Mayo Clinic
+		Copyright (c) 2022-2025 DEKonsult
+		Copyright (c) 2022-2025 Object Management Group, Inc.
+		Copyright (c) 2022-2025 OntoAge
+		Copyright (c) 2022-2025 Pistoia Alliance, Inc.
+		Copyright (c) 2022-2025 University of North Florida
+		Copyright (c) 2024-2025 88solutions
+		Copyright (c) 2024-2025 Adaptive Analytics, Inc.
+		Copyright (c) 2024-2025 Airbus Group
+		Copyright (c) 2024-2025 Boeing
+		Copyright (c) 2024-2025 Dassault Systemes
+		Copyright (c) 2024-2025 GfSE e.V.
+		Copyright (c) 2024-2025 Ontogenesis Solutions, LLC
+		Copyright (c) 2024-2025 ProSTEP iViP Association
+		Copyright (c) 2024-2025 Raytheon Technologies
+		Copyright (c) 2024-2025 Sparx Systems Pty Ltd
+	
+		Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€cmns_av[copyright].{'Copyright (c) 2014-2025 EDM Council, Inc.', 'Copyright (c) 2014-2025 Thematix Partners LLC', 'Copyright (c) 2020-2025 Stardog Union', 'Copyright (c) 2020-2025 Working Ontologist LLC', 'Copyright (c) 2021-2025 agnos.ai U.K. Ltd', 'Copyright (c) 2021-2025 Federated Knowledge, LLC', 'Copyright (c) 2021-2025 Mayo Clinic', 'Copyright (c) 2022-2025 DEKonsult', 'Copyright (c) 2022-2025 OntoAge', 'Copyright (c) 2022-2025 Object Management Group, Inc.', 'Copyright (c) 2022-2025 Pistoia Alliance, Inc.', 'Copyright (c) 2022-2025 University of North Florida', 'Copyright (c) 2024-2025 88solutions', 'Copyright (c) 2024-2025 Adaptive Analytics, Inc.', 'Copyright (c) 2024-2025 Airbus Group', 'Copyright (c) 2024-2025 Boeing', 'Copyright (c) 2024-2025 Dassault Systemes', 'Copyright (c) 2024-2025 GfSE e.V.', 'Copyright (c) 2024-2025 Ontogenesis Solutions, LLC', 'Copyright (c) 2024-2025 ProSTEP iViP Association', 'Copyright (c) 2024-2025 Raytheon Technologies', 'Copyright (c) 2024-2025 Sparx Systems Pty Ltd'}
+-.€dcterms[contributor].{'Davide Sottara, Mayo Clinic', 'Dean Allemang, Working Ontologist LLC', 'Elisa Kendall, Thematix Partners LLC', 'Evan Wallace, U.S. Department of Commerce, National Institute of Standards and Technology (NIST)', 'Hans Peter de Koning, DEKonsult', 'Jim Logan, Ontogenesis Solutions, LLC', 'Michel Sauvage, Airbus Group', 'Pete Rivett, Federated Knowledge, LLC', 'Roger Burkhart, Thematix Partners LLC', 'Steve Jenkins, Jet Propulsion Laboratory (JPL), California Institute of Technology, National Aeronautics and Space Administration (NASA)', 'Stuart Chalk, University of North Florida', 'Michel Sauvage, Airbus Group', 'Thomas Barre, Airbus Group'}
+-.€dcterms[references].{'http://purl.org/dc/terms/'~V, 'http://www.w3.org/2004/02/skos/core#'~V}
+-.€dcterms[source].{'ISO 639:2023 Code for individual languages and language groups, Second edition, 2023-11', 'ISO 704:2022 Terminology work - Principles and methods, Fourth edition, 2022-07', 'ISO 1087:2019 Terminology work - Vocabulary - Theory and Application, Second edition, 2019-09', 'ISO 3166-3:2020 Codes for the representation of names of countries and their subdivisions, Fourth edition, 2020-08', 'ISO/IEC 11179-3:2013 Information technology - Metadata registries (MDR) - Registry metamodel and basic attributes, Third edition, 2013-02-15', 'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement', 'ISO 12651-2:2014, Electronic document management - Vocabulary - Part 2: Workflow management', 'ISO 14813-1:2015 Intelligent transport systems - Reference model architecture(s) for the ITS sector - Part 1: ITS service domains, service groups and services', 'ISO/IEC 18384-1:2016 Information technology - Reference Architecture for Service Oriented Architecture (SOA RA), Parts 1 and 3', 'ISO 18629-1:2004 Industrial automation systems and integration - Process specification language - Part 1: Overview and basic principles', 'ISO/IEC 19763-8:2015 Information technology - Metamodel framework for interoperability (MFI) - Part 8: Metamodel for role and goal model registration', 'ISO/TS 19807-1:2019 Nanotechnologies - Magnetic nanomaterials - Part 1: Specification of characteristics and measurements for magnetic nanosuspensions', 'ISO 21298:2017 Health informatics - Functional and structural roles', 'ISO/TR 21965:2019 Information and documentation - Records management in enterprise architecture', 'ISO 22745-2:2010, Industrial automation systems and integration - Open technical dictionaries and their application to master data', 'ISO 23234:2021 Buildings and civil engineering works - Security - Planning of security measures in the built environment', 'ISO/IEC TR 29119-11:2020, Software and systems engineering - Software testing - Part 11: Guidelines on the testing of AI-based systems', 'ISO 80000-1:2009 Quantities and units - Part 1: General', 'https://www.omg.org/spec/SysML/'~V, 'International Information Centre for Terminology (InfoTerm), see http://www.infoterm.info/'}
+-.€owl[imports].{'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/BusinessAuthorizations/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/CodesAndCodeSets/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/ContextualIdentifiers/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Languages/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/Commons/SitesAndFacilities/'~V, 'https://www.omg.org/spec/Commons/StructuredCollections/'~V, 'https://www.omg.org/spec/Commons/TextDatatype/'~V}
+-.€owl[versionIRI].'https://www.omg.org/spec/Commons/20250801/AboutCommons/'~V

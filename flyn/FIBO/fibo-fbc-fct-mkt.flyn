@@ -1,0 +1,755 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/
+
+$fibo_fbc_fct_mkt[€_Lie]=Site.Ontology.'fibo-fbc-fct-mkt'~T
+$fibo_fbc_fct_mkt[€_Lie]='fibo-fbc-fct-mkt'~T.Individual.{ActiveMICStatus, ExpiredMICStatus, 'ISO10383-ClassificationScheme'~T, 'MarketCategoryClassifier-APPA'~T, 'MarketCategoryClassifier-ARMS'~T, 'MarketCategoryClassifier-ATSS'~T, 'MarketCategoryClassifier-CASP'~T, 'MarketCategoryClassifier-CTPS'~T, 'MarketCategoryClassifier-DCMS'~T, 'MarketCategoryClassifier-IDQS'~T, 'MarketCategoryClassifier-MLTF'~T, 'MarketCategoryClassifier-NSPD'~T, 'MarketCategoryClassifier-OTFS'~T, 'MarketCategoryClassifier-OTHR'~T, 'MarketCategoryClassifier-RMKT'~T, 'MarketCategoryClassifier-RMOS'~T, 'MarketCategoryClassifier-SEFS'~T, 'MarketCategoryClassifier-SINT'~T, 'MarketCategoryClassifier-TRFS'~T, 'MarketLevelClassifier-OPRT'~T, 'MarketLevelClassifier-SGMT'~T, UpdatedMICStatus}
+$fibo_fbc_fct_mkt[€_Lie]='fibo-fbc-fct-mkt'~T.Class.{AlternativeTradingSystem, ApprovedPublicationArrangement, ApprovedReportingMechanism, AuctionMarket, ConsolidatedTapeProvider, CryptoAssetServicesProvider, DarkPool, DataReportingServicesProvider, DesignatedContractMarket, ElectronicCommunicationNetwork, Exchange, ExchangeParticipant, InterdealerQuotationSystem, MarketCategoryClassifier, MarketIdentifier, MarketIdentifierCodeStatus, MarketLevelClassifier, MarketSegmentLevelMarket, MarketSegmentLevelMarketIdentifier, MultilateralTradingFacility, OffMarketFacility, OperatingLevelMarket, OperatingLevelMarketIdentifier, OrganizedTradingFacility, QuoteDrivenMarket, RecognizedMarketOperator, RegisteredMultilateralTradingFacility, RegulatedExchange, SwapExecutionFacility, SystematicInternaliser, TradeReportingFacility}
+$fibo_fbc_fct_mkt[€_Lie]='fibo-fbc-fct-mkt'~T.Property.{hasFacilityAcronym, hasMarketIdentifierCodeStatus, operatesInCountry, operatesInMunicipality}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='fibo-be-fct-pub'~T.$type~T.$nom~T, $fibo_be_fct_pub[€nom]=€id}
+{$id='fibo-fnd-arr-rep'~T.$type~T.$nom~T, $fibo_fnd_arr_rep[€nom]=€id}
+{$id='cmns-sfc'~T.$type~T.$nom~T, $cmns_sfc[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='cmns-ra'~T.$type~T.$nom~T, $cmns_ra[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='fibo-fnd-arr-lif'~T.$type~T.$nom~T, $fibo_fnd_arr_lif[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='fibo-fbc-fct-breg'~T.$type~T.$nom~T, $fibo_fbc_fct_breg[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fbc-fct-mkt'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Markets Ontology'
+-.€dcterms[abstract].'This ontology defines the fundamental concepts for markets, exchanges, regulated markets, and multilateral trading facilities.'
+-.€dcterms[license]."Copyright (c) 2015-2025 EDM Council, Inc.
+Copyright (c) 2015-2025 Object Management Group, Inc.
+		
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/Publishers/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/BusinessRegistries/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Lifecycles/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Reporting/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/Commons/SitesAndFacilities/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/Markets/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets.rdf version of the ontology was modified to eliminate deprecations that are more than 6 months old, primarily due to the change in the MIC structure in 2021.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets.rdf version of the ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets.rdf version of the ontology was modified to reuse concepts from the Commons 1.3 sites and facilities ontology (FND-401).', "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/ version of this ontology was modified per the FIBO 2.0 RFC.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/ version of this ontology was modified to add the definition of an exchange participant and loosen constraints on the location in which a given exchange operates, given that there are cases when an exchange may operate in multiple locations.'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/ version of this ontology was modified to add: 'off-market', with synonyms of 'off-facility' and 'off-book', 'auction market' for periodic or on-demand auction markets, 'dark pool', and 'quote-driven market' for those that have QUOTE or RFQ in their name excluding QUOTED FUNDS, and other 'alternative trading system's; also moved 'designated contract market' and 'swap execution facility' from DER to the this ontology for use in generating proper classification of the ISO MIC codes."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/ version of this ontology was modified to eliminate deprecated elements.', "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/ version of this ontology was modified to eliminate duplication of concepts in LCC, simplify addresses, merge countries with locations in FND, and correct the declaration of the property 'operates in municipality' to be an object property."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/ version of this ontology was modified to generalize certain unions where they were no longer required and to move international registration authorities individuals to a separate ontology for better modularity.'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/ version of this ontology was modified to integrated details from the redundant 'securities exchange' concept with 'exchange'.", 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/ version of this ontology was modified to reflect issue resolutions detailed in the FIBO FBC 1.0 RTF report.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/ version of this ontology was modified to replace the hasTag property in Relations with the LCC equivalent on nominals.', "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/ version of this ontology was modified to revise the number and nature of 'market categories' per the latest version of ISO 10383, including the addition of ESMA-regulated data reporting service providers and other new categories, augment the representation of a market to reference the legal entity that is the market, add their LEI and other details that correspond to the entity vs. the market and so forth."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2015-2025 EDM Council, Inc.', 'Copyright (c) 2015-2025 Object Management Group, Inc.'}
+€fibo_fbc_fct_mkt[ActiveMICStatus].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketIdentifierCodeStatus]}
+-[-].€rdfs[label].'active MIC status'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market identifier code status that indicates that as of the last report or update, the code was registered and actively in use'
+-[-].€fibo_fnd_rel_rel[hasTag].'ACTIVE'
+-[-].€cmns_av[adaptedFrom].{'ISO 10383, Securities and related financial instruments - Codes for exchanges and market identification (MIC), version 2.0', 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V}
+€fibo_fbc_fct_mkt[AlternativeTradingSystem].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[Exchange]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[hasValue].€fibo_fbc_fct_mkt['MarketCategoryClassifier-ATSS'~T]
+	})
+€fibo_fbc_fct_mkt[AlternativeTradingSystem].€rdfs[label].'alternative trading system'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'trading venue that is more loosely regulated than a regulated exchange'
+-[-].€cmns_av[abbreviation].'ATS'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+-[-].€cmns_av[explanatoryNote]."The SEC formally defines an alternative trading system as any organization, association, person, group of persons, or systems (1) that constitutes, maintains, or provides a market place or facilities for bringing together purchasers and sellers of securities or for otherwise performing with respect to securities the functions commonly performed by a stock exchange within the meaning of Rule 3b-16 under the Exchange Act; and (2) that does not (i) set rules governing the conduct of subscribers other than the conduct of such subscribers' trading on such organization, association, person, group of persons, or system, or (ii) discipline subscribers other than by exclusion from trading."~X
+€fibo_fbc_fct_mkt[ApprovedPublicationArrangement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[DataReportingServicesProvider]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[hasValue].€fibo_fbc_fct_mkt['MarketCategoryClassifier-APPA'~T]
+	})
+€fibo_fbc_fct_mkt[ApprovedPublicationArrangement].€rdfs[label].'approved publication arrangement'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'data reporting services provider that is authorized to provide the service of publishing certain trade reports on behalf of banks, investment firms, or asset management companies'
+-[-].€cmns_av[abbreviation].'APA'
+-[-].€cmns_av[adaptedFrom].{'https://www.esma.europa.eu/press-news/esma-news/esma-identifies-data-reporting-services-providers-be-supervised-directly'~V, 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V, 'https://www.lawinsider.com/dictionary/approved-publication-arrangement-apa'~V}
+-[-].€cmns_av[synonym].{('authorised publication arrangement'.Langue.en_GB), ('authorized publication arrangement'.Langue.en_US)}
+€fibo_fbc_fct_mkt[ApprovedReportingMechanism].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[DataReportingServicesProvider]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[hasValue].€fibo_fbc_fct_mkt['MarketCategoryClassifier-ARMS'~T]
+	})
+€fibo_fbc_fct_mkt[ApprovedReportingMechanism].€rdfs[label].'approved reporting mechanism'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'data reporting services provider that is authorized to provide the service of reporting details of transactions to competent authorities or ESMA (the European Securities and Markets Authority) on behalf of investment firms'
+-[-].€cmns_av[abbreviation].'ARM'
+-[-].€cmns_av[adaptedFrom].{'https://www.esma.europa.eu/press-news/esma-news/esma-identifies-data-reporting-services-providers-be-supervised-directly'~V, 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V, 'https://www.lawinsider.com/dictionary/approved-reporting-mechanism'~V}
+€fibo_fbc_fct_mkt[AuctionMarket].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[Exchange]
+-[-].€rdfs[label].'auction market'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'exchange in which buyers and sellers submit competitive bids that do not involve direct negotiations between parties, as part of an auction scheduled either on demand or on a periodic basis'
+€fibo_fbc_fct_mkt[ConsolidatedTapeProvider].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[DataReportingServicesProvider]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[hasValue].€fibo_fbc_fct_mkt['MarketCategoryClassifier-CTPS'~T]
+	})
+€fibo_fbc_fct_mkt[ConsolidatedTapeProvider].€rdfs[label].'consolidated tape provider'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'data reporting services provider that is authorized to provide the service of collecting trade reports for financial instruments from regulated markets, MTFs, OTFs and APAs and consolidating them into a continuous electronic live data stream providing price and volume data per financial instrument'~X
+-[-].€cmns_av[abbreviation].'CTP'
+-[-].€cmns_av[adaptedFrom].{'https://www.esma.europa.eu/press-news/esma-news/esma-identifies-data-reporting-services-providers-be-supervised-directly'~V, 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V, 'https://www.lawinsider.com/dictionary/consolidated-tape-providers-hereinafter-referred-to-as-ctp'~V}
+-[-].€cmns_av[explanatoryNote].'Consolidated tape is an electronic system that collates real-time exchange-listed data, such as price and volume, and disseminates it to investors. Through the consolidated tape, various major exchanges, including the New York Stock Exchange, the NASDAQ, and the Chicago Board Options Exchange, report trades and quotes.'~X
+€fibo_fbc_fct_mkt[CryptoAssetServicesProvider].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[hasValue].€fibo_fbc_fct_mkt['MarketCategoryClassifier-CASP'~T]
+	})
+€fibo_fbc_fct_mkt[CryptoAssetServicesProvider].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[isIdentifiedBy],
+	€owl[onClass].€fibo_fbc_fct_mkt[MarketIdentifier],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_mkt[CryptoAssetServicesProvider].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_mkt[hasFacilityAcronym],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€rdfs[Literal]
+	})
+€fibo_fbc_fct_mkt[CryptoAssetServicesProvider].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[hasFormalName],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€rdfs[Literal]
+	})
+€fibo_fbc_fct_mkt[CryptoAssetServicesProvider].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_mkt[operatesInCountry],
+	€owl[someValuesFrom].€cmns_loc[Country]
+	})
+€fibo_fbc_fct_mkt[CryptoAssetServicesProvider].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_mkt[operatesInMunicipality],
+	€owl[someValuesFrom].€cmns_loc[Municipality]
+	})
+€fibo_fbc_fct_mkt[CryptoAssetServicesProvider].€rdfs[label].'crypto asset services provider'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition]."financial services provider that provides services for crypto assets that enable the control of crypto assets, and participate in, or provide, financial services for issuers' offers, or sale, of crypto assets"
+-[-].€cmns_av[abbreviation].'CASP'
+-[-].€cmns_av[adaptedFrom].{'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V, 'https://www.lawinsider.com/dictionary/crypto-asset-service-provider-casp'~V}
+-[-].€cmns_av[explanatoryNote].'Services related to crypto assets may include businesses that exchange crypto assets for fiat currencies, or vice versa, that conduct transactions that move crypto assets from one crypto asset address, or account, to another, and/or that provide facilities for the safekeeping, or administration, of crypto assets, or instruments.'~X
+€fibo_fbc_fct_mkt[DarkPool].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[AlternativeTradingSystem]
+-[-].€rdfs[label].'dark pool'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'privately organized alternative trading system, that allows institutional investors the ability to trade without exposure until after the trade has been executed and reported'
+€fibo_fbc_fct_mkt[DataReportingServicesProvider].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_fct_pub[MarketDataProvider], €fibo_fnd_arr_rep[ReportingParty]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[isIdentifiedBy],
+	€owl[onClass].€fibo_fbc_fct_mkt[MarketIdentifier],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_mkt[DataReportingServicesProvider].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_mkt[hasFacilityAcronym],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€rdfs[Literal]
+	})
+€fibo_fbc_fct_mkt[DataReportingServicesProvider].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[hasFormalName],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€rdfs[Literal]
+	})
+€fibo_fbc_fct_mkt[DataReportingServicesProvider].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_mkt[operatesInCountry],
+	€owl[someValuesFrom].€cmns_loc[Country]
+	})
+€fibo_fbc_fct_mkt[DataReportingServicesProvider].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_mkt[operatesInMunicipality],
+	€owl[someValuesFrom].€cmns_loc[Municipality]
+	})
+€fibo_fbc_fct_mkt[DataReportingServicesProvider].€rdfs[label].'data reporting services provider'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market data provider and reporting party that reports and/or publishes data on securities transactions, including required regulatory reporting for such transactions, and as such is subject to regulatory supervision'
+-[-].€cmns_av[abbreviation].'DRSP'
+-[-].€cmns_av[adaptedFrom].{'https://www.esma.europa.eu/press-news/esma-news/esma-identifies-data-reporting-services-providers-be-supervised-directly'~V, 'https://www.esma.europa.eu/supervision/supervision/data-reporting-services-providers'~V}
+€fibo_fbc_fct_mkt[DesignatedContractMarket].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[Exchange]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[hasValue].€fibo_fbc_fct_mkt['MarketCategoryClassifier-DCMS'~T]
+	})
+€fibo_fbc_fct_mkt[DesignatedContractMarket].€rdfs[label].'designated contract market'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'exchange, trading system, or platform that enables listing for trading futures or option contracts based on any underlying commodity, index or instrument'
+-[-].€cmns_av[abbreviation].'DCM'
+-[-].€cmns_av[adaptedFrom].{'http://www.cftc.gov/IndustryOversight/TradingOrganizations/DCMs/index.htm'~V, 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V}
+€fibo_fbc_fct_mkt[ElectronicCommunicationNetwork].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[AlternativeTradingSystem]
+-[-].€rdfs[label].'electronic communication network'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€rdfs[seeAlso].'https://www.cfainstitute.org/-/media/documents/issue-brief/dark-pools-internalization-and-equity-market-quality-issue-brief'~V
+-[-].€skos[definition].'alternative trading system that automatically matches buy and sell orders for securities in the market'
+-[-].€cmns_av[abbreviation].'ECN'
+-[-].€cmns_av[explanatoryNote].'ECNs allow brokerages and investors in different geographic areas to trade without a third party involved, offering privacy for investors. They also allow after-hours trading, but trading may be subject to commissions and other fees.'
+€fibo_fbc_fct_mkt[Exchange].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_sfc[Facility]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[isIdentifiedBy],
+	€owl[onClass].€fibo_fbc_fct_mkt[MarketIdentifier],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_mkt[Exchange].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isManagedBy],
+	€owl[onClass].€fibo_fbc_pas_fpas[FinancialServiceProvider],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_mkt[Exchange].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_mkt[hasFacilityAcronym],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€rdfs[Literal]
+	})
+€fibo_fbc_fct_mkt[Exchange].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[hasFormalName],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€rdfs[Literal]
+	})
+€fibo_fbc_fct_mkt[Exchange].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_mkt[operatesInCountry],
+	€owl[someValuesFrom].€cmns_loc[Country]
+	})
+€fibo_fbc_fct_mkt[Exchange].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_mkt[operatesInMunicipality],
+	€owl[someValuesFrom].€cmns_loc[Municipality]
+	})
+€fibo_fbc_fct_mkt[Exchange].€rdfs[label].'exchange'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'any organization, association, or group of persons, whether incorporated or unincorporated, which constitutes, maintains, or provides a facility for bringing together purchasers and sellers of financial instruments, commodities, or other products, services, or goods, and includes the market place and facilities maintained by such exchange'~X
+-[-].€cmns_av[adaptedFrom].{'ISO 10383, Securities and related financial instruments - Codes for exchanges and market identification (MIC), Third edition, 2012-10-01, confirmed 2018-03-29', 'Securities Exchange Act of 1934, as amended 12 August 2012'}
+-[-].€cmns_av[explanatoryNote].'An exchange is typically a corporation or mutual organization that provides securities trading services, where securities may be bought and sold by third parties. As a facility, an exchange is also a place of trade associated with a particular site, i.e., stock exchange, regulated market such as an Electronic Trading Platform (ECN), or unregulated market, such as an Automated Trading System (ATS), or market data provider. Stock exchanges also provide facilities for the issue and redemption of securities as well as other financial instruments and capital events including the payment of income and dividends.
+
+The securities traded on a stock exchange include: shares issued by companies, unit trusts, derivatives, pooled investment products and bonds. To be able to trade a security on a certain stock exchange, it has to be listed there. Usually there is a central location at least for recordkeeping, but trade is less and less linked to such a physical place, as modern markets are electronic networks, which gives them advantages of speed and cost of transactions. Trade on an exchange is by members only.'~X
+-[-].€cmns_av[synonym].'market'
+€fibo_fbc_fct_mkt[ExchangeParticipant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[RegisteredAgent], €cmns_org[OrganizationMember]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegisteredBy],
+	€owl[someValuesFrom].€fibo_fbc_fct_mkt[Exchange]
+	})
+€fibo_fbc_fct_mkt[ExchangeParticipant].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_col[isMemberOf],
+		€owl[someValuesFrom].(^;{
+			€rdf[type].€owl[Restriction],
+			€owl[onProperty].€cmns_rlcmp[playsRole],
+			€owl[someValuesFrom].€fibo_fbc_fct_mkt[Exchange]
+			})
+		})
+	})
+€fibo_fbc_fct_mkt[ExchangeParticipant].€rdfs[label].'exchange participant'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€rdfs[seeAlso].'https://www.lawinsider.com/dictionary/exchange-participant'~V
+-[-].€skos[definition].'registered agent who, in accordance with the rules of an exchange, may trade on or through the exchange and whose name is entered in a list, register or roll kept by the exchange as an agent who may trade on or through the exchange'
+€fibo_fbc_fct_mkt[ExpiredMICStatus].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketIdentifierCodeStatus]}
+-[-].€rdfs[label].'expired MIC status'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'as of the last report or update, the exchange code has expired'
+-[-].€fibo_fnd_rel_rel[hasTag].'EXPIRED'
+-[-].€cmns_av[adaptedFrom].{'ISO 10383, Securities and related financial instruments - Codes for exchanges and market identification (MIC), Third edition, version 2.0', 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V}
+€fibo_fbc_fct_mkt['ISO10383-ClassificationScheme'~T].€rdf[type].{€owl[NamedIndividual], €cmns_cls[ClassificationScheme]}
+-[-].€rdfs[label].'ISO 10383 classification scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'classification scheme for market categories and related content per the ISO 10383 standard'
+-[-].€cmns_av[adaptedFrom].{'https://www.iso20022.org/market-identifier-codes'~V, 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V}
+€fibo_fbc_fct_mkt[InterdealerQuotationSystem].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[Exchange]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[hasValue].€fibo_fbc_fct_mkt['MarketCategoryClassifier-IDQS'~T]
+	})
+€fibo_fbc_fct_mkt[InterdealerQuotationSystem].€rdfs[label].'interdealer quotation system'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'automated system for organizing and disseminating price quotes by brokers and dealer firms that facilitates electronic trading in securities'
+-[-].€skos[example].'The National Association of Securities Dealers Automatic Quotation (Nasdaq), Nasdaq SmallCap Market, and the Over-The-Counter Bulletin Board (OTCBB) exchange platforms are integrated into one IQS. By using this integrated system, investors have access to a wide range of securities, ranging from large blue-chip companies to smaller micro-caps.'~X
+-[-].€cmns_av[abbreviation].'IQS'
+-[-].€cmns_av[adaptedFrom].{'https://www.investopedia.com/terms/i/interdealerquotationsystem.asp'~V, 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V, 'https://www.lawinsider.com/dictionary/inter-dealer-quotation-system'~V}
+-[-].€cmns_av[explanatoryNote].{'An IQS ties the price quotations of a number of exchanges together into one platform. This allows investors to more easily access security price quotations that would otherwise need to be monitored on several separate exchanges.', 'In the United States, an IQS is an automated interdealer quotation system of a national securities association registered pursuant to section 15A(a) of the Exchange Act (15 U.S.C. 78o-3(a)).'}
+-[-].€cmns_av[synonym].'inter-dealer quotation system'
+€fibo_fbc_fct_mkt[MarketCategoryClassifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[hasValue].€fibo_fbc_fct_mkt['ISO10383-ClassificationScheme'~T]
+	})
+€fibo_fbc_fct_mkt[MarketCategoryClassifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fbc_fct_mkt[CryptoAssetServicesProvider], €fibo_fbc_fct_mkt[DataReportingServicesProvider], €fibo_fbc_fct_mkt[Exchange], €fibo_fbc_fct_mkt[TradeReportingFacility]}
+		})
+	})
+€fibo_fbc_fct_mkt[MarketCategoryClassifier].€rdfs[label].'market category classifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'classifier representing the controlled vocabulary that delineates the nature of the exchange or data reporting services provider where possible'
+-[-].€skos[scopeNote]."As of October 2022, the controlled vocabulary includes two codes that are not semantically useful, namely 'not specified', or NSPD, and 'other', or OTHR. These are included for the sake of completeness but ignored with respect to how the exchange or market is classified. If something has one of these two codes as a market category, they will be classified either as an operating-level or segment-level marketas appropriate with no other distinction in terms of how they are instantiated."~X
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt['MarketCategoryClassifier-APPA'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketCategoryClassifier]}
+-[-].€rdfs[label].'market category classifier - APPA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market category classifier for an approved publication arrangement'
+-[-].€fibo_fnd_rel_rel[hasTag].'APPA'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt['MarketCategoryClassifier-ARMS'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketCategoryClassifier]}
+-[-].€rdfs[label].'market category classifier - ARMS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market category classifier for an approved reporting mechanism'
+-[-].€fibo_fnd_rel_rel[hasTag].'ARMS'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt['MarketCategoryClassifier-ATSS'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketCategoryClassifier]}
+-[-].€rdfs[label].'market category classifier - ATSS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market category classifier for an alternative trading system'
+-[-].€fibo_fnd_rel_rel[hasTag].'ATSS'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt['MarketCategoryClassifier-CASP'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketCategoryClassifier]}
+-[-].€rdfs[label].'market category classifier - CASP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market category classifier for a crypto asset services provider'
+-[-].€fibo_fnd_rel_rel[hasTag].'CASP'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt['MarketCategoryClassifier-CTPS'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketCategoryClassifier]}
+-[-].€rdfs[label].'market category classifier - CTPS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market category classifier for a consolidated tape provider'
+-[-].€fibo_fnd_rel_rel[hasTag].'CTPS'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt['MarketCategoryClassifier-DCMS'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketCategoryClassifier]}
+-[-].€rdfs[label].'market category classifier - DCMS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market category classifier for a designated contract market'
+-[-].€fibo_fnd_rel_rel[hasTag].'DCMS'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt['MarketCategoryClassifier-IDQS'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketCategoryClassifier]}
+-[-].€rdfs[label].'market category classifier - IDQS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market category classifier for an interdealer quotation system'
+-[-].€fibo_fnd_rel_rel[hasTag].'IDQS'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt['MarketCategoryClassifier-MLTF'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketCategoryClassifier]}
+-[-].€rdfs[label].'market category classifier - MLTF'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market category classifier for a multilateral trading facility'
+-[-].€fibo_fnd_rel_rel[hasTag].'MLTF'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt['MarketCategoryClassifier-NSPD'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketCategoryClassifier]}
+-[-].€rdfs[label].'market category classifier - NSPD'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market category classifier indicating that the market category has not been specified by the reporting party'
+-[-].€fibo_fnd_rel_rel[hasTag].'NSPD'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt['MarketCategoryClassifier-OTFS'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketCategoryClassifier]}
+-[-].€rdfs[label].'market category classifier - OTFS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market category classifier for an organized trading facility'
+-[-].€fibo_fnd_rel_rel[hasTag].'OTFS'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt['MarketCategoryClassifier-OTHR'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketCategoryClassifier]}
+-[-].€rdfs[label].'market category classifier - OTHR'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market category classifier indicating that the reporting party believes that the market classifier is something other than any of the given market categories'
+-[-].€fibo_fnd_rel_rel[hasTag].'OTHR'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt['MarketCategoryClassifier-RMKT'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketCategoryClassifier]}
+-[-].€rdfs[label].'market category classifier - RMKT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market category classifier for a regulated market'
+-[-].€fibo_fnd_rel_rel[hasTag].'RMKT'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt['MarketCategoryClassifier-RMOS'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketCategoryClassifier]}
+-[-].€rdfs[label].'market category classifier - RMOS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market category classifier for a recognized market operator'
+-[-].€fibo_fnd_rel_rel[hasTag].'RMOS'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt['MarketCategoryClassifier-SEFS'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketCategoryClassifier]}
+-[-].€rdfs[label].'market category classifier - SEFS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market category classifier for a swap execution facility'
+-[-].€fibo_fnd_rel_rel[hasTag].'SEFS'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt['MarketCategoryClassifier-SINT'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketCategoryClassifier]}
+-[-].€rdfs[label].'market category classifier - SINT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market category classifier for a systematic internalizer'
+-[-].€fibo_fnd_rel_rel[hasTag].'SINT'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt['MarketCategoryClassifier-TRFS'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketCategoryClassifier]}
+-[-].€rdfs[label].'market category classifier - TRFS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market category classifier for a trade reporting facility'
+-[-].€fibo_fnd_rel_rel[hasTag].'TRFS'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt[MarketIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[Identifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fbc_fct_mkt[CryptoAssetServicesProvider], €fibo_fbc_fct_mkt[DataReportingServicesProvider], €fibo_fbc_fct_mkt[Exchange], €fibo_fbc_fct_mkt[TradeReportingFacility]}
+		})
+	})
+€fibo_fbc_fct_mkt[MarketIdentifier].€rdfs[label].'market identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'identifier that specifies a universal method of identifying exchanges, trading platforms, regulated or non-regulated markets, and data reporting services providers as sources of prices and related information in order to facilitate automated processing'
+-[-].€cmns_av[abbreviation].'MIC'
+-[-].€cmns_av[adaptedFrom].{'ISO 10383, Securities and related financial instruments - Codes for exchanges and market identification (MIC), Third edition, 2012-10-01', 'https://www.iso20022.org/market-identifier-codes'~V, 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V}
+-[-].€cmns_av[explanatoryNote].'It is intended for use in any application and communication for identification of places
+- where a financial instrument is listed (place of official listing),
+- where a related trade is executed (place of trade), and
+- where trade details are reported (trade reporting facility).'~X
+-[-].€cmns_av[synonym].'Market Identifier Code'
+€fibo_fbc_fct_mkt[MarketIdentifierCodeStatus].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[LifecycleStage]
+-[-].€rdfs[label].'market indicator code status'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'lifecycle stage indicating the status of the MIC code, as specified by the registration authority'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/market-identifier-codes'~V
+€fibo_fbc_fct_mkt[MarketLevelClassifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[hasValue].€fibo_fbc_fct_mkt['ISO10383-ClassificationScheme'~T]
+	})
+€fibo_fbc_fct_mkt[MarketLevelClassifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fbc_fct_mkt[CryptoAssetServicesProvider], €fibo_fbc_fct_mkt[DataReportingServicesProvider], €fibo_fbc_fct_mkt[Exchange], €fibo_fbc_fct_mkt[TradeReportingFacility]}
+		})
+	})
+€fibo_fbc_fct_mkt[MarketLevelClassifier].€rdfs[label].'market level classifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'classifier that indicates whether the exchange or data reporting services provider is an operating level or market segment level facility'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt['MarketLevelClassifier-OPRT'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketLevelClassifier]}
+-[-].€rdfs[label].'market-level classifier - OPRT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market-level classifier for an operating-level facility'
+-[-].€fibo_fnd_rel_rel[hasTag].'OPRT'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt['MarketLevelClassifier-SGMT'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketLevelClassifier]}
+-[-].€rdfs[label].'market-level classifier - SGMT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market-level classifier for a segment-level facility'
+-[-].€fibo_fnd_rel_rel[hasTag].'SGMT'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt[MarketSegmentLevelMarket].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[Exchange]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[hasValue].€fibo_fbc_fct_mkt['MarketLevelClassifier-SGMT'~T]
+	})
+€fibo_fbc_fct_mkt[MarketSegmentLevelMarket].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isPartOf],
+	€owl[someValuesFrom].€fibo_fbc_fct_mkt[OperatingLevelMarket]
+	})
+€fibo_fbc_fct_mkt[MarketSegmentLevelMarket].€rdfs[label].'market segment-level market'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'section of an exchange/market/trade reporting facility that specialises in one or more specific instruments or that is regulated differently'
+-[-].€skos[example].'Dark pool'
+-[-].€skos[note].{'A market segment MIC can only be registered if an operating/exchange MIC already exists.', 'It is not required to have a MIC registered for all segments of a market, only for those segments that need to be identified.'}
+-[-].€cmns_av[adaptedFrom].{'ISO 10383, Securities and related financial instruments - Codes for exchanges and market identification (MIC), Third edition, 2012-10-01, confirmed 2018-03-29, clause 2.2', 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V}
+€fibo_fbc_fct_mkt[MarketSegmentLevelMarketIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[MarketIdentifier]
+-[-].€rdfs[label].'market segment-level market identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market identifier that identifies a section of an exchange/market/trade reporting facility that specialises in one or more specific instruments or that is regulated differently'
+-[-].€cmns_av[adaptedFrom].{'ISO 10383, Securities and related financial instruments - Codes for exchanges and market identification (MIC), Third edition, 2012-10-01, confirmed 2018-03-29, clause 2.2', 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V}
+€fibo_fbc_fct_mkt[MultilateralTradingFacility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[AlternativeTradingSystem]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[hasValue].€fibo_fbc_fct_mkt['MarketCategoryClassifier-MLTF'~T]
+	})
+€fibo_fbc_fct_mkt[MultilateralTradingFacility].€rdfs[label].'multilateral trading facility'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'trading system that facilitates the exchange of financial instruments between multiple parties'
+-[-].€cmns_av[abbreviation].'MTF'
+-[-].€cmns_av[adaptedFrom].{'http://www.investopedia.com/terms/m/multilateral_trading_facility.asp'~V, 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V}
+-[-].€cmns_av[explanatoryNote].'Multilateral trading facilities allow eligible contract participants to gather and transfer a variety of securities, especially instruments that may not have an official market. These facilities are often electronic systems controlled by approved market operators or larger investment banks. Traders will usually submit orders electronically, where a matching software engine is used to pair buyers with sellers.'~X
+€fibo_fbc_fct_mkt[OffMarketFacility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[Exchange]
+-[-].€rdfs[label].'off-market facility'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'facility used for reporting over-the-counter (OTC) and other direct trades that are not executed by the exchange but are reported through the exchange'
+-[-].€cmns_av[synonym].{'off-book', 'off-facility'}
+€fibo_fbc_fct_mkt[OperatingLevelMarket].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[Exchange]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[hasValue].€fibo_fbc_fct_mkt['MarketLevelClassifier-OPRT'~T]
+	})
+€fibo_fbc_fct_mkt[OperatingLevelMarket].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[isIdentifiedBy],
+	€owl[onClass].€fibo_fbc_fct_mkt[OperatingLevelMarketIdentifier],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_mkt[OperatingLevelMarket].€rdfs[label].'operating-level market'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'exchange/market/trade reporting facility in a specific market/country'
+-[-].€cmns_av[adaptedFrom].{'ISO 10383, Securities and related financial instruments - Codes for exchanges and market identification (MIC), Third edition, 2012-10-01, confirmed 2018-03-29, clause 2.1', 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V}
+€fibo_fbc_fct_mkt[OperatingLevelMarketIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[MarketIdentifier]
+-[-].€rdfs[label].'operating-level market identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'market identifier that identifies an exchange/market/trade reporting facility in a specific market/country'
+-[-].€cmns_av[adaptedFrom].{'ISO 10383, Securities and related financial instruments - Codes for exchanges and market identification (MIC), Third edition, 2012-10-01, confirmed 2018-03-29, clause 2.1', 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V}
+€fibo_fbc_fct_mkt[OrganizedTradingFacility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[AlternativeTradingSystem]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isManagedBy],
+	€owl[allValuesFrom].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+	})
+€fibo_fbc_fct_mkt[OrganizedTradingFacility].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[hasValue].€fibo_fbc_fct_mkt['MarketCategoryClassifier-OTFS'~T]
+	})
+€fibo_fbc_fct_mkt[OrganizedTradingFacility].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[isGovernedBy],
+	€owl[someValuesFrom].€cmns_rga[Jurisdiction]
+	})
+€fibo_fbc_fct_mkt[OrganizedTradingFacility].€rdfs[label].{('organised trading facility'.Langue.en_GB), ('organized trading facility'.Langue.en_US)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€rdfs[seeAlso].'https://www.financierworldwide.com/organised-trading-facilities-how-they-differ-from-mtfs'~V
+-[-].€skos[definition].'multi-lateral system which is not an RM or an MTF and in which multiple third-party buying and selling interests in bonds, structured finance products, emission allowances or derivatives are able to interact in the system in a way that results in a contract in accordance with the provisions of Title II of MiFID II'~X
+-[-].€cmns_av[abbreviation].'OTF'
+-[-].€cmns_av[adaptedFrom].{'http://www.marketswiki.com/mwiki/Organized_Trading_Facility'~V, 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V}
+-[-].€cmns_av[explanatoryNote].{'OTFs were introduced by the European Commission as part of MiFID II and are focused on non-equities such as derivatives and cash bond markets.
+
+OTFs are intended to be similar in scope to a swap execution facility (SEF), a type of entity created by the Dodd-Frank Act in the U.S. The goal of SEFs and OTFs is to bring transparency and structure to OTC derivatives trading.'~X, 'Unlike RMs and MTFs, operators of OTFs will have discretion as to how to execute orders, subject to pre-transparency and best execution obligations.'}
+€fibo_fbc_fct_mkt[QuoteDrivenMarket].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[Exchange]
+-[-].€rdfs[label].'quote-driven market'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'exchange in which prices are determined from bid and ask quotations made by market makers, dealers, or specialists'
+-[-].€cmns_av[explanatoryNote].'In a quote-driven market, dealers fill orders from their own inventory or by matching them with other orders. Note that this differs from a typical market, which is order-driven rather than quote-driven.'
+-[-].€cmns_av[synonym].'price-driven market'
+€fibo_fbc_fct_mkt[RecognizedMarketOperator].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[Exchange]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[hasValue].€fibo_fbc_fct_mkt['MarketCategoryClassifier-RMOS'~T]
+	})
+€fibo_fbc_fct_mkt[RecognizedMarketOperator].€rdfs[label].{('recognised market operator'.Langue.en_GB), ('recognized market operator'.Langue.en_US)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'exchange that is operated or maintained by an operator registered under certain securities regulations that brings together purchasers and sellers of capital market products'
+-[-].€cmns_av[abbreviation].'RMO'
+-[-].€cmns_av[adaptedFrom].{'https://www.igi-global.com/dictionary/regulating-fintech-businesses/77383'~V, 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V, 'https://www.lawinsider.com/dictionary/recognized-market'~V, 'https://www.mas.gov.sg/regulation/capital-markets/approved-exchange-ae-or-recognised-market-operator-rmo-licence'~V}
+€fibo_fbc_fct_mkt[RegisteredMultilateralTradingFacility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[MultilateralTradingFacility]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isManagedBy],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+	})
+€fibo_fbc_fct_mkt[RegisteredMultilateralTradingFacility].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegisteredBy],
+	€owl[someValuesFrom].€cmns_ra[RegistrationAuthority]
+	})
+€fibo_fbc_fct_mkt[RegisteredMultilateralTradingFacility].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[isGovernedBy],
+	€owl[someValuesFrom].€cmns_rga[Jurisdiction]
+	})
+€fibo_fbc_fct_mkt[RegisteredMultilateralTradingFacility].€rdfs[label].'registered multilateral trading facility'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'multilateral system operated by an investment firm or market operator, which brings together multiple third-party buying and selling interests in financial instruments in the system, in accordance with non-discretionary rules, in a way that results in a contract in accordance with the provisions of Title II of the MiFID II'~X
+€fibo_fbc_fct_mkt[RegulatedExchange].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[Exchange]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[hasValue].€fibo_fbc_fct_mkt['MarketCategoryClassifier-RMKT'~T]
+	})
+€fibo_fbc_fct_mkt[RegulatedExchange].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[isGovernedBy],
+	€owl[someValuesFrom].€cmns_rga[Jurisdiction]
+	})
+€fibo_fbc_fct_mkt[RegulatedExchange].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[isRegulatedBy],
+	€owl[someValuesFrom].€cmns_rga[RegulatoryAgency]
+	})
+€fibo_fbc_fct_mkt[RegulatedExchange].€rdfs[label].'regulated exchange'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'regulated market that is operated by and/or managed by a market operator that brings together or facilitates the bringing together of multiple third-party buying and selling interests in financial instruments'
+-[-].€cmns_av[abbreviation].'RM'
+-[-].€cmns_av[adaptedFrom].{'http://www.investopedia.com/terms/r/regulated-market.asp'~V, 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V}
+-[-].€cmns_av[explanatoryNote].'In the financial community in the EU, such an exchange operates in accordance with its non-discretionary rules in a way that results in a contract, in respect of the financial instruments admitted to trading under its rules and/or systems, and which is authorised and functions regularly and in accordance with the provisions of Title III of MiFID II.'~X
+-[-].€cmns_av[synonym].'regulated market'
+€fibo_fbc_fct_mkt[SwapExecutionFacility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[Exchange]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[hasValue].€fibo_fbc_fct_mkt['MarketCategoryClassifier-SEFS'~T]
+	})
+€fibo_fbc_fct_mkt[SwapExecutionFacility].€rdfs[label].'swap execution facility'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'exchange that enables participants to execute and trade swaps'
+-[-].€cmns_av[abbreviation].'SEF'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+-[-].€cmns_av[explanatoryNote].'Swap execution facilities, including trading systems and other platforms, allow for greater transparency and represent a significant shift in the way derivative trading has been done. The Dodd-Frank Act lays the foundation for this change of derivative execution.'~X
+€fibo_fbc_fct_mkt[SystematicInternaliser].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_mkt[Exchange]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[hasValue].€fibo_fbc_fct_mkt['MarketCategoryClassifier-SINT'~T]
+	})
+€fibo_fbc_fct_mkt[SystematicInternaliser].€rdfs[label].{('systematic internaliser'.Langue.en_GB), ('systematic internalizer'.Langue.en_US)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'investment firm that, on an organised, frequent, systematic and substantial basis, deals on its own account by executing client orders outside a regulated exchange, MTF or OTF without operating a multilateral system'
+-[-].€cmns_av[abbreviation].'SI'
+-[-].€cmns_av[adaptedFrom].{'https://www.emissions-euets.com/systematic-internaliser'~V, 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V}
+€fibo_fbc_fct_mkt[TradeReportingFacility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_sfc[Facility]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[hasValue].€fibo_fbc_fct_mkt['MarketCategoryClassifier-TRFS'~T]
+	})
+€fibo_fbc_fct_mkt[TradeReportingFacility].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[isIdentifiedBy],
+	€owl[onClass].€fibo_fbc_fct_mkt[MarketIdentifier],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_mkt[TradeReportingFacility].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isManagedBy],
+	€owl[onClass].€fibo_fbc_pas_fpas[FinancialServiceProvider],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_mkt[TradeReportingFacility].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_mkt[hasFacilityAcronym],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€rdfs[Literal]
+	})
+€fibo_fbc_fct_mkt[TradeReportingFacility].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[hasFormalName],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€rdfs[Literal]
+	})
+€fibo_fbc_fct_mkt[TradeReportingFacility].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_mkt[operatesInCountry],
+	€owl[someValuesFrom].€cmns_loc[Country]
+	})
+€fibo_fbc_fct_mkt[TradeReportingFacility].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_mkt[operatesInMunicipality],
+	€owl[someValuesFrom].€cmns_loc[Municipality]
+	})
+€fibo_fbc_fct_mkt[TradeReportingFacility].€rdfs[label].'trade reporting facility'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'facility that provides a mechanism for the reporting of transactions effected otherwise than on an exchange'
+-[-].€skos[example]."In the United States, for example, trades by FINRA members in Nasdaq-listed and other exchange-listed securities, as approved by the Securities and Exchange Commission (SEC), executed otherwise than on an exchange may be reported to a FINRA TRF. While each FINRA TRF is affiliated with a registered national securities exchange, each FINRA TRF is a FINRA facility and is subject to FINRA's registration as a national securities association."~X
+-[-].€cmns_av[abbreviation].'TRF'
+-[-].€cmns_av[adaptedFrom].{'https://www.finra.org/filing-reporting/trade-reporting-facility-trf'~V, 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V}
+€fibo_fbc_fct_mkt[UpdatedMICStatus].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketIdentifierCodeStatus]}
+-[-].€rdfs[label].'updated MIC status'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'as of the last report or update, the exchange code was revised'
+-[-].€fibo_fnd_rel_rel[hasTag].'UPDATED'
+-[-].€cmns_av[adaptedFrom].{'ISO 10383, Securities and related financial instruments - Codes for exchanges and market identification (MIC), Third edition, version 2.0', 'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V}
+€fibo_fbc_fct_mkt[hasFacilityAcronym].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_rel_rel[hasAlias]
+-[-].€rdfs[label].'has facility acronym'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€skos[definition].'indicates a known acronym of the market'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt[hasMarketIdentifierCodeStatus].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fbc_fct_breg[hasRegistrationStatus]
+-[-].€rdfs[label].'has market identifier code status'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€rdfs[range].€fibo_fbc_fct_mkt[MarketIdentifierCodeStatus]
+-[-].€skos[definition].'indicates the status of a specific market identifier code (MIC)'
+€fibo_fbc_fct_mkt[operatesInCountry].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_loc[hasCountry]
+-[-].€rdfs[label].'operates in country'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€rdfs[range].€cmns_loc[Country]
+-[-].€skos[definition].'indicates the ISO 3166-1 country in which an exchange, data reporting services provider, or crypto asset services provider operates'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V
+€fibo_fbc_fct_mkt[operatesInMunicipality].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_loc[hasMunicipality]
+-[-].€rdfs[label].'operates in municipality'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/'~V
+-[-].€rdfs[range].€cmns_loc[Municipality]
+-[-].€skos[definition].'indicates the municipality or business center in which in which an exchange, data reporting services provider, or crypto asset services provider operates'
+-[-].€cmns_av[adaptedFrom].'https://www.iso20022.org/sites/default/files/2021-12/ISO10383_MIC_Release_2_0_Factsheet.pdf'~V

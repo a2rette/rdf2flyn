@@ -1,0 +1,601 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/
+
+$fibo_sec_dbt_dbti[€_Lie]=Site.Ontology.'fibo-sec-dbt-dbti'~T
+$fibo_sec_dbt_dbti[€_Lie]='fibo-sec-dbt-dbti'~T.Individual.{AtADiscount, AtAPremium, ParValue}
+$fibo_sec_dbt_dbti[€_Lie]='fibo-sec-dbt-dbti'~T.Class.{CallEvent, CallFeature, CallNotificationProvision, CallPremium, CallSchedule, CallWindow, DebtOffering, FixedIncomeSecurity, FullyIndexedInterestRate, InterestOnlyStrip, IssuedDebt, MakeWholeFeature, Margin, NonTradableDebtInstrument, NotificationProvision, PrescriptiveEvent, PrincipalOnlyStrip, PubliclyIssuedDebt, PutEvent, PutFeature, PutNotificationProvision, PutPremium, PutSchedule, PutWindow, RedemptionEvent, RelativePrice, StepEvent, StepSchedule, Strip, TradableDebtInstrument, VariableIncomeSecurity}
+$fibo_sec_dbt_dbti[€_Lie]='fibo-sec-dbt-dbti'~T.Property.{allowsAutoReinvestment, allowsPaymentInKind, hasCallFeature, hasDatedDate, hasDefaultLotSize, hasEstateOrDeathPutFeature, hasInterestPaymentTerms, hasNotificationProvision, hasPoolNumber, hasPriceAndYieldDayCountConvention, hasPutFeature, hasRelativePriceAtIssue, hasRelativePriceAtMaturity, hasRelativePriceAtRedemption, hasRepaymentTerms, hasRightToRetain, isCallable, isExchangeable, isExtendableByHolder, isExtendableByIssuer, isPutable, isStrippable, isSubordinated, isSubordinatedTo}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='fibo-fnd-dt-fd'~T.$type~T.$nom~T, $fibo_fnd_dt_fd[€nom]=€id}
+{$id='fibo-sec-sec-iss'~T.$type~T.$nom~T, $fibo_sec_sec_iss[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='fibo-ind-ir-ir'~T.$type~T.$nom~T, $fibo_ind_ir_ir[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='fibo-fnd-dt-oc'~T.$type~T.$nom~T, $fibo_fnd_dt_oc[€nom]=€id}
+{$id='fibo-fbc-fi-ip'~T.$type~T.$nom~T, $fibo_fbc_fi_ip[€nom]=€id}
+{$id='fibo-fbc-dae-gty'~T.$type~T.$nom~T, $fibo_fbc_dae_gty[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-fnd-dt-bd'~T.$type~T.$nom~T, $fibo_fnd_dt_bd[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-sec-dbt-dbti'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Debt Instruments Ontology'
+-.€dcterms[abstract].'This ontology defines concepts that are specific to debt instruments (tradable and non-tradable).'
+-.€dcterms[license]."Copyright (c) 2016-2025 EDM Council, Inc.
+Copyright (c) 2018-2025 Object Management Group, Inc.
+		
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Guaranty/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/InstrumentPricing/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/BusinessDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/Occurrences/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/EconomicIndicators/EconomicIndicators/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/InterestRates/InterestRates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/SecuritiesIssuance/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Debt/DebtInstruments/'~V
+-.€skos[changeNote].{"The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", "The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments.rdf version of this ontology was modified to correct the declaration of the property 'has estate or death put feature' to remove an erroneous subproperty relationship and integrate the instrument pricing ontology."~X, 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments.rdf version of this ontology was modified to eliminate certain constructs that are redundant and will never be materialized to reduce the number of nodes required for various contract-related constructs (FND-391).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments.rdf version of this ontology was modified to eliminate deprecated elements.', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments.rdf version of this ontology was modified to generalize the definition of fixed income security.', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments.rdf version of this ontology was modified to loosen the constraint that a debt instrument must have at least one redemption provision, making it optional (LOAN-168).', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments.rdf version of this ontology was modified to make hasDefaultLotSize a subproperty of hasLotSize.', "The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments.rdf version of this ontology was modified to move the property, 'is conferred on' to the Legal Capacity ontology and to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, "The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments.rdf version of this ontology was modified to move the property, hasMaturityDate, to Financial Instruments, since a maturity date can apply to a preferred share in addition to a debt instrument or offering rename 'mayBeSubordinatedTo', which violates the policy related to masquerading properties, eliminate a circular definition and unnecessary references to external sources, eliminate call price and put price, which are overreaching and confusing, in favor of monetary price, and eliminate the restriction for hasTimeToMaturity from debt instrument, made redundant by the broader restriction in financial instruments."~X, 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments.rdf version of this ontology was modified to reflect a change to make redemption provision a child of contractual commitment and move it to financial instruments, as such provisions apply to preferred shares and other instruments in addition to debt, and eliminate non-tradable and tradable debt instrument redemption provisions, which are synonymous, and adjust the hierarchy for call feature, notification provision, and put feature accordingly.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments.rdf version of this ontology was modified to reflect use of actualExpression as an annotation rather than datatype property, to deprecate maturity-related properties which have been moved to financial instruments more generally, and to simplify restrictions on tradable debt instrument.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380) and to augment the ontology with details regarding schedules for interest rate calculations, payment calculations, rate resets and the like (FBC-317).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments.rdf version of this ontology was modified to support integration of the bonds ontology.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2016-2025 EDM Council, Inc.', 'Copyright (c) 2018-2025 Object Management Group, Inc.'}
+€fibo_fbc_fi_fi[DebtInstrument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasRedemptionProvision],
+	€owl[onClass].€fibo_fbc_fi_fi[RedemptionProvision],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[DebtInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_dbt_dbti[hasCallFeature],
+	€owl[onClass].€fibo_sec_dbt_dbti[CallFeature],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[DebtInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_fpas[hasOffering],
+	€owl[onClass].€fibo_sec_dbt_dbti[DebtOffering],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[DebtInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_dbt_dbti[hasPutFeature],
+	€owl[onClass].€fibo_sec_dbt_dbti[PutFeature],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[DebtInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_dbt_dbti[hasInterestPaymentTerms],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[InterestPaymentTerms]
+	})
+€fibo_fbc_fi_fi[DebtInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_dbt_dbti[hasRepaymentTerms],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[PrincipalRepaymentTerms]
+	})
+€fibo_sec_dbt_dbti[AtADiscount].€rdf[type].{€owl[NamedIndividual], €fibo_sec_dbt_dbti[RelativePrice]}
+-[-].€rdfs[label].'at a discount'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'a selling price that is less than the face or nominal value'
+-[-].€cmns_av[synonym].'below par'
+€fibo_sec_dbt_dbti[AtAPremium].€rdf[type].{€owl[NamedIndividual], €fibo_sec_dbt_dbti[RelativePrice]}
+-[-].€rdfs[label].'at a premium'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'a selling price significantly above the stated face or redemption value due to high demand or timing of redemption'
+-[-].€cmns_av[synonym].{'above par', 'premium'}
+€fibo_sec_dbt_dbti[CallEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_dbt_dbti[RedemptionEvent]
+-[-].€rdfs[label].'call event'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'an event associated with the call schedule for a debt instrument'
+€fibo_sec_dbt_dbti[CallFeature].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[RedemptionProvision]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_dbt_dbti[hasNotificationProvision],
+	€owl[onClass].€fibo_sec_dbt_dbti[CallNotificationProvision],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_sec_dbt_dbti[CallFeature].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_sec_dbt_dbti[CallSchedule]
+	})
+€fibo_sec_dbt_dbti[CallFeature].€rdfs[label].'call feature'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'redemption provision defining the rights of the issuer to buy back a security at a call price after a call protection period'
+-[-].€cmns_av[explanatoryNote].'Most corporate and municipal bonds have ten-year call features (termed call protection by holders); government securities typically have none.'
+-[-].€cmns_av[synonym].'call provision'
+€fibo_sec_dbt_dbti[CallNotificationProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_dbt_dbti[NotificationProvision]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[hasDatePeriod],
+	€owl[allValuesFrom].€fibo_sec_dbt_dbti[CallWindow]
+	})
+€fibo_sec_dbt_dbti[CallNotificationProvision].€rdfs[label].'call notification provision'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'provision of a call feature defining notification requirements'
+€fibo_sec_dbt_dbti[CallPremium].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_acc_cur[MonetaryPrice]
+-[-].€rdfs[label].'call premium'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'the price over par paid by an issuer to redeem securities when exercising a call provision'
+€fibo_sec_dbt_dbti[CallSchedule].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_fd[Schedule]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_sec_dbt_dbti[CallEvent]
+	})
+€fibo_sec_dbt_dbti[CallSchedule].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_sec_dbt_dbti[CallPremium], €fibo_fnd_acc_cur[MonetaryPrice]}
+		})
+	})
+€fibo_sec_dbt_dbti[CallSchedule].€rdfs[label].'call schedule'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'a schedule of call prices and when they are in effect'
+€fibo_sec_dbt_dbti[CallWindow].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_dt[DatePeriod]
+-[-].€rdfs[label].'call window'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'an explicit period of time prior to a call date during which an issuer or agent must give notice to holders'
+€fibo_sec_dbt_dbti[DebtOffering].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_iss[SecuritiesOffering]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[DebtInstrument]
+	})
+€fibo_sec_dbt_dbti[DebtOffering].€rdfs[label].'debt offering'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'an offering of one or more debt instruments for sale'
+€fibo_sec_dbt_dbti[FixedIncomeSecurity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_dbt_dbti[TradableDebtInstrument]
+-[-].€rdfs[label].'fixed income security'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'tradeable debt instrument that provides a return in the form of fixed periodic payments and typically the return of principal at maturity'
+-[-].€cmns_av[explanatoryNote].'Fixed income securities provide payments according to a regular schedule. This does not necessarily mean that the payments themselves are of a fixed amount, however.'
+€fibo_sec_dbt_dbti[FullyIndexedInterestRate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_dae_dbt[FloatingInterestRate], €cmns_qtu[Expression]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasArgument],
+	€owl[onClass].€fibo_ind_ir_ir[BaseRate],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_sec_dbt_dbti[FullyIndexedInterestRate].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasArgument],
+	€owl[someValuesFrom].€fibo_sec_dbt_dbti[Margin]
+	})
+€fibo_sec_dbt_dbti[FullyIndexedInterestRate].€rdfs[label].'fully-indexed interest rate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'a variable interest rate that is calculated by adding a margin to a specified index rate'
+-[-].€cmns_av[explanatoryNote]."Fully indexed interest rates are used for variable rate credit products. The interest rate on a variable (adjustable) rate mortgage corresponds to a specific benchmark (often the prime rate, but sometimes LIBOR, the one-year constant-maturity Treasury, or other benchmarks) plus a spread (also called the margin. The margin on a fully indexed interest rate product is determined by the underwriter and based on the borrower's credit quality."~X
+€fibo_sec_dbt_dbti[InterestOnlyStrip].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_dbt_dbti[Strip]
+-[-].€rdfs[label].('interest-only strip'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].('a strip that represents the non-principal portion of the monthly payments on the underlying debt instrument, such as a bond'.Langue.en)
+-[-].€skos[example].'An interest-only strip can be reintegrated into other synthetic or engineered products. For example, interest-only strips can be pooled to create or make up a portion of a larger collateralized mortgage obligation (CMO), asset-backed security (ABS) or collateralized debt obligation (CDO) structure.'~X
+-[-].€cmns_av[explanatoryNote].'An interest-only strip holder is interested in rising rates and no prepayment, as prepayment would cause them forfeit future interest payments and receive nothing from the return of the principal.'
+-[-].€cmns_av[synonym].('IO strip'.Langue.en)
+€fibo_sec_dbt_dbti[IssuedDebt].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[Debt]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isConferredBy],
+	€owl[allValuesFrom].€fibo_fbc_fi_fi[DebtInstrument]
+	})
+€fibo_sec_dbt_dbti[IssuedDebt].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasDebtAmount],
+	€owl[allValuesFrom].€fibo_fnd_acc_cur[MonetaryAmount]
+	})
+€fibo_sec_dbt_dbti[IssuedDebt].€rdfs[label].'issued debt'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'debt that is set out by the borrower in some form of financial security in which the lender is the holder or counterparty of that security'
+€fibo_sec_dbt_dbti[MakeWholeFeature].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_dbt_dbti[CallFeature]
+-[-].€rdfs[label].'make whole feature'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'a call provision allowing the issuer to pay off remaining debt early'
+-[-].€cmns_av[explanatoryNote].'The issuer typically has to make a lump sum payment to the investor derived from a formula based on the net present value (NPV) of future interest or coupon payments that will not be paid incrementally because of the call combined with the principal payment the investor would have received at maturity.'~X
+-[-].€cmns_av[synonym].'make whole provision'
+€fibo_sec_dbt_dbti[Margin].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[Variable]
+-[-].€rdfs[label].'margin'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'a variable that is added to a specified index rate to determine the fully indexed interest rate charged to a borrower on a credit balance'
+-[-].€cmns_av[synonym].'spread'
+€fibo_sec_dbt_dbti[NonTradableDebtInstrument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fi_fi[DebtInstrument], €fibo_fnd_agr_ctr[WrittenContract]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasRedemptionProvision],
+	€owl[onClass].€fibo_fbc_fi_fi[RedemptionProvision],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_sec_dbt_dbti[NonTradableDebtInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_dbt_dbti[hasRelativePriceAtIssue],
+	€owl[someValuesFrom].€fibo_sec_dbt_dbti[RelativePrice]
+	})
+€fibo_sec_dbt_dbti[NonTradableDebtInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_dbt_dbti[hasRelativePriceAtRedemption],
+	€owl[someValuesFrom].€fibo_sec_dbt_dbti[RelativePrice]
+	})
+€fibo_sec_dbt_dbti[NonTradableDebtInstrument].€rdfs[label].'non-tradable debt instrument'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€owl[disjointWith].€fibo_sec_dbt_dbti[TradableDebtInstrument]
+-[-].€skos[definition].'a debt instrument that may not be bought or sold'
+-[-].€skos[example].'Low-risk instruments such as savings bonds are examples of nonnegotiable debt instruments.'
+-[-].€cmns_av[explanatoryNote].'Generally, a nonnegotiable instrument may be redeemed by the issuer, but this is often subject to some limitations.'
+€fibo_sec_dbt_dbti[NotificationProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[RedemptionProvision]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[hasDatePeriod],
+	€owl[allValuesFrom].€cmns_dt[DatePeriod]
+	})
+€fibo_sec_dbt_dbti[NotificationProvision].€rdfs[label].'notification provision'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'provision of a redemption feature defining notification requirements'
+€fibo_sec_dbt_dbti[ParValue].€rdf[type].{€owl[NamedIndividual], €fibo_sec_dbt_dbti[RelativePrice]}
+-[-].€rdfs[label].'par value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'the stated value of a negotiable instrument, stock, or bond, as compared with the value that instrument might receive when sold'
+-[-].€cmns_av[synonym].{'face value', 'nominal value', 'par'}
+€fibo_sec_dbt_dbti[PrescriptiveEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[OccurrenceKind]
+-[-].€rdfs[label].'prescriptive event'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'event related to the imposition or enforcement of a rule, method, formula, etc.'
+€fibo_sec_dbt_dbti[PrincipalOnlyStrip].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_dbt_dbti[Strip]
+-[-].€rdfs[label].('principal-only strip'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€owl[disjointWith].€fibo_sec_dbt_dbti[InterestOnlyStrip]
+-[-].€skos[definition].('a strip that represents the principal portion of the monthly payments on the underlying debt instrument, such as a bond'.Langue.en)
+€fibo_sec_dbt_dbti[PubliclyIssuedDebt].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_dbt_dbti[IssuedDebt]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isConferredBy],
+	€owl[allValuesFrom].€fibo_sec_dbt_dbti[TradableDebtInstrument]
+	})
+€fibo_sec_dbt_dbti[PubliclyIssuedDebt].€rdfs[label].'publicly issued debt'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'an issued debt in the form of a tradable debt instrument (security)'
+€fibo_sec_dbt_dbti[PutEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_dbt_dbti[RedemptionEvent]
+-[-].€rdfs[label].'put event'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition]."an event associated with the put schedule for a debt instrument, i.e., an event involving the 'put', or surrender of the instrument by the holder"
+€fibo_sec_dbt_dbti[PutFeature].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_dae_dbt[DebtTerms], €fibo_fbc_fi_fi[RedemptionProvision]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_dbt_dbti[hasNotificationProvision],
+	€owl[onClass].€fibo_sec_dbt_dbti[PutNotificationProvision],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_sec_dbt_dbti[PutFeature].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_sec_dbt_dbti[PutSchedule]
+	})
+€fibo_sec_dbt_dbti[PutFeature].€rdfs[label].'put feature'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'redemption provision giving the holder the right, but not the obligation, to sell a specified amount of the debt instrument (i.e., redeem it), prior to maturity'
+-[-].€skos[editorialNote].'FIBIM has term "Putable Date" which (by implication, and comparing with definition for "Next Call Date") is presumably a single calendar date in the future, at a given point in time. That does not cover the definition of formal terms defining when and how the issue may be put, which is what is modeled here.'~X
+-[-].€cmns_av[synonym].'put provision'
+€fibo_sec_dbt_dbti[PutNotificationProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_dbt_dbti[NotificationProvision]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[hasDatePeriod],
+	€owl[allValuesFrom].€fibo_sec_dbt_dbti[PutWindow]
+	})
+€fibo_sec_dbt_dbti[PutNotificationProvision].€rdfs[label].'put notification provision'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'a provision of a put feature defining notification requirements'
+€fibo_sec_dbt_dbti[PutPremium].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_acc_cur[MonetaryPrice]
+-[-].€rdfs[label].'put premium'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'an amount over par that a debt instrument holder must pay to sell the security early'
+€fibo_sec_dbt_dbti[PutSchedule].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_fd[Schedule]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_sec_dbt_dbti[PutEvent]
+	})
+€fibo_sec_dbt_dbti[PutSchedule].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_sec_dbt_dbti[PutPremium], €fibo_fnd_acc_cur[MonetaryPrice]}
+		})
+	})
+€fibo_sec_dbt_dbti[PutSchedule].€rdfs[label].'put schedule'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'a schedule that defines the events associated with the put feature of a debt instrument, i.e, the dates on which the debt instrument may be sold at what price by the holder'
+€fibo_sec_dbt_dbti[PutWindow].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_dt[DatePeriod]
+-[-].€rdfs[label].'put window'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'an explicit period of time prior to a put date during which holder or agent must give notice to an issuer'
+€fibo_sec_dbt_dbti[RedemptionEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_dbt_dbti[PrescriptiveEvent]
+-[-].€rdfs[label].'redemption event'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition]."a prescriptive event involving the return of an investor's principal in a fixed-income security, such as a preferred stock or bond, or the sale of units in a mutual fund"
+€fibo_sec_dbt_dbti[RelativePrice].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_ip[SecurityPrice]
+-[-].€rdfs[label].'relative price'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'security price specified in comparison with either a stated or market value for a debt instrument at some point in time'
+€fibo_sec_dbt_dbti[StepEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_dt_oc[CalculationEvent], €fibo_sec_dbt_dbti[PrescriptiveEvent]}
+-[-].€rdfs[label].'step event'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'event that prescribes a change in a contractual term, such as a rate or notional amount, for a given contract'
+€fibo_sec_dbt_dbti[StepSchedule].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_fd[Schedule]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_sec_dbt_dbti[StepEvent]
+	})
+€fibo_sec_dbt_dbti[StepSchedule].€rdfs[label].'step schedule'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'schedule specifying the date(s) and change in a contractual term(s), e.g., rate or notional amount, for a contract that has a feature where stipulated changes occur at specified intervals or on specified dates'
+€fibo_sec_dbt_dbti[Strip].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_dbt_dbti[FixedIncomeSecurity]
+-[-].€rdfs[label].('strip'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].('a tradeable debt instrument created either through the process of removing coupons from a bond and then selling the separate parts as a zero coupon bond and an interest paying coupon bond or through taking the opposite position from some variant in the options market'~X.Langue.en)
+-[-].€cmns_av[explanatoryNote].('STRIPS is an acronym for Separate Trading of Registered Interest and Principal of Securities, which has come to be used as a term in its own right.'.Langue.en)
+-[-].€cmns_av[synonym].('Separate Trading of Registered Interest and Principal of Securities'.Langue.en)
+€fibo_sec_dbt_dbti[TradableDebtInstrument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fi_fi[DebtInstrument], €fibo_fbc_fi_fi[Security]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_gty[hasGuarantor],
+	€owl[onClass].€fibo_fbc_dae_gty[Guarantor],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_sec_dbt_dbti[TradableDebtInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_dbt_dbti[isSubordinatedTo],
+	€owl[onClass].€fibo_sec_dbt_dbti[TradableDebtInstrument],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_sec_dbt_dbti[TradableDebtInstrument].€rdfs[label].'tradable debt instrument'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'a debt instrument that is also a security, i.e., that can be bought and sold by the holder'
+-[-].€cmns_av[explanatoryNote].'Details from Ecofin: A [debt] instrument can be traded, if its features depend only on one borrower. If the instrument has no bilateral or multilateral obligations, the investor can easily transfer it to another investor without asking the borrower (except the terms prohibit this explicitly). This is simplified with securitised instruments, where the debt is already split into handy denominations which trade easily (e.g. in round thousands or millions as with bonds, commercial paper, etc.). But in principle it works also with interbank loans and similar instruments. FIBIM Definition: Financial instruments evidencing moneys owed by the issuer to the holder on terms as specified.'~X
+€fibo_sec_dbt_dbti[VariableIncomeSecurity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_dbt_dbti[TradableDebtInstrument]
+-[-].€rdfs[label].'variable income security'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€skos[definition].'tradeable debt instrument that provide their owners with a rate of return that is dynamic and determined by market forces'
+-[-].€cmns_av[explanatoryNote].'Variable-income securities provide investors with both greater risks as well as rewards.'
+€fibo_sec_dbt_dbti[allowsAutoReinvestment].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'allows auto-reinvestment'
+-[-].€rdfs[domain].€fibo_fbc_dae_dbt[InterestPaymentTerms]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates whether the security allows automatically re-investing the interest on that security towards purchasing additional shares or units of the same security'
+€fibo_sec_dbt_dbti[allowsPaymentInKind].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'allows payment in kind'
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[RedemptionProvision]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates whether the principal may be repaid in kind (i.e., replaced with another instrument) rather than in cash'
+€fibo_sec_dbt_dbti[hasCallFeature].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_sec_dbt_dbti[hasRepaymentTerms]
+-[-].€rdfs[label].'has call feature'
+-[-].€rdfs[domain].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_sec_dbt_dbti[DebtOffering], €fibo_fbc_fi_fi[DebtInstrument]}
+	})
+€fibo_sec_dbt_dbti[hasCallFeature].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€fibo_sec_dbt_dbti[CallFeature]
+-[-].€skos[definition].'indicates the specific terms related to any inherent call feature as specified in the offering/instrument'
+€fibo_sec_dbt_dbti[hasDatedDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasExplicitDate]
+-[-].€rdfs[label].'has dated date'
+-[-].€rdfs[domain].€fibo_fbc_dae_dbt[InterestPaymentTerms]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].'specifies the date on which interest begins to accrue on a fixed-income security'
+-[-].€cmns_av[explanatoryNote].('Investors who purchase a fixed-income security between interest payment dates must also pay the seller or issuer any interest that has accrued from the dated date to the purchase date, or settlement date, in addition to the face value.'.Langue.en)
+€fibo_sec_dbt_dbti[hasDefaultLotSize].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fbc_fi_ip[hasLotSize]
+-[-].€rdfs[label].'has default lot size'
+-[-].€rdfs[domain].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_sec_dbt_dbti[DebtOffering], €fibo_fbc_fi_fi[DebtInstrument]}
+	})
+€fibo_sec_dbt_dbti[hasDefaultLotSize].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€skos[definition].'indicates the default number of units of the security that may be held at any one time'
+-[-].€cmns_av[explanatoryNote].'This is the minimum denomination required for transfer or change of ownership of a tradable debt security.'
+€fibo_sec_dbt_dbti[hasEstateOrDeathPutFeature].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has estate or death put feature'
+-[-].€rdfs[domain].€fibo_sec_dbt_dbti[PutFeature]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates that a security is subject to redemption upon the passing of the holder'
+€fibo_sec_dbt_dbti[hasInterestPaymentTerms].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_agr_ctr[hasContractualElement]
+-[-].€rdfs[label].'has interest payment terms'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€fibo_fbc_dae_dbt[InterestPaymentTerms]
+-[-].€skos[definition].'indicates the specific terms related to interest payments on the principal as specified in the instrument or a related contract document'
+€fibo_sec_dbt_dbti[hasNotificationProvision].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_agr_ctr[hasContractualElement]
+-[-].€rdfs[label].'has notification provision'
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[RedemptionProvision]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€fibo_sec_dbt_dbti[NotificationProvision]
+-[-].€skos[definition].'relates the redemption provision of a debt instrument to a notification provision (e.g., call or put notification)'
+€fibo_sec_dbt_dbti[hasPoolNumber].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[hasNumericValue]
+-[-].€rdfs[label].'has pool number'
+-[-].€rdfs[domain].€fibo_sec_dbt_dbti[PubliclyIssuedDebt]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€xsd[integer]
+-[-].€skos[definition].'indicates the pool number of the debt'
+€fibo_sec_dbt_dbti[hasPriceAndYieldDayCountConvention].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_dt_bd[hasBusinessRecurrenceIntervalConvention]
+-[-].€rdfs[label].'has price and yield day count convention'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€fibo_fbc_dae_dbt[DayCountConvention]
+-[-].€skos[definition].'indicates the convention used to determine the number of days in a month and days in a year that are counted when performing calculations for yield and price figures'
+€fibo_sec_dbt_dbti[hasPutFeature].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_sec_dbt_dbti[hasRepaymentTerms]
+-[-].€rdfs[label].'has put feature'
+-[-].€rdfs[domain].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_sec_dbt_dbti[DebtOffering], €fibo_fbc_fi_fi[DebtInstrument]}
+	})
+€fibo_sec_dbt_dbti[hasPutFeature].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€fibo_sec_dbt_dbti[PutFeature]
+-[-].€skos[definition].'indicates the specific terms related to any inherent put feature as specified in the offering/instrument'
+€fibo_sec_dbt_dbti[hasRelativePriceAtIssue].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasPrice]
+-[-].€rdfs[label].'has relative price at issue'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€fibo_sec_dbt_dbti[RelativePrice]
+-[-].€skos[definition].'indicates a relative price with respect to the face value at which an instrument is issued, namely par, premium or discount'
+€fibo_sec_dbt_dbti[hasRelativePriceAtMaturity].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasPrice]
+-[-].€rdfs[label].'has relative price at maturity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€fibo_sec_dbt_dbti[RelativePrice]
+-[-].€skos[definition].'indicates a relative price with respect to the face value at the time an instrument matures, namely par, discount or premium'
+€fibo_sec_dbt_dbti[hasRelativePriceAtRedemption].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasPrice]
+-[-].€rdfs[label].'has relative price at redemption'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€fibo_sec_dbt_dbti[RelativePrice]
+-[-].€skos[definition].'indicates a relative price with respect to the face value at the time an instrument is redeemed, namely par, discount or premium'
+€fibo_sec_dbt_dbti[hasRepaymentTerms].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_agr_ctr[hasContractualElement]
+-[-].€rdfs[label].'has repayment terms'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€fibo_fbc_dae_dbt[PrincipalRepaymentTerms]
+-[-].€skos[definition].'indicates the specific terms related to repayment of principal as specified in the instrument or a related contract document'
+€fibo_sec_dbt_dbti[hasRightToRetain].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'right to retain'
+-[-].€rdfs[domain].€fibo_sec_dbt_dbti[PutFeature]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates whether the holder has an option to retain the security in the event of an issuer exercising the put feature'
+€fibo_sec_dbt_dbti[isCallable].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'is callable'
+-[-].€rdfs[domain].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_sec_dbt_dbti[DebtOffering], €fibo_fbc_fi_fi[DebtInstrument]}
+	})
+€fibo_sec_dbt_dbti[isCallable].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates whether the issuer (writer) of the debt contract (the debtor) can call the debt prior to maturity'
+€fibo_sec_dbt_dbti[isExchangeable].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'is exchangeable'
+-[-].€rdfs[domain].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_sec_dbt_dbti[DebtOffering], €fibo_fbc_fi_fi[DebtInstrument]}
+	})
+€fibo_sec_dbt_dbti[isExchangeable].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates whether the security can be exchanged for another security at the issuers discretion'
+€fibo_sec_dbt_dbti[isExtendableByHolder].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'is extendable by holder'
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[RedemptionProvision]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates whether the expiration date or maturity date can be extended by the holder'
+€fibo_sec_dbt_dbti[isExtendableByIssuer].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'is extendable by issuer'
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[RedemptionProvision]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates whether the issuer has the option to extend the debt rather than refinancing'
+-[-].€cmns_av[explanatoryNote].'If not, the issuer may only refinance the debt by calling the issue and creating a new issue.'
+€fibo_sec_dbt_dbti[isPutable].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'is putable'
+-[-].€rdfs[domain].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_sec_dbt_dbti[DebtOffering], €fibo_fbc_fi_fi[DebtInstrument]}
+	})
+€fibo_sec_dbt_dbti[isPutable].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates whether the holder has the right to ask for redemption of the security prior to final maturity'
+€fibo_sec_dbt_dbti[isStrippable].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'is strippable'
+-[-].€rdfs[domain].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_sec_dbt_dbti[DebtOffering], €fibo_fbc_fi_fi[DebtInstrument]}
+	})
+€fibo_sec_dbt_dbti[isStrippable].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates whether or not the instrument can be stripped, so that interest and principal may be traded separately'
+€fibo_sec_dbt_dbti[isSubordinated].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'is subordinated'
+-[-].€rdfs[domain].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_sec_dbt_dbti[DebtOffering], €fibo_fbc_fi_fi[DebtInstrument]}
+	})
+€fibo_sec_dbt_dbti[isSubordinated].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates whether the security is a subordinated security, meaning that the security has a lower priority than another security so that when the assets are liquidated this one is not first in line'
+€fibo_sec_dbt_dbti[isSubordinatedTo].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is subordinated to'
+-[-].€rdfs[domain].€fibo_sec_dbt_dbti[TradableDebtInstrument]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/'~V
+-[-].€rdfs[range].€fibo_sec_dbt_dbti[TradableDebtInstrument]
+-[-].€skos[definition].'indicates the target security (i.e., the one in the range) has a higher priority than the security in question'
+'fibo-sec-dbt-dbti'~T.AllDifferent.(^;{
+	€rdf[type].€owl[AllDifferent],
+	€owl[distinctMembers].{€fibo_sec_dbt_dbti[AtADiscount], €fibo_sec_dbt_dbti[AtAPremium], €fibo_sec_dbt_dbti[ParValue]}
+	})

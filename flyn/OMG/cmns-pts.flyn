@@ -1,0 +1,300 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/Commons/PartiesAndSituations/
+
+$cmns_pts[€_Lie]=Site.Ontology.'cmns-pts'~T
+$cmns_pts[€_Lie]='cmns-pts'~T.Class.{Actor, Agent, AgentRole, Party, PartyRole, Situation, SoftwareAgent, Undergoer}
+$cmns_pts[€_Lie]='cmns-pts'~T.Property.{actsIn, actsOn, directlyAffects, experiences, experiencesDirectly, experiencesWith, hasActiveParty, hasActiveRole, hasActor, hasObjectRole, hasParty, hasPartyRole, hasRelatedPartyRole, hasSubjectRole, hasUndergoer, holdsDuring, isAPartyTo, isAffectedBy, isDirectlyAffectedBy, isExperiencedBy, isObjectRoleIn, isRealizedIn, isSubjectRoleIn, playsActivePartyIn, playsActiveRoleIn, playsActiveRoleThatAffects, playsActiveRoleThatDirectlyAffects, realizes, undergoes}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'cmns-pts'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Commons Parties and Situations Ontology'
+-.€dcterms[abstract].'This ontology defines the high-level concepts of parties and the roles they play in various situations.'
+-.€dcterms[contributor].{'Dean Allemang, Working Ontologist', 'Elisa Kendall, Thematix Partners LLC'}
+-.€dcterms[license]."Copyright (c) 2020-2025 EDM Council, Inc.
+		Copyright (c) 2020-2025 Thematix Partners LLC
+		Copyright (c) 2020-2025 Working Ontologist LLC
+		Copyright (c) 2022-2025 Object Management Group, Inc.
+		Copyright (c) 2022-2025 Pistoia Alliance, Inc.
+		
+		Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://www.omg.org/spec/Commons/20250801/PartiesAndSituations/'~V
+-.€skos[changeNote].'The https://www.omg.org/spec/Commons/20230801/PartiesAndSituations.rdf version of the ontology was modified to add missing inverses needed to integrate the authorization pattern (COMMONS13-38).'
+-.€skos[note].'This ontology was originally designed for use in the Financial Industry Business Ontology (FIBO) for representing complex relationships between parties, such as employment, ownership and control. It has since been extended based on usage in other projects, such as the Pistoia Alliance Identification of Medicinal Products (IDMP) ontology project.'~X
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 EDM Council, Inc.', 'Copyright (c) 2020-2025 Thematix Partners LLC', 'Copyright (c) 2020-2025 Working Ontologist LLC', 'Copyright (c) 2022-2025 Object Management Group, Inc.', 'Copyright (c) 2022-2025 Pistoia Alliance, Inc.'}
+-.€cmns_av[usageNote].'Note that inference with respect to property chains, which this ontology makes extensive use of, requires a knowledge graph solution that understands these chains, or requires running a reasoner outside of the graph database and asserting the inferences in order to make use of them.'~X
+€cmns_pts[Actor].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[label].'actor'
+-[-].€skos[definition].'primary performer in a relationship between parties, i.e., the party that does something, causes something to happen, or otherwise plays an agentive role in the relationship'
+-[-].€skos[example].'Examples include owner, controlling party, beneficiary, guarantor, partner in a partnership, shareholder, etc.'
+-[-].€cmns_av[adaptedFrom].{'ISO 14813-1:2015(en), Intelligent transport systems - Reference model architecture(s) for the ITS sector - Part 1: ITS service domains, service groups and services, clause 3.1', 'ISO 23234:2021(en), Buildings and civil engineering works - Security - Planning of security measures in the built environment, clause 3.4', 'ISO/TR 21965:2019(en), Information and documentation - Records management in enterprise architecture, clause 3.2.1'}
+-[-].€cmns_av[explanatoryNote].'The concept of actor here is in a more linguistic sense, from core semantic theories reflecting actor/undergoer/null roles of an argument in an expression.'
+€cmns_pts[Agent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[hasName],
+	€owl[onClass].€cmns_cxtdsg[ContextualName],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_pts[Agent].€rdfs[label].'agent'
+-[-].€rdfs[seeAlso].{'http://www.jamesodell.com/WhatIsAnAgent.pdf'~V, 'http://www.jamesodell.com/WhyShouldWeCareAboutAgents.pdf'~V}
+-[-].€owl[disjointWith].€cmns_rlcmp[Role]
+-[-].€skos[definition].'something autonomous that can adapt to and interact with its environment'
+-[-].€skos[note].{'Agents can be human beings, organizations, software agents, robots and living things other than plants. They are defined as having the following three important properties: autonomy, interactive behavior, and adaptability. (1) Autonomy - an agent is capable of acting without direct external intervention. This includes software or other agents that have some degree of control over their internal state and can act based on their own experiences. They can also possess their own set of internal responsibilities and capabilities that enable them to act without any external choreography. This definition excludes agents that act on on behalf of (or as a proxy for) some person or thing (see AgentRole). (2) Interactive behavior - they are capable of exchanging communicating with other things in their environment. This includes, in the case of software agents, messages that can support requests for services and other kinds of resources, as well as event detection and notification. They can be synchronous or asynchronous in nature. The interaction can also be conversational in nature, such as negotiating contracts, marketplace-style bidding, or simply making a query. (3) Adaptability - an agent is capable of responding to other agents and/or its environment. Agents can react to communications and events and then respond appropriately. Software agents can be designed to make difficult decisions and even modify their behavior based on their experiences. In other words, they can learn and evolve.'~X, 'Note that this does not necessarily imply that an agent is free to act as it sees fit, without constraint. Rather, an agent in the sense meant here is something which may or may not be subject to controls and constraints but is self-actualizing in its behavior in response to any such constraints.'~X}
+-[-].€cmns_av[directSource].'http://www.omg.org/techprocess/meetings/schedule/AMP.html'~V
+€cmns_pts[AgentRole].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_rlcmp[Role]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].€cmns_pts[Agent],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_pts[AgentRole].€rdfs[label].'agent role'
+-[-].€skos[definition].'role played by any agent'
+€cmns_pts[Party].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[Agent]
+-[-].€rdfs[label].'party'
+-[-].€skos[definition].'person or organization'
+€cmns_pts[PartyRole].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[AgentRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[hasApplicablePeriod],
+	€owl[onClass].€cmns_dt[DatePeriod],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_pts[PartyRole].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].€cmns_pts[Party],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_pts[PartyRole].€rdfs[label].'party role'
+-[-].€skos[definition].'role played by an organization or individual that may be time bound'
+-[-].€skos[example].'Examples include organization member, employee, issuer, owner, partner in a partnership, shareholder, and so forth.'
+-[-].€skos[note].'Note that there may be cases where the identity of the party playing the role is not known, as well as cases where in some situation, such as ownership, there may be more than one party playing the role of owner.'
+-[-].€skos[scopeNote]."The concept of a party role is used in contexts in which one would call someone a 'party to something', such as party to a contract or to a transaction, a supplier, buyer, customer, student, employee, and so forth. More specific roles such as those that are performed in the context of some activity or process are actors in that situation."~X
+-[-].€cmns_av[adaptedFrom].{'ISO 14813-1:2015(en), Intelligent transport systems - Reference model architecture(s) for the ITS sector - Part 1: ITS service domains, service groups and services, clause 3.1', 'ISO 23234:2021(en), Buildings and civil engineering works - Security - Planning of security measures in the built environment, clause 3.4'}
+€cmns_pts[Situation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[holdsDuring],
+	€owl[onClass].€cmns_dt[DatePeriod],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_pts[Situation].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[hasObjectRole],
+	€owl[onClass].€cmns_rlcmp[Role],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_pts[Situation].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[hasSubjectRole],
+	€owl[someValuesFrom].€cmns_rlcmp[Role]
+	})
+€cmns_pts[Situation].€rdfs[label].'situation'
+-[-].€skos[definition].'setting, state of being, or relationship that is relatively stable for some period of time'
+-[-].€skos[example].'Examples include ownership, control, possession, affiliation, beneficial ownership, employment, and other similar situations.'
+-[-].€skos[note].'From a usage perspective, situations are essentially reified relations, sometimes called mediating relationships.'
+€cmns_pts[SoftwareAgent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[Agent]
+-[-].€rdfs[label].'software agent'
+-[-].€dcterms[source].'ISO/IEC TR 29119-11:2020(en), Software and systems engineering - Software testing - Part 11: Guidelines on the testing of AI-based systems, clause 3.1.73'
+-[-].€owl[disjointWith].€cmns_pts[Party]
+-[-].€skos[definition].'digital entity that perceives its environment and takes actions that maximize its chance of successfully achieving its goals'
+€cmns_pts[Undergoer].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_rlcmp[Role]
+-[-].€rdfs[label].'undergoer'
+-[-].€skos[definition].'something that plays the role of the object or recipient in a situation, i.e., the thing (or party) that the situation impacts, affects, or that otherwise plays a passive recipient / patient or thematic role'
+-[-].€skos[example].'Examples include something that is owned or controlled.'
+€cmns_pts[actsIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[isSubjectRoleIn]
+-[-].€rdfs[label].'acts in'
+-[-].€rdfs[domain].€cmns_pts[Actor]
+-[-].€rdfs[range].€cmns_pts[Situation]
+-[-].€owl[inverseOf].€cmns_pts[hasActor]
+-[-].€skos[definition].'indicates a situation in which the actor plays a primary role'
+€cmns_pts[actsOn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'acts on'
+-[-].€owl[inverseOf].€cmns_pts[isAffectedBy]
+-[-].€owl[propertyChainAxiom].{€cmns_pts[actsIn], €cmns_pts[hasUndergoer]}
+-[-].€skos[definition].'relates an actor in a given situation to the undergoer that they affect under the circumstances'
+€cmns_pts[directlyAffects].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'directly affects'
+-[-].€owl[inverseOf].€cmns_pts[experiencesWith]
+-[-].€owl[propertyChainAxiom].{€cmns_pts[actsIn], €cmns_pts[hasUndergoer], €cmns_rlcmp[isPlayedBy]}
+-[-].€skos[definition].'relates an actor in a given situation to the thing (or party) that they impact under the circumstances'
+€cmns_pts[experiences].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'experiences'
+-[-].€owl[propertyChainAxiom].{€cmns_rlcmp[playsRole], €cmns_pts[undergoes]}
+-[-].€skos[definition].'relates something to a situation that affects them in some way'
+€cmns_pts[experiencesDirectly].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'experiences directly'
+-[-].€owl[propertyChainAxiom].{€cmns_rlcmp[playsRole], €cmns_pts[undergoes], €cmns_pts[hasActor], €cmns_rlcmp[isPlayedBy]}
+-[-].€skos[definition].'relates something directly to a party that drives a situation involving it'
+€cmns_pts[experiencesWith].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'experiences with'
+-[-].€owl[propertyChainAxiom].{€cmns_rlcmp[playsRole], €cmns_pts[undergoes], €cmns_pts[hasActor]}
+-[-].€skos[definition].'relates something to an actor that drives a situation involving it'
+€cmns_pts[hasActiveParty].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has active party'
+-[-].€owl[inverseOf].€cmns_pts[playsActivePartyIn]
+-[-].€owl[propertyChainAxiom].{€cmns_pts[hasActor], €cmns_rlcmp[isPlayedBy]}
+-[-].€skos[definition].'relates a situation to the person or organization acting in a primary (agentive) role'
+€cmns_pts[hasActiveRole].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has active role'
+-[-].€owl[inverseOf].€cmns_pts[playsActiveRoleIn]
+-[-].€owl[propertyChainAxiom].{€cmns_pts[hasSubjectRole], €cmns_rlcmp[isPlayedBy]}
+-[-].€skos[definition].'relates a situation to something that is acting in a primary (agentive) role'
+€cmns_pts[hasActor].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€cmns_pts[hasPartyRole], €cmns_pts[hasSubjectRole]}
+-[-].€rdfs[label].'has actor'
+-[-].€rdfs[domain].€cmns_pts[Situation]
+-[-].€rdfs[range].€cmns_pts[Actor]
+-[-].€skos[definition].'identifies the primary party acting in a specific role with respect to a given situation'
+€cmns_pts[hasObjectRole].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rlcmp[hasRole]
+-[-].€rdfs[label].'has object role'
+-[-].€rdfs[domain].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€cmns_rlcmp[Composition], €cmns_pts[Situation]}
+	})
+€cmns_pts[hasObjectRole].€rdfs[range].€cmns_rlcmp[Role]
+-[-].€skos[definition].'identifies a person or thing that is affected by, or is a secondary argument in a specific role with respect to a given relation or situation'
+€cmns_pts[hasParty].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has party'
+-[-].€rdfs[range].€cmns_pts[Party]
+-[-].€skos[definition].'identifies a party associated with an agreement, contract, policy, regulation, situation, or other arrangement'
+€cmns_pts[hasPartyRole].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rlcmp[hasRole]
+-[-].€rdfs[label].'has party role'
+-[-].€rdfs[range].€cmns_pts[PartyRole]
+-[-].€skos[definition].'identifies a specific role played by some person or organization as related to a situation, agreement, contract, policy, regulation, activity or other relationship'
+€cmns_pts[hasRelatedPartyRole].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rlcmp[hasRole]
+-[-].€rdfs[label].'has related party role'
+-[-].€rdfs[domain].€cmns_pts[PartyRole]
+-[-].€rdfs[range].€cmns_pts[PartyRole]
+-[-].€skos[definition].'relates a party acting in a specific role directly to another party acting in the same or another role'
+-[-].€cmns_av[usageNote].'This property is intended as an abstract property, whose subproperties may or may not be symmetric, but could be inverses of one another.'
+€cmns_pts[hasSubjectRole].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rlcmp[hasRole]
+-[-].€rdfs[label].'has subject role'
+-[-].€rdfs[domain].€cmns_pts[Situation]
+-[-].€rdfs[range].€cmns_rlcmp[Role]
+-[-].€skos[definition].'identifies the person or thing that is being discussed, described, dealt with, or is the main topic in a specific role with respect to a given situation'
+€cmns_pts[hasUndergoer].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasObjectRole]
+-[-].€rdfs[label].'has undergoer'
+-[-].€rdfs[domain].€cmns_pts[Situation]
+-[-].€rdfs[range].€cmns_pts[Undergoer]
+-[-].€skos[definition].'identifies an experiencer / passive or other object role in a given situation'
+€cmns_pts[holdsDuring].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cxtdsg[hasApplicablePeriod]
+-[-].€rdfs[label].'holds during'
+-[-].€rdfs[range].€cmns_dt[DatePeriod]
+-[-].€skos[definition].'indicates a date period during which something is true'
+€cmns_pts[isAPartyTo].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is a party to'
+-[-].€rdfs[domain].€cmns_pts[Party]
+-[-].€owl[inverseOf].€cmns_pts[hasParty]
+-[-].€skos[definition].'identifies an agreement, contract, policy, regulation, situation, or other arrangement that a party is associated with'
+€cmns_pts[isAffectedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is affected by'
+-[-].€owl[propertyChainAxiom].{€cmns_pts[undergoes], €cmns_pts[hasActor]}
+-[-].€skos[definition].'relates an undergoer in a given situation to the actor that has an impact on them under the circumstances'
+€cmns_pts[isDirectlyAffectedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is directly affected by'
+-[-].€owl[propertyChainAxiom].{€cmns_pts[undergoes], €cmns_pts[hasActor], €cmns_rlcmp[isPlayedBy]}
+-[-].€skos[definition].'relates an undergoer in a given situation to the person or organization that has an impact on them under the circumstances'
+€cmns_pts[isExperiencedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is experienced by'
+-[-].€owl[inverseOf].€cmns_pts[experiences]
+-[-].€owl[propertyChainAxiom].{€cmns_pts[hasUndergoer], €cmns_rlcmp[isPlayedBy]}
+-[-].€skos[definition].'relates a situation to something that is directly involved in or affected by it'
+€cmns_pts[isObjectRoleIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rlcmp[isRoleIn]
+-[-].€rdfs[label].'is object role in'
+-[-].€rdfs[domain].€cmns_rlcmp[Role]
+-[-].€rdfs[range].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€cmns_rlcmp[Composition], €cmns_pts[Situation]}
+	})
+€cmns_pts[isObjectRoleIn].€owl[inverseOf].€cmns_pts[hasObjectRole]
+-[-].€skos[definition].'indicates a situation in which the role is secondary, such as an experiencer or passive participant'
+€cmns_pts[isRealizedIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is realized in'
+-[-].€owl[inverseOf].€cmns_pts[realizes]
+-[-].€owl[propertyChainAxiom].{€cmns_pts[hasObjectRole], €cmns_rlcmp[isPlayedBy]}
+-[-].€skos[definition].'relates a situation or constituency to something that is affected by, or is a secondary argument to in a specific role with respect to a given relation or situation'
+€cmns_pts[isSubjectRoleIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rlcmp[isRoleIn]
+-[-].€rdfs[label].'is subject role in'
+-[-].€rdfs[domain].€cmns_rlcmp[Role]
+-[-].€rdfs[range].€cmns_pts[Situation]
+-[-].€owl[inverseOf].€cmns_pts[hasSubjectRole]
+-[-].€skos[definition].'indicates a situation in which the role is the primary topic'
+€cmns_pts[playsActivePartyIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'plays active party in'
+-[-].€owl[propertyChainAxiom].{€cmns_rlcmp[playsRole], €cmns_pts[actsIn]}
+-[-].€skos[definition].'relates a person or organization to a situation that they are directly involved in'
+€cmns_pts[playsActiveRoleIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'plays active role in'
+-[-].€owl[propertyChainAxiom].{€cmns_rlcmp[playsRole], €cmns_pts[isSubjectRoleIn]}
+-[-].€skos[definition].'relates something to a situation that it is directly involved in'
+€cmns_pts[playsActiveRoleThatAffects].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'plays active role that affects'
+-[-].€owl[inverseOf].€cmns_pts[isDirectlyAffectedBy]
+-[-].€owl[propertyChainAxiom].{€cmns_rlcmp[playsRole], €cmns_pts[actsIn], €cmns_pts[hasUndergoer]}
+-[-].€skos[definition].'relates a person or organization to an undergoer they have an impact on under the circumstances'
+€cmns_pts[playsActiveRoleThatDirectlyAffects].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'plays active role that directly affects'
+-[-].€owl[inverseOf].€cmns_pts[experiencesDirectly]
+-[-].€owl[propertyChainAxiom].{€cmns_rlcmp[playsRole], €cmns_pts[actsIn], €cmns_pts[hasUndergoer], €cmns_rlcmp[isPlayedBy]}
+-[-].€skos[definition].'relates a person or organization to something they have a direct impact on under the circumstances'
+€cmns_pts[realizes].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'realizes'
+-[-].€owl[propertyChainAxiom].{€cmns_rlcmp[playsRole], €cmns_pts[isObjectRoleIn]}
+-[-].€skos[definition].'relates something to a situation or constituency in which the role they play is secondary, such as an experiencer or passive participant'
+€cmns_pts[undergoes].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[isObjectRoleIn]
+-[-].€rdfs[label].'undergoes'
+-[-].€rdfs[domain].€cmns_pts[Undergoer]
+-[-].€rdfs[range].€cmns_pts[Situation]
+-[-].€owl[inverseOf].€cmns_pts[hasUndergoer]
+-[-].€skos[definition].'indicates a situation that the undergoer experiences'

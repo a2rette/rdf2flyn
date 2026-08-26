@@ -1,0 +1,115 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders/
+
+$fibo_ind_ir_mdp[€_Lie]=Site.Ontology.'fibo-ind-ir-mdp'~T
+$fibo_ind_ir_mdp[€_Lie]='fibo-ind-ir-mdp'~T.Individual.{EuropeanMoneyMarketsInstituteBenchmarkPublisher, FederalReserveBoardH_15RateResetTimeOfDay, FenicsMarketData, ICEBenchmarkPublisher, LSEGFinancialSolutionsAsMarketDataProvider, ReferenceBanks, ReferenceDealers, SwapMarker, Tradition}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fbc-fct-eurga'~T.$type~T.$nom~T, $fibo_fbc_fct_eurga[€nom]=€id}
+{$id='fibo-ind-ir-ir'~T.$type~T.$nom~T, $fibo_ind_ir_ir[€nom]=€id}
+{$id='fibo-fbc-fct-cajrga'~T.$type~T.$nom~T, $fibo_fbc_fct_cajrga[€nom]=€id}
+{$id='fibo-fbc-fct-usjrga'~T.$type~T.$nom~T, $fibo_fbc_fct_usjrga[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-fbc-fct-eufseind'~T.$type~T.$nom~T, $fibo_fbc_fct_eufseind[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='fibo-fnd-dt-bd'~T.$type~T.$nom~T, $fibo_fnd_dt_bd[€nom]=€id}
+{$id='fibo-fbc-fct-bci'~T.$type~T.$nom~T, $fibo_fbc_fct_bci[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='fibo-be-fct-pub'~T.$type~T.$nom~T, $fibo_be_fct_pub[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='fibo-fbc-fct-cra'~T.$type~T.$nom~T, $fibo_fbc_fct_cra[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-ind-ir-mdp'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Market Data Providers Ontology'
+-.€dcterms[abstract].'This ontology provides reference data for a number of international market data providers, including, but not limited to, those that publish interest rate benchmarks referenced in the published FpML benchmark reference.'
+-.€dcterms[license]."Copyright (c) 2020-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2020-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/Publishers/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/CorporateBodies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/FormalBusinessOrganizations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/LEIEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/BusinessCentersIndividuals/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/BusinessRegistries/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/EuropeanEntities/EURegulatoryAgencies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/FinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/BusinessDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/Addresses/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/InterestRates/InterestRates/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V, 'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/InterestRates/MarketDataProviders/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders.rdf version of the ontology was modified to merge details from the old corporations ontology into corporate bodies for consistency and useability (BE-259).', 'The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders.rdf version of the ontology was modified to reflect the migration of registration authorities to the Functional Entities module in FBC and better align with the GLEIF LEI model (FND-407).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', "The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", "The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders.rdf version of this ontology was modified to clarify the definition of ticker symbol and revise the role of Thomson Reuters' market data division to reflect it's history as (1) a subsidiary called Refinitiv, and (2) its acquisition by the London Stock Exchange Group (SEC-196)."~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders.rdf version of this ontology was revised to clean up the LEI data.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders.rdf version of this ontology was revised to reflect the move of market data provider from interest rates in IND to publishers in BE.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders.rdf version of this ontology was revised to replace references to the legacy LCC UnitedStates country representation with UnitedStatesOfAmerica.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders.rdf version of this ontology was revised to replace uses of hasTag in Relations with hasTag from LCC, as the more complex union of datatypes in the Relations concept is not needed here.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders.rdf version of this ontology was revised to update the LEI URIs to the new form published by the GLEIF on data.world.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 Object Management Group, Inc.', 'Copyright (c) 2020-2026 EDM Association dba EDM Council, Inc.'}
+€fibo_fbc_fct_eurga[EuropeanBankingRegulatoryAgencyAndCentralBank].€rdf[type].{€owl[NamedIndividual], €fibo_ind_ir_ir[InterestRateAuthority]}
+€fibo_fbc_fct_cajrga[CanadianBankingRegulatoryAgencyAndCentralBank].€rdf[type].{€owl[NamedIndividual], €fibo_ind_ir_ir[InterestRateAuthority]}
+€fibo_fbc_fct_usjrga[BoardOfGovernorsOfTheFederalReserveSystem].€rdf[type].{€owl[NamedIndividual], €fibo_ind_ir_ir[InterestRateAuthority]}
+€fibo_ind_ir_mdp[EuropeanMoneyMarketsInstituteBenchmarkPublisher].€rdf[type].{€owl[NamedIndividual], €fibo_ind_ir_ir[InterestRateAuthority]}
+-[-].€rdfs[label].'European Money Markets Institute (EMMI) benchmark publisher'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders/'~V
+-[-].€skos[definition].'individual representing the European Money Markets Institute (EMMI) functional entity that is an international financial information publisher, responsible for the publication of euro-based benchmarks, including Euribor'
+-[-].€cmns_av[adaptedFrom].'http://www.emmi-benchmarks.eu/'~V
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_eufseind[EuropeanMoneyMarketsInstitute]
+€fibo_ind_ir_mdp[FederalReserveBoardH_15RateResetTimeOfDay].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_dae_dbt[RateResetTimeOfDay]}
+-[-].€rdfs[label].'Federal Reserve Board H.15 rate reset time of day'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders/'~V
+-[-].€skos[definition].'the time of day that the Federal Reserve Board publishes Selected Interest Rates (Daily) in Schedule H.15'
+-[-].€fibo_fnd_dt_bd[hasBusinessDayConvention].€fibo_fbc_fct_bci[NewYorkFederalReserveBusinessDay]
+-[-].€cmns_av[adaptedFrom].'https://www.federalreserve.gov/releases/h15/'~V
+-[-].€cmns_dt[hasTimeValue].'T16:15:00'
+-[-].€cmns_loc[hasBusinessCenter].€fibo_fbc_fct_bci[New_York]
+€fibo_ind_ir_mdp[FenicsMarketData].€rdf[type].{€owl[NamedIndividual], €fibo_be_fct_pub[MarketDataProvider]}
+-[-].€rdfs[label].'Fenics Market Data'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders/'~V
+-[-].€skos[definition].'Fenics Market Data functional entity that is a financial service and market data provider and division of BGC Partners'
+-[-].€fibo_fnd_rel_rel[wasFormerlyKnownAs].'BGCantor Market Data, L.P.'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra['BGCPartnersInc-US-DE'~T]
+€fibo_ind_ir_mdp[ICEBenchmarkPublisher].€rdf[type].{€owl[NamedIndividual], €fibo_ind_ir_ir[InterestRateAuthority]}
+-[-].€rdfs[label].'ICE benchmark publisher'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders/'~V
+-[-].€skos[definition].'the ICE Benchmark Administration functional entity that is an international financial information publisher, responsible for the publication of ICE LIBOR, ICE Swap Rate, LBMA Gold Price and ISDA SIMM benchmarks'
+-[-].€cmns_av[adaptedFrom].'https://www.theice.com/index'~V
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra[ICEBenchmarkAdministration]
+€fibo_ind_ir_mdp[LSEGFinancialSolutionsAsMarketDataProvider].€rdf[type].{€owl[NamedIndividual], €fibo_be_fct_pub[MarketDataProvider]}
+-[-].€rdfs[label].'LSEG Financial Solutions as market data provider'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders/'~V
+-[-].€skos[definition]."financial market data provider role of the London Stock Exchange Group (LSEG)'s subsidiary, LSEG Financial Solutions"
+-[-].€cmns_av[explanatoryNote].'Note that LSEG Financial Group was formerly known as Refinitiv, and before that, the market data division of Thomson Reuters.'
+€fibo_ind_ir_mdp[ReferenceBanks].€rdf[type].{€owl[NamedIndividual], €fibo_be_fct_pub[MarketDataProvider], €cmns_col[Collection]}
+-[-].€rdfs[label].'reference banks'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders/'~V
+-[-].€skos[definition].'market data provider of interest rate benchmarks representing a group of one or more banks that either individually, or in aggregate, provide quoted rates that contribute to the benchmark'
+-[-].€cmns_av[explanatoryNote].'With respect to LIBOR, for example, the Bank of England will request the principal London office of each of the Reference Banks to provide a quotation of its rate. If at least two such quotations are provided, the rate for such date will be the arithmetic mean of the quotations. If fewer than two quotations are provided as requested, the rate for such date will be the arithmetic mean of the rates quoted by major banks in New York City selected by the Bank, at approximately 11:00 a.m. New York City time for loans in U.S. Dollars to leading European banks for such Interest Period and in an amount approximately equal to the amount requested LIBOR-Reference Banks Loan.'~X
+€fibo_ind_ir_mdp[ReferenceDealers].€rdf[type].{€owl[NamedIndividual], €fibo_be_fct_pub[MarketDataProvider], €cmns_col[Collection]}
+-[-].€rdfs[label].'reference dealers'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders/'~V
+-[-].€skos[definition].'market data provider of interest rate benchmarks representing a group of one or more swap dealers that either individually, or in aggregate, provide quoted rates that contribute to the benchmark'
+€fibo_ind_ir_mdp[SwapMarker].€rdf[type].{€owl[NamedIndividual], €fibo_be_fct_pub[MarketDataProvider]}
+-[-].€rdfs[label].'Swap Marker'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders/'~V
+-[-].€skos[definition].'market data provider of interest rate benchmarks'
+€fibo_ind_ir_mdp[Tradition].€rdf[type].{€owl[NamedIndividual], €fibo_be_fct_pub[MarketDataProvider], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€rdfs[label].'Tradition'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders/'~V
+-[-].€skos[definition].'Tradition functional entity that is a financial service and market data provider and division of Compagnie Financiere Tradition'

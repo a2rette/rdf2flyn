@@ -1,0 +1,1777 @@
+// genaitrix 0.72 Copyright Arnaud De Rette 2019-2026. Tous droits réservés
+
+// Module Flynn
+// Conversion en flyn de tous les fichiers RDF de FIBO (Financial Industry Business Ontology, EDM Council / OMG).
+// source dans /prive/commun/Flynn/WebSem = lien symbolique vers le dossier contenant les fichiers RDF (...\github\rdf2flyn\WebSem)
+// cible générée dans /prive/<site>/<€CheminFichierCible>
+
+// Préfixes issus de prive/commun/Flynn/FIBO/peuple Prefixes FIBO.flyn ; fichiers lus via le lien symbolique prive/gntrx-dev/Flynn/WebSem.
+// (Interpreteur.Maj.soumet)%{Ontologie, CheminFichier, Commit}
+//		^{Genaitrix, 'Batch/convertitTout FIBO.flyn', 1}
+
+(Convertisseur.Srv.lit)%lit{CheminFichier, Donnee}						// Donnee = contenu du fichier, envoyé par Srv.lit et reçu par le Convertisseur
+(Convertisseur.Srv.obtient)%obtient{Url, Donnee}						// Donnee = contenu de la page pointée par l'Url
+(Convertisseur.Maj.execute)%convertit{Code, Parametre[], Genere, Titre}	// Paramètres : Prefixe, NomFichier. Genere et Titre en sortie
+(Convertisseur.Srv.ecrit)%ecrit{CheminFichier, Genere, Titre} 			// Genere et Titre en entrée
+(Convertisseur.Srv.telecharge)%telecharge{NomFichier, Genere, Titre}	// Idem
+(Convertisseur.Aff.journal)%journal{}									// récupère Genere et Titre de la tâche précédente
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\ACTUS\ACTUSContractTerms.rdf'
+$Prefixe~P=		'fibo-actus-act'
+$CheminFichierCible~P='Flynn\FIBO\fibo-actus-act.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\ACTUS\ACTUSContractTermMapping.rdf'
+$Prefixe~P=		'fibo-actus-actm'
+$CheminFichierCible~P='Flynn\FIBO\fibo-actus-actm.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\ACTUS\ACTUSTaxonomy.rdf'
+$Prefixe~P=		'fibo-actus-acv'
+$CheminFichierCible~P='Flynn\FIBO\fibo-actus-acv.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\ACTUS\MetadataACTUS.rdf'
+$Prefixe~P=		'fibo-actus-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-actus-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\FunctionalEntities\FunctionalEntities.rdf'
+$Prefixe~P=		'fibo-be-fct-fct'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-fct-fct.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\FunctionalEntities\MetadataBEFunctionalEntities.rdf'
+$Prefixe~P=		'fibo-be-fct-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-fct-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\FunctionalEntities\Publishers.rdf'
+$Prefixe~P=		'fibo-be-fct-pub'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-fct-pub.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\NorthAmericanJurisdiction\CAGovernmentEntitiesAndJurisdictions.rdf'
+$Prefixe~P=		'fibo-be-ge-caj'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-caj.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\AsianJurisdiction\CentralAsiaGovernmentEntitiesAndJurisdictions.rdf'
+$Prefixe~P=		'fibo-be-ge-casj'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-casj.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\NorthAmericanJurisdiction\CaribbeanGovernmentEntitiesAndJurisdictions.rdf'
+$Prefixe~P=		'fibo-be-ge-cbj'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-cbj.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\LatinAmericanJurisdiction\CentralAmericanGovernmentEntitiesAndJurisdictions.rdf'
+$Prefixe~P=		'fibo-be-ge-ctlaj'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-ctlaj.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\AsianJurisdiction\EasternAsiaGovernmentEntitiesAndJurisdictions.rdf'
+$Prefixe~P=		'fibo-be-ge-easj'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-easj.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\EuropeanJurisdiction\EasternEuropeGovernmentEntitiesAndJurisdictions.rdf'
+$Prefixe~P=		'fibo-be-ge-eeuj'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-eeuj.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\EuropeanJurisdiction\EUGovernmentEntitiesAndJurisdictions.rdf'
+$Prefixe~P=		'fibo-be-ge-euj'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-euj.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\GovernmentEntities.rdf'
+$Prefixe~P=		'fibo-be-ge-ge'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-ge.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\MetadataBEGovernmentEntities.rdf'
+$Prefixe~P=		'fibo-be-ge-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\NorthAmericanJurisdiction\MXGovernmentEntitiesAndJurisdictions.rdf'
+$Prefixe~P=		'fibo-be-ge-mxj'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-mxj.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\EuropeanJurisdiction\NorthernEuropeGovernmentEntitiesAndJurisdictions.rdf'
+$Prefixe~P=		'fibo-be-ge-neuj'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-neuj.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\LatinAmericanJurisdiction\SouthAmericanGovernmentEntitiesAndJurisdictions.rdf'
+$Prefixe~P=		'fibo-be-ge-saj'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-saj.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\AsianJurisdiction\SouthernAsiaGovernmentEntitiesAndJurisdictions.rdf'
+$Prefixe~P=		'fibo-be-ge-sasj'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-sasj.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\AsianJurisdiction\SoutheasternAsiaGovernmentEntitiesAndJurisdictions.rdf'
+$Prefixe~P=		'fibo-be-ge-seasj'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-seasj.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\EuropeanJurisdiction\SouthernEuropeGovernmentEntitiesAndJurisdictions.rdf'
+$Prefixe~P=		'fibo-be-ge-seuj'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-seuj.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\EuropeanJurisdiction\UKGovernmentEntitiesAndJurisdictions.rdf'
+$Prefixe~P=		'fibo-be-ge-ukj'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-ukj.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\NorthAmericanJurisdiction\USGovernmentEntitiesAndJurisdictions.rdf'
+$Prefixe~P=		'fibo-be-ge-usj'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-usj.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\AsianJurisdiction\WesternAsiaGovernmentEntitiesAndJurisdictions.rdf'
+$Prefixe~P=		'fibo-be-ge-wasj'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-wasj.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\GovernmentEntities\EuropeanJurisdiction\WesternEuropeGovernmentEntitiesAndJurisdictions.rdf'
+$Prefixe~P=		'fibo-be-ge-weuj'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ge-weuj.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\LegalEntities\CorporateBodies.rdf'
+$Prefixe~P=		'fibo-be-le-cb'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-le-cb.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\LegalEntities\FormalBusinessOrganizations.rdf'
+$Prefixe~P=		'fibo-be-le-fbo'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-le-fbo.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\LegalEntities\LEIEntities.rdf'
+$Prefixe~P=		'fibo-be-le-lei'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-le-lei.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\LegalEntities\LegalPersons.rdf'
+$Prefixe~P=		'fibo-be-le-lp'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-le-lp.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\LegalEntities\MetadataBELegalEntities.rdf'
+$Prefixe~P=		'fibo-be-le-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-le-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\MetadataBE.rdf'
+$Prefixe~P=		'fibo-be-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\OwnershipAndControl\CorporateControl.rdf'
+$Prefixe~P=		'fibo-be-oac-cctl'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-oac-cctl.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\OwnershipAndControl\CorporateOwnership.rdf'
+$Prefixe~P=		'fibo-be-oac-cown'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-oac-cown.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\OwnershipAndControl\ControlParties.rdf'
+$Prefixe~P=		'fibo-be-oac-cpty'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-oac-cpty.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\OwnershipAndControl\Executives.rdf'
+$Prefixe~P=		'fibo-be-oac-exec'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-oac-exec.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\OwnershipAndControl\MetadataBEOwnershipAndControl.rdf'
+$Prefixe~P=		'fibo-be-oac-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-oac-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\OwnershipAndControl\OwnershipParties.rdf'
+$Prefixe~P=		'fibo-be-oac-opty'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-oac-opty.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\PrivateLimitedCompanies\MetadataBEPrivateLimitedCompanies.rdf'
+$Prefixe~P=		'fibo-be-plc-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-plc-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\PrivateLimitedCompanies\PrivateLimitedCompanies.rdf'
+$Prefixe~P=		'fibo-be-plc-plc'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-plc-plc.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\Partnerships\MetadataBEPartnerships.rdf'
+$Prefixe~P=		'fibo-be-ptr-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ptr-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\Partnerships\Partnerships.rdf'
+$Prefixe~P=		'fibo-be-ptr-ptr'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-ptr-ptr.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\SoleProprietorships\MetadataBESoleProprietorships.rdf'
+$Prefixe~P=		'fibo-be-sps-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-sps-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\SoleProprietorships\SoleProprietorships.rdf'
+$Prefixe~P=		'fibo-be-sps-sps'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-sps-sps.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\Trusts\MetadataBETrusts.rdf'
+$Prefixe~P=		'fibo-be-tr-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-tr-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BE\Trusts\Trusts.rdf'
+$Prefixe~P=		'fibo-be-tr-tr'
+$CheminFichierCible~P='Flynn\FIBO\fibo-be-tr-tr.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BP\SecuritiesIssuance\MetadataBPSecuritiesIssuance.rdf'
+$Prefixe~P=		'fibo-bp-iss-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-bp-iss-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BP\MetadataBP.rdf'
+$Prefixe~P=		'fibo-bp-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-bp-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\BP\Process\MetadataBPProcess.rdf'
+$Prefixe~P=		'fibo-bp-prc-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-bp-prc-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\CAE\CorporateEvents\CorporateActions.rdf'
+$Prefixe~P=		'fibo-cae-ce-act'
+$CheminFichierCible~P='Flynn\FIBO\fibo-cae-ce-act.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\CAE\CorporateEvents\MetadataCAECorporateEvents.rdf'
+$Prefixe~P=		'fibo-cae-ce-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-cae-ce-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\CAE\MetadataCAE.rdf'
+$Prefixe~P=		'fibo-cae-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-cae-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\CreditDerivatives\CreditDefaultSwaps.rdf'
+$Prefixe~P=		'fibo-der-cr-cds'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-cr-cds.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\CreditDerivatives\MetadataDERCreditDerivatives.rdf'
+$Prefixe~P=		'fibo-der-cr-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-cr-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\DerivativesContracts\DerivativesBasics.rdf'
+$Prefixe~P=		'fibo-der-drc-bsc'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-drc-bsc.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\DerivativesContracts\CommoditiesContracts.rdf'
+$Prefixe~P=		'fibo-der-drc-comm'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-drc-comm.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\DerivativesContracts\CurrencyContracts.rdf'
+$Prefixe~P=		'fibo-der-drc-cur'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-drc-cur.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\DerivativesContracts\ExoticOptions.rdf'
+$Prefixe~P=		'fibo-der-drc-exo'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-drc-exo.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\DerivativesContracts\FuturesAndForwards.rdf'
+$Prefixe~P=		'fibo-der-drc-ff'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-drc-ff.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\DerivativesContracts\DerivativesMasterAgreements.rdf'
+$Prefixe~P=		'fibo-der-drc-ma'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-drc-ma.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\DerivativesContracts\MetadataDERDerivativesContracts.rdf'
+$Prefixe~P=		'fibo-der-drc-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-drc-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\DerivativesContracts\Options.rdf'
+$Prefixe~P=		'fibo-der-drc-opt'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-drc-opt.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\DerivativesContracts\RightsAndWarrants.rdf'
+$Prefixe~P=		'fibo-der-drc-raw'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-drc-raw.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\DerivativesContracts\StructuredInstruments.rdf'
+$Prefixe~P=		'fibo-der-drc-str'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-drc-str.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\DerivativesContracts\Swaps.rdf'
+$Prefixe~P=		'fibo-der-drc-swp'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-drc-swp.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\DerivativesContracts\SwapsIndividuals.rdf'
+$Prefixe~P=		'fibo-der-drc-swpind'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-drc-swpind.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\MetadataDER.rdf'
+$Prefixe~P=		'fibo-der-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\RateDerivatives\MetadataDERRateDerivatives.rdf'
+$Prefixe~P=		'fibo-der-rat-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-rat-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\RateDerivatives\IRSwaps.rdf'
+$Prefixe~P=		'fibo-der-rtd-irswp'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-rtd-irswp.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\RateDerivatives\RateDerivatives.rdf'
+$Prefixe~P=		'fibo-der-rtd-rtd'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-rtd-rtd.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\SecurityBasedDerivatives\EquitySwaps.rdf'
+$Prefixe~P=		'fibo-der-sbd-eqs'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-sbd-eqs.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\SecurityBasedDerivatives\MetadataDERSecurityBasedDerivatives.rdf'
+$Prefixe~P=		'fibo-der-sbd-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-sbd-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\DER\SecurityBasedDerivatives\SecurityBasedDerivatives.rdf'
+$Prefixe~P=		'fibo-der-sbd-sbd'
+$CheminFichierCible~P='Flynn\FIBO\fibo-der-sbd-sbd.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\EXMP\LegalEntities\DowJonesIndustrialAverageCompanies.rdf'
+$Prefixe~P=		'fibo-exmp-le-djiac'
+$CheminFichierCible~P='Flynn\FIBO\fibo-exmp-le-djiac.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\EXMP\LegalEntities\DowJonesIndustrialAverageExecutives.rdf'
+$Prefixe~P=		'fibo-exmp-le-djiaex'
+$CheminFichierCible~P='Flynn\FIBO\fibo-exmp-le-djiaex.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\EXMP\LegalEntities\FinancialInstitutionExamples.rdf'
+$Prefixe~P=		'fibo-exmp-le-finst'
+$CheminFichierCible~P='Flynn\FIBO\fibo-exmp-le-finst.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\EXMP\LegalEntities\MarketsAndExchangesExamples.rdf'
+$Prefixe~P=		'fibo-exmp-le-mktex'
+$CheminFichierCible~P='Flynn\FIBO\fibo-exmp-le-mktex.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\EXMP\LegalEntities\MetadataEXMPLegalEntities.rdf'
+$Prefixe~P=		'fibo-exmp-le-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-exmp-le-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\EXMP\MetadataEXMP.rdf'
+$Prefixe~P=		'fibo-exmp-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-exmp-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\EXMP\Securities\MetadataEXMPSecurities.rdf'
+$Prefixe~P=		'fibo-exmp-sec-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-exmp-sec-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\DebtAndEquities\CreditEvents.rdf'
+$Prefixe~P=		'fibo-fbc-dae-cre'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-dae-cre.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\DebtAndEquities\Debt.rdf'
+$Prefixe~P=		'fibo-fbc-dae-dbt'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-dae-dbt.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\DebtAndEquities\Guaranty.rdf'
+$Prefixe~P=		'fibo-fbc-dae-gty'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-dae-gty.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\DebtAndEquities\MetadataFBCDebtAndEquities.rdf'
+$Prefixe~P=		'fibo-fbc-dae-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-dae-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FunctionalEntities\BusinessCenters.rdf'
+$Prefixe~P=		'fibo-fbc-fct-bc'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fct-bc.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FunctionalEntities\BusinessCentersIndividuals.rdf'
+$Prefixe~P=		'fibo-fbc-fct-bci'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fct-bci.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FunctionalEntities\BusinessRegistries.rdf'
+$Prefixe~P=		'fibo-fbc-fct-breg'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fct-breg.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FunctionalEntities\NorthAmericanEntities\CAFinancialServicesEntities.rdf'
+$Prefixe~P=		'fibo-fbc-fct-cafse'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fct-cafse.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FunctionalEntities\NorthAmericanEntities\CARegulatoryAgencies.rdf'
+$Prefixe~P=		'fibo-fbc-fct-cajrga'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fct-cajrga.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FunctionalEntities\CommercialRegistrationAuthorities.rdf'
+$Prefixe~P=		'fibo-fbc-fct-cra'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fct-cra.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FunctionalEntities\EuropeanEntities\EUFinancialServicesEntities.rdf'
+$Prefixe~P=		'fibo-fbc-fct-eufse'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fct-eufse.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FunctionalEntities\EuropeanEntities\EuropeanFinancialServicesEntitiesIndividuals.rdf'
+$Prefixe~P=		'fibo-fbc-fct-eufseind'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fct-eufseind.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FunctionalEntities\EuropeanEntities\EURegulatoryAgencies.rdf'
+$Prefixe~P=		'fibo-fbc-fct-eurga'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fct-eurga.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FunctionalEntities\FinancialServicesEntities.rdf'
+$Prefixe~P=		'fibo-fbc-fct-fse'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fct-fse.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FunctionalEntities\InternationalRegistriesAndAuthorities.rdf'
+$Prefixe~P=		'fibo-fbc-fct-ireg'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fct-ireg.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FunctionalEntities\Markets.rdf'
+$Prefixe~P=		'fibo-fbc-fct-mkt'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fct-mkt.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FunctionalEntities\MarketsIndividuals.rdf'
+$Prefixe~P=		'fibo-fbc-fct-mkti'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fct-mkti.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FunctionalEntities\MetadataFBCFunctionalEntities.rdf'
+$Prefixe~P=		'fibo-fbc-fct-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fct-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FunctionalEntities\RegulatoryAgencies.rdf'
+$Prefixe~P=		'fibo-fbc-fct-rga'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fct-rga.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FunctionalEntities\NorthAmericanEntities\USFinancialServicesEntities.rdf'
+$Prefixe~P=		'fibo-fbc-fct-usfse'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fct-usfse.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FunctionalEntities\NorthAmericanEntities\USRegulatoryAgencies.rdf'
+$Prefixe~P=		'fibo-fbc-fct-usjrga'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fct-usjrga.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FinancialInstruments\FinancialInstruments.rdf'
+$Prefixe~P=		'fibo-fbc-fi-fi'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fi-fi.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FinancialInstruments\InstrumentPricing.rdf'
+$Prefixe~P=		'fibo-fbc-fi-ip'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fi-ip.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FinancialInstruments\MetadataFBCFinancialInstruments.rdf'
+$Prefixe~P=		'fibo-fbc-fi-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fi-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\FinancialInstruments\Settlement.rdf'
+$Prefixe~P=		'fibo-fbc-fi-stl'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-fi-stl.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\MetadataFBC.rdf'
+$Prefixe~P=		'fibo-fbc-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\ProductsAndServices\ClientsAndAccounts.rdf'
+$Prefixe~P=		'fibo-fbc-pas-caa'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-pas-caa.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\ProductsAndServices\FinancialProductsAndServices.rdf'
+$Prefixe~P=		'fibo-fbc-pas-fpas'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-pas-fpas.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FBC\ProductsAndServices\MetadataFBCProductsAndServices.rdf'
+$Prefixe~P=		'fibo-fbc-pas-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fbc-pas-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\AgentsAndPeople\MetadataFNDAgentsAndPeople.rdf'
+$Prefixe~P=		'fibo-fnd-aap-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-aap-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\AgentsAndPeople\People.rdf'
+$Prefixe~P=		'fibo-fnd-aap-ppl'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-aap-ppl.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Accounting\ISO4217-CurrencyCodes.rdf'
+$Prefixe~P=		'fibo-fnd-acc-4217'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-acc-4217.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Accounting\CashFlows.rdf'
+$Prefixe~P=		'fibo-fnd-acc-csf'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-acc-csf.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Accounting\CurrencyAmount.rdf'
+$Prefixe~P=		'fibo-fnd-acc-cur'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-acc-cur.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Accounting\MetadataFNDAccounting.rdf'
+$Prefixe~P=		'fibo-fnd-acc-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-acc-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Agreements\Agreements.rdf'
+$Prefixe~P=		'fibo-fnd-agr-agr'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-agr-agr.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Agreements\Contracts.rdf'
+$Prefixe~P=		'fibo-fnd-agr-ctr'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-agr-ctr.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Agreements\MetadataFNDAgreements.rdf'
+$Prefixe~P=		'fibo-fnd-agr-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-agr-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Arrangements\Arrangements.rdf'
+$Prefixe~P=		'fibo-fnd-arr-arr'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-arr-arr.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Arrangements\Assessments.rdf'
+$Prefixe~P=		'fibo-fnd-arr-asmt'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-arr-asmt.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Arrangements\ClassificationSchemes.rdf'
+$Prefixe~P=		'fibo-fnd-arr-cls'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-arr-cls.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Arrangements\Documents.rdf'
+$Prefixe~P=		'fibo-fnd-arr-doc'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-arr-doc.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Arrangements\IdentifiersAndIndices.rdf'
+$Prefixe~P=		'fibo-fnd-arr-id'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-arr-id.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Arrangements\Lifecycles.rdf'
+$Prefixe~P=		'fibo-fnd-arr-lif'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-arr-lif.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Arrangements\MetadataFNDArrangements.rdf'
+$Prefixe~P=		'fibo-fnd-arr-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-arr-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Arrangements\Reporting.rdf'
+$Prefixe~P=		'fibo-fnd-arr-rep'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-arr-rep.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Arrangements\Ratings.rdf'
+$Prefixe~P=		'fibo-fnd-arr-rt'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-arr-rt.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\DatesAndTimes\BusinessDates.rdf'
+$Prefixe~P=		'fibo-fnd-dt-bd'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-dt-bd.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\DatesAndTimes\FinancialDates.rdf'
+$Prefixe~P=		'fibo-fnd-dt-fd'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-dt-fd.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\DatesAndTimes\MetadataFNDDatesAndTimes.rdf'
+$Prefixe~P=		'fibo-fnd-dt-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-dt-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\DatesAndTimes\Occurrences.rdf'
+$Prefixe~P=		'fibo-fnd-dt-oc'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-dt-oc.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\GoalsAndObjectives\MetadataFNDGoalsAndObjectives.rdf'
+$Prefixe~P=		'fibo-fnd-gao-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-gao-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\GoalsAndObjectives\Objectives.rdf'
+$Prefixe~P=		'fibo-fnd-gao-obj'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-gao-obj.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Law\LegalCore.rdf'
+$Prefixe~P=		'fibo-fnd-law-cor'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-law-cor.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Law\LegalCapacity.rdf'
+$Prefixe~P=		'fibo-fnd-law-lcap'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-law-lcap.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Law\MetadataFNDLaw.rdf'
+$Prefixe~P=		'fibo-fnd-law-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-law-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\MetadataFND.rdf'
+$Prefixe~P=		'fibo-fnd-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\OwnershipAndControl\Control.rdf'
+$Prefixe~P=		'fibo-fnd-oac-ctl'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-oac-ctl.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\OwnershipAndControl\MetadataFNDOwnershipAndControl.rdf'
+$Prefixe~P=		'fibo-fnd-oac-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-oac-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\OwnershipAndControl\OwnershipAndControl.rdf'
+$Prefixe~P=		'fibo-fnd-oac-oac'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-oac-oac.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\OwnershipAndControl\Ownership.rdf'
+$Prefixe~P=		'fibo-fnd-oac-own'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-oac-own.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Organizations\FormalOrganizations.rdf'
+$Prefixe~P=		'fibo-fnd-org-fm'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-org-fm.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Organizations\MetadataFNDOrganizations.rdf'
+$Prefixe~P=		'fibo-fnd-org-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-org-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\ProductsAndServices\MetadataFNDProductsAndServices.rdf'
+$Prefixe~P=		'fibo-fnd-pas-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-pas-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\ProductsAndServices\ProductsAndServices.rdf'
+$Prefixe~P=		'fibo-fnd-pas-pas'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-pas-pas.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\PaymentsAndSchedules.rdf'
+$Prefixe~P=		'fibo-fnd-pas-psch'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-pas-psch.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Places\Addresses.rdf'
+$Prefixe~P=		'fibo-fnd-plc-adr'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-plc-adr.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Places\MetadataFNDPlaces.rdf'
+$Prefixe~P=		'fibo-fnd-plc-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-plc-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Places\RealProperty.rdf'
+$Prefixe~P=		'fibo-fnd-plc-rp'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-plc-rp.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Places\NorthAmerica\USPostalServiceAddresses.rdf'
+$Prefixe~P=		'fibo-fnd-plc-uspsa'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-plc-uspsa.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Places\NorthAmerica\USPostalServiceAddressesIndividuals.rdf'
+$Prefixe~P=		'fibo-fnd-plc-uspsai'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-plc-uspsai.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Places\VirtualPlaces.rdf'
+$Prefixe~P=		'fibo-fnd-plc-vrt'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-plc-vrt.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Parties\MetadataFNDParties.rdf'
+$Prefixe~P=		'fibo-fnd-pty-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-pty-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Parties\Parties.rdf'
+$Prefixe~P=		'fibo-fnd-pty-pty'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-pty-pty.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Relations\MetadataFNDRelations.rdf'
+$Prefixe~P=		'fibo-fnd-rel-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-rel-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Relations.rdf'
+$Prefixe~P=		'fibo-fnd-rel-rel'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-rel-rel.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\TransactionsExt\MetadataFNDTransactionsExt.rdf'
+$Prefixe~P=		'fibo-fnd-txn-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-txn-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Utilities\Analytics.rdf'
+$Prefixe~P=		'fibo-fnd-utl-alx'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-utl-alx.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Utilities\AnnotationVocabulary.rdf'
+$Prefixe~P=		'fibo-fnd-utl-av'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-utl-av.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\FND\Utilities\MetadataFNDUtilities.rdf'
+$Prefixe~P=		'fibo-fnd-utl-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-fnd-utl-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\IND\EconomicIndicators\NorthAmericanIndicators\CAEconomicIndicators.rdf'
+$Prefixe~P=		'fibo-ind-ei-caei'
+$CheminFichierCible~P='Flynn\FIBO\fibo-ind-ei-caei.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\IND\EconomicIndicators\EconomicIndicators.rdf'
+$Prefixe~P=		'fibo-ind-ei-ei'
+$CheminFichierCible~P='Flynn\FIBO\fibo-ind-ei-ei.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\IND\EconomicIndicators\MetadataINDEconomicIndicators.rdf'
+$Prefixe~P=		'fibo-ind-ei-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-ind-ei-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\IND\EconomicIndicators\NorthAmericanIndicators\USEconomicIndicators.rdf'
+$Prefixe~P=		'fibo-ind-ei-usei'
+$CheminFichierCible~P='Flynn\FIBO\fibo-ind-ei-usei.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\IND\ForeignExchange\ForeignExchange.rdf'
+$Prefixe~P=		'fibo-ind-fx-fx'
+$CheminFichierCible~P='Flynn\FIBO\fibo-ind-fx-fx.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\IND\ForeignExchange\MetadataINDForeignExchange.rdf'
+$Prefixe~P=		'fibo-ind-fx-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-ind-fx-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\IND\Indicators\Indicators.rdf'
+$Prefixe~P=		'fibo-ind-ind-ind'
+$CheminFichierCible~P='Flynn\FIBO\fibo-ind-ind-ind.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\IND\Indicators\MetadataINDIndicators.rdf'
+$Prefixe~P=		'fibo-ind-ind-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-ind-ind-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\IND\InterestRates\CommonInterestRates.rdf'
+$Prefixe~P=		'fibo-ind-ir-cm'
+$CheminFichierCible~P='Flynn\FIBO\fibo-ind-ir-cm.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\IND\InterestRates\InterestRates.rdf'
+$Prefixe~P=		'fibo-ind-ir-ir'
+$CheminFichierCible~P='Flynn\FIBO\fibo-ind-ir-ir.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\IND\InterestRates\MarketDataProviders.rdf'
+$Prefixe~P=		'fibo-ind-ir-mdp'
+$CheminFichierCible~P='Flynn\FIBO\fibo-ind-ir-mdp.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\IND\InterestRates\MetadataINDInterestRates.rdf'
+$Prefixe~P=		'fibo-ind-ir-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-ind-ir-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\IND\MarketIndices\BasketIndices.rdf'
+$Prefixe~P=		'fibo-ind-mkt-bas'
+$CheminFichierCible~P='Flynn\FIBO\fibo-ind-mkt-bas.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\IND\MarketIndices\MetadataINDMarketIndices.rdf'
+$Prefixe~P=		'fibo-ind-mkt-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-ind-mkt-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\IND\MetadataIND.rdf'
+$Prefixe~P=		'fibo-ind-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-ind-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\LOAN\LoansGeneral\Loans.rdf'
+$Prefixe~P=		'fibo-loan-ln-ln'
+$CheminFichierCible~P='Flynn\FIBO\fibo-loan-ln-ln.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\LOAN\LoansGeneral\MetadataLOANLoansGeneral.rdf'
+$Prefixe~P=		'fibo-loan-ln-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-loan-ln-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\LOAN\MetadataLOAN.rdf'
+$Prefixe~P=		'fibo-loan-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-loan-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\LOAN\RealEstateLoans\MetadataLOANRealEstateLoans.rdf'
+$Prefixe~P=		'fibo-loan-reln-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-loan-reln-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\LOAN\RealEstateLoans\Mortgages.rdf'
+$Prefixe~P=		'fibo-loan-reln-mtg'
+$CheminFichierCible~P='Flynn\FIBO\fibo-loan-reln-mtg.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\LOAN\LoansSpecific\ConsumerLoans.rdf'
+$Prefixe~P=		'fibo-loan-spc-cns'
+$CheminFichierCible~P='Flynn\FIBO\fibo-loan-spc-cns.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\LOAN\LoansSpecific\CommercialLoans.rdf'
+$Prefixe~P=		'fibo-loan-spc-com'
+$CheminFichierCible~P='Flynn\FIBO\fibo-loan-spc-com.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\LOAN\LoansSpecific\CardAccounts.rdf'
+$Prefixe~P=		'fibo-loan-spc-crd'
+$CheminFichierCible~P='Flynn\FIBO\fibo-loan-spc-crd.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\LOAN\LoansSpecific\GreenLoans.rdf'
+$Prefixe~P=		'fibo-loan-spc-grn'
+$CheminFichierCible~P='Flynn\FIBO\fibo-loan-spc-grn.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\LOAN\LoansSpecific\MetadataLOANLoansSpecific.rdf'
+$Prefixe~P=		'fibo-loan-spc-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-loan-spc-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\LOAN\LoansSpecific\StudentLoans.rdf'
+$Prefixe~P=		'fibo-loan-spc-stu'
+$CheminFichierCible~P='Flynn\FIBO\fibo-loan-spc-stu.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\MD\CIVTemporal\MetadataMDCIVTemporal.rdf'
+$Prefixe~P=		'fibo-md-civx-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-md-civx-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\MD\DebtTemporal\MetadataMDDebtTemporal.rdf'
+$Prefixe~P=		'fibo-md-dbtx-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-md-dbtx-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\MD\DerivativesTemporal\MetadataMDDerivativesTemporal.rdf'
+$Prefixe~P=		'fibo-md-derx-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-md-derx-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\MD\MetadataMD.rdf'
+$Prefixe~P=		'fibo-md-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-md-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\MD\TemporalCore\MetadataMDTemporalCore.rdf'
+$Prefixe~P=		'fibo-md-temx-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-md-temx-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\AboutFIBOProd.rdf'
+$Prefixe~P=		'fibo-prod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-prod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Debt\AssetBackedSecurities.rdf'
+$Prefixe~P=		'fibo-sec-dbt-abs'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-dbt-abs.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Debt\Bonds.rdf'
+$Prefixe~P=		'fibo-sec-dbt-bnd'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-dbt-bnd.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Debt\DebtInstruments.rdf'
+$Prefixe~P=		'fibo-sec-dbt-dbti'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-dbt-dbti.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Debt\DistributedLoans.rdf'
+$Prefixe~P=		'fibo-sec-dbt-dln'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-dbt-dln.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Debt\ExerciseConventions.rdf'
+$Prefixe~P=		'fibo-sec-dbt-ex'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-dbt-ex.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Debt\MetadataSECDebt.rdf'
+$Prefixe~P=		'fibo-sec-dbt-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-dbt-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Debt\PoolBackedSecurities.rdf'
+$Prefixe~P=		'fibo-sec-dbt-pbs'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-dbt-pbs.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Debt\TradedShortTermDebt.rdf'
+$Prefixe~P=		'fibo-sec-dbt-tstd'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-dbt-tstd.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Equities\EquityCFIClassificationIndividuals.rdf'
+$Prefixe~P=		'fibo-sec-eq-10962'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-eq-10962.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Equities\DepositaryReceipts.rdf'
+$Prefixe~P=		'fibo-sec-eq-dr'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-eq-dr.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Equities\EquityInstruments.rdf'
+$Prefixe~P=		'fibo-sec-eq-eq'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-eq-eq.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Equities\MetadataSECEquities.rdf'
+$Prefixe~P=		'fibo-sec-eq-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-eq-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Funds\MetadataSECFunds.rdf'
+$Prefixe~P=		'fibo-sec-fnd-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-fnd-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Funds\Funds.rdf'
+$Prefixe~P=		'fibo-sec-fund-fund'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-fund-fund.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\MetadataSEC.rdf'
+$Prefixe~P=		'fibo-sec-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Securities\Baskets.rdf'
+$Prefixe~P=		'fibo-sec-sec-bsk'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-sec-bsk.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Securities\SecuritiesClassification.rdf'
+$Prefixe~P=		'fibo-sec-sec-cls'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-sec-cls.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Securities\EuropeanSecurities\EUSecuritiesRestrictions.rdf'
+$Prefixe~P=		'fibo-sec-sec-eurst'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-sec-eurst.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Securities\SecuritiesIdentification.rdf'
+$Prefixe~P=		'fibo-sec-sec-id'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-sec-id.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Securities\SecuritiesIdentificationIndividuals.rdf'
+$Prefixe~P=		'fibo-sec-sec-idind'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-sec-idind.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Securities\SecuritiesIssuance.rdf'
+$Prefixe~P=		'fibo-sec-sec-iss'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-sec-iss.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Securities\SecuritiesListings.rdf'
+$Prefixe~P=		'fibo-sec-sec-lst'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-sec-lst.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Securities\MetadataSECSecurities.rdf'
+$Prefixe~P=		'fibo-sec-sec-mod'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-sec-mod.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Securities\Pools.rdf'
+$Prefixe~P=		'fibo-sec-sec-pls'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-sec-pls.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Securities\SecuritiesRestrictions.rdf'
+$Prefixe~P=		'fibo-sec-sec-rst'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-sec-rst.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Securities\ParametricSchedules.rdf'
+$Prefixe~P=		'fibo-sec-sec-sch'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-sec-sch.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\SEC\Securities\NorthAmericanSecurities\USSecuritiesRestrictions.rdf'
+$Prefixe~P=		'fibo-sec-sec-usrst'
+$CheminFichierCible~P='Flynn\FIBO\fibo-sec-sec-usrst.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\FIBO\Ontology2026Q2\MetadataFIBO.rdf'
+$Prefixe~P=		'fibo-spec'
+$CheminFichierCible~P='Flynn\FIBO\fibo-spec.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}

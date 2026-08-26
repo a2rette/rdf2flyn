@@ -1,0 +1,81 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesMasterAgreements/
+
+$fibo_der_drc_ma[€_Lie]=Site.Ontology.'fibo-der-drc-ma'~T
+$fibo_der_drc_ma[€_Lie]='fibo-der-drc-ma'~T.Class.{AccountChangeNotificationObligation, DerivativeCreditSupportAgreement, DerivativeMasterAgreement, MasterAgreementEarlyTerminationRight}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-law-lcap'~T.$type~T.$nom~T, $fibo_fnd_law_lcap[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-der-drc-ma'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].('Derivatives Master Agreements Ontology'.Langue.en)
+-.€dcterms[abstract].'This ontology covers terms that make up the OTC Derivatives Master agreement as defined in the ISDA literature, at a high level, although most of the relevant provisions are provided in the higher-level Contracts ontology.'
+-.€dcterms[license]."Copyright (c) 2013-2025 EDM Council, Inc.
+Copyright (c) 2013-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Law/LegalCapacity/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/DerivativesMasterAgreements/'~V
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2015-2025 EDM Council, Inc.', 'Copyright (c) 2015-2025 Object Management Group, Inc.'}
+€fibo_der_drc_ma[AccountChangeNotificationObligation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[NotificationObligation]
+-[-].€rdfs[label].('account change notification obligation'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesMasterAgreements/'~V
+-[-].€skos[definition].('obligation to notify a counterparty of any changes in account details'.Langue.en)
+-[-].€skos[example].('Example text: "Either party may change its account for receiving a payment or delivery by giving notice to the other party at least five Local Business Days prior to the scheduled date for the payment or delivery to which such change applies unless such other party gives timely notice of a reasonable objection to such change." Note that the notice period is given as a fact about the general kind of obligation which is Master Agreement Change notification Obligation.'~X.Langue.en)
+€fibo_der_drc_ma[DerivativeCreditSupportAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[CreditEnhancementAgreement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isSubordinateTo],
+	€owl[onClass].€fibo_der_drc_ma[DerivativeMasterAgreement],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_der_drc_ma[DerivativeCreditSupportAgreement].€rdfs[label].('derivative credit support agreement'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesMasterAgreements/'~V
+-[-].€skos[definition].('addendum to the master agreement that governs the exchange of collateral between parties in derivatives transactions'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Note that in the case of a derivative credit support agreement, the beneficiary actually holds the collateral and has the right to ask for additional collateral if its value falls below the threshold agreed upon per the agreement.'.Langue.en)
+€fibo_der_drc_ma[DerivativeMasterAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_dae_dbt[CreditAgreement], €fibo_fnd_agr_ctr[MasterAgreement]}
+-[-].€rdfs[label].('derivative master agreement'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesMasterAgreements/'~V
+-[-].€skos[definition].('master agreement covering derivatives transactions to be carried out between the parties to this contract'.Langue.en)
+-[-].€skos[example].{('Related to conditions precedent that may apply: "Each obligation of each party under Section 2(a)(i) is subject to (1) the condition precedent that no Event of Default or Potential Event of Default with respect to the other party has occurred and is continuing, (2) the condition precedent that no Early Termination Date in respect of the relevant Transaction has occurred or been effectively designated and (3) each other applicable condition precedent specified in this Agreement. " In the above, the Obligations defined under Section 2(a)(i) of the Master Agrement is the obligation to make each payment or delivery defined in a Confirmation for a transaction carried out under this Master Agreement.'~X.Langue.en), ('Sample preamble to one of these: "EXAMPLE BANK, a Michigan banking corporation and SAMPLECOMPANY US, INC. a Delaware corporation have entered and/or anticipate entering into one or more transactions (each a "Transaction") that are or will be governed by this Master Agreement, which includes the schedule (the "Schedule"), and the documents and other confirming evidence (each a "Confirmation") exchanged between the parties confirming those Transactions. "'~X.Langue.en)}
+-[-].€cmns_av[explanatoryNote].('The ISDA Master Agreement (Multicurrency-Cross Border version published in 1992) enables trading counterparties to include foreign exchange transactions under a global cross-product close-out netting master agreement. Because there are significant differences in market practices between the derivatives markets and the international foreign exchange spot and forward markets, parties to the ISDA frequently incorporate the ISDA FX and Currency Options Definitions and further tailor the ISDA Schedule to reflect standard market practice for the foreign exchange products.'~X.Langue.en)
+€fibo_der_drc_ma[MasterAgreementEarlyTerminationRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_law_lcap[ContractualRight]
+-[-].€rdfs[label].('master agreement early termination right'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesMasterAgreements/'~V
+-[-].€skos[definition].('contractual right of a party to the master agreement to terminate the agreement early'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('This generally arises from some default event on the part of the other party.'.Langue.en)

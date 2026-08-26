@@ -1,0 +1,353 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/
+
+$fibo_der_drc_comm[€_Lie]=Site.Ontology.'fibo-der-drc-comm'~T
+$fibo_der_drc_comm[€_Lie]='fibo-der-drc-comm'~T.Class.{AgriculturalResource, BaseMetal, BasketOfCommodities, Bullion, CommodityBasketConstituent, CommodityDerivative, CommodityDerivativeUnderlier, CommodityForward, CommodityFuture, CommodityIndex, CommodityOption, CommodityReturnLeg, CommoditySpotContract, CommoditySwap, EnergyResource, EnergyTransmissionRights, EnvironmentalResource, ExtractionResource, FertilizerResource, FreightResource, GasCommodity, GeneratedResource, GrainCommodity, IndustrialResource, MeatCommodity, Metal, OilCommodity, OilGrade, PaperResource, PolypropyleneResource, ServiceResource, WeatherDerivative}
+$fibo_der_drc_comm[€_Lie]='fibo-der-drc-comm'~T.Property.{hasCommodityValueAsOfDate, hasGrade}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-pas-pas'~T.$type~T.$nom~T, $fibo_fnd_pas_pas[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='fibo-fnd-dt-fd'~T.$type~T.$nom~T, $fibo_fnd_dt_fd[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+{$id='fibo-der-drc-ff'~T.$type~T.$nom~T, $fibo_der_drc_ff[€nom]=€id}
+{$id='fibo-ind-mkt-bas'~T.$type~T.$nom~T, $fibo_ind_mkt_bas[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='fibo-der-drc-opt'~T.$type~T.$nom~T, $fibo_der_drc_opt[€nom]=€id}
+{$id='fibo-der-drc-swp'~T.$type~T.$nom~T, $fibo_der_drc_swp[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-der-drc-comm'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].('Commodities Contracts Ontology'.Langue.en)
+-.€dcterms[abstract].'This ontology specifies core concepts for commodities-based derivatives and spot contracts, including the definitions of the most common categories of underlying negotiable commodities, corresponding to those outlined in the ISO 10962 CFI standard. Note that the ontology does not include any specific units of measure for these commodities. The intent is that FIBO users would select one of the many available units ontologies to use in specifying the details of individual contracts.'~X
+-.€dcterms[license]."Copyright (c) 2015-2025 EDM Council, Inc.
+		Copyright (c) 2015-2025 Object Management Group, Inc.
+		
+		Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/DerivativesBasics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/FuturesAndForwards/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/Options/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/Swaps/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/ProductsAndServices/ProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/MarketIndices/BasketIndices/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/CommoditiesContracts/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts.rdf version of the ontology was modified to remove long-time deprecated concepts (FND-399).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts.rdf version of the ontology was modified to replace hasConstituent with hasMember for better semantic consistency (FND-396).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts.rdf version of this ontology was modified to augment the definition of an underlying commodity with a quantity and value of that commodity as of some date.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts.rdf version of this ontology was modified to define a commodity index, and to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts.rdf version of this ontology was modified to fix spelling errors.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts.rdf version of this ontology was modified to reflect the move of precious metal from products and services to currency amount.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts.rdf version of this ontology was modified to unify and simplify the notion of an underlier across FIBO (DER-112).', "The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary, and to move the definition of an underlier and the related property, has underlier, to financial instruments so that these concepts are also available for use in relation to pool-backed securities."~X, "The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2015-2025 EDM Council, Inc.', 'Copyright (c) 2015-2025 Object Management Group, Inc.'}
+€fibo_der_drc_comm[AgriculturalResource].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pas_pas[NegotiableCommodity]
+-[-].€rdfs[label].('agricultural resource'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('negotiable commodity that is obtained via some agricultural process, including forestry, fishing, livestock, grain, dairy, corn, cocoa, soybeans, sugar, coffee'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en)
+€fibo_der_drc_comm[BaseMetal].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_comm[Metal]
+-[-].€rdfs[label].('base metal'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€owl[disjointWith].€fibo_fnd_acc_cur[PreciousMetal]
+-[-].€skos[definition].('common metal that tarnishes, oxidizes, or corrodes relatively quickly when exposed to air or moisture, that is widely used in commercial and industrial applications, such as construction and manufacturing'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Base metals or alloys include metals other than precious metals, such as copper, lead, zinc, tin, iron, steel, or brass. Note that iron and steel are included under metal and metal products in some classification schemes - see https://fred.stlouisfed.org/series/WPU101 for example.'~X.Langue.en)
+€fibo_der_drc_comm[BasketOfCommodities].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[WeightedBasket]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_der_drc_comm[CommodityBasketConstituent]
+	})
+€fibo_der_drc_comm[BasketOfCommodities].€rdfs[label].'basket of commodities'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].'custom basket whose constituents consist of one or more negotiable commodities'
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('A commodity basket may contain constituents from one of the potential underlying assets or from multiple underlying assets.'.Langue.en)
+€fibo_der_drc_comm[Bullion].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_acc_cur[PreciousMetal]
+-[-].€rdfs[label].('bullion'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('physical precious metal that is officially recognized as being at least 99.5 percent pure'.Langue.en)
+-[-].€skos[example].('In the United States, bullion that is eligible for reference in a commodities contract may include U.S. gold Buffalo coins minted by the U.S. Mint that are 1 troy ounce, 0.5 ounce, 0.25 ounce, or 0.10 ounce; 1 ounce silver coins; certain platinum coins; and gold, silver, palladium, and platinum bullion that meet or exceed the fineness requirements of a regulated futures contract. Bullion must also be certified by an approved certifier, typically identified by an exchange, including but not limited to the U.S. Mint.'~X.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Physical metals fall into two categories: (1) bullion, which are coins, ingots or bars of a specific weight and purity; and (2) "numismatic" or collectible coins, which can be rare or old coins, or special proofs that are newly minted as collectibles. If a particular asset is identified as "numismatic" or "collectible", it is, by definition, not considered bullion aside from its melt value.'~X.Langue.en)
+€fibo_der_drc_comm[CommodityBasketConstituent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[WeightedBasketConstituent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_comm[hasCommodityValueAsOfDate],
+	€owl[onClass].€fibo_fnd_acc_cur[MonetaryAmount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_drc_comm[CommodityBasketConstituent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[involves],
+	€owl[onClass].€fibo_fnd_pas_pas[Commodity],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_drc_comm[CommodityBasketConstituent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_fd[hasAsOfDate],
+	€owl[onClass].€cmns_dt[ExplicitDate],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_drc_comm[CommodityBasketConstituent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasQuantityValue],
+	€owl[onClass].€cmns_qtu[ScalarQuantityValue],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_drc_comm[CommodityBasketConstituent].€rdfs[label].'commodity basket constituent'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].'component of a custom commodity basket whose relative importance with respect to other basket constituents is known'
+€fibo_der_drc_comm[CommodityDerivative].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fi_fi[CommodityInstrument], €fibo_fbc_fi_fi[DerivativeInstrument]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[onClass].€fibo_der_drc_comm[CommodityDerivativeUnderlier],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_drc_comm[CommodityDerivative].€rdfs[label].'commodity derivative'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('derivative instrument whose primary underlying item is a physical commodity, or the price, or related index, or any other aspect related to a physical commodity'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The price of any commodity used as the basis for a commodity derivative may vary according to supply and demand as of the execution date of the contract and at various other times during the lifetime of the contract depending on contract terms. Valuation of a commodity derivative may depend on the spot price for the underlying commodity, futures price, supply and demand, convenience yield, cost of money and/or interest rates, volatility, which models were used to predict future pricing, and so forth.'~X.Langue.en)
+€fibo_der_drc_comm[CommodityDerivativeUnderlier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[Underlier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_comm[hasCommodityValueAsOfDate],
+	€owl[onClass].€fibo_fnd_acc_cur[MonetaryAmount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_drc_comm[CommodityDerivativeUnderlier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[involves],
+	€owl[onClass].€fibo_fnd_pas_pas[Commodity],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_drc_comm[CommodityDerivativeUnderlier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_fd[hasAsOfDate],
+	€owl[onClass].€cmns_dt[ExplicitDate],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_drc_comm[CommodityDerivativeUnderlier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasQuantityValue],
+	€owl[onClass].€cmns_qtu[ScalarQuantityValue],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_drc_comm[CommodityDerivativeUnderlier].€rdfs[label].'commodity derivative underlier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('underlier of a commodity derivative, including, but not limited to, the negotiable commodity itself'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The underlying of a commodity swap may include a physical commodity, or the price, or behavior of the price, or any other aspect of a physical commodity.'.Langue.en)
+€fibo_der_drc_comm[CommodityForward].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_comm[CommodityDerivative], €fibo_der_drc_ff[Forward]}
+-[-].€rdfs[label].('commodity forward'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('forward contract in which a buyer and seller agree upon delivery of a specified quality and quantity of goods at a specified future date'.Langue.en)
+-[-].€cmns_av[adaptedFrom].{('CFTC glossary'.Langue.en), ('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en)}
+-[-].€cmns_av[explanatoryNote].('Commodity forwards are often settled via cash transactions in many industries, including for the purposes of commodity merchandising. Terms may be more "personalized" than is the case with standardized futures contracts (i.e., delivery time and amount are as determined between seller and buyer). A price may be agreed upon in advance, or there may be agreement that the price will be determined at the time of delivery. A forward contract is a private and customizable agreement that settles at the end of the agreement and is traded over-the-counter.'~X.Langue.en)
+€fibo_der_drc_comm[CommodityFuture].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_comm[CommodityDerivative], €fibo_fbc_fi_fi[Future]}
+-[-].€rdfs[label].('commodity future'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€owl[disjointWith].€fibo_der_drc_ff[FinancialFuture]
+-[-].€skos[definition].('futures contract to buy or sell a predetermined amount of a commodity at a specific price on a specific date in the future'.Langue.en)
+-[-].€cmns_av[adaptedFrom].{('CFTC glossary'.Langue.en), ('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en)}
+-[-].€cmns_av[explanatoryNote].('A commodity future is an agreement to purchase or sell a commodity for delivery in the future: (1) at a price that is determined at initiation of the contract; (2) that obligates each party to the contract to fulfill the contract at the specified price; (3) that is used to assume or shift price risk; and (4) that may be satisfied by delivery or offset.'~X.Langue.en)
+€fibo_der_drc_comm[CommodityIndex].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_mkt_bas[ReferenceIndex]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isBasedOn],
+	€owl[someValuesFrom].€fibo_der_drc_comm[BasketOfCommodities]
+	})
+€fibo_der_drc_comm[CommodityIndex].€rdfs[label].('commodity index'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('investment vehicle that tracks a basket of commodities to measure their price and investment return performance'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en)
+€fibo_der_drc_comm[CommodityOption].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_comm[CommodityDerivative], €fibo_der_drc_opt[VanillaOption]}
+-[-].€rdfs[label].('commodity option'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('option where the option buyer has the right to buy or sell specified commodities or commodity related index at a fixed price or formula, on or before a specified date'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en)
+€fibo_der_drc_comm[CommodityReturnLeg].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_swp[ReturnLeg]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].€fibo_der_drc_comm[CommodityDerivativeUnderlier]
+	})
+€fibo_der_drc_comm[CommodityReturnLeg].€rdfs[label].('commodity return leg'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('leg of a commodity return swap in which the return is based on a physical commodity, or the price, or behavior of the price, or any other aspect related to a physical commodity'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The cash flows from a commodity may be negative as you have a cost from holding the commodity but there are no interim cash flows, so it equates to a negative interest rate. So a commodity swap is like a TRS in that it is based on the return on the increase in value.'~X.Langue.en)
+€fibo_der_drc_comm[CommoditySpotContract].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fi_fi[CommodityInstrument], €fibo_fbc_fi_fi[SpotContract]}
+-[-].€rdfs[label].('commodity spot contract'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('contract that involves physical delivery of the commodity asset at settlement'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en)
+€fibo_der_drc_comm[CommoditySwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_comm[CommodityDerivative], €fibo_der_drc_swp[ReturnSwap]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_swp[hasReturnLeg],
+	€owl[someValuesFrom].€fibo_der_drc_comm[CommodityReturnLeg]
+	})
+€fibo_der_drc_comm[CommoditySwap].€rdfs[label].('commodity swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('commodity derivative that includes, without limitation, any swap for which the primary underlying notional item is a physical commodity, or the price, or behavior of the price, or the level of a commodity index, or other aspect related to a physical commodity'~X.Langue.en)
+-[-].€cmns_av[adaptedFrom].{('CFTC glossary'.Langue.en), ('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en)}
+-[-].€cmns_av[explanatoryNote].{('Commodities that can be swapped include: energy. metal, agriculture, environmental, freight, polypropylene products, fertilizer, paper, single and multiple commodity indexes and baskets, and multi-commodity assets where each leg references a different commodity.'~X.Langue.en), ('Commodity swaps typically involve the exchange of a floating commodity price for a set price over an agreed-upon period.'.Langue.en)}
+€fibo_der_drc_comm[EnergyResource].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pas_pas[NegotiableCommodity]
+-[-].€rdfs[label].('energy resource'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('negotiable commodity that is an energy-related product, or a derivative of an energy-related product, including electricity, renewable energy, or any power/energy delivered through a utility network of provider; diesel fuel, fuel oil, gas oil, gasoline, heating oil, jet fuel, kerosene, natural gas, oil (Brent, Tapis, Dubai, WTI)'~X.Langue.en)
+-[-].€skos[scopeNote].('Note that the concept of an energy resource overlaps with generated resource and extraction resource but is not identical to either.'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en)
+€fibo_der_drc_comm[EnergyTransmissionRights].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_comm[EnergyResource]
+-[-].€rdfs[label].('energy transmission rights'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('rights to the transmission of power across an electricity distribution network'.Langue.en)
+€fibo_der_drc_comm[EnvironmentalResource].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pas_pas[NegotiableCommodity]
+-[-].€rdfs[label].('environmental resource'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('negotiable commodity including offset credits'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en)
+€fibo_der_drc_comm[ExtractionResource].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pas_pas[NegotiableCommodity]
+-[-].€rdfs[label].('extraction resource'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('negotiable commodity that is a mineral resource obtained via withdrawal from the natural environment'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('These resources include ores, which contain commercially valuable amounts of metals, such as iron and aluminum, as well as precious metals, such as silver, gold, and platinum; precious stones, such as diamonds; building stones, such as granite; and solid fuels, such as coal and oil shale.'~X.Langue.en)
+€fibo_der_drc_comm[FertilizerResource].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pas_pas[NegotiableCommodity]
+-[-].€rdfs[label].('fertilizer resource'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('negotiable commodity that includes ammonia, diammonium phosphate (DAP), potash, sulphur, urea, urea and ammonium nitrate (UAN)'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en)
+€fibo_der_drc_comm[FreightResource].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pas_pas[NegotiableCommodity]
+-[-].€rdfs[label].('freight resource'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('negotiable commodity that is a freight index route'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en)
+€fibo_der_drc_comm[GasCommodity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_comm[EnergyResource], €fibo_der_drc_comm[ExtractionResource]}
+-[-].€rdfs[label].('gas commodity'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('extraction resource that is natural gas'.Langue.en)
+€fibo_der_drc_comm[GeneratedResource].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pas_pas[NegotiableCommodity]
+-[-].€rdfs[label].('generated resource'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('negotiable commodity obtained via some generation process, including electricity, renewable energy, or any power/energy delivered through a utility network or provider'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en)
+€fibo_der_drc_comm[GrainCommodity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_comm[AgriculturalResource]
+-[-].€rdfs[label].('grain commodity'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('agricultural resource that is a small, hard seed, of a food plant, especially of a cereal plant, such as wheat, corn, rye, oats, rice, and millet'.Langue.en)
+€fibo_der_drc_comm[IndustrialResource].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pas_pas[NegotiableCommodity]
+-[-].€rdfs[label].('industrial resource'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('negotiable commodity that is obtained via some industrial process, including construction and manufacturing'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en)
+€fibo_der_drc_comm[MeatCommodity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_comm[AgriculturalResource]
+-[-].€rdfs[label].('meat commodity'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('agricultural resource derived from the flesh of an animal (especially a mammal), such as pork bellies'.Langue.en)
+€fibo_der_drc_comm[Metal].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_comm[ExtractionResource]
+-[-].€rdfs[label].('metal'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('material that, when freshly prepared, polished, or fractured, shows a lustrous appearance, and conducts electricity and heat relatively well'.Langue.en)
+-[-].€skos[example].('Examples include precious or industrial metal, such as aluminium, copper, gold, lead, nickel, platinum, silver, tin, zinc.'.Langue.en)
+-[-].€cmns_av[adaptedFrom].{('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en), ('https://en.wikipedia.org/wiki/Metal'~V.Langue.en)}
+€fibo_der_drc_comm[OilCommodity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_comm[GeneratedResource]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_comm[hasGrade],
+	€owl[someValuesFrom].€fibo_der_drc_comm[OilGrade]
+	})
+€fibo_der_drc_comm[OilCommodity].€rdfs[label].('oil commodity'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('generated resource that is a viscous liquid derived from petroleum, including for use as fuel, or as a lubricant, and the manufacture of many types of paints, plastics, and other materials'.Langue.en)
+€fibo_der_drc_comm[OilGrade].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[label].('oil grade'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('measure of the viscosity of oil during operation'.Langue.en)
+€fibo_der_drc_comm[PaperResource].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pas_pas[NegotiableCommodity]
+-[-].€rdfs[label].('paper resource'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('negotiable commodity that is a paper product, including containerboard, newsprint, pulp, recovered paper'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en)
+€fibo_der_drc_comm[PolypropyleneResource].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pas_pas[NegotiableCommodity]
+-[-].€rdfs[label].('polypropylene resource'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('negotiable commodity including plastics'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en)
+€fibo_der_drc_comm[ServiceResource].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pas_pas[NegotiableCommodity]
+-[-].€rdfs[label].('service resource'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('negotiable commodity involving services such as transportation, communications, and trade'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10'.Langue.en)
+€fibo_der_drc_comm[WeatherDerivative].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_comm[CommodityDerivative], €fibo_fbc_fi_fi[DerivativeInstrument]}
+-[-].€rdfs[label].'weather derivative'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€skos[definition].('derivative instrument whose primary underlying notional item is based on something related to the weather, for example, the average temperature in Chicago in January'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('CFTC glossary, https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/glossary_wxyz.html'.Langue.en)
+-[-].€cmns_av[explanatoryNote].{('In the CFI standard, weather is classified as an environmental resource.'.Langue.en), ("Such a derivative can be used to hedge risks related to the demand for heating fuel or electricity. The underlying 'asset' is not a negotiable commodity per se, but because the weather can impact the prices and other things related to other commodities, weather derivatives are treated as commodity derivatives for regulatory purposes."~X.Langue.en)}
+€fibo_der_drc_comm[hasCommodityValueAsOfDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].'has commodity value as of date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].'indicates the per unit value of a given commodity as of some specified date'
+€fibo_der_drc_comm[hasGrade].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].('has grade'.Langue.en)
+-[-].€rdfs[domain].€fibo_der_drc_comm[OilCommodity]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/'~V
+-[-].€rdfs[range].€fibo_der_drc_comm[OilGrade]
+-[-].€skos[definition].('The grade of oil e.g. Brent Crude.'.Langue.en)
+€fibo_fnd_acc_cur[PreciousMetal].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_comm[Metal]

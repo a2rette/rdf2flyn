@@ -1,0 +1,314 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/
+
+$fibo_fnd_arr_rt[€_Lie]=Site.Ontology.'fibo-fnd-arr-rt'~T
+$fibo_fnd_arr_rt[€_Lie]='fibo-fnd-arr-rt'~T.Class.{QualitativeRatingScore, QuantitativeRatingScore, Rating, RatingAgency, RatingAssessmentActivity, RatingAssessmentEvent, RatingIssuer, RatingParty, RatingReport, RatingScale, RatingScalePublisher, RatingScore}
+$fibo_fnd_arr_rt[€_Lie]='fibo-fnd-arr-rt'~T.Property.{hasBestMeasure, hasMeasureWithinScale, hasRating, hasRatingScore, hasWorstMeasure, producesRatingsFor, rates, usesRatingParty}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-cds'~T.$type~T.$nom~T, $cmns_cds[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-fnd-arr-asmt'~T.$type~T.$nom~T, $fibo_fnd_arr_asmt[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-fnd-dt-oc'~T.$type~T.$nom~T, $fibo_fnd_dt_oc[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='fibo-fnd-arr-rep'~T.$type~T.$nom~T, $fibo_fnd_arr_rep[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-arr-rt'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Ratings Ontology'
+-.€dcterms[abstract].'This ontology defines abstract concepts for representation of ratings and rating schemes, particularly for ratings describing aspects of business performance, credit worthiness, and investment quality at a high level.'
+-.€dcterms[license]."Copyright (c) 2019-2025 EDM Council, Inc.
+Copyright (c) 2019-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Assessments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Reporting/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/Occurrences/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/CodesAndCodeSets/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Ratings/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings.rdf version of the ontology was modified to replace an additional property with its equivalent in the Commons Ontology Library (Commons) v1.1 (FBC-322).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings.rdf version of the ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", "The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X, "The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings.rdf version of this ontology was revised to add properties indicating the 'best' and 'worst' scores on a given scale.", 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings.rdf version of this ontology was revised to address hygiene issues with respect to text formatting.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings.rdf version of this ontology was revised to eliminate circular definitions.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings.rdf version of this ontology was revised to eliminate duplication with LCC.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings.rdf version of this ontology was revised to replace hasDefinition with isDefinedIn to clarify intent.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings.rdf version of this ontology was revised to replace uses of hasTag in Relations with hasTag from LCC, as the more complex union of datatypes in the Relations concept is not needed here.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2019-2025 EDM Council, Inc.', 'Copyright (c) 2019-2025 Object Management Group, Inc.'}
+€fibo_fnd_arr_rt[QualitativeRatingScore].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_arr_rt[RatingScore], €cmns_cds[CodeElement]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[hasTag],
+	€owl[onDataRange].€xsd[string],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_arr_rt[QualitativeRatingScore].€rdfs[label].'qualitative rating score'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€skos[definition].'rating score that is represented as a qualitative code with respect to some rating scale'
+-[-].€cmns_av[explanatoryNote].'Ratings for the creditworthiness of securities are often qualitative, rather than quantitative, such as a triple-A (i.e., AAA). Many ratings for products and businesses on the Internet are also qualitative, such as 5-star ratings for something.'
+€fibo_fnd_arr_rt[QuantitativeRatingScore].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_rt[RatingScore]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rt[hasMeasureWithinScale],
+	€owl[onDataRange].€xsd[decimal],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_arr_rt[QuantitativeRatingScore].€rdfs[label].'quantitative rating score'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€skos[definition].'rating score that is a simple numeric value on some scale, such as a credit rating for an individual'
+€fibo_fnd_arr_rt[Rating].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_asmt[Opinion]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rt[rates],
+	€owl[cardinality].'1'~E
+	})
+€fibo_fnd_arr_rt[Rating].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasEffectiveDate],
+	€owl[onClass].€cmns_dt[Date],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€fibo_fnd_arr_rt[Rating].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isIssuedBy],
+	€owl[onClass].€fibo_fnd_arr_rt[RatingIssuer],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_arr_rt[Rating].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isGeneratedBy],
+	€owl[onClass].€fibo_fnd_arr_rt[RatingParty],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_arr_rt[Rating].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[hasDateOfIssuance],
+	€owl[onClass].€cmns_dt[Date],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_arr_rt[Rating].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rt[hasRatingScore],
+	€owl[someValuesFrom].€fibo_fnd_arr_rt[RatingScore]
+	})
+€fibo_fnd_arr_rt[Rating].€rdfs[label].'rating'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€skos[definition].'standing of something at a particular time, indicated by at least one scores with respect to some scale, based on an assessment by some party'
+€fibo_fnd_arr_rt[RatingAgency].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_arr_rt[RatingIssuer], €fibo_fnd_arr_rt[RatingScalePublisher]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].€cmns_org[FormalOrganization]
+	})
+€fibo_fnd_arr_rt[RatingAgency].€rdfs[label].'rating agency'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€skos[definition].'rating issuer that is also a rating scale publisher, frequently but not always an independent rating service'
+€fibo_fnd_arr_rt[RatingAssessmentActivity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_asmt[AssessmentActivity]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isProvidedBy],
+	€owl[someValuesFrom].€fibo_fnd_arr_rt[RatingParty]
+	})
+€fibo_fnd_arr_rt[RatingAssessmentActivity].€rdfs[label].'rating assessment activity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€skos[definition].'assessment activity resulting in a grade or score and potentially a report describing the score and the process used to determine that score'
+€fibo_fnd_arr_rt[RatingAssessmentEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_asmt[AssessmentEvent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_oc[hasOutput],
+	€owl[onClass].€fibo_fnd_arr_rt[RatingReport],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_arr_rt[RatingAssessmentEvent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[onClass].€fibo_fnd_arr_rt[RatingAssessmentActivity],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_arr_rt[RatingAssessmentEvent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_oc[hasOutput],
+	€owl[someValuesFrom].€fibo_fnd_arr_rt[Rating]
+	})
+€fibo_fnd_arr_rt[RatingAssessmentEvent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isProvidedBy],
+	€owl[someValuesFrom].€fibo_fnd_arr_rt[RatingParty]
+	})
+€fibo_fnd_arr_rt[RatingAssessmentEvent].€rdfs[label].'rating assessment event'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€skos[definition].'individual assessment resulting in a grade or score and potentially a report describing the score'
+€fibo_fnd_arr_rt[RatingIssuer].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[issues],
+	€owl[someValuesFrom].€fibo_fnd_arr_rt[Rating]
+	})
+€fibo_fnd_arr_rt[RatingIssuer].€rdfs[label].'rating issuer'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€skos[definition].'party that is responsible for issuing ratings'
+-[-].€cmns_av[explanatoryNote].'A rating issuer is frequently, but not always the rating scale publisher. A rating issuer may delegate responsibility for producing a rating to a rating party.'
+€fibo_fnd_arr_rt[RatingParty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[generates],
+	€owl[someValuesFrom].€fibo_fnd_arr_rt[Rating]
+	})
+€fibo_fnd_arr_rt[RatingParty].€rdfs[label].'rating party'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€skos[definition].'person, organization or group that analyzes some aspect of something and develops a rating'
+€fibo_fnd_arr_rt[RatingReport].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_asmt[AssessmentReport]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rep[reportsOn],
+	€owl[someValuesFrom].€fibo_fnd_arr_rt[Rating]
+	})
+€fibo_fnd_arr_rt[RatingReport].€rdfs[label].'rating report'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€skos[definition].'report describing a set of ratings'
+€fibo_fnd_arr_rt[RatingScale].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[ClassificationScheme]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rt[hasBestMeasure],
+	€owl[maxQualifiedCardinality].'1'~E,
+	€owl[onDataRange].€xsd[decimal]
+	})
+€fibo_fnd_arr_rt[RatingScale].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rt[hasWorstMeasure],
+	€owl[maxQualifiedCardinality].'1'~E,
+	€owl[onDataRange].€xsd[decimal]
+	})
+€fibo_fnd_arr_rt[RatingScale].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isManagedBy],
+	€owl[onClass].€fibo_fnd_arr_rt[RatingScalePublisher],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_arr_rt[RatingScale].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[someValuesFrom].€fibo_fnd_arr_rt[RatingScore]
+	})
+€fibo_fnd_arr_rt[RatingScale].€rdfs[label].'rating scale'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€skos[definition].'system for assigning a value to something according to some scale with respect to quality, a standard, or ranking'
+€fibo_fnd_arr_rt[RatingScalePublisher].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[manages],
+	€owl[someValuesFrom].€fibo_fnd_arr_rt[RatingScale]
+	})
+€fibo_fnd_arr_rt[RatingScalePublisher].€rdfs[label].'rating scale publisher'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€skos[definition].'party responsible for managing one or more rating schemes and potentially publishing ratings based on those schemes'
+-[-].€cmns_av[explanatoryNote].'Rating scale publishers are frequently also rating agencies.'
+€fibo_fnd_arr_rt[RatingScore].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_rt[hasMeasureWithinScale],
+	€owl[maxQualifiedCardinality].'1'~E,
+	€owl[onDataRange].€xsd[decimal]
+	})
+€fibo_fnd_arr_rt[RatingScore].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[onClass].€fibo_fnd_arr_rt[RatingScale],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_arr_rt[RatingScore].€rdfs[label].'rating score'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€skos[definition].'grade, classification, or ranking of for something in accordance with some rating scale'
+-[-].€cmns_av[explanatoryNote].'The meaning and methodology for determining a rating score for the rating of something is determined by a rating issuer. A given rating may apply at some point in time, as a part of a lifecycle or process, or generally. Typically ratings reflect an assessment of a state of affairs at some point in time.'~X
+€fibo_fnd_arr_rt[hasBestMeasure].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has best measure'
+-[-].€rdfs[domain].€fibo_fnd_arr_rt[RatingScale]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€skos[definition]."indicates the 'best' (most desirable) possible value for a rating score's hasMeasureWithinScale property"
+-[-].€cmns_av[explanatoryNote]."Note that hasBestMeasure and hasWorstMeasure may be used together to determine the direction and range of a scale's measure values."
+€fibo_fnd_arr_rt[hasMeasureWithinScale].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has measure within scale'
+-[-].€rdfs[domain].€fibo_fnd_arr_rt[RatingScore]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€skos[definition].'indicates a relative, numeric measure or ordering on a rating scale'
+€fibo_fnd_arr_rt[hasRating].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cls[isClassifiedBy]
+-[-].€rdfs[label].'has rating'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€rdfs[range].€fibo_fnd_arr_rt[Rating]
+-[-].€owl[inverseOf].€fibo_fnd_arr_rt[rates]
+-[-].€skos[definition].'indicates the rating assigned to a thing based on a grade or score according to a particular rating scale'
+€fibo_fnd_arr_rt[hasRatingScore].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cls[isClassifiedBy]
+-[-].€rdfs[label].'has rating score'
+-[-].€rdfs[domain].€fibo_fnd_arr_rt[Rating]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€rdfs[range].€fibo_fnd_arr_rt[RatingScore]
+-[-].€skos[definition].'indicates the grade or score associated with a rating with respect to a particular rating scale'
+€fibo_fnd_arr_rt[hasWorstMeasure].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has worst measure'
+-[-].€rdfs[domain].€fibo_fnd_arr_rt[RatingScale]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€skos[definition]."indicates the 'worst' (least desirable) possible value for a rating score's hasMeasureWithinScale property"
+-[-].€cmns_av[explanatoryNote]."Note that hasBestMeasure and hasWorstMeasure may be used together to determine the direction and range of a scale's measure values."
+€fibo_fnd_arr_rt[producesRatingsFor].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_rel_rel[produces]
+-[-].€rdfs[label].'produces ratings for'
+-[-].€rdfs[domain].€fibo_fnd_arr_rt[RatingParty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€rdfs[range].€fibo_fnd_arr_rt[RatingIssuer]
+-[-].€owl[inverseOf].€fibo_fnd_arr_rt[usesRatingParty]
+-[-].€skos[definition].'issuer for which ratings are produced or posted through'
+€fibo_fnd_arr_rt[rates].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cls[classifies]
+-[-].€rdfs[label].'rates'
+-[-].€rdfs[domain].€fibo_fnd_arr_rt[Rating]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€skos[definition].'indicates the instrument, party or something else to which a rating applies'
+€fibo_fnd_arr_rt[usesRatingParty].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_rel_rel[isProducedBy]
+-[-].€rdfs[label].'uses rating performer'
+-[-].€rdfs[domain].€fibo_fnd_arr_rt[RatingIssuer]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/'~V
+-[-].€rdfs[range].€fibo_fnd_arr_rt[RatingParty]
+-[-].€skos[definition].'rating performer an issuer uses to assess ratings'

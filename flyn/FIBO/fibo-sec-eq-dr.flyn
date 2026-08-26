@@ -1,0 +1,302 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/
+
+$fibo_sec_eq_dr[€_Lie]=Site.Ontology.'fibo-sec-eq-dr'~T
+$fibo_sec_eq_dr[€_Lie]='fibo-sec-eq-dr'~T.Class.{AmericanDepositaryReceipt, AmericanDepositaryReceiptLevel, AmericanDepositaryReceiptLevelScheme, ChineseDepositaryReceipt, DepositaryReceipt, EuropeanDepositaryReceipt, GlobalDepositaryReceipt, HongKongDepositaryReceipt, IndianDepositoryReceipt, JapaneseDepositaryReceipt, LuxembourgDepositaryReceipt, OffshoreDepositaryReceipt, ParticipatoryNote, PrivatelyPlacedDepositaryReceipt, SponsoredDepositaryReceipt, UnsponsoredDepositaryReceipt}
+$fibo_sec_eq_dr[€_Lie]='fibo-sec-eq-dr'~T.Individual.{LevelIAmericanDepositaryReceipt, LevelIIAmericanDepositaryReceipt, LevelIIIAmericanDepositaryReceipt}
+$fibo_sec_eq_dr[€_Lie]='fibo-sec-eq-dr'~T.Property.{hasMultiplier, hasNumberOfDepositaryReceiptsIssued, hasTradedSecurity, hasTradedShare}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+{$id='fibo-be-ge-usj'~T.$type~T.$nom~T, $fibo_be_ge_usj[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='fibo-sec-sec-cls'~T.$type~T.$nom~T, $fibo_sec_sec_cls[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='fibo-be-ge-easj'~T.$type~T.$nom~T, $fibo_be_ge_easj[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-be-ge-euj'~T.$type~T.$nom~T, $fibo_be_ge_euj[€nom]=€id}
+{$id='fibo-be-ge-sasj'~T.$type~T.$nom~T, $fibo_be_ge_sasj[€nom]=€id}
+{$id='fibo-be-ge-weuj'~T.$type~T.$nom~T, $fibo_be_ge_weuj[€nom]=€id}
+{$id='fibo-sec-sec-rst'~T.$type~T.$nom~T, $fibo_sec_sec_rst[€nom]=€id}
+{$id='fibo-sec-sec-usrst'~T.$type~T.$nom~T, $fibo_sec_sec_usrst[€nom]=€id}
+{$id='fibo-sec-dbt-dbti'~T.$type~T.$nom~T, $fibo_sec_dbt_dbti[€nom]=€id}
+{$id='fibo-sec-eq-eq'~T.$type~T.$nom~T, $fibo_sec_eq_eq[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-sec-eq-dr'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].('Depositary Receipts'.Langue.en)
+-.€dcterms[abstract].'Depositary receipts are certificates which represent ownership of some underlying security. They are issued by a bank and give the holder the ability to participate in the returns on an instrument that they may not be able to hold directly.'
+-.€dcterms[license].'http://opensource.org/licenses/MIT'~V
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Debt/DebtInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Equities/EquityInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/NorthAmericanSecurities/USSecuritiesRestrictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/SecuritiesClassification/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/SecuritiesRestrictions/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Equities/DepositaryReceipts/'~V
+-.€skos[changeNote].{"The https://spec.edmcouncil.org/fibo/ontology/Equities/DepositaryReceipts.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts.rdf version of this ontology was modified to add the concept of a Chinese depositary receipt.', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts.rdf version of this ontology was modified to address a deprecated term that was replaced with a new term over 6 months ago (FND-386) and eliminate punning issues (LOAN-169).', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts.rdf version of this ontology was modified to address text formatting hygiene issues.', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts.rdf version of this ontology was modified to expand the definition of a depositary receipt to cover a broader range of securities.', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts.rdf version of this ontology was modified to further refine the definition of a depositary receipt, add participatory notes, and broaden explanatory notes to allow for coverage of Chinese ADRs.'~X, "The https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts.rdf version of this ontology was modified to move the property, 'is conferred on' to the Legal Capacity ontology and to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2013-2024 EDM Council, Inc.', 'Copyright (c) 2013-2024 Object Management Group, Inc.'}
+€fibo_sec_eq_dr[AmericanDepositaryReceipt].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_eq_dr[DepositaryReceipt]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[isLegallyRecordedIn],
+	€owl[hasValue].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+	})
+€fibo_sec_eq_dr[AmericanDepositaryReceipt].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[onClass].€fibo_sec_eq_dr[AmericanDepositaryReceiptLevel],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_sec_eq_dr[AmericanDepositaryReceipt].€rdfs[label].('American depositary receipt'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€skos[definition].("depositary receipt that represents securities of a foreign company and allows that company's securities to trade in the U.S. financial markets".Langue.en)
+-[-].€skos[example].('For example, Accton Technology is traded on the Taiwanese exchange. In order for Accton Technology to be traded in the United States, Citibank, acting as a domestic custodian bank, purchases shares of Accton Technology and creates a security, ISIN US00437R1032, which can be traded on a U.S. exchange, in this case PORTAL. Note that the depositary shares do not have to equal the number of original shares. In the case of Accton Technology, one depositary share is equivalent to two original shares.'~X.Langue.en)
+-[-].€cmns_av[abbreviation].('ADR'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Most ADRs are issued by a domestic custodian bank when the underlying securities are deposited in a foreign depositary bank, usually by a broker who has purchased the securities in the open market local to the foreign company. An ADR can represent a fraction of a share, a single share, or multiple shares of a foreign security. The holder of an ADR has the right to obtain the underlying foreign security that the ADR represents, but investors usually find it more convenient to own the ADR. The price of an ADR generally tracks the price of the foreign security in its home market, adjusted for the ratio of ADRs to foreign company shares. In the case of companies domiciled in the United Kingdom, creation of ADRs attracts a 1.5 percent creation fee; this creation fee is different than stamp duty reserve tax charge by the UK government. Depositary banks have various responsibilities to ADR holders and to the issuing foreign company the ADR represents.'~X.Langue.en)
+€fibo_sec_eq_dr[AmericanDepositaryReceiptLevel].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_cls[FinancialInstrumentClassifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_sec_eq_dr[AmericanDepositaryReceipt]
+	})
+€fibo_sec_eq_dr[AmericanDepositaryReceiptLevel].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[someValuesFrom].€fibo_sec_eq_dr[AmericanDepositaryReceiptLevelScheme]
+	})
+€fibo_sec_eq_dr[AmericanDepositaryReceiptLevel].€rdfs[label].('American depositary receipt level'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€skos[definition].('classifier for American depositary receipts that categorizes ADRs into levels based on the extent to which the foreign company has access to the U.S. market'.Langue.en)
+-[-].€cmns_av[abbreviation].('ADR level'.Langue.en)
+€fibo_sec_eq_dr[AmericanDepositaryReceiptLevelScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_cls[FinancialInstrumentClassificationScheme]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[someValuesFrom].€fibo_sec_eq_dr[AmericanDepositaryReceiptLevel]
+	})
+€fibo_sec_eq_dr[AmericanDepositaryReceiptLevelScheme].€rdfs[label].('American depositary receipt level scheme'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€skos[definition].('classifier for American depositary receipts that categorizes ADRs into levels based on the extent to which the foreign company has access to the U.S. market'.Langue.en)
+-[-].€cmns_av[abbreviation].('ADR level'.Langue.en)
+€fibo_sec_eq_dr[ChineseDepositaryReceipt].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_eq_dr[GlobalDepositaryReceipt]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[isLegallyRecordedIn],
+	€owl[hasValue].€fibo_be_ge_easj[JurisdictionOfTheRepublicOfChina]
+	})
+€fibo_sec_eq_dr[ChineseDepositaryReceipt].€rdfs[label].('Chinese depositary receipt'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€skos[definition].('global depositary receipt that represents ownership in the securities of a non-Chinese company that trades on a public exchange in China'.Langue.en)
+-[-].€cmns_av[abbreviation].('CDR'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('It refers to shares in non-Chinese companies that trade in China the same way that American depositary receipts (ADRs) allow non-U.S. company shares to trade on American exchanges.'.Langue.en)
+€fibo_sec_eq_dr[DepositaryReceipt].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[Security]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_eq_dr[hasMultiplier],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€xsd[decimal]
+	})
+€fibo_sec_eq_dr[DepositaryReceipt].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_eq_dr[hasTradedSecurity],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[Security]
+	})
+€fibo_sec_eq_dr[DepositaryReceipt].€rdfs[label].('depositary receipt'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€skos[definition].('negotiable financial instrument issued by a trust company, security depositary, or bank that is evidence of the deposit of publicly traded securities and that facilitates the ownership of securities traded in other jurisdictions'.Langue.en)
+-[-].€cmns_av[abbreviation].('DR'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Depositary receipts are widely used in order to allow the trading of securities in jurisdictions other than
+the one where the original securities were issued, such as in a local market. Depositary receipts facilitate buying securities in foreign companies, because the securities do not have to leave the home country. They enable domestic investors to buy securities of foreign companies without the accompanying risks or inconveniences of cross-border and cross-currency transactions.'~X.Langue.en)
+-[-].€cmns_av[synonym].('depositary receipt'.Langue.en)
+€fibo_sec_eq_dr[EuropeanDepositaryReceipt].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_eq_dr[GlobalDepositaryReceipt]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[isLegallyRecordedIn],
+	€owl[hasValue].€fibo_be_ge_euj[EuropeanUnionJurisdiction]
+	})
+€fibo_sec_eq_dr[EuropeanDepositaryReceipt].€rdfs[label].('European depositary receipt'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€skos[definition].('global depositary receipt that represents ownership in the securities of a non-European company that trades in European financial markets'.Langue.en)
+-[-].€cmns_av[abbreviation].('EDR'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("A European depositary receipt is a European equivalent of the original American depositary receipt (ADR). The EDR is issued by a bank in Europe representing securities traded on an exchange outside of the bank's home country.".Langue.en)
+€fibo_sec_eq_dr[GlobalDepositaryReceipt].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_eq_dr[DepositaryReceipt]
+-[-].€rdfs[label].('global depositary receipt'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€skos[definition].('depositary receipt where a certificate issued by a depositary bank, which purchases securities of foreign companies, creates a security on a local exchange backed by those securities'.Langue.en)
+-[-].€cmns_av[abbreviation].('GDR'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Global depositary receipts are the global equivalent of the original American depositary receipts (ADR) on which they are based. GDRs represent ownership of an underlying number of securities of a foreign company and are commonly used to invest in companies from developing or emerging markets by investors in developed markets.'~X.Langue.en)
+-[-].€cmns_av[synonym].('international depositary receipt'.Langue.en)
+€fibo_sec_eq_dr[HongKongDepositaryReceipt].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_eq_dr[GlobalDepositaryReceipt]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[isLegallyRecordedIn],
+	€owl[hasValue].€fibo_be_ge_easj[JurisdictionOfHongKong]
+	})
+€fibo_sec_eq_dr[HongKongDepositaryReceipt].€rdfs[label].('Hong Kong depositary receipt'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€skos[definition].('global depositary receipt that represents the purchase, or ownership, of foreign assets which are deposited in a depositary bank in Hong Kong'.Langue.en)
+-[-].€cmns_av[abbreviation].('HKDR'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('A Hong Kong Depositary Receipt (HDR) is a negotiable instrument issued by a depositary bank that evidences ownership of securities in a corporation organized outside Hong Kong. HDRs trade on the Hong Kong Stock Exchange (HKEx), thus enabling foreign issuers to tap the Hong Kong market and local investors to efficiently invest in quality international companies.'~X.Langue.en)
+€fibo_sec_eq_dr[IndianDepositoryReceipt].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_eq_dr[GlobalDepositaryReceipt]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[isLegallyRecordedIn],
+	€owl[hasValue].€fibo_be_ge_sasj[JurisdictionOfIndia]
+	})
+€fibo_sec_eq_dr[IndianDepositoryReceipt].€rdfs[label].('Indian depositary receipt'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€rdfs[seeAlso].'https://en.wikipedia.org/wiki/Indian_Depository_Receipt'~V
+-[-].€skos[definition].('global depositary receipt that represents the purchase, or ownership, of foreign assets which are deposited in a Indian account managed by the Domestic Depository in India'.Langue.en)
+-[-].€cmns_av[abbreviation].('IDR'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('An Indian Depository Receipt (IDR) is an instrument denominated in Indian Rupees in the form of a depositary receipt created by a Domestic Depository (custodian of securities registered with the Securities and Exchange Board of India) against the underlying securities of issuing company to enable foreign companies to raise funds from the Indian securities Markets.'~X.Langue.en)
+€fibo_sec_eq_dr[JapaneseDepositaryReceipt].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_eq_dr[GlobalDepositaryReceipt]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[isLegallyRecordedIn],
+	€owl[hasValue].€fibo_be_ge_easj[JurisdictionOfJapan]
+	})
+€fibo_sec_eq_dr[JapaneseDepositaryReceipt].€rdfs[label].('Japanese depositary receipt'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€skos[definition].('global depositary receipt that represents the purchase, or ownership, of foreign assets which are deposited in a trust bank in Japan'.Langue.en)
+-[-].€cmns_av[abbreviation].('JDR'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('A Japanese Depositary Receipt (JDR) is an instrument issued by a trust bank in Japan that evidences ownership of securities in a corporation organized outside Japan. JDRs trade on the Tokyo Stock Exchange (TSE) in yen, and in accordance with Japanese market conventions, enabling foreign issuers to tap the Japanese capital market and local investors to efficiently invest in quality international companies.'~X.Langue.en)
+€fibo_sec_eq_dr[LevelIAmericanDepositaryReceipt].€rdf[type].{€owl[NamedIndividual], €fibo_sec_eq_dr[AmericanDepositaryReceiptLevel]}
+-[-].€rdfs[label].('Level I American depositary receipt'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€skos[definition].('American Depositary Receipt level indicating that the ADR can only be traded over-the-counter in the U.S.'.Langue.en)
+-[-].€cmns_av[abbreviation].('Level I ADR'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('This level can apply to sponsored and unsponsored ADRs. However, this is the only level available for unsponsored ADRs. A Level I ADR is easier to set up for foreign companies since it does not require the same disclosures or the need to abide by generally accepted accounting principles (GAAP). There is some degree of risk with Level I ADRs given their relative lack of transparency.'~X.Langue.en)
+€fibo_sec_eq_dr[LevelIIAmericanDepositaryReceipt].€rdf[type].{€owl[NamedIndividual], €fibo_sec_eq_dr[AmericanDepositaryReceiptLevel]}
+-[-].€rdfs[label].('Level II American depositary receipt'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€skos[definition].('American Depositary Receipt level that is sponsored and can be listed on an exchange'.Langue.en)
+-[-].€cmns_av[abbreviation].('Level II ADR'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('This level is visible to a wider market and requires the company to comply with the SEC regulatory rules. However, they cannot be used to raise capital.'.Langue.en)
+€fibo_sec_eq_dr[LevelIIIAmericanDepositaryReceipt].€rdf[type].{€owl[NamedIndividual], €fibo_sec_eq_dr[AmericanDepositaryReceiptLevel]}
+-[-].€rdfs[label].('Level III American depositary receipt'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€skos[definition].('American Depositary Receipt level that can be listed on an exchange and permit companies to issue shares to raise capital for the foreign issuer, but require the highest level of compliance and disclosure'.Langue.en)
+-[-].€cmns_av[abbreviation].('Level III ADR'.Langue.en)
+€fibo_sec_eq_dr[LuxembourgDepositaryReceipt].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_eq_dr[GlobalDepositaryReceipt]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[isLegallyRecordedIn],
+	€owl[hasValue].€fibo_be_ge_weuj[JurisdictionOfLuxembourg]
+	})
+€fibo_sec_eq_dr[LuxembourgDepositaryReceipt].€rdfs[label].('Luxembourg depositary receipt'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€skos[definition].('global depositary receipt that represents the purchase, or ownership, of foreign assets which are deposited in a Luxembourg-based account'.Langue.en)
+-[-].€cmns_av[abbreviation].('LDR'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('A Luxembourg Depositary Receipt (LDR) is a certificate which represents the purchase, or ownership, of foreign assets which are deposited in a Luxembourg-based account. An LDR functions in much the same way as a global depositary receipt (GDR). LDRs may represent ownership of either an underlying number of shares or a notional amount of bonds.'~X.Langue.en)
+€fibo_sec_eq_dr[OffshoreDepositaryReceipt].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_eq_dr[SponsoredDepositaryReceipt]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_sec_rst[hasRestriction],
+	€owl[hasValue].€fibo_sec_sec_usrst[RegulationS]
+	})
+€fibo_sec_eq_dr[OffshoreDepositaryReceipt].€rdfs[label].('offshore depositary receipt'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€skos[definition].('depositary receipt issued under SEC Regulation S'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("This regulation means that the securities are not, and will not be registered with any U.S. securities regulation authority. Regulation S shares cannot be held or traded by any 'U.S. person' as defined by SEC Regulation S rules. The shares are registered and issued to offshore, non-U.S. residents."~X.Langue.en)
+€fibo_sec_eq_dr[ParticipatoryNote].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_sec_dbt_dbti[TradableDebtInstrument], €fibo_sec_eq_dr[DepositaryReceipt]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_eq_dr[hasTradedSecurity],
+	€owl[someValuesFrom].€fibo_sec_dbt_dbti[TradableDebtInstrument]
+	})
+€fibo_sec_eq_dr[ParticipatoryNote].€rdfs[label].('participatory note'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€skos[definition].('tradable debt instrument that facilitates the ownership of securities traded in other jurisdictions'.Langue.en)
+-[-].€skos[example].('Participation notes are required by investors or hedge funds to invest in Indian securities without having to register with the Securities and Exchange Board of India (SEBI). P-Notes are among the group of investments considered to be Offshore Derivative Investments (ODIs) in Indian markets.'~X.Langue.en)
+-[-].€cmns_av[abbreviation].{('P-Note'.Langue.en), ('PN'.Langue.en)}
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+-[-].€cmns_av[explanatoryNote].{('Depository receipts are widely used in order to allow the trading of debt instruments in
+jurisdictions other than the one where the original debt instruments were issued'~X.Langue.en), ('Typically P-Notes are SPVs that are created to allow participation from outside that market. The SPV purchases a security on shore and issues a note that represents that security to offshore investors. They are similar to an ADR but always a debt security.'.Langue.en)}
+-[-].€cmns_av[synonym].('participation note'.Langue.en)
+€fibo_sec_eq_dr[PrivatelyPlacedDepositaryReceipt].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_eq_dr[SponsoredDepositaryReceipt]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_sec_rst[hasRestriction],
+	€owl[hasValue].€fibo_sec_sec_usrst[Rule144A]
+	})
+€fibo_sec_eq_dr[PrivatelyPlacedDepositaryReceipt].€rdfs[label].('privately placed depositary receipt'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€skos[definition].('depositary receipt that represents shares in a private placement under the SEC Rule 144-A'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Some foreign companies will set up an ADR program under SEC Rule 144-A. This provision makes the issuance of shares a private placement. Shares of companies registered under Rule 144-A are restricted stock and may only be issued to or traded by qualified institutional buyers (QIBs). U.S. public shareholders are generally not permitted to invest in these ADR programs, and most are held exclusively through the Depository Trust & Clearing Corporation, so there is often very little information on these companies.'~X.Langue.en)
+€fibo_sec_eq_dr[SponsoredDepositaryReceipt].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_eq_dr[AmericanDepositaryReceipt]
+-[-].€rdfs[label].('sponsored depositary receipt'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€skos[definition].('depositary receipt that is issued in collaboration with the foreign company enabling them to tap into international capital markets directly'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Although a sponsored ADR would be listed in the United States, the issuing company still has its revenue and profit denominated in its home currency.'.Langue.en)
+€fibo_sec_eq_dr[UnsponsoredDepositaryReceipt].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_eq_dr[AmericanDepositaryReceipt]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[hasValue].€fibo_sec_eq_dr[LevelIAmericanDepositaryReceipt]
+	})
+€fibo_sec_eq_dr[UnsponsoredDepositaryReceipt].€rdfs[label].('unsponsored depositary receipt'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€owl[disjointWith].€fibo_sec_eq_dr[SponsoredDepositaryReceipt]
+-[-].€skos[definition].("depositary receipt that is established without the company's cooperation".Langue.en)
+-[-].€cmns_av[explanatoryNote].("For an unsponsored ADR, a depositary entity can issue certificates when there's heavy demand from investors for ownership in a specific company from abroad. The issuing entity is normally a broker-dealer that owns common stock in the company. Because they're issued without the consent or cooperation of the foreign company, unsponsored ADRs generally trade over-the-counter (OTC)—rather than on a stock exchange. Also, shareholder benefits and voting rights may not be extended to the holders of these particular securities. Many large global corporations use unsponsored ADRs to attract American capital. For example, American investors can invest in Royal Mail PLC, a postal and delivery service company from the United Kingdom that was founded by Henry VIII. The company's unsponsored ADR trades OTC under the ticker symbol ROYMY."~X.Langue.en)
+€fibo_sec_eq_dr[hasMultiplier].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].('has multiplier'.Langue.en)
+-[-].€rdfs[domain].€fibo_sec_eq_dr[DepositaryReceipt]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€skos[definition].('indicates the number of underlying shares (whether multiple or fractional) represented by a single depositary receipt'.Langue.en)
+€fibo_sec_eq_dr[hasNumberOfDepositaryReceiptsIssued].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].('has number of depositary receipts issued'.Langue.en)
+-[-].€rdfs[domain].€fibo_sec_eq_dr[DepositaryReceipt]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€rdfs[range].€xsd[positiveInteger]
+-[-].€skos[definition].('indicates the number of receipts issued to the general public'.Langue.en)
+€fibo_sec_eq_dr[hasTradedSecurity].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dsg[denotes]
+-[-].€rdfs[label].('has traded security'.Langue.en)
+-[-].€rdfs[domain].€fibo_sec_eq_dr[DepositaryReceipt]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€rdfs[range].€fibo_fbc_fi_fi[Security]
+-[-].€skos[definition].('links a depositary receipt to the instrument that it represents'.Langue.en)
+€fibo_sec_eq_dr[hasTradedShare].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_sec_eq_dr[hasTradedSecurity]
+-[-].€rdfs[label].('has traded share'.Langue.en)
+-[-].€rdfs[domain].€fibo_sec_eq_dr[DepositaryReceipt]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/'~V
+-[-].€rdfs[range].€fibo_sec_eq_eq[Share]
+-[-].€skos[definition].('links a depositary receipt to the instrument (equity or exchange-traded fund) that it represents'.Langue.en)

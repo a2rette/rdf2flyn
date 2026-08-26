@@ -1,0 +1,165 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/
+
+$fibo_be_le_fbo[€_Lie]=Site.Ontology.'fibo-be-le-fbo'~T
+$fibo_be_le_fbo[€_Lie]='fibo-be-le-fbo'~T.Class.{Branch, Division, JointVenture, NonGovernmentalOrganization, NotForProfitOrganization, OrganizationCoveringAgreement, ValueAddedTaxIdentificationNumber}
+$fibo_be_le_fbo[€_Lie]='fibo-be-le-fbo'~T.Property.{hasEquity, hasHeadquartersAddress, hasOperatingAddress, hasRegisteredAddress}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-fnd-gao-obj'~T.$type~T.$nom~T, $fibo_fnd_gao_obj[€nom]=€id}
+{$id='fibo-be-le-lp'~T.$type~T.$nom~T, $fibo_be_le_lp[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='fibo-fnd-pty-pty'~T.$type~T.$nom~T, $fibo_fnd_pty_pty[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='fibo-fnd-oac-own'~T.$type~T.$nom~T, $fibo_fnd_oac_own[€nom]=€id}
+{$id='fibo-fnd-plc-adr'~T.$type~T.$nom~T, $fibo_fnd_plc_adr[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='fibo-fnd-aap-ppl'~T.$type~T.$nom~T, $fibo_fnd_aap_ppl[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='fibo-fnd-arr-cls'~T.$type~T.$nom~T, $fibo_fnd_arr_cls[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-le-fbo'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Formal Business Organizations Ontology'
+-.€dcterms[abstract].'This ontology defines formal business organizations and related concepts. The ontology covers parts of organizations, membership, classification, address relations and other properties which are applicable to formal business organizations generally. The concept of a formal business organization forms the basis for articulation of types of organization, both incorporated and non-incorporated, in other FIBO-BE ontologies.'~X
+-.€dcterms[license]."Copyright (c) 2013-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2013-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/LegalPersons/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/AgentsAndPeople/People/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/ClassificationSchemes/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/GoalsAndObjectives/Objectives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Ownership/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Parties/Parties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/Addresses/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/FormalBusinessOrganizations/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations.rdf version of the ontology was modified to loosen various constraints to better reflect use case requirements (SEC-205).', 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations.rdf version of the ontology was modified to reflect migration of concepts from accounting equity to ownership in FND (FND-409).', 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', "The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations.rdf version of this ontology was modified as a part of a simplification strategy for the organizational class hierarchy.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations.rdf version of this ontology was modified per the FIBO 2.0 RFC to address minor bug fixes.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations.rdf version of this ontology was modified per the issue resolutions identified in the FIBO BE 1.0 FTF report.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations.rdf version of this ontology was modified to reflect the move of hasObjective to FND to enable higher level reuse.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations.rdf version of this ontology was revised to address text formatting hygiene issues.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations.rdf version of this ontology was revised to eliminate deprecated elements.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations.rdf version of this ontology was revised to eliminate duplication of concepts in LCC, simplify addresses, and correct the parent class of OrganizationSubUnit.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations.rdf version of this ontology was revised to eliminate the redundant hasSignatory property.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations.rdf version of this ontology was revised to eliminate unnecessary references, some of which include wrong datatypes.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations.rdf version of this ontology was revised to extend the concept of a tax identifier, add a value-added tax identifier, and clean up definitions that were circular or ambiguous.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations.rdf version of this ontology was revised to move certain fundamental concepts, such as organizational sub-unit, to FND.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations.rdf version of this ontology was revised to replace hasDefinition with isDefinedIn to clarify intent.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2013-2025 Object Management Group, Inc.', 'Copyright (c) 2013-2026 EDM Association dba EDM Council, Inc.'}
+€fibo_be_le_fbo[Branch].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_org[OrganizationalSubUnit]
+-[-].€rdfs[label].'branch'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/'~V
+-[-].€skos[definition].'part of a larger organization that might not be co-located with it'
+€fibo_be_le_fbo[Division].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_org[OrganizationalSubUnit]
+-[-].€rdfs[label].'division'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/'~V
+-[-].€skos[definition].'part of an organization, such as a line of business, that may have separate accounting and reporting requirements'
+€fibo_be_le_fbo[JointVenture].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_org[LegalEntity]
+-[-].€rdfs[label].'joint venture'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/'~V
+-[-].€skos[definition].'legal entity that is formed between parties that pool their resources for the purpose of accomplishing a specific task but otherwise retain their distinct identities'
+-[-].€cmns_av[explanatoryNote]."In a joint venture, each of the participants is responsible for profits, losses, and costs associated with it. However, the venture is its own entity, separate from the participants' other business interests."
+€fibo_be_le_fbo[NonGovernmentalOrganization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_le_fbo[NotForProfitOrganization]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_gao_obj[hasObjective],
+	€owl[onClass].€fibo_be_le_lp[PublicPurpose],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_be_le_fbo[NonGovernmentalOrganization].€rdfs[label].'non-governmental organization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/'~V
+-[-].€skos[definition].'not-for-profit organization that functions independently of government'
+-[-].€cmns_av[abbreviation].'NGO'
+-[-].€cmns_av[explanatoryNote].{'NGOs, sometimes called civil societies, are organized on community, national and international levels to serve specific social or political purposes, and are cooperative, rather than commercial, in nature.', 'Some NGOs avoid formal funding altogether and are run primarily by volunteers. NGOs are highly diverse groups of organizations engaged in a wide range of activities, and take different forms in different parts of the world. Some may have charitable status, while others may be registered for tax exemption based on recognition of social purposes. Others may be fronts for political, religious, or other interests.'~X}
+€fibo_be_le_fbo[NotForProfitOrganization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_org[FormalOrganization]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_gao_obj[hasObjective],
+	€owl[onClass].€fibo_be_le_lp[NotForProfitObjective],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_be_le_fbo[NotForProfitOrganization].€rdfs[label].'not for profit organization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/'~V
+-[-].€skos[definition]."organization that uses its surplus revenues to further achieve its purpose rather than distributing its surplus income to the organization's owners (directors, investors, and equivalents) as profit / dividends"
+-[-].€cmns_av[explanatoryNote].{'In the US, a nonprofit organization is an association that explicitly is not required to pay taxes on its income. Such organizations are qualified for this exemption due to their socially desirable objective (e.g. hospitals, charitable organizations, etc., or because they meet some set of requirements as determined by the US Internal Revenue Service.'~X, "The nonprofit landscape is highly varied, although many people have come to associate NPOs with charitable organizations. Although charities do comprise an often high profile or visible aspect of the sector, there are many other types of nonprofits. Overall, they tend to be either member-serving or community-serving. Member-serving organizations include mutual societies, cooperatives, trade unions, credit unions, industry associations, sports clubs, retired serviceman's clubs and other organizations that benefit a particular group of people - the members of the organization. Typically, community-serving organizations are focused on providing services to the community in general, either globally or locally: organizations delivering human services programs or projects, aid and development programs, medical research, education and health services, and so on."~X}
+-[-].€cmns_av[synonym].'non-profit organization'
+€fibo_be_le_fbo[OrganizationCoveringAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[WrittenContract]
+-[-].€rdfs[label].'organization covering agreement'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/'~V
+-[-].€skos[definition].'contract between the principals in a formal organization that specifies the relationship between the principals, and between the principals and the entity'
+-[-].€cmns_av[explanatoryNote].'Also covers the aims and purposes of the Entity.'
+€fibo_be_le_fbo[ValueAddedTaxIdentificationNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_pty_pty[TaxIdentifier], €cmns_org[OrganizationIdentifier]}
+-[-].€rdfs[label].'value-added tax identification number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/'~V
+-[-].€skos[definition].'tax identifier that identifies a taxable person (business) or non-taxable legal entity for a consumption tax that is assessed incrementally, levied on the price of a product or service at each stage of production, distribution, and sale to the end consumer'
+-[-].€cmns_av[abbreviation].'VATIN'
+-[-].€cmns_av[adaptedFrom].'https://ec.europa.eu/taxation_customs/business/vat/eu-vat-rules-topic/vat-identification-numbers_en'~V
+-[-].€cmns_av[explanatoryNote].'If the ultimate consumer is a business that collects and pays to the government VAT on its products or services, it can reclaim the tax paid. Not all localities require VAT to be charged, and exports are often exempt. VAT is usually implemented as a destination-based tax, where the tax rate is based on the location of the consumer and applied to the sales price.'~X
+-[-].€cmns_av[synonym].{'VAT identification number', 'VAT registration number'}
+€fibo_be_le_fbo[hasEquity].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[hasExpression]
+-[-].€rdfs[label].'has equity'
+-[-].€rdfs[domain].€cmns_org[LegalEntity]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/'~V
+-[-].€rdfs[range].€fibo_fnd_oac_own[OwnersEquity]
+-[-].€skos[definition]."indicates owners' equity associated with the entity"
+€fibo_be_le_fbo[hasHeadquartersAddress].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_be_le_fbo[hasOperatingAddress]
+-[-].€rdfs[label].'has headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/'~V
+-[-].€rdfs[range].€fibo_fnd_plc_adr[PhysicalAddress]
+-[-].€skos[definition].'indicates the main address at which communications may be delivered for the organization'
+-[-].€cmns_av[adaptedFrom].'https://www.gleif.org/en/about-lei/common-data-file-format/lei-cdf-format/lei-cdf-format-version-2-1'~V
+€fibo_be_le_fbo[hasOperatingAddress].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_plc_adr[hasAddress]
+-[-].€rdfs[label].'has operating address'
+-[-].€rdfs[domain].€cmns_org[Organization]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/'~V
+-[-].€rdfs[range].€fibo_fnd_plc_adr[PhysicalAddress]
+-[-].€skos[definition].'indicates an address at which an organization carries out operations'
+€fibo_be_le_fbo[hasRegisteredAddress].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_plc_adr[hasAddress]
+-[-].€rdfs[label].'has registered address'
+-[-].€rdfs[domain].€cmns_pts[Party]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/'~V
+-[-].€rdfs[range].€fibo_fnd_plc_adr[ConventionalStreetAddress]
+-[-].€skos[definition].'identifies an address that is officially recorded with some government authority and at which legal papers may be served'
+€fibo_fnd_pty_pty[TaxIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€cmns_org[OrganizationIdentifier], €fibo_fnd_aap_ppl[NationalIdentificationNumber]}
+	})
+€cmns_org[LegalEntity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[isGovernedBy],
+	€owl[onClass].€fibo_be_le_fbo[OrganizationCoveringAgreement],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_org[LegalEntity].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[onClass].€fibo_fnd_arr_cls[IndustrySectorClassifier],
+	€owl[minQualifiedCardinality].'0'~E
+	})

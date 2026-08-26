@@ -1,0 +1,202 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/
+
+$fibo_be_ge_ukj[€_Lie]=Site.Ontology.'fibo-be-ge-ukj'~T
+$fibo_be_ge_ukj[€_Lie]='fibo-be-ge-ukj'~T.Individual.{EnglandAndWalesJurisdiction, GovernmentOfGuernsey, GovernmentOfJersey, GovernmentOfScotland, GovernmentOfTheIsleOfMan, GovernmentOfTheUnitedKingdom, GuernseyEntity, IsleOfManEntity, JerseyEntity, JurisdictionOfGuernsey, JurisdictionOfJersey, JurisdictionOfTheIsleOfMan, NationalAssemblyForWales, NorthernIrelandAssembly, NorthernIrelandEntity, NorthernIrelandJurisdiction, ScotlandEntity, ScotlandJurisdiction, UnitedKingdomEntity, UnitedKingdomJurisdiction, WelshEntity}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='lcc-3166-2-gb'~T.$type~T.$nom~T, $lcc_3166_2_gb[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-ge-ukj'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Government Entities and Jurisdictions for the United Kingdom of Great Britain and Northern Ireland Ontology'
+-.€dcterms[abstract].'This ontology provides government entities and jurisdictions for the United Kingdom of Great Britain and Northern Ireland use in other FIBO ontologies.'
+-.€dcterms[license]."Copyright (c) 2020-2025 EDM Council, Inc.
+Copyright (c) 2020-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V, 'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-GB/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-.€skos[changeNote].{'The http://www.omg.org/spec/EDMC-FIBO/BE/20200201/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to add devolved government entities for Scotland, Wales, and Northern Ireland.', "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to include separate references to England and Wales in reach of the EnglandAndWalesJurisdiction.'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 EDM Council, Inc.', 'Copyright (c) 2020-2025 Object Management Group, Inc.'}
+€fibo_be_ge_ukj[EnglandAndWalesJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'England and Wales jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'https://en.wikipedia.org/wiki/Courts_of_England_and_Wales'~V, 'https://law.gov.wales/'~V}
+-[-].€skos[definition].'jurisdiction of the Courts of England and Wales'
+-[-].€cmns_rga[hasReach].{€lcc_3166_2_gb['GB-ENG-Subdivision'~T], €lcc_3166_2_gb['GB-WLS-Subdivision'~T]}
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_ukj[NationalAssemblyForWales]
+€fibo_be_ge_ukj[GovernmentOfGuernsey].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].{("Gouvèrnément d'Guernési".Langue.fr), ('Government of Guernsey'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.gov.gg/'~V
+-[-].€skos[definition].'parliamentary representative democracy that is the central government of the Bailiwick of Guernsey, a self-governing dependency of the United Kingdom and one of the British Channel Islands off the coast of Normandy'
+-[-].€cmns_rga[governs].€lcc_3166_1[Guernsey]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_ukj[JurisdictionOfGuernsey]
+€fibo_be_ge_ukj[GovernmentOfJersey].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].{("Gouvèrnément d'Jèrri".Langue.fr), ('Government of Jersey'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.gov.je/Pages/default.aspx'~V
+-[-].€skos[definition].'central government of the Bailiwick of Jersey, a self-governing dependency of the United Kingdom that is the largest of the Channel Islands between England and France'
+-[-].€cmns_rga[governs].€lcc_3166_1[Jersey]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_ukj[JurisdictionOfJersey]
+€fibo_be_ge_ukj[GovernmentOfScotland].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[DevolvedGovernment], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].{('Government of Scotland'.Langue.en), ('Riaghaltas na h-Alba'.Langue.gd)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'https://en.wikipedia.org/wiki/Scottish_Government'~V, 'https://www.gov.scot/'~V, 'https://www.parliament.scot/index.aspx'~V}
+-[-].€skos[definition].'devolved government of Scotland'
+-[-].€cmns_av[synonym].'Scottish government'
+-[-].€cmns_rga[governs].€lcc_3166_2_gb[Scotland]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_ukj[ScotlandJurisdiction]
+€fibo_be_ge_ukj[GovernmentOfTheIsleOfMan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].('Government of the Isle of Man'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.gov.im/'~V
+-[-].€skos[definition].'central government of the Isle of Man, a self-governing British Crown dependency in the Irish Sea between England and Ireland'
+-[-].€cmns_av[synonym].'Manx Government'
+-[-].€cmns_rga[governs].€lcc_3166_1[IsleOfMan]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_ukj[JurisdictionOfTheIsleOfMan]
+€fibo_be_ge_ukj[GovernmentOfTheUnitedKingdom].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].'Government of the United Kingdom'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://www.parliament.uk/about/how/role/parliament-government/'~V, 'https://en.wikipedia.org/wiki/Government_of_the_United_Kingdom'~V, 'https://www.gov.uk/'~V}
+-[-].€skos[definition].'constitutional monarchy that is the government of the United Kingdom of Great Britain and Northern Ireland, including the monarch, who is the head of state and sovereign, prime minister, who is the head of government, and cabinet, parliament (House of Lords and House of Commons), and other agencies and institutions that comprise the government'~X
+-[-].€cmns_av[synonym].'British government'
+-[-].€cmns_rga[governs].€lcc_3166_1[UnitedKingdomOfGreatBritainAndNorthernIreland]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_ukj[UnitedKingdomJurisdiction]
+€fibo_be_ge_ukj[GuernseyEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'Guernsey entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'regional sovereignty and polity that is the Bailiwick of Guernsey'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[Guernsey]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_ukj[GovernmentOfGuernsey]
+€fibo_be_ge_ukj[IsleOfManEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'Isle of Man entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'regional sovereignty and polity that is the Isle of Man'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[IsleOfMan]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_ukj[GovernmentOfTheIsleOfMan]
+-[-].€cmns_av[synonym].'Manx entity'
+€fibo_be_ge_ukj[JerseyEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'Jersey entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'regional sovereignty and polity that is the Bailiwick of Jersey'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[Jersey]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_ukj[GovernmentOfJersey]
+€fibo_be_ge_ukj[JurisdictionOfGuernsey].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Guernsey'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://en.wikipedia.org/wiki/Guernsey#Politics'~V
+-[-].€skos[definition].'jurisdiction of the bailiwick judiciary of Guernsey, headed by its Bailiff, which is derived from a combination of Norman Customary Law and principles taken from English common law and Equity, as well as from statute law enacted by the competent legislature(s)'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Guernsey]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_ukj[GovernmentOfGuernsey]
+€fibo_be_ge_ukj[JurisdictionOfJersey].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Jersey'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://en.wikipedia.org/wiki/Law_of_Jersey#Judiciary'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Jersey, headed by is the Bailiff, who as well as performing the judicial functions of a chief justice is also the President (presiding officer) of the States of Jersey and has certain civic, ceremonial and executive functions'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Jersey]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_ukj[GovernmentOfJersey]
+€fibo_be_ge_ukj[JurisdictionOfTheIsleOfMan].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Isle of Man'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://en.wikipedia.org/wiki/Judiciary_of_the_Isle_of_Man'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of the Isle of Man, including the High Court of Justice of the Isle of Man, consisting of a Civil Division and an appeal division, called the Staff of Government Division'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[IsleOfMan]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_ukj[GovernmentOfTheIsleOfMan]
+€fibo_be_ge_ukj[NationalAssemblyForWales].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[DevolvedGovernment], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].{('Cynulliad Cenedlaethol Cymru'.Langue.cy), ('National Assembly for Wales'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://www.assembly.wales/en/Pages/Home.aspx'~V, 'https://en.wikipedia.org/wiki/National_Assembly_for_Wales'~V, 'https://law.gov.wales/constitution-government/devolution/'~V}
+-[-].€skos[definition].'devolved government of Wales'
+-[-].€cmns_av[synonym].{('Senedd'.Langue.cy), ('Welsh Assembly'.Langue.en)}
+-[-].€cmns_rga[governs].€lcc_3166_2_gb[Wales]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_ukj[EnglandAndWalesJurisdiction]
+€fibo_be_ge_ukj[NorthernIrelandAssembly].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[DevolvedGovernment], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].{('Northern Ireland Assembly'.Langue.en), ('Tionól Thuaisceart Éireann'.Langue.ga)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'http://www.niassembly.gov.uk/'~V, 'https://en.wikipedia.org/wiki/Northern_Ireland_Assembly'~V}
+-[-].€skos[definition].'devolved government of Northern Ireland'
+-[-].€cmns_rga[governs].€lcc_3166_2_gb[NorthernIreland]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_ukj[NorthernIrelandJurisdiction]
+€fibo_be_ge_ukj[NorthernIrelandEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].('Northern Ireland entity'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.niassembly.gov.uk/'~V
+-[-].€skos[definition].'regional devolved sovereignty that is Northern Ireland'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_gb[NorthernIreland]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_ukj[NorthernIrelandAssembly]
+€fibo_be_ge_ukj[NorthernIrelandJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'Northern Ireland jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'https://en.wikipedia.org/wiki/Courts_of_Northern_Ireland'~V, 'https://www.justice-ni.gov.uk/topics/courts-and-tribunals'~V}
+-[-].€skos[definition].'jurisdiction of the Courts of Northern Ireland'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_gb[NorthernIreland]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_ukj[NorthernIrelandAssembly]
+€fibo_be_ge_ukj[ScotlandEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].('Scotland entity'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'https://en.wikipedia.org/wiki/Scottish_Government'~V, 'https://www.gov.scot/'~V}
+-[-].€skos[definition].'regional devolved sovereignty that is Scotland'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_gb[Scotland]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_ukj[GovernmentOfScotland]
+€fibo_be_ge_ukj[ScotlandJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'Scotland jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'https://en.wikipedia.org/wiki/Courts_of_Scotland'~V, 'https://www.scotcourts.gov.uk/'~V, 'https://www.scotcourts.gov.uk/the-courts/supreme-courts/about-the-court-of-session'~V, 'https://www.scotcourts.gov.uk/the-courts/supreme-courts/high-court/about-the-high-court/'~V}
+-[-].€skos[definition].'jurisdiction of the Supreme Courts of Scotland'
+-[-].€cmns_rga[hasReach].€lcc_3166_2_gb[Scotland]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_ukj[GovernmentOfScotland]
+€fibo_be_ge_ukj[UnitedKingdomEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'United Kingdom entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'https://en.wikipedia.org/wiki/Government_of_the_United_Kingdom'~V, 'https://www.gov.uk/'~V}
+-[-].€skos[definition].'federated sovereignty and polity that is the United Kingdom of Great Britain and Northern Ireland'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].{€lcc_3166_1[Gibraltar], €lcc_3166_1[UnitedKingdomOfGreatBritainAndNorthernIreland]}
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_ukj[GovernmentOfTheUnitedKingdom]
+€fibo_be_ge_ukj[UnitedKingdomJurisdiction].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'United Kingdom jurisdiction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].{'https://en.wikipedia.org/wiki/Courts_of_the_United_Kingdom'~V, 'https://en.wikipedia.org/wiki/Judiciaries_of_the_United_Kingdom'~V, 'https://www.supremecourt.uk/'~V}
+-[-].€skos[definition].'jurisdiction of the Supreme Court of the United Kingdom, the tribunal system, including the Asylum and Immigration Tribunal and the Special Immigration Appeals Commission, Employment tribunals and the Employment Appeal Tribunal'
+-[-].€skos[scopeNote].'Note that the Courts of the United Kingdom are separated into three separate jurisdictions, the Courts of England and Wales, Courts of Scotland and the Courts of Northern Ireland, as the United Kingdom does not have a single unified judicial system, aside from the courts specifically identified in the definition of this individual.'~X
+-[-].€cmns_rga[hasReach].€lcc_3166_1[UnitedKingdomOfGreatBritainAndNorthernIreland]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_ukj[GovernmentOfTheUnitedKingdom]
+€fibo_be_ge_ukj[WelshEntity].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].('Welsh entity'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.assembly.wales/en/Pages/Home.aspx'~V
+-[-].€skos[definition].'regional devolved sovereignty that is Wales'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_2_gb[Wales]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_ukj[NationalAssemblyForWales]

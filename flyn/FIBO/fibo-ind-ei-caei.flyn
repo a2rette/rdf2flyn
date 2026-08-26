@@ -1,0 +1,170 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators/
+
+$fibo_ind_ei_caei[€_Lie]=Site.Ontology.'fibo-ind-ei-caei'~T
+$fibo_ind_ei_caei[€_Lie]='fibo-ind-ei-caei'~T.Class.{CanadianConsumerPriceIndex, CanadianHouseholdsConsumersUniverse, CanadianProducerPriceIndex, IndustrialProductsSector, NewHousingSector, RawMaterialsSector}
+$fibo_ind_ei_caei[€_Lie]='fibo-ind-ei-caei'~T.Individual.{CanadianStatisticsPublisher, StatisticsCanada}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-ind-ei-ei'~T.$type~T.$nom~T, $fibo_ind_ei_ei[€nom]=€id}
+{$id='fibo-be-fct-pub'~T.$type~T.$nom~T, $fibo_be_fct_pub[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-fnd-arr-cls'~T.$type~T.$nom~T, $fibo_fnd_arr_cls[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='fibo-be-ge-caj'~T.$type~T.$nom~T, $fibo_be_ge_caj[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-ind-ei-caei'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Canadian Economic Indicators Ontology'
+-.€dcterms[abstract].'This ontology provides specific parameters which make up the various types of market economic indicators applicable to the Canadian economy.'
+-.€dcterms[license]."Copyright (c) 2016-2025 EDM Council, Inc.
+		Copyright (c) 2016-2025 Object Management Group, Inc.
+		
+		Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/Publishers/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/NorthAmericanJurisdiction/CAGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/ClassificationSchemes/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/EconomicIndicators/EconomicIndicators/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators.rdf version of this ontology was added to the IND specification per the issue resolutions identified in the FIBO IND 1.0 FTF 3 report.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'~X, "The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators.rdf version of this ontology was revised per the FIBO 2.0 RFC.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators.rdf version of this ontology was revised to correct a datatype on an explanatory note and merge statistical information publisher with economic indicators.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators.rdf version of this ontology was revised to correct out of date links.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators.rdf version of this ontology was revised to eliminate duplication with concepts in LCC and merge countries with locations in FND.', 'The https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators.rdf version of this ontology was revised to reflect the new hasCoverageArea property in FND.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2016-2025 EDM Council, Inc.', 'Copyright (c) 2016-2025 Object Management Group, Inc.'}
+€fibo_ind_ei_caei[CanadianConsumerPriceIndex].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ei_ei[ConsumerPriceIndex]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_fct_pub[hasPublisher],
+	€owl[hasValue].€fibo_ind_ei_caei[CanadianStatisticsPublisher]
+	})
+€fibo_ind_ei_caei[CanadianConsumerPriceIndex].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_fct_pub[isPublishedBy],
+	€owl[hasValue].€fibo_ind_ei_caei[StatisticsCanada]
+	})
+€fibo_ind_ei_caei[CanadianConsumerPriceIndex].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasArgument],
+	€owl[onClass].€fibo_ind_ei_caei[CanadianHouseholdsConsumersUniverse],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_ind_ei_caei[CanadianConsumerPriceIndex].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_ind_ei_caei[CanadianHouseholdsConsumersUniverse]
+	})
+€fibo_ind_ei_caei[CanadianConsumerPriceIndex].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasArgument],
+	€owl[someValuesFrom].€fibo_ind_ei_ei[FixedBasket]
+	})
+€fibo_ind_ei_caei[CanadianConsumerPriceIndex].€rdfs[label].'Canadian consumer price index'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators/'~V
+-[-].€skos[definition].'economic indicator representing a measure of changes over time in the prices of a fixed basket of consumer goods and services that Canadian private households consume'
+-[-].€cmns_av[abbreviation].'CPI'
+-[-].€cmns_av[adaptedFrom].{'http://www.statcan.gc.ca/eng/start'~V, 'https://www.statcan.gc.ca/en/subjects-start/prices_and_price_indexes/consumer_price_indexes'~V}
+€fibo_ind_ei_caei[CanadianHouseholdsConsumersUniverse].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ei_ei[CivilianNonInstitutionalPopulation]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[playsRole],
+		€owl[someValuesFrom].€fibo_ind_ei_ei[UltimateConsumer]
+		})
+	})
+€fibo_ind_ei_caei[CanadianHouseholdsConsumersUniverse].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[someValuesFrom].€fibo_ind_ei_ei[Household]
+	})
+€fibo_ind_ei_caei[CanadianHouseholdsConsumersUniverse].€rdfs[label].'Canadian households consumers universe'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators/'~V
+-[-].€skos[definition].'a statistical universe consisting of all private households in Canada, with the exception of soldiers on military bases, people living on First Nations reserves, institutionalized persons, and households living in the rural areas of the three northern territories'~X
+-[-].€cmns_av[adaptedFrom].'http://www.statcan.gc.ca/pub/62-553-x/62-553-x2015001-eng.pdf'~V
+€fibo_ind_ei_caei[CanadianProducerPriceIndex].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_ei_ei[ProducerPriceIndex]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_fct_pub[hasPublisher],
+	€owl[hasValue].€fibo_ind_ei_caei[CanadianStatisticsPublisher]
+	})
+€fibo_ind_ei_caei[CanadianProducerPriceIndex].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_fct_pub[isPublishedBy],
+	€owl[hasValue].€fibo_ind_ei_caei[StatisticsCanada]
+	})
+€fibo_ind_ei_caei[CanadianProducerPriceIndex].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_ind_ei_caei[IndustrialProductsSector], €fibo_ind_ei_caei[NewHousingSector], €fibo_ind_ei_caei[RawMaterialsSector]}
+		})
+	})
+€fibo_ind_ei_caei[CanadianProducerPriceIndex].€rdfs[label].'Canadian producer price index'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators/'~V
+-[-].€skos[definition].'an economic indicator representing a measure of the change over time in the prices of a fixed-basket of domestic producer goods and services'
+-[-].€cmns_av[adaptedFrom].'http://www23.statcan.gc.ca/imdb-bmdi/pub/indexth-eng.htm'~V
+-[-].€cmns_av[explanatoryNote].'Note that Canada does not produce a high level, cross industry PPI per se. Canadian PPIs are published by industry sector. Three of the most important are captured in the union defined herein, which may be expanded over time to integrate others, as needed.'
+€fibo_ind_ei_caei[CanadianStatisticsPublisher].€rdf[type].{€owl[NamedIndividual], €fibo_ind_ei_ei[StatisticalInformationPublisher]}
+-[-].€rdfs[label].'Canadian statistics publisher'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators/'~V
+-[-].€skos[definition].'individual representing the functional entity that is the primary publisher of statistical information for the Canadian Government'
+-[-].€cmns_av[adaptedFrom].'http://www.statcan.gc.ca/eng/about/mandate/'~V
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_ind_ei_caei[StatisticsCanada]
+€fibo_ind_ei_caei[IndustrialProductsSector].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_cls[IndustrySectorClassifier]
+-[-].€rdfs[label].'industrial products sector'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators/'~V
+-[-].€skos[definition].'a classifier for a sector of the economy used for price indices focused on major commodities sold by manufacturers in Canada'
+-[-].€cmns_av[adaptedFrom].'http://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=2318'~V
+€fibo_ind_ei_caei[NewHousingSector].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_cls[IndustrySectorClassifier]
+-[-].€rdfs[label].'new housing sector'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators/'~V
+-[-].€skos[definition]."a classifier for a sector of the economy used for price indices focused on contractors' selling prices of new residential houses, where detailed specifications pertaining to each house remain the same between two consecutive periods"
+-[-].€cmns_av[adaptedFrom].'http://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=2310'~V
+€fibo_ind_ei_caei[RawMaterialsSector].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_cls[IndustrySectorClassifier]
+-[-].€rdfs[label].'raw materials sector'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators/'~V
+-[-].€skos[definition].'a classifier used for price indices related to raw materials purchased by industries in Canada for further processing'
+-[-].€cmns_av[adaptedFrom].'http://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=2306'~V
+€fibo_ind_ei_caei[StatisticsCanada].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentAgency]}
+-[-].€rdfs[label].{('Statistics Canada'.Langue.en), ('Statistique Canada'.Langue.fr)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators/'~V
+-[-].€skos[definition].'individual representing Statistics Canada, a government agency mandated to collect, compile, analyse, abstract and publish statistical information relating to the commercial, industrial, financial, social, economic and general activities and condition of the people of Canada'~X
+-[-].€cmns_av[abbreviation].'StatCan'
+-[-].€cmns_av[adaptedFrom].'http://www.statcan.gc.ca/eng/about/mandate'~V
+-[-].€cmns_col[isPartOf].€fibo_be_ge_caj[GovernmentOfCanada]
+-[-].€cmns_loc[hasCoverageArea].€lcc_3166_1[Canada]

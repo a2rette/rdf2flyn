@@ -1,0 +1,436 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/
+
+$fibo_fbc_fct_cajrga[€_Lie]=Site.Ontology.'fibo-fbc-fct-cajrga'~T
+$fibo_fbc_fct_cajrga[€_Lie]='fibo-fbc-fct-cajrga'~T.Individual.{BankOfCanada, BankOfCanadaHeadOfficeAddress, BankOfCanadaLegalEntityIdentifierRegistryEntry, BusinessNumberRegistrationIdentifierScheme, BusinessNumberRegistrationService, BusinessNumberRegistry, CanadaRevenueAgency, CanadaRevenueAgencyHeadOfficeAddress, CanadianBankingRegulatoryAgencyAndCentralBank, CanadianBusinessTaxRegistrar, CorporationIncomeTaxNumberIdentifierScheme, CorporationIncomeTaxNumberRegistrationService, CorporationIncomeTaxNumberRegistry, GoodsServicesTaxHarmonizedSalesTaxNumberRegistry, GoodsServicesTaxHarmonizedSalesTaxRegistrationIdentifierScheme, GoodsServicesTaxHarmonizedSalesTaxRegistrationService, ImportExportProgramNumberIdentifierScheme, ImportExportProgramNumberRegistrationService, ImportExportProgramNumberRegistry, InformationReturnsIdentifierScheme, InformationReturnsProgramNumberRegistrationService, InformationReturnsProgramNumberRegistry, PayrollDeductionsProgramIdentifierRegistrationService, PayrollDeductionsProgramIdentifierScheme, PayrollDeductionsProgramNumberRegistry, RegisteredCharityProgramNumberIdentifierScheme, RegisteredCharityProgramNumberRegistrationService, RegisteredCharityProgramNumberRegistry}
+$fibo_fbc_fct_cajrga[€_Lie]='fibo-fbc-fct-cajrga'~T.Class.{BusinessNumber, CorporationIncomeTaxNumber, GoodsServicesTaxHarmonizedSalesTaxRegistrationNumber, ImportExportProgramNumber, InformationReturnsProgramNumber, PayrollDeductionsProgramNumber, RegisteredCharityProgramNumber}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='gleif-L1-data'~T.$type~T.$nom~T, $gleif_L1_data[€nom]=€id}
+{$id='fibo-be-le-lei'~T.$type~T.$nom~T, $fibo_be_le_lei[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-ra'~T.$type~T.$nom~T, $cmns_ra[€nom]=€id}
+{$id='fibo-fbc-fct-cra'~T.$type~T.$nom~T, $fibo_fbc_fct_cra[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='fibo-be-le-fbo'~T.$type~T.$nom~T, $fibo_be_le_fbo[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-be-ge-caj'~T.$type~T.$nom~T, $fibo_be_ge_caj[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='fibo-fnd-plc-adr'~T.$type~T.$nom~T, $fibo_fnd_plc_adr[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='fibo-fbc-fct-bci'~T.$type~T.$nom~T, $fibo_fbc_fct_bci[€nom]=€id}
+{$id='lcc-3166-2-ca'~T.$type~T.$nom~T, $lcc_3166_2_ca[€nom]=€id}
+{$id='fibo-fbc-fct-breg'~T.$type~T.$nom~T, $fibo_fbc_fct_breg[€nom]=€id}
+{$id='fibo-fnd-pty-pty'~T.$type~T.$nom~T, $fibo_fnd_pty_pty[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='fibo-be-le-cb'~T.$type~T.$nom~T, $fibo_be_le_cb[€nom]=€id}
+{$id='fibo-fbc-fct-fse'~T.$type~T.$nom~T, $fibo_fbc_fct_fse[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-fbc-pas-caa'~T.$type~T.$nom~T, $fibo_fbc_pas_caa[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fbc-fct-cajrga'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Canadian Regulatory Agencies Ontology'
+-.€dcterms[abstract].'This ontology extends the primary regulatory agencies ontology in FBC with additional regulators that are specific to the United States and augments certain U.S. financial services entities based on who regulates them.'
+-.€dcterms[license]."Copyright (c) 2016-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2016-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/NorthAmericanJurisdiction/CAGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/CorporateBodies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/FormalBusinessOrganizations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/LEIEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/BusinessCentersIndividuals/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/BusinessRegistries/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/FinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/ClientsAndAccounts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Parties/Parties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/Addresses/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V, 'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies.rdf version of the ontology was modified to further reflect changes made in Commons v1.2 (FBC-338) and eliminate unused references and streamline representation (SEC-205).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies.rdf version of the ontology was modified to integrate content from the new Commercial Registration Authorities ontology, thus eliminating certain circular dependencies (FND-407).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies.rdf version of the ontology was modified to merge details from the old corporations ontology into corporate bodies for consistency and useability (BE-259).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies.rdf version of this ontology was added via the FIBO 2.0 RFC.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies.rdf version of this ontology was revised to add Canadian tax identifiers and their related schemes.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies.rdf version of this ontology was revised to address text formatting issues identified through hygiene testing.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies.rdf version of this ontology was revised to reflect the move of certain organization-specific concepts from BE to FND and clean up LEI data.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies.rdf version of this ontology was revised to replace uses of hasTag in Relations with hasTag from LCC, as the more complex union of datatypes in the Relations concept is not needed here.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies.rdf version of this ontology was revised to update the LEI URIs to the new form published by the GLEIF on data.world.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgenciess.rdf version of this ontology was modified to reflect revisions to the GLEIF LEI representation for validation level.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgenciess.rdf version of this ontology was revised to update the GLEIF LEI registration information for the Bank of Canada, eliminate duplication of concepts in LCC, simplify addresses, and merge countries with locations in FND.'~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2017-2025 Object Management Group, Inc.', 'Copyright (c) 2017-2026 EDM Association dba EDM Council, Inc.'}
+€gleif_L1_data['L-549300PN6MKI0CLP4T28-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Bank of Canada legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for the Bank of Canada'
+-[-].€fibo_fnd_rel_rel[hasTag].'549300PN6MKI0CLP4T28'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cajrga[BankOfCanada]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[BusinessEntityData]
+€fibo_fbc_fct_cajrga[BankOfCanada].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentAgency]}
+-[-].€rdfs[label].{('Bank of Canada'.Langue.en), ('Banque du Canada'.Langue.fr)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'central bank of Canada'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cajrga[BankOfCanadaHeadOfficeAddress]
+-[-].€fibo_fnd_rel_rel[hasLegalName].{('Bank of Canada'.Langue.en), ('Banque du Canada'.Langue.fr)}
+-[-].€cmns_av[adaptedFrom].'https://www.bankofcanada.ca/wp-content/uploads/2010/11/regulation_canadian_financial.pdf'~V
+-[-].€cmns_av[explanatoryNote]."The Bank of Canada's overall goal is to promote a stable and efficient financial system in Canada. The focus on the financial system as a whole parallels the Bank's approach to monetary policy, which focuses on the entire economy.
+ 
+ The Bank provides liquidity to the financial system, gives policy advice to the federal government on the design and development of the system, oversees major clearing and settlement systems, and provides banking services to these systems and their participants."~X
+-[-].€cmns_col[isPartOf].€fibo_be_ge_caj[GovernmentOfCanada]
+-[-].€cmns_org[hasWebsite].'https://www.bankofcanada.ca/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_caj[CanadianJurisdiction]
+€fibo_fbc_fct_cajrga[BankOfCanadaHeadOfficeAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Bank of Canada head office address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'head office address for the Bank of Canada'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'234 Wellington Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'K1A 0G9'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Canada]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Ottawa]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_ca[Ontario]
+€fibo_fbc_fct_cajrga[BankOfCanadaLegalEntityIdentifierRegistryEntry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Bank of Canada legal entity identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'legal entity identifier for the Bank of Canada'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2014-03-27T18:39:00-07:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-02-26T07:49:54-08:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-02-26T07:49:54-08:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelEntitySuppliedOnly]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-549300PN6MKI0CLP4T28-LEI'~T]
+€fibo_fbc_fct_cajrga[BusinessNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_pty_pty[TaxIdentifier], €cmns_org[OrganizationIdentifier]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[hasValue].€fibo_be_ge_caj[CanadianJurisdiction]
+	})
+€fibo_fbc_fct_cajrga[BusinessNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isMemberOf],
+	€owl[hasValue].€fibo_fbc_fct_cajrga[BusinessNumberRegistrationIdentifierScheme]
+	})
+€fibo_fbc_fct_cajrga[BusinessNumber].€rdfs[label].'business number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'unique, 9-digit number that is the standard identifier for legal entities in Canada which are typically a business'
+-[-].€skos[example].'000000000'
+-[-].€cmns_av[abbreviation].'BN'
+-[-].€cmns_av[adaptedFrom].'https://www.canada.ca/en/services/taxes/business-number.html'~V
+€fibo_fbc_fct_cajrga[BusinessNumberRegistrationIdentifierScheme].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifierScheme], €fibo_fnd_pty_pty[TaxIdentificationScheme]}
+-[-].€rdfs[label].'Canada Revenue Agency business number registration identifier scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'registration identifier scheme for business numbers defined by the Canada Revenue Agency for the registration of a business or legal entity'
+€fibo_fbc_fct_cajrga[BusinessNumberRegistrationService].€rdf[type].{€owl[NamedIndividual], €cmns_ra[RegistrationService]}
+-[-].€rdfs[label].'Canada Revenue Agency business number registration service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/registering-your-business/you-need-a-business-number-a-program-account.html'~V
+-[-].€skos[definition].'Canada Revenue Agency service for the registration of business entities'
+-[-].€cmns_org[isProvidedBy].€fibo_fbc_fct_cajrga[CanadianBusinessTaxRegistrar]
+€fibo_fbc_fct_cajrga[BusinessNumberRegistry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistry]}
+-[-].€rdfs[label].'Canada Revenue Agency business number entity registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'Canada Revenue Agency business number registry'
+-[-].€cmns_av[explanatoryNote].'No public access.'
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_cajrga[CanadianBusinessTaxRegistrar]
+€fibo_fbc_fct_cajrga[CanadaRevenueAgency].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentAgency]}
+-[-].€rdfs[label].{('Agence du revenu du Canada'.Langue.fr), ('Canada Revenue Agency'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'taxation authority of the Government of Canada'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cajrga[CanadaRevenueAgencyHeadOfficeAddress]
+-[-].€fibo_fnd_rel_rel[hasLegalName].{('Agence du revenu du Canada'.Langue.fr), ('Canada Revenue Agency'.Langue.en)}
+-[-].€cmns_av[adaptedFrom].'https://www.canada.ca/en/revenue-agency.html'~V
+-[-].€cmns_av[explanatoryNote].'This agency administers tax laws for the Canadian government and for several of the provinces and territories of Canada.'
+-[-].€cmns_col[isPartOf].€fibo_be_ge_caj[GovernmentOfCanada]
+-[-].€cmns_org[hasWebsite].'https://www.canada.ca/en/revenue-agency.html'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_caj[CanadianJurisdiction]
+€fibo_fbc_fct_cajrga[CanadaRevenueAgencyHeadOfficeAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Canada Revenue Agency head office address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'head office address for the Canada Revenue Agency'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'555 Mackenzie Avenue'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'K1A 0L5'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Canada]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Ottawa]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_ca[Ontario]
+€fibo_fbc_fct_cajrga[CanadianBankingRegulatoryAgencyAndCentralBank].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[CentralBank], €cmns_ra[RegistrationAuthority], €cmns_rga[RegulatoryAgency]}
+-[-].€rdfs[label].'Canadian banking regulatory agency, registration authority and central bank role of the Bank of Canada'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'regulatory agency, registration authority and central banking role of the Bank of Canada'
+-[-].€cmns_av[adaptedFrom].'http://www.bankofcanada.ca/'~V
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cajrga[BankOfCanada]
+€fibo_fbc_fct_cajrga[CanadianBusinessTaxRegistrar].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistrationAuthority], €cmns_rga[RegulatoryAgency]}
+-[-].€rdfs[label].'Canadian business and tax registrar'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'regulatory agency and registration authority role of the Canada Revenue Agency'
+-[-].€cmns_org[manages].€fibo_fbc_fct_cajrga[BusinessNumberRegistry]
+-[-].€cmns_org[provides].€fibo_fbc_fct_cajrga[BusinessNumberRegistrationService]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cajrga[CanadaRevenueAgency]
+€fibo_fbc_fct_cajrga[CorporationIncomeTaxNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_cajrga[BusinessNumber]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[hasValue].€fibo_be_ge_caj[CanadianJurisdiction]
+	})
+€fibo_fbc_fct_cajrga[CorporationIncomeTaxNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isMemberOf],
+	€owl[hasValue].€fibo_fbc_fct_cajrga[CorporationIncomeTaxNumberIdentifierScheme]
+	})
+€fibo_fbc_fct_cajrga[CorporationIncomeTaxNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fbc_pas_caa[LedgerAccount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_cajrga[CorporationIncomeTaxNumber].€rdfs[label].'corporation income tax number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition]."concatenation of an entity's business number, the 'RC' abbreviation and a 4-digit subaccount number used for reporting corporate income tax"
+-[-].€skos[example].'000000000RC0001'
+-[-].€cmns_av[adaptedFrom].'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/registering-your-business/corporation-income-tax-program-account.html'~V
+-[-].€cmns_av[explanatoryNote].'An organization may have more than one tax account through its subunits, this is handled through additional 4-digit subaccount numbers. This is used as both an account and an identifier for the registration.'
+€fibo_fbc_fct_cajrga[CorporationIncomeTaxNumberIdentifierScheme].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifierScheme]}
+-[-].€rdfs[label].'Canada Revenue Agency corporation income tax number identifier scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'registration identifier scheme for corporation income tax numbers defined by the Canada Revenue Agency for the registration of a business or legal entity'
+-[-].€cmns_doc[refersTo].€fibo_fbc_fct_cajrga[BusinessNumberRegistrationIdentifierScheme]
+€fibo_fbc_fct_cajrga[CorporationIncomeTaxNumberRegistrationService].€rdf[type].{€owl[NamedIndividual], €cmns_ra[RegistrationService]}
+-[-].€rdfs[label].'Canada Revenue Agency corporation income tax number registration service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/account-register.html'~V
+-[-].€skos[definition].'Canada Revenue Agency service for the registration of corporation income tax accounts'
+-[-].€cmns_org[isProvidedBy].€fibo_fbc_fct_cajrga[CanadianBusinessTaxRegistrar]
+€fibo_fbc_fct_cajrga[CorporationIncomeTaxNumberRegistry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistry]}
+-[-].€rdfs[label].'Canada Revenue Agency corporation income tax number registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'Canada Revenue Agency corporation income tax number registry'
+-[-].€cmns_av[explanatoryNote].'No public access.'
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_cajrga[CanadianBusinessTaxRegistrar]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_caj[CanadianJurisdiction]
+€fibo_fbc_fct_cajrga[GoodsServicesTaxHarmonizedSalesTaxNumberRegistry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistry]}
+-[-].€rdfs[label].'Canada Revenue Agency Goods and Services Tax / Harmonized Sales Tax number registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.canada.ca/en/revenue-agency/services/e-services/e-services-businesses/confirming-a-gst-hst-account-number/terms-conditions-use.html'~V
+-[-].€skos[definition].'registry that records and tracks individual GST/HST numbers for the Canada Revenue Agency'
+-[-].€cmns_av[abbreviation].'GST/HST number registry'
+-[-].€cmns_av[explanatoryNote].'Limited public access.'
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_cajrga[CanadianBusinessTaxRegistrar]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_caj[CanadianJurisdiction]
+€fibo_fbc_fct_cajrga[GoodsServicesTaxHarmonizedSalesTaxRegistrationIdentifierScheme].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifierScheme]}
+-[-].€rdfs[label].'Canada Revenue Agency Goods and Services Tax / Harmonized Sales Tax registration number identifier scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'registration identifier scheme for GST/HST accounts defined by the Canada Revenue Agency for the registration of a business or legal entity'
+-[-].€cmns_av[abbreviation].'Canada Revenue Agency GST/HST registation number identifier scheme'
+-[-].€cmns_doc[refersTo].€fibo_fbc_fct_cajrga[BusinessNumberRegistrationIdentifierScheme]
+€fibo_fbc_fct_cajrga[GoodsServicesTaxHarmonizedSalesTaxRegistrationNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_le_fbo[ValueAddedTaxIdentificationNumber], €fibo_fbc_fct_cajrga[BusinessNumber]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[hasValue].€fibo_be_ge_caj[CanadianJurisdiction]
+	})
+€fibo_fbc_fct_cajrga[GoodsServicesTaxHarmonizedSalesTaxRegistrationNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isMemberOf],
+	€owl[hasValue].€fibo_fbc_fct_cajrga[GoodsServicesTaxHarmonizedSalesTaxRegistrationIdentifierScheme]
+	})
+€fibo_fbc_fct_cajrga[GoodsServicesTaxHarmonizedSalesTaxRegistrationNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fbc_pas_caa[LedgerAccount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_cajrga[GoodsServicesTaxHarmonizedSalesTaxRegistrationNumber].€rdfs[label].'Goods and Services Tax / Harmonized Sales Tax registration number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition]."concatenation of an entity's business number, the 'RT' abbreviation and a 4-digit subaccount number used for reporting GST/HST"
+-[-].€skos[example].'000000000RT0001'
+-[-].€cmns_av[abbreviation].'GST/HST registation number'
+-[-].€cmns_av[adaptedFrom].'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/account-register.html'~V
+-[-].€cmns_av[explanatoryNote].'An organization may have more than one GST/HST account through its subunits, this is handled through additional 4-digit subaccount numbers. This is used as both an account and an identifier for the registration.'
+€fibo_fbc_fct_cajrga[GoodsServicesTaxHarmonizedSalesTaxRegistrationService].€rdf[type].{€owl[NamedIndividual], €cmns_ra[RegistrationService]}
+-[-].€rdfs[label].'Canada Revenue Agency GST/HST number registration service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/account-register.html'~V
+-[-].€skos[definition].'Canada Revenue Agency service for the registration of GST/HST accounts'
+-[-].€cmns_org[isProvidedBy].€fibo_fbc_fct_cajrga[CanadianBusinessTaxRegistrar]
+€fibo_fbc_fct_cajrga[ImportExportProgramNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_cajrga[BusinessNumber]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[hasValue].€fibo_be_ge_caj[CanadianJurisdiction]
+	})
+€fibo_fbc_fct_cajrga[ImportExportProgramNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isMemberOf],
+	€owl[hasValue].€fibo_fbc_fct_cajrga[ImportExportProgramNumberIdentifierScheme]
+	})
+€fibo_fbc_fct_cajrga[ImportExportProgramNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fbc_pas_caa[LedgerAccount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_cajrga[ImportExportProgramNumber].€rdfs[label].'import export program number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition]."concatenation of an entity's business number, the 'RM' abbreviation and a 4-digit subaccount number used for customs and import/export reporting purposes"
+-[-].€skos[example].'000000000RM0001'
+-[-].€cmns_av[adaptedFrom].'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/registering-your-business/import-export-program-account.html'~V
+-[-].€cmns_av[explanatoryNote].'An organization may have more than one import-exports account through its subunits, this is handled through additional 4-digit subaccount numbers. This is used as both an account and an identifier for the registration.'
+€fibo_fbc_fct_cajrga[ImportExportProgramNumberIdentifierScheme].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifierScheme]}
+-[-].€rdfs[label].'Canada Revenue Agency import export program number identifier scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'registration identifier scheme for an import export program number defined by the Canada Revenue Agency for the registration of a business or legal entity'
+-[-].€cmns_doc[refersTo].€fibo_fbc_fct_cajrga[BusinessNumberRegistrationIdentifierScheme]
+€fibo_fbc_fct_cajrga[ImportExportProgramNumberRegistrationService].€rdf[type].{€owl[NamedIndividual], €cmns_ra[RegistrationService]}
+-[-].€rdfs[label].'Canada Revenue Agency import export program number registration service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/registering-your-business/register.html'~V
+-[-].€skos[definition].'Canada Revenue Agency service for the registration of import export program number accounts'
+-[-].€cmns_org[isProvidedBy].€fibo_fbc_fct_cajrga[CanadianBusinessTaxRegistrar]
+€fibo_fbc_fct_cajrga[ImportExportProgramNumberRegistry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistry]}
+-[-].€rdfs[label].'Canada Revenue Agency import export program number registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'Canada Revenue Agency import export program number registry'
+-[-].€cmns_av[explanatoryNote].'No public access.'
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_cajrga[CanadianBusinessTaxRegistrar]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_caj[CanadianJurisdiction]
+€fibo_fbc_fct_cajrga[InformationReturnsIdentifierScheme].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifierScheme]}
+-[-].€rdfs[label].'Canada Revenue Agency information return program number identifier scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'registration identifier scheme for information return program numbers defined by the Canada Revenue Agency for the registration of a business or legal entity'
+-[-].€cmns_doc[refersTo].€fibo_fbc_fct_cajrga[BusinessNumberRegistrationIdentifierScheme]
+€fibo_fbc_fct_cajrga[InformationReturnsProgramNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_cajrga[BusinessNumber]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[hasValue].€fibo_be_ge_caj[CanadianJurisdiction]
+	})
+€fibo_fbc_fct_cajrga[InformationReturnsProgramNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isMemberOf],
+	€owl[hasValue].€fibo_fbc_fct_cajrga[InformationReturnsIdentifierScheme]
+	})
+€fibo_fbc_fct_cajrga[InformationReturnsProgramNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fbc_pas_caa[LedgerAccount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_cajrga[InformationReturnsProgramNumber].€rdfs[label].'information return program number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition]."concatenation of an entity's business number, the 'RZ' abbreviation and a 4-digit subaccount number used for information returns"
+-[-].€skos[example].'000000000RZ0001'
+-[-].€cmns_av[adaptedFrom].'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/financial-slips-summaries/information-returns-program-account.html'~V
+-[-].€cmns_av[explanatoryNote].'An organization may have more than one information returns program number through its subunits, this is handled through additional 4-digit subaccount numbers. This is used as both an account and an identifier for the registration. As opposed to other program numbers, this number is used for filing information returns and not as an account.'~X
+€fibo_fbc_fct_cajrga[InformationReturnsProgramNumberRegistrationService].€rdf[type].{€owl[NamedIndividual], €cmns_ra[RegistrationService]}
+-[-].€rdfs[label].'Canada Revenue Agency information return program number registration service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/registering-your-business/register.html'~V
+-[-].€skos[definition].'Canada Revenue Agency service for the registration of an information return program number accounts'
+-[-].€cmns_org[isProvidedBy].€fibo_fbc_fct_cajrga[CanadianBusinessTaxRegistrar]
+€fibo_fbc_fct_cajrga[InformationReturnsProgramNumberRegistry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistry]}
+-[-].€rdfs[label].'Canada Revenue Agency import information return program number registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'Canada Revenue Agency information return program number registry'
+-[-].€cmns_av[explanatoryNote].'No public access.'
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_cajrga[CanadianBusinessTaxRegistrar]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_caj[CanadianJurisdiction]
+€fibo_fbc_fct_cajrga[PayrollDeductionsProgramIdentifierRegistrationService].€rdf[type].{€owl[NamedIndividual], €cmns_ra[RegistrationService]}
+-[-].€rdfs[label].'Canada Revenue Agency payroll deductions program number registration service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/How-open-payroll-account.html'~V
+-[-].€skos[definition].'Canada Revenue Agency service for the registration of payroll deductions program number accounts'
+-[-].€cmns_org[isProvidedBy].€fibo_fbc_fct_cajrga[CanadianBusinessTaxRegistrar]
+€fibo_fbc_fct_cajrga[PayrollDeductionsProgramIdentifierScheme].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifierScheme]}
+-[-].€rdfs[label].'Canada Revenue Agency payroll deductions program number identifier scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'registration identifier scheme for payroll deductions program number defined by the Canada Revenue Agency for the registration of a business or legal entity'
+-[-].€cmns_doc[refersTo].€fibo_fbc_fct_cajrga[BusinessNumberRegistrationIdentifierScheme]
+€fibo_fbc_fct_cajrga[PayrollDeductionsProgramNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_cajrga[BusinessNumber]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[hasValue].€fibo_be_ge_caj[CanadianJurisdiction]
+	})
+€fibo_fbc_fct_cajrga[PayrollDeductionsProgramNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isMemberOf],
+	€owl[hasValue].€fibo_fbc_fct_cajrga[PayrollDeductionsProgramIdentifierRegistrationService]
+	})
+€fibo_fbc_fct_cajrga[PayrollDeductionsProgramNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fbc_pas_caa[LedgerAccount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_cajrga[PayrollDeductionsProgramNumber].€rdfs[label].'payroll deductions program number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition]."concatenation of an entity's business number, the 'RP' abbreviation and a 4-digit subaccount number used for reporting payroll deductions"
+-[-].€skos[example].'000000000RP0001'
+-[-].€cmns_av[adaptedFrom].'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/what-payroll-account.html'~V
+-[-].€cmns_av[explanatoryNote].'An organization may have more than one deduction account through its subunits, this is handled through additional 4-digit subaccount numbers. This is used as both an account and an identifier for the registration.'
+€fibo_fbc_fct_cajrga[PayrollDeductionsProgramNumberRegistry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistry]}
+-[-].€rdfs[label].'Canada Revenue Agency payroll deductions program number registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'Canada Revenue Agency payroll deduction program registry'
+-[-].€cmns_av[explanatoryNote].'No public access.'
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_cajrga[CanadianBusinessTaxRegistrar]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_caj[CanadianJurisdiction]
+€fibo_fbc_fct_cajrga[RegisteredCharityProgramNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_cajrga[BusinessNumber]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[hasValue].€fibo_be_ge_caj[CanadianJurisdiction]
+	})
+€fibo_fbc_fct_cajrga[RegisteredCharityProgramNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isMemberOf],
+	€owl[hasValue].€fibo_fbc_fct_cajrga[RegisteredCharityProgramNumberIdentifierScheme]
+	})
+€fibo_fbc_fct_cajrga[RegisteredCharityProgramNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fbc_pas_caa[LedgerAccount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fct_cajrga[RegisteredCharityProgramNumber].€rdfs[label].'registered charity program number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition]."concatenation of an entity's business number, the 'RR' abbreviation and a 4-digit subaccount number used for registered charity contribution"
+-[-].€skos[example].'000000000RR0001'
+-[-].€cmns_av[adaptedFrom].'https://www.canada.ca/en/revenue-agency/services/charities-giving/charities/operating-a-registered-charity/registration-number.html'~V
+-[-].€cmns_av[explanatoryNote].'An organization may have more than one registered charity account through its subunits, this is handled through additional 4-digit subaccount numbers. This is used as both an account and an identifier for the registration.'
+€fibo_fbc_fct_cajrga[RegisteredCharityProgramNumberIdentifierScheme].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifierScheme]}
+-[-].€rdfs[label].'Canada Revenue Agency registered charity program number identifier scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€skos[definition].'registration identifier scheme for registered charity program numbers defined by the Canada Revenue Agency for the registration of a business or legal entity'
+-[-].€cmns_doc[refersTo].€fibo_fbc_fct_cajrga[BusinessNumberRegistrationIdentifierScheme]
+€fibo_fbc_fct_cajrga[RegisteredCharityProgramNumberRegistrationService].€rdf[type].{€owl[NamedIndividual], €cmns_ra[RegistrationService]}
+-[-].€rdfs[label].'Canada Revenue Agency registered charity program number registration service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/registering-your-business/register.html'~V
+-[-].€skos[definition].'Canada Revenue Agency service for the registration of a registered charity program number accounts'
+-[-].€cmns_org[isProvidedBy].€fibo_fbc_fct_cajrga[CanadianBusinessTaxRegistrar]
+€fibo_fbc_fct_cajrga[RegisteredCharityProgramNumberRegistry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistry]}
+-[-].€rdfs[label].'Canada Revenue Agency import registered charity program number registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://apps.cra-arc.gc.ca/ebci/hacc/srch/pub/dsplyBscSrch?request_locale=en'~V
+-[-].€skos[definition].'Canada Revenue Agency registered charity program number registry'
+-[-].€cmns_av[explanatoryNote].'Full public access.'
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_cajrga[CanadianBusinessTaxRegistrar]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_caj[CanadianJurisdiction]

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:schema="http://schema.org/"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+>
+  <rdf:Property rdf:about="http://schema.org/startTime">
+    <rdfs:comment>The startTime of something. For a reserved event or service (e.g. FoodEstablishmentReservation), the time that it is expected to start. For actions that span a period of time, when the action was performed. E.g. John wrote a book from *January* to December. For media, including audio and video, it's the time offset of the start of a clip within a larger file.\n\nNote that Event uses startDate/endDate instead of startTime/endTime, even when describing dates with times. This situation may be clarified in future revisions.</rdfs:comment>
+    <schema:rangeIncludes rdf:resource="http://schema.org/Time"/>
+    <schema:rangeIncludes rdf:resource="http://schema.org/DateTime"/>
+    <rdfs:label>startTime</rdfs:label>
+    <schema:domainIncludes rdf:resource="http://schema.org/FoodEstablishmentReservation"/>
+    <schema:domainIncludes rdf:resource="http://schema.org/Action"/>
+    <schema:domainIncludes rdf:resource="http://schema.org/Schedule"/>
+    <schema:domainIncludes rdf:resource="http://schema.org/MediaObject"/>
+    <schema:domainIncludes rdf:resource="http://schema.org/InteractionCounter"/>
+    <schema:source rdf:resource="https://github.com/schemaorg/schemaorg/issues/2493"/>
+  </rdf:Property>
+  <rdf:Property rdf:about="http://schema.org/albums">
+    <rdfs:label>albums</rdfs:label>
+    <schema:domainIncludes rdf:resource="http://schema.org/MusicGroup"/>
+    <schema:supersededBy>
+      <rdf:Property rdf:about="http://schema.org/album">
+        <rdfs:comment>A music album.</rdfs:comment>
+        <schema:domainIncludes rdf:resource="http://schema.org/MusicGroup"/>
+        <rdfs:label>album</rdfs:label>
+        <schema:rangeIncludes rdf:resource="http://schema.org/MusicAlbum"/>
+      </rdf:Property>
+    </schema:supersededBy>
+    <schema:rangeIncludes rdf:resource="http://schema.org/MusicAlbum"/>
+    <rdfs:comment>A collection of music albums.</rdfs:comment>
+  </rdf:Property>
+  <rdf:Property rdf:about="http://schema.org/proficiencyLevel">
+    <schema:domainIncludes rdf:resource="http://schema.org/TechArticle"/>
+    <rdfs:comment>Proficiency needed for this content; expected values: 'Beginner', 'Expert'.</rdfs:comment>
+    <schema:rangeIncludes rdf:resource="http://schema.org/Text"/>
+    <rdfs:label>proficiencyLevel</rdfs:label>
+  </rdf:Property>
+  <rdfs:Class rdf:about="http://schema.org/ServiceChannel">
+    <rdfs:label>ServiceChannel</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://schema.org/Intangible"/>
+    <rdfs:comment>A means for accessing a service, e.g. a government office location, web site, or phone number.</rdfs:comment>
+  </rdfs:Class>
+</rdf:RDF>

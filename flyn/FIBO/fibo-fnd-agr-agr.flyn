@@ -1,0 +1,187 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/
+
+$fibo_fnd_agr_agr[€_Lie]=Site.Ontology.'fibo-fnd-agr-agr'~T
+$fibo_fnd_agr_agr[€_Lie]='fibo-fnd-agr-agr'~T.Class.{Agreement, Beneficiary, BilateralAgreement, Commitment, CommitmentAtLarge, MultilateralAgreement, Obligee, Obligor, UnilateralCommitment}
+$fibo_fnd_agr_agr[€_Lie]='fibo-fnd-agr-agr'~T.Property.{hasObligation, isObligationOf}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-agr-agr'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Agreements Ontology'
+-.€dcterms[abstract].'This ontology defines the concept of an agreement and roles that parties to an agreement play in the context of financial agreements. Agreements represent an understanding between parties, whereas contracts typically formalize such agreements.'
+-.€dcterms[license]."Copyright (c) 2013-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2013-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Agreements/'~V
+-.€skos[changeNote].{'The http://www.omg.org/spec/FIBO/Foundations/20130601/Agreements/Agreements.owl version of the ontology was revised in advance of the September 2013 New Brunswick, NJ meeting, as follows:
+   (1) to use slash style URI/IRIss (also called 303 URIs, vs. hash style) as required to support server side processing 
+   (2) to use version-independent IRIs for all definitions internally as opposed to version-specific IRIs
+   (3) to change the file suffix from .owl to .rdf to increase usability in RDF tools
+   (4) to use 4-level abbreviations and corresponding namespace prefixes for all FIBO ontologies, reflecting a family/specification/module/ontology structure
+   (5) to incorporate changes to the specification metadata to support documentation at the family, specification, module, and ontology level, similar to the abbreviations.
+   (6) to revise a few of the definitions based on more formal sources.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreement.rdf version of the ontology was modified per FIBO 2.0 RFC to add general concepts including obligor, obligee, and beneficiary in support of other FIBO domain areas.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreement.rdf version of the ontology was modified per the issue resolutions identified in the FIBO FND 1.0 FTF report and in https://spec.edmcouncil.org/fibo/ontology/FND/1.0/AboutFND-1.0/.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreement.rdf version of the ontology was modified per the issue resolutions identified in the FIBO FND 1.1 RTF report and in https://spec.edmcouncil.org/fibo/ontology/FND/1.1/AboutFND-1.1/.', "The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreement.rdf version of the ontology was modified to add bilateral and multilateral agreement definitions (DER-55), and to eliminate certain constructs that are redundant and will never be materialized to reduce the number of nodes required for various contract-related searches, such as 'mutual agreement' (FND-391)."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreement.rdf version of the ontology was modified to eliminate duplication of concepts in LCC.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreement.rdf version of the ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreement.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary, clean up definitions to conform with ISO 704, add a missing restriction to mutual commitment, and eliminate an unnecessary reference to LCC."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreement.rdf version of this ontology was modified to eliminate deprecated constructs that have been deprecated for more than a year (FND-407).'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2013-2025 Object Management Group, Inc.', 'Copyright (c) 2013-2026 EDM Association dba EDM Council, Inc.'}
+€fibo_fnd_agr_agr[Agreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[Situation]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[confers],
+	€owl[onClass].€fibo_fnd_agr_agr[Commitment],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_agr_agr[Agreement].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[hasPartyRole],
+	€owl[onClass].€cmns_pts[PartyRole],
+	€owl[minQualifiedCardinality].'2'~E
+	})
+€fibo_fnd_agr_agr[Agreement].€rdfs[label].('agreement'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/'~V
+-[-].€skos[definition].'negotiated understanding between two or more parties, reflecting the offer and acceptance of commitments on the part of either party'
+-[-].€cmns_av[explanatoryNote].'All agreements are time bound, whether implicit or explicitly stated, and thus an agreement reflects a state of affairs that holds for some period of time.'
+€fibo_fnd_agr_agr[Beneficiary].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[onClass].€fibo_fnd_agr_agr[Agreement],
+		€owl[minQualifiedCardinality].'0'~E
+		})
+	})
+€fibo_fnd_agr_agr[Beneficiary].€rdfs[label].'beneficiary'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/'~V
+-[-].€skos[definition].'party that receives some benefit or advantage or profits from something'
+€fibo_fnd_agr_agr[BilateralAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_agr[Agreement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[hasPartyRole],
+	€owl[onClass].€cmns_pts[PartyRole],
+	€owl[qualifiedCardinality].'2'~E
+	})
+€fibo_fnd_agr_agr[BilateralAgreement].€rdfs[label].('bilateral agreement'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/'~V
+-[-].€skos[definition].'agreement where two parties commit to perform specific actions or obligations towards each other'
+-[-].€cmns_av[synonym].('mutual agreement'.Langue.en)
+€fibo_fnd_agr_agr[Commitment].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[Situation]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[hasPartyRole],
+	€owl[someValuesFrom].€cmns_pts[PartyRole]
+	})
+€fibo_fnd_agr_agr[Commitment].€rdfs[label].('commitment'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/'~V
+-[-].€skos[definition].'promise made by some party to act or refrain from acting in some manner'
+-[-].€cmns_av[explanatoryNote].'Such a promise often results a corresponding right or obligation with respect to another party to the commitment. Thus, obligations and rights are considered as reciprocal aspects of a commitment.'
+€fibo_fnd_agr_agr[CommitmentAtLarge].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_agr[UnilateralCommitment]
+-[-].€rdfs[label].'commitment at large'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/'~V
+-[-].€skos[definition].'commitment made by some party without direct involvement from the potential beneficiaries of that commitment'
+-[-].€skos[scopeNote].'A commitment at large forms the basis for negotiable securities including transferable contracts and potentially other kinds of agreements such as software licenses.'
+€fibo_fnd_agr_agr[MultilateralAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_agr[Agreement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[hasPartyRole],
+	€owl[onClass].€cmns_pts[PartyRole],
+	€owl[minQualifiedCardinality].'3'~E
+	})
+€fibo_fnd_agr_agr[MultilateralAgreement].€rdfs[label].('multilateral agreement'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/'~V
+-[-].€owl[disjointWith].€fibo_fnd_agr_agr[BilateralAgreement]
+-[-].€skos[definition].'agreements that involve or include multiple parties'
+-[-].€cmns_av[explanatoryNote].'Multilateral agreements are characterized by the participation and commitment of multiple countries or parties to achieve a common objective or address a shared issue.'
+€fibo_fnd_agr_agr[Obligee].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[onClass].€fibo_fnd_agr_agr[Agreement],
+		€owl[minQualifiedCardinality].'0'~E
+		})
+	})
+€fibo_fnd_agr_agr[Obligee].€rdfs[label].'obligee'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/'~V
+-[-].€skos[definition].'party to whom some commitment or obligation is owed, either legally or per the terms of an agreement'
+€fibo_fnd_agr_agr[Obligor].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_agr[hasObligation],
+	€owl[someValuesFrom].€fibo_fnd_agr_agr[Commitment]
+	})
+€fibo_fnd_agr_agr[Obligor].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[onClass].€fibo_fnd_agr_agr[Agreement],
+		€owl[minQualifiedCardinality].'0'~E
+		})
+	})
+€fibo_fnd_agr_agr[Obligor].€rdfs[label].'obligor'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/'~V
+-[-].€skos[definition].'party that is bound legally or by agreement to repay a debt, make a payment, do something, or refrain from doing something'
+-[-].€cmns_av[synonym].{'obligated party', 'obligator'}
+€fibo_fnd_agr_agr[UnilateralCommitment].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_agr[Commitment]
+-[-].€rdfs[label].'unilateral commitment'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/'~V
+-[-].€skos[definition].'commitment (promise or obligation) made by one party without requiring a reciprocal promise from another party'
+-[-].€skos[example].'Unilateral commitments include some promotional offers, contests, and rewards, where the offering party sets conditions without requiring upfront agreement from others.'
+€fibo_fnd_agr_agr[hasObligation].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has obligation'
+-[-].€rdfs[domain].€fibo_fnd_agr_agr[Obligor]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/'~V
+-[-].€owl[inverseOf].€fibo_fnd_agr_agr[isObligationOf]
+-[-].€skos[definition].'identifies a duty or obligation that a given party has taken on'
+€fibo_fnd_agr_agr[isObligationOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasPartyRole]
+-[-].€rdfs[label].'is obligation of'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/'~V
+-[-].€rdfs[range].€fibo_fnd_agr_agr[Obligor]
+-[-].€skos[definition].'identifies a party that has a given obligation'

@@ -1,0 +1,68 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/OwnershipAndControl/
+
+$fibo_fnd_oac_oac[€_Lie]=Site.Ontology.'fibo-fnd-oac-oac'~T
+$fibo_fnd_oac_oac[€_Lie]='fibo-fnd-oac-oac'~T.Class.{OwnershipControlSituation}
+$fibo_fnd_oac_oac[€_Lie]='fibo-fnd-oac-oac'~T.Property.{isOwnedAndControlledBy, ownsAndControls}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='fibo-fnd-oac-ctl'~T.$type~T.$nom~T, $fibo_fnd_oac_ctl[€nom]=€id}
+{$id='fibo-fnd-oac-own'~T.$type~T.$nom~T, $fibo_fnd_oac_own[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-oac-oac'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Ownership and Control Ontology'
+-.€dcterms[abstract].'This ontology brings the concepts of ownership and control together, in cases where the combined semantics are applicable, such as for a wholly owned subsidiary.'
+-.€dcterms[license].'https://opensource.org/licenses/MIT'~V
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Control/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Ownership/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/OwnershipAndControl/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/OwnershipAndControl.rdf version of the ontology was modified to address hygiene issues with respect to text formatting.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/OwnershipAndControl.rdf version of the ontology was modified to better integrate it with the situation pattern and eliminate circular definitions.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/OwnershipAndControl.rdf version of the ontology was modified to integrate the properties defined herein with the ownership and control patterns.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/OwnershipAndControl.rdf version of the ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/OwnershipAndControl.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'This ontology was added to Foundations in advance of the December 2014 Long Beach meeting in support of the issue resolutions identified in the FIBO FND 1.0 FTF report and in https://spec.edmcouncil.org/fibo/ontology/FND/1.0/AboutFND-1.0/.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2013-2024 EDM Council, Inc.', 'Copyright (c) 2013-2024 Object Management Group, Inc.'}
+€fibo_fnd_oac_oac[OwnershipControlSituation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[Situation]
+-[-].€rdfs[label].'ownership control situation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/OwnershipAndControl/'~V
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€owl[Class],
+	€owl[intersectionOf].{€fibo_fnd_oac_ctl[Control], €fibo_fnd_oac_own[Ownership]}
+	})
+€fibo_fnd_oac_oac[OwnershipControlSituation].€skos[definition].'situation in which some party owns and controls something'
+€fibo_fnd_oac_oac[isOwnedAndControlledBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€fibo_fnd_oac_own[isOwnedBy], €fibo_fnd_rel_rel[isControlledBy]}
+-[-].€rdfs[label].'is owned and controlled by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/OwnershipAndControl/'~V
+-[-].€rdfs[range].€cmns_pts[Party]
+-[-].€skos[definition].'relates something to the party that owns, influences, manages and directs it'
+€fibo_fnd_oac_oac[ownsAndControls].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€fibo_fnd_oac_own[owns], €fibo_fnd_rel_rel[controls]}
+-[-].€rdfs[label].'owns and controls'
+-[-].€rdfs[domain].€cmns_pts[Party]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/OwnershipAndControl/'~V
+-[-].€owl[inverseOf].€fibo_fnd_oac_oac[isOwnedAndControlledBy]
+-[-].€skos[definition].'directs and exercises authoritative or dominating influence over some thing that is also owned'
+-[-].€skos[editorialNote].'basic rule: if x controls y and x owns y then x owns and controls y
+SWRL rule: controls(?x, ?y), owns(?x, ?y) -> ownsAndControls(?x, ?y)'~X

@@ -1,0 +1,87 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/SwapsIndividuals/
+
+$fibo_der_drc_swpind[€_Lie]=Site.Ontology.'fibo-der-drc-swpind'~T
+$fibo_der_drc_swpind[€_Lie]='fibo-der-drc-swpind'~T.Individual.{BloombergSDR, ChicagoMercantileExchange, DTCCDataRepository, ICETradeVault}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-der-drc-swp'~T.$type~T.$nom~T, $fibo_der_drc_swp[€nom]=€id}
+{$id='cmns-ra'~T.$type~T.$nom~T, $cmns_ra[€nom]=€id}
+{$id='fibo-fbc-fct-usjrga'~T.$type~T.$nom~T, $fibo_fbc_fct_usjrga[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-fbc-fct-cra'~T.$type~T.$nom~T, $fibo_fbc_fct_cra[€nom]=€id}
+{$id='fibo-fbc-fct-fse'~T.$type~T.$nom~T, $fibo_fbc_fct_fse[€nom]=€id}
+{$id='fibo-fbc-fct-mkt'~T.$type~T.$nom~T, $fibo_fbc_fct_mkt[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-der-drc-swpind'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Swaps Individuals Ontology'
+-.€dcterms[abstract].'This ontology specifies indiividuals that represent well-known swaps repositories and intermediaries. Related definitions for the corresponding legal entities can be found in the FBC Commercial Registration Authorities ontology. 
+		
+Note that this ontology is not intended to be exhaustive, but is designed for expansion as FIBO use cases or user requirements dictate.'~X
+-.€dcterms[license]."Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2018-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/Swaps/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/FinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/Markets/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/SwapsIndividuals/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/SwapsIndividuals.rdf version of the ontology was modified to merge details from the old corporations ontology into corporate bodies for consistency and useability (BE-259).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/SwapsIndividuals.rdf version of the ontology was modified to reflect the migration of registration authorities to the Functional Entities module in FBC and better align with the GLEIF LEI model (FND-407).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/SwapsIndividuals.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', "The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/SwapsIndividuals.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/SwapsIndividuals.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/SwapsIndividuals.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/SwapsIndividuals.rdf version of this ontology was revised to clean up the LEI data and individual definitions.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/SwapsIndividuals.rdf version of this ontology was revised to move designated contract market to the markets ontology in FBC.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/SwapsIndividuals.rdf version of this ontology was revised to replace references to the legacy LCC UnitedStates country representation with UnitedStatesOfAmerica.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/SwapsIndividuals.rdf version of this ontology was revised to replace uses of hasTag in Relations with hasTag from LCC, as the more complex union of datatypes in the Relations concept is not needed here.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/SwapsIndividuals.rdf version of this ontology was revised to update the LEI URIs to the new form published by the GLEIF on data.world.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2018-2025 Object Management Group, Inc.', 'Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.'}
+€fibo_der_drc_swpind[BloombergSDR].€rdf[type].{€owl[NamedIndividual], €fibo_der_drc_swp[SwapDataRepository]}
+-[-].€rdfs[label].'Bloomberg SDR'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/SwapsIndividuals/'~V
+-[-].€skos[definition].'swap data repository that receives, validates, maintains, and provides regulator-authorized access to derivatives transaction data submitted under jurisdiction-specific reporting rules, and operates as a registered SDR service within the Bloomberg group of entities'~X
+-[-].€cmns_av[abbreviation].'BSDR'
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_usjrga[CommoditiesFuturesAndDerivativesRegulator]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra['BSDRLLC-US-DE'~T]
+€fibo_der_drc_swpind[ChicagoMercantileExchange].€rdf[type].{€owl[NamedIndividual], €fibo_der_drc_swp[SwapDataRepository], €fibo_fbc_fct_fse[SelfRegulatingOrganization], €fibo_fbc_fct_mkt[DesignatedContractMarket]}
+-[-].€rdfs[label].'Chicago Mercantile Exchange'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/SwapsIndividuals/'~V
+-[-].€skos[definition].'financial derivatives exchange that offers centralized, regulated trading of futures and options contracts across multiple asset classes and forms part of CME Group'
+-[-].€skos[note].'Chicago Mercantile Exchange was founded in 1898, formerly the Chicago Butter and Egg Board. CME (1) provides a marketplace for standardized futures and options, (2) operates under CME rules as a Designated Contract Market, (3) supports trading in interest rates, equity indexes, energy, agriculture, FX, metals, and cryptocurrency products, and (4) functions as one of the four major exchanges within CME Group. It has been part of CME Group since 2007.'~X
+-[-].€cmns_av[abbreviation].'CME'
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_usjrga[CommoditiesFuturesAndDerivativesRegulator]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra['ChicagoMercantileExchangeInc-US-DE'~T]
+€fibo_der_drc_swpind[DTCCDataRepository].€rdf[type].{€owl[NamedIndividual], €fibo_der_drc_swp[SwapDataRepository]}
+-[-].€rdfs[label].'DTCC Data Repository'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/SwapsIndividuals/'~V
+-[-].€skos[definition].'swap data repository that receives, validates, maintains, and provides regulated access to derivatives transaction data for reporting entities under U.S. and global derivatives market regulations, and operates as a registered SDR subsidiary of the Depository Trust & Clearing Corporation'~X
+-[-].€skos[note]."DDR is part of DTCC's Global Trade Repository architecture and supports multi-jurisdictional derivatives reporting mandates (e.g., Dodd-Frank, EMIR, ASIC, MAS, HKMA, JFSA). It (1) receives and validates derivatives trade data from reporting counterparties, (2) maintains a centralized, regulator-accessible record of reported transactions, (3) provides data access to authorized regulators, and (4) operates under registration and oversight of relevant authorities (e.g., CFTC, MAS, JFSA, ESMA depending on jurisdiction). DDR operates multiple jurisdiction-specific legal entities, provides reconciliation and lifecycle event processing, offers public aggregate reporting, and integrates with DTCC's Global Trade Repository (GTR) service."~X
+-[-].€cmns_av[abbreviation].'DDR'
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_usjrga[CommoditiesFuturesAndDerivativesRegulator]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra['DTCCDataRepositoryLLC-US-NY'~T]
+€fibo_der_drc_swpind[ICETradeVault].€rdf[type].{€owl[NamedIndividual], €fibo_der_drc_swp[SwapDataRepository]}
+-[-].€rdfs[label].'ICE Trade Vault'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/SwapsIndividuals/'~V
+-[-].€skos[definition].'swap data repository that collects, validates, stores, and provides regulated access to derivatives transaction data for reporting entities under jurisdiction-specific derivatives reporting rules, and operates as a registered SDR service within Intercontinental Exchange (ICE)'~X
+-[-].€skos[note]."ICE Trade Vault is part of ICE's broader market infrastructure ecosystem and supports derivatives reporting mandates under Dodd-Frank, EMIR, and other jurisdictional regimes. It (1) receives and validates derivatives trade data from reporting counterparties, (2) maintains a centralized, regulator-accessible record of reported transactions and lifecycle events, (3) provides data access to authorized regulators and public aggregate reporting, and (4) operates under registration and oversight of relevant authorities (e.g., CFTC, ESMA, MAS, depending on jurisdiction). ICE Trade Vault offers multi-asset class reporting (e.g., credit, interest rate, FX, commodity derivatives, integrates with ICE's clearing and trading infrastructure, and provides reconciliation and data quality tools."~X
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_usjrga[CommoditiesFuturesAndDerivativesRegulator]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra['ICETradeVaultLLC-US-DE'~T]

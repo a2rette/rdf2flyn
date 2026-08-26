@@ -1,0 +1,248 @@
+// genaitrix 0.71.01-d. Arnaud De Rette 2019-2025.
+
+// Généré par convertitRdf2flyn le 2025-10-20 17:56:57
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// http://www.w3.org/1999/02/22-rdf-syntax-ns#
+// http://www.w3.org/2000/01/rdf-schema#
+
+// rdf et rdfs fusionnés manuellement dans ce fichier
+
+$rdf[€_Lie]=Site.Ontology.rdf
+$rdf[€_Lie]=rdf.Property.{value, object, type, predicate, first, rest, subject, direction, language}
+$rdf[€_Lie]=rdf.Datatype.{HTML, PlainLiteral, JSON, langString, XMLLiteral}
+$rdf[€_Lie]=rdf.Class.{Alt, Bag, Seq, List, CompoundLiteral, Statement, Property}
+$rdf[€_Lie]=rdf.Individual.{nil}
+
+$rdfs[€_Lie]=Site.Ontology.rdfs
+$rdfs[€_Lie]=rdfs.Class.{Resource, Class, Literal, Container, ContainerMembershipProperty, Datatype}
+$rdfs[€_Lie]=rdfs.Property.{subClassOf, subPropertyOf, comment, label, domain, range, seeAlso, isDefinedBy, member}
+
+$owl[€_Lie]=owl.Class.Ontology									// ajouts manuels car rdf-rdfs chargés en 1er
+$dc[€_Lie]=dc.Property.{description, date, title}
+
+// 1ère partie : rdf
+
+rdf.€rdf[type].€owl[Ontology]
+-.€dc[description].'This is the RDF Schema for the RDF vocabulary terms in the RDF Namespace, defined in RDF 1.1 Concepts.'
+-.€dc[date].'2019-12-16'~D
+-.€dc[title].'The RDF Concepts Vocabulary (RDF)'
+€rdf[value].€rdf[type].€rdf[Property]
+-[-].€rdfs[range].€rdfs[Resource]
+-[-].€rdfs[comment].'Idiomatic property used for structured values.'
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+-[-].€rdfs[domain].€rdfs[Resource]
+-[-].€rdfs[label].'value'
+€rdf[HTML].€rdf[type].€rdfs[Datatype]
+-[-].€rdfs[seeAlso].'http://www.w3.org/TR/rdf11-concepts/#section-html'~V
+-[-].€rdfs[subClassOf].€rdfs[Literal]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+-[-].€rdfs[label].'HTML'
+-[-].€rdfs[comment].'The datatype of RDF literals storing fragments of HTML content'
+€rdf[PlainLiteral].€rdf[type].€rdfs[Datatype]
+-[-].€rdfs[subClassOf].€rdfs[Literal]
+-[-].€rdfs[seeAlso].'http://www.w3.org/TR/rdf-plain-literal/'~V
+-[-].€rdfs[label].'PlainLiteral'
+-[-].€rdfs[comment].'The class of plain (i.e. untyped) literal values, as used in RIF and OWL 2'
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+€rdf[JSON].€rdf[type].€rdfs[Datatype]
+-[-].€rdfs[comment].'The datatype of RDF literals storing JSON content.'
+-[-].€rdfs[seeAlso].'https://www.w3.org/TR/json-ld11/#the-rdf-json-datatype'~V
+-[-].€rdfs[subClassOf].€rdfs[Literal]
+-[-].€rdfs[label].'JSON'
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+€rdf[object].€rdf[type].€rdf[Property]
+-[-].€rdfs[comment].'The object of the subject RDF statement.'
+-[-].€rdfs[label].'object'
+-[-].€rdfs[range].€rdfs[Resource]
+-[-].€rdfs[domain].€rdf[Statement]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+€rdf[langString].€rdf[type].€rdfs[Datatype]
+-[-].€rdfs[seeAlso].'http://www.w3.org/TR/rdf11-concepts/#section-Graph-Literal'~V
+-[-].€rdfs[comment].'The datatype of language-tagged string values'
+-[-].€rdfs[subClassOf].€rdfs[Literal]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+-[-].€rdfs[label].'langString'
+€rdf[type].€rdf[type].€rdf[Property]
+-[-].€rdfs[domain].€rdfs[Resource]
+-[-].€rdfs[range].€rdfs[Class]
+-[-].€rdfs[label].'type'
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+-[-].€rdfs[comment].'The subject is an instance of a class.'
+€rdf[Alt].€rdf[type].€rdfs[Class]
+-[-].€rdfs[comment].'The class of containers of alternatives.'
+-[-].€rdfs[subClassOf].€rdfs[Container]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+-[-].€rdfs[label].'Alt'
+€rdf[predicate].€rdf[type].€rdf[Property]
+-[-].€rdfs[label].'predicate'
+-[-].€rdfs[range].€rdfs[Resource]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+-[-].€rdfs[comment].'The predicate of the subject RDF statement.'
+-[-].€rdfs[domain].€rdf[Statement]
+€rdf[first].€rdf[type].€rdf[Property]
+-[-].€rdfs[domain].€rdf[List]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+-[-].€rdfs[range].€rdfs[Resource]
+-[-].€rdfs[comment].'The first item in the subject RDF list.'
+-[-].€rdfs[label].'first'
+€rdf[Bag].€rdf[type].€rdfs[Class]
+-[-].€rdfs[subClassOf].€rdfs[Container]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+-[-].€rdfs[label].'Bag'
+-[-].€rdfs[comment].'The class of unordered containers.'
+€rdf[rest].€rdf[type].€rdf[Property]
+-[-].€rdfs[comment].'The rest of the subject RDF list after the first item.'
+-[-].€rdfs[range].€rdf[List]
+-[-].€rdfs[label].'rest'
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+-[-].€rdfs[domain].€rdf[List]
+€rdf[subject].€rdf[type].€rdf[Property]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+-[-].€rdfs[range].€rdfs[Resource]
+-[-].€rdfs[domain].€rdf[Statement]
+-[-].€rdfs[label].'subject'
+-[-].€rdfs[comment].'The subject of the subject RDF statement.'
+€rdf[direction].€rdf[type].€rdf[Property]
+-[-].€rdfs[label].'direction'
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+-[-].€rdfs[comment].'The base direction component of a CompoundLiteral.'
+-[-].€rdfs[seeAlso].'https://www.w3.org/TR/json-ld11/#the-rdf-compoundliteral-class-and-the-rdf-language-and-rdf-direction-properties'~V
+-[-].€rdfs[domain].€rdf[CompoundLiteral]
+€rdf[language].€rdf[type].€rdf[Property]
+-[-].€rdfs[label].'language'
+-[-].€rdfs[seeAlso].'https://www.w3.org/TR/json-ld11/#the-rdf-compoundliteral-class-and-the-rdf-language-and-rdf-direction-properties'~V
+-[-].€rdfs[domain].€rdf[CompoundLiteral]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+-[-].€rdfs[comment].'The language component of a CompoundLiteral.'
+€rdf[Seq].€rdf[type].€rdfs[Class]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+-[-].€rdfs[comment].'The class of ordered containers.'
+-[-].€rdfs[label].'Seq'
+-[-].€rdfs[subClassOf].€rdfs[Container]
+€rdf[nil].€rdf[type].€rdf[List]
+-[-].€rdfs[label].'nil'
+-[-].€rdfs[comment].'The empty list, with no items in it. If the rest of a list is nil then the list has no more items in it.'
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+€rdf[XMLLiteral].€rdf[type].€rdfs[Datatype]
+-[-].€rdfs[comment].'The datatype of XML literal values.'
+-[-].€rdfs[subClassOf].€rdfs[Literal]
+-[-].€rdfs[label].'XMLLiteral'
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+€rdf[List].€rdf[type].€rdfs[Class]
+-[-].€rdfs[comment].'The class of RDF Lists.'
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+-[-].€rdfs[label].'List'
+-[-].€rdfs[subClassOf].€rdfs[Resource]
+€rdf[CompoundLiteral].€rdf[type].€rdfs[Class]
+-[-].€rdfs[comment].'A class representing a compound literal.'
+-[-].€rdfs[subClassOf].€rdfs[Resource]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+-[-].€rdfs[seeAlso].'https://www.w3.org/TR/json-ld11/#the-rdf-compoundliteral-class-and-the-rdf-language-and-rdf-direction-properties'~V
+-[-].€rdfs[label].'CompoundLiteral'
+€rdf[Statement].€rdf[type].€rdfs[Class]
+-[-].€rdfs[comment].'The class of RDF statements.'
+-[-].€rdfs[subClassOf].€rdfs[Resource]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+-[-].€rdfs[label].'Statement'
+€rdf[Property].€rdf[type].€rdfs[Class]
+-[-].€rdfs[comment].'The class of RDF properties.'
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/1999/02/22-rdf-syntax-ns#'~V
+-[-].€rdfs[label].'Property'
+-[-].€rdfs[subClassOf].€rdfs[Resource]
+
+
+// 2ème partie : rdfs
+
+rdfs.€rdf[type].€owl[Ontology]
+-.€dc[title].'The RDF Schema vocabulary (RDFS)'
+€rdfs[Resource].€rdf[type].€rdfs[Class]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2000/01/rdf-schema#'~V
+-[-].€rdfs[label].'Resource'
+-[-].€rdfs[comment].'The class resource, everything.'
+€rdfs[Class].€rdf[type].€rdfs[Class]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2000/01/rdf-schema#'~V
+-[-].€rdfs[label].'Class'
+-[-].€rdfs[comment].'The class of classes.'
+-[-].€rdfs[subClassOf].€rdfs[Resource]
+€rdfs[subClassOf].€rdf[type].€rdf[Property]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2000/01/rdf-schema#'~V
+-[-].€rdfs[label].'subClassOf'
+-[-].€rdfs[comment].'The subject is a subclass of a class.'
+-[-].€rdfs[range].€rdfs[Class]
+-[-].€rdfs[domain].€rdfs[Class]
+€rdfs[subPropertyOf].€rdf[type].€rdf[Property]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2000/01/rdf-schema#'~V
+-[-].€rdfs[label].'subPropertyOf'
+-[-].€rdfs[comment].'The subject is a subproperty of a property.'
+-[-].€rdfs[range].€rdf[Property]
+-[-].€rdfs[domain].€rdf[Property]
+€rdfs[comment].€rdf[type].€rdf[Property]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2000/01/rdf-schema#'~V
+-[-].€rdfs[label].'comment'
+-[-].€rdfs[comment].'A description of the subject resource.'
+-[-].€rdfs[domain].€rdfs[Resource]
+-[-].€rdfs[range].€rdfs[Literal]
+€rdfs[label].€rdf[type].€rdf[Property]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2000/01/rdf-schema#'~V
+-[-].€rdfs[label].'label'
+-[-].€rdfs[comment].'A human-readable name for the subject.'
+-[-].€rdfs[domain].€rdfs[Resource]
+-[-].€rdfs[range].€rdfs[Literal]
+€rdfs[domain].€rdf[type].€rdf[Property]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2000/01/rdf-schema#'~V
+-[-].€rdfs[label].'domain'
+-[-].€rdfs[comment].'A domain of the subject property.'
+-[-].€rdfs[range].€rdfs[Class]
+-[-].€rdfs[domain].€rdf[Property]
+€rdfs[range].€rdf[type].€rdf[Property]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2000/01/rdf-schema#'~V
+-[-].€rdfs[label].'range'
+-[-].€rdfs[comment].'A range of the subject property.'
+-[-].€rdfs[range].€rdfs[Class]
+-[-].€rdfs[domain].€rdf[Property]
+€rdfs[seeAlso].€rdf[type].€rdf[Property]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2000/01/rdf-schema#'~V
+-[-].€rdfs[label].'seeAlso'
+-[-].€rdfs[comment].'Further information about the subject resource.'
+-[-].€rdfs[range].€rdfs[Resource]
+-[-].€rdfs[domain].€rdfs[Resource]
+€rdfs[isDefinedBy].€rdf[type].€rdf[Property]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2000/01/rdf-schema#'~V
+-[-].€rdfs[subPropertyOf].€rdfs[seeAlso]
+-[-].€rdfs[label].'isDefinedBy'
+-[-].€rdfs[comment].'The definition of the subject resource.'
+-[-].€rdfs[range].€rdfs[Resource]
+-[-].€rdfs[domain].€rdfs[Resource]
+€rdfs[Literal].€rdf[type].€rdfs[Class]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2000/01/rdf-schema#'~V
+-[-].€rdfs[label].'Literal'
+-[-].€rdfs[comment].'The class of literal values, eg. textual strings and integers.'
+-[-].€rdfs[subClassOf].€rdfs[Resource]
+€rdfs[Container].€rdf[type].€rdfs[Class]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2000/01/rdf-schema#'~V
+-[-].€rdfs[label].'Container'
+-[-].€rdfs[subClassOf].€rdfs[Resource]
+-[-].€rdfs[comment].'The class of RDF containers.'
+€rdfs[ContainerMembershipProperty].€rdf[type].€rdfs[Class]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2000/01/rdf-schema#'~V
+-[-].€rdfs[label].'ContainerMembershipProperty'
+-[-].€rdfs[comment]."The class of container membership properties, rdf:_1, rdf:_2, ..., all of which are sub-properties of 'member'."
+-[-].€rdfs[subClassOf].€rdf[Property]
+€rdfs[member].€rdf[type].€rdf[Property]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2000/01/rdf-schema#'~V
+-[-].€rdfs[label].'member'
+-[-].€rdfs[comment].'A member of the subject resource.'
+-[-].€rdfs[domain].€rdfs[Resource]
+-[-].€rdfs[range].€rdfs[Resource]
+€rdfs[Datatype].€rdf[type].€rdfs[Class]
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2000/01/rdf-schema#'~V
+-[-].€rdfs[label].'Datatype'
+-[-].€rdfs[comment].'The class of RDF datatypes.'
+-[-].€rdfs[subClassOf].€rdfs[Class]
+rdfs.€rdfs[seeAlso].'http://www.w3.org/2000/01/rdf-schema-more'~V

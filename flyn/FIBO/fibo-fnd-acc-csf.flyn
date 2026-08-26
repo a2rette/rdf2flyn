@@ -1,0 +1,116 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CashFlows/
+
+$fibo_fnd_acc_csf[€_Lie]=Site.Ontology.'fibo-fnd-acc-csf'~T
+$fibo_fnd_acc_csf[€_Lie]='fibo-fnd-acc-csf'~T.Class.{CashFlow, CashFlowStructure, TriggeringEvent}
+$fibo_fnd_acc_csf[€_Lie]='fibo-fnd-acc-csf'~T.Property.{hasSourceOfMoney, hasTargetOfMoney}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-dt-fd'~T.$type~T.$nom~T, $fibo_fnd_dt_fd[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-fnd-dt-oc'~T.$type~T.$nom~T, $fibo_fnd_dt_oc[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-acc-csf'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'CashFlows Ontology'
+-.€dcterms[abstract].'This ontology defines cash flow concepts for use in defining other FIBO ontology elements.'
+-.€dcterms[license]."Copyright (c) 2025 EDM Council, Inc.
+Copyright (c) 2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/Occurrences/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CashFlows/'~V
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Provisional]
+-.€cmns_av[copyright].{'Copyright (c) 2025 EDM Council, Inc.', 'Copyright (c) 2025 Object Management Group, Inc.'}
+€fibo_fnd_acc_csf[CashFlow].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_fd[DatedCollectionConstituent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_acc_csf[hasSourceOfMoney],
+	€owl[cardinality].'1'~E
+	})
+€fibo_fnd_acc_csf[CashFlow].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_acc_csf[hasTargetOfMoney],
+	€owl[cardinality].'1'~E
+	})
+€fibo_fnd_acc_csf[CashFlow].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_acc_cur[hasMonetaryAmount],
+	€owl[onClass].€fibo_fnd_acc_cur[MonetaryAmount],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_acc_csf[CashFlow].€rdfs[label].'cash flow'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CashFlows/'~V
+-[-].€rdfs[seeAlso].'https://fastercapital.com/content/Transaction-Date--Transaction-Date-vs--Value-Date--Understanding-the-Timeline-of-Your-Money.html#Introduction-to-Transaction-Dates-and-Value-Dates'~V
+-[-].€skos[definition].'the movement of money from some source to some sink'
+-[-].€cmns_av[explanatoryNote].{"From the perspective of an individual investor, the transaction date is the day when the investor's order is executed in the market. However, the process doesn't end there. The value date, on the other hand, is when the transaction actually settles, meaning when the buyer receives the securities and the seller gets the money. This lag between the transaction and value dates is known as the settlement period, which can vary depending on the type of security involved."~X, "One of the primary concepts in value dating is the 'value date', which is the date on which the funds from a transaction are considered available for use. This date can be influenced by various factors, including the type of transaction, the currencies involved, and the policies of the financial institutions handling the transaction. For instance, in international transactions, the value date might be delayed due to the time required for currency conversion and cross-border fund transfers."~X}
+€fibo_fnd_acc_csf[CashFlowStructure].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_fd[DatedStructuredCollection]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_fd[hasSchedule],
+	€owl[onClass].€fibo_fnd_dt_fd[Schedule],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€fibo_fnd_acc_csf[CashFlowStructure].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[specifies],
+	€owl[onClass].€fibo_fnd_acc_csf[TriggeringEvent],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_acc_csf[CashFlowStructure].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_fnd_acc_csf[CashFlow]
+	})
+€fibo_fnd_acc_csf[CashFlowStructure].€rdfs[label].'cash flow structure'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CashFlows/'~V
+-[-].€skos[definition].'the structure related to one or more cash flows'
+-[-].€cmns_av[explanatoryNote].'Cash flow structures may involve not only cash flows, but the kind of schedule, historic payments, projected payments, a link or links to the relevant contract(s) or account(s), and possibly some triggering event.'
+€fibo_fnd_acc_csf[TriggeringEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[Occurrence]
+-[-].€rdfs[label].('triggering event'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CashFlows/'~V
+-[-].€skos[definition].('event that relates to or triggers some aspect of a credit default swap'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("A triggering event is typically a credit event, but could be anything that happens in the marketplace. For example, a weather-specific contract could be triggered by a hurricane - which wouldn't be considered a credit event per se.".Langue.en)
+€fibo_fnd_acc_csf[hasSourceOfMoney].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_doc[refersTo]
+-[-].€rdfs[label].'has source of funds'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CashFlows/'~V
+-[-].€skos[definition].'refers to the origin of some amount of money'
+-[-].€skos[example].'Typical sources include accounts, payments, etc.'
+€fibo_fnd_acc_csf[hasTargetOfMoney].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_doc[refersTo]
+-[-].€rdfs[label].'has target of funds'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CashFlows/'~V
+-[-].€skos[definition].'refers to the sink for some amount of money'

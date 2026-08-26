@@ -1,0 +1,183 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/
+
+$fibo_fnd_oac_ctl[€_Lie]=Site.Ontology.'fibo-fnd-oac-ctl'~T
+$fibo_fnd_oac_ctl[€_Lie]='fibo-fnd-oac-ctl'~T.Class.{Control, ControlledThing, ControllingParty, DeFactoControl, DeJureControl}
+$fibo_fnd_oac_ctl[€_Lie]='fibo-fnd-oac-ctl'~T.Property.{hasControllingParty, hasPartyInControl, involvesControlledThing, isControlledPartyOf, isControlledThingIn, isControllingPartyIn, isControllingPartyOf, isInitiallyControlledOn, isPartyControlling}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-fnd-law-lcap'~T.$type~T.$nom~T, $fibo_fnd_law_lcap[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-oac-ctl'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Control Ontology'
+-.€dcterms[abstract].'This ontology defines high-level, control-related concepts, including the distinction between de jure and de facto control, the former being derived with reference to terms in the Legal Capacity ontology.'
+-.€dcterms[license].'https://opensource.org/licenses/MIT'~V
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Law/LegalCapacity/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Control/'~V
+-.€skos[changeNote].{'The http://www.omg.org/spec/FIBO/Foundations/20130601/OwnershipAndControl/Control.owl version of the ontology was revised in advance of the September 2013 New Brunswick, NJ meeting, as follows:
+	(1) to use slash style URI/IRIss (also called 303 URIs, vs. hash style) as required to support server side processing 
+	(2) to use version-independent IRIs for all definitions internally as opposed to version-specific IRIs
+	(3) to change the file suffix from .owl to .rdf to increase usability in RDF tools
+	(4) to use 4-level abbreviations and corresponding namespace prefixes for all FIBO ontologies, reflecting a family/specification/module/ontology structure
+	(5) to incorporate changes to the specification metadata to support documentation at the family, specification, module, and ontology level, similar to the abbreviations.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control.rdf version of the ontology was modified to address hygiene issues with respect to text formatting.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control.rdf version of the ontology was modified to eliminate references to external dictionary sites that no longer resolve.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control.rdf version of the ontology was modified to incorporate the latest insights into how control relations should integrate with the control situation and to unwind confusion around the various properties used to represent aspects of control with respect to their domains and ranges.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control.rdf version of the ontology was modified to integrate the concept of a situation, situational roles, and corresponding relations with the definition of control and eliminate minimum cardinality of 1 restrictions.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control.rdf version of the ontology was modified to simplify control concepts and relations, complete the control patterns, and eliminate ambiguity in definitions.', "The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control.rdf version of the ontology was was modified per the issue resolutions identified in the FIBO FND 1.0 FTF report and in https://spec.edmcouncil.org/fibo/ontology/FND/1.0/AboutFND-1.0/.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2013-2024 EDM Council, Inc.', 'Copyright (c) 2013-2024 Object Management Group, Inc.'}
+€fibo_fnd_oac_ctl[Control].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[Situation]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_ctl[hasPartyInControl],
+	€owl[someValuesFrom].€fibo_fnd_oac_ctl[ControllingParty]
+	})
+€fibo_fnd_oac_ctl[Control].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_ctl[involvesControlledThing],
+	€owl[someValuesFrom].€fibo_fnd_oac_ctl[ControlledThing]
+	})
+€fibo_fnd_oac_ctl[Control].€rdfs[label].'control'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/'~V
+-[-].€skos[definition].'situation in which some party has the power to direct or strongly influence the direction of the management and policies related to something'
+-[-].€cmns_av[explanatoryNote].'Control may be direct (explicit) or indirect (implicit), derived through ownership of voting shares, beneficial ownership, other ownership relations, through provisions of a contract, or otherwise.'
+€fibo_fnd_oac_ctl[ControlledThing].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[Undergoer]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_ctl[isInitiallyControlledOn],
+	€owl[onDataRange].€cmns_dt[CombinedDateTime],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_oac_ctl[ControlledThing].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_ctl[hasControllingParty],
+	€owl[someValuesFrom].€fibo_fnd_oac_ctl[ControllingParty]
+	})
+€fibo_fnd_oac_ctl[ControlledThing].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_ctl[isControlledThingIn],
+	€owl[someValuesFrom].€fibo_fnd_oac_ctl[Control]
+	})
+€fibo_fnd_oac_ctl[ControlledThing].€rdfs[label].'controlled thing'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/'~V
+-[-].€skos[definition].'something over which some party exercises some form of control with respect to some situation'
+€fibo_fnd_oac_ctl[ControllingParty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[Actor]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_ctl[isControllingPartyIn],
+	€owl[someValuesFrom].€fibo_fnd_oac_ctl[Control]
+	})
+€fibo_fnd_oac_ctl[ControllingParty].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_ctl[isPartyControlling],
+	€owl[someValuesFrom].€fibo_fnd_oac_ctl[ControlledThing]
+	})
+€fibo_fnd_oac_ctl[ControllingParty].€rdfs[label].'controlling party'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/'~V
+-[-].€skos[definition].'actor that exercises some form of control in the context of some situation'
+-[-].€skos[editorialNote].'At this level of abstraction it is not defined whether the control is some degree of controlling interest, or some level of actual control (asserted or calculated) in some entity.'
+€fibo_fnd_oac_ctl[DeFactoControl].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_ctl[Control]
+-[-].€rdfs[label].'de facto control'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/'~V
+-[-].€owl[disjointWith].€fibo_fnd_oac_ctl[DeJureControl]
+-[-].€skos[definition].'control that exists informally and is accepted, although not formally recognized'
+-[-].€cmns_av[explanatoryNote].'For example, de facto acquisition or change of control means the acquisition, directly or indirectly, by any person or group of persons acting jointly or in concert, of beneficial ownership of, or control or direction over, sufficient voting shares of some legal entity to permit such person or persons to exercise, or to control or direct the voting of, 50 percent or more of the total number of votes in that entity.'~X
+€fibo_fnd_oac_ctl[DeJureControl].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_law_lcap[LegalConstruct], €fibo_fnd_oac_ctl[Control]}
+-[-].€rdfs[label].'de jure control'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/'~V
+-[-].€skos[definition].'control that exists as a matter of law, i.e., legitimate, legal control of something'
+€fibo_fnd_oac_ctl[hasControllingParty].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[isAffectedBy]
+-[-].€rdfs[label].'has controlling party'
+-[-].€rdfs[domain].€fibo_fnd_oac_ctl[ControlledThing]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/'~V
+-[-].€rdfs[range].€fibo_fnd_oac_ctl[ControllingParty]
+-[-].€skos[definition].'indicates the party that exercises authority or influence over something'
+€fibo_fnd_oac_ctl[hasPartyInControl].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasActor]
+-[-].€rdfs[label].'has party in control'
+-[-].€rdfs[domain].€fibo_fnd_oac_ctl[Control]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/'~V
+-[-].€rdfs[range].€fibo_fnd_oac_ctl[ControllingParty]
+-[-].€skos[definition].'indicates the actor in the context of a control situation'
+€fibo_fnd_oac_ctl[involvesControlledThing].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasUndergoer]
+-[-].€rdfs[label].'involves controlled thing'
+-[-].€rdfs[domain].€fibo_fnd_oac_ctl[Control]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/'~V
+-[-].€rdfs[range].€fibo_fnd_oac_ctl[ControlledThing]
+-[-].€skos[definition].'indicates something controlled in the context of a control situation'
+€fibo_fnd_oac_ctl[isControlledPartyOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[isDirectlyAffectedBy]
+-[-].€rdfs[label].'is controlled party of'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/'~V
+-[-].€rdfs[range].€fibo_fnd_oac_ctl[ControllingParty]
+-[-].€skos[definition].'indicates a controlling party that has some amount of authority or influence over it'
+€fibo_fnd_oac_ctl[isControlledThingIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[undergoes]
+-[-].€rdfs[label].'is controlled thing in'
+-[-].€rdfs[domain].€fibo_fnd_oac_ctl[ControlledThing]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/'~V
+-[-].€rdfs[range].€fibo_fnd_oac_ctl[Control]
+-[-].€owl[inverseOf].€fibo_fnd_oac_ctl[involvesControlledThing]
+-[-].€skos[definition].'indicates the context of control in which something is being controlled'
+€fibo_fnd_oac_ctl[isControllingPartyIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[actsIn]
+-[-].€rdfs[label].'is controlling party in'
+-[-].€rdfs[domain].€fibo_fnd_oac_ctl[ControllingParty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/'~V
+-[-].€rdfs[range].€fibo_fnd_oac_ctl[Control]
+-[-].€owl[inverseOf].€fibo_fnd_oac_ctl[hasPartyInControl]
+-[-].€skos[definition].'indicates the context of control in which the party plays the role of controlling something'
+€fibo_fnd_oac_ctl[isControllingPartyOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[directlyAffects]
+-[-].€rdfs[label].'is controlling party of'
+-[-].€rdfs[domain].€fibo_fnd_oac_ctl[ControllingParty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/'~V
+-[-].€skos[definition].'indicates something that a controlling party has some amount of authority or influence over'
+€fibo_fnd_oac_ctl[isInitiallyControlledOn].€rdf[type].{€owl[DatatypeProperty], €owl[FunctionalProperty]}
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasObservedDateTime]
+-[-].€rdfs[label].'is initially controlled on'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/'~V
+-[-].€rdfs[range].€cmns_dt[CombinedDateTime]
+-[-].€skos[definition].'indicates the date or date and time that some level of authority or influence was first put in place'
+€fibo_fnd_oac_ctl[isPartyControlling].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[actsOn]
+-[-].€rdfs[label].'is party controlling'
+-[-].€rdfs[domain].€fibo_fnd_oac_ctl[ControllingParty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/'~V
+-[-].€rdfs[range].€fibo_fnd_oac_ctl[ControlledThing]
+-[-].€owl[inverseOf].€fibo_fnd_oac_ctl[hasControllingParty]
+-[-].€skos[definition].'indicates something controlled that a controlling party has some amount of authority or influence over'
+€fibo_fnd_rel_rel[controls].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[playsActiveRoleThatDirectlyAffects]
+-[-].€rdfs[domain].€cmns_pts[Party]
+€fibo_fnd_rel_rel[isControlledBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[experiencesDirectly]
+-[-].€rdfs[range].€cmns_pts[Party]

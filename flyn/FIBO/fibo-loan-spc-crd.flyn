@@ -1,0 +1,570 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/
+
+$fibo_loan_spc_crd[€_Lie]=Site.Ontology.'fibo-loan-spc-crd'~T
+$fibo_loan_spc_crd[€_Lie]='fibo-loan-spc-crd'~T.Individual.{AmericanExpressNetwork, DiscoverNetwork, JCBNetwork, MastercardNetwork, VisaNetwork}
+$fibo_loan_spc_crd[€_Lie]='fibo-loan-spc-crd'~T.Class.{CardAccount, CardAuthenticationValue, CardAuthenticationValue2, CardExpirationDate, CardIdentificationNumber, CardProduct, CardSecurityCode, CardValidationCode, CardValidationCode2, CardVerificationCodeValue, CardVerificationValue, CardVerificationValue2, Cardholder, CommercialCreditCardAgreement, ConsumerCreditCardAgreement, CreditCard, CreditCardAccount, CreditCardAgreement, CreditCardNetwork, CreditCardProduct, DebitCard, DebitCardAccount, DebitCardProduct, IssuingFinancialInstitution, MagneticStripeVerificationCodeValue, PaymentCard, PaymentCardAgreement, PrimaryCardAccountNumber, SmartCard, ThreeDigitVerificationCodeValue}
+$fibo_loan_spc_crd[€_Lie]='fibo-loan-spc-crd'~T.Property.{hasCardVerificationCode, hasCreditCardNetwork, hasPrimaryAccountNumber, usesCurrency}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fbc-pas-caa'~T.$type~T.$nom~T, $fibo_fbc_pas_caa[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='cmns-cds'~T.$type~T.$nom~T, $cmns_cds[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-fnd-oac-own'~T.$type~T.$nom~T, $fibo_fnd_oac_own[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-loan-spc-cns'~T.$type~T.$nom~T, $fibo_loan_spc_cns[€nom]=€id}
+{$id='fibo-fnd-pas-pas'~T.$type~T.$nom~T, $fibo_fnd_pas_pas[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='fibo-fnd-arr-doc'~T.$type~T.$nom~T, $fibo_fnd_arr_doc[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-loan-spc-crd'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Card Accounts Ontology'
+-.€dcterms[abstract].'This ontology defines revolving credit account-related concepts that are specific to credit and debit cards. Note that it does not differentiate between consumer and commercial/corporate cards and is capable of representing either.'
+-.€dcterms[license]."Copyright (c) 2020-2025 EDM Council, Inc.
+		Copyright (c) 2020-2025 Object Management Group, Inc.
+		
+		Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/ClientsAndAccounts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Documents/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Ownership/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/ProductsAndServices/ProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/LOAN/LoansSpecific/ConsumerLoans/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/CodesAndCodeSets/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/LOAN/LoansSpecific/CardAccounts/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts.rdf version of the ontology was modified to improve the class hierarchy for credit card agreement.', 'The https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts.rdf version of the ontology was modified to replace additional concepts from several FIBO FND ontologies with their counterparts added to the Commons Ontology Library (Commons) v1.1.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts.rdf version of the ontology was modified to replace concepts from several FIBO FND ontologies with their counterparts added to the Commons Ontology Library (Commons) v1.1.', 'The https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts.rdf version of this ontology was modified to add a distinction between consumer and commercial credit card agreements.', 'The https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts.rdf version of this ontology was modified to make consumer credit card agreement a subclass of unsecured consumer loan.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 EDM Council, Inc.', 'Copyright (c) 2020-2025 Object Management Group, Inc.'}
+€fibo_loan_spc_crd[AmericanExpressNetwork].€rdf[type].{€owl[NamedIndividual], €fibo_loan_spc_crd[CreditCardNetwork]}
+-[-].€rdfs[label].'American Express network'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'credit card network and card issuer that both issues credit cards and processes payments for cards bearing its logo, as well as offering cardholder benefits like travel insurance'
+€fibo_loan_spc_crd[CardAccount].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_caa[CustomerAccount]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_caa[isLinkedToAccount],
+	€owl[onClass].€fibo_fbc_pas_caa[CustomerAccount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_crd[CardAccount].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_caa[hasPrimaryAccountHolder],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[Cardholder]
+	})
+€fibo_loan_spc_crd[CardAccount].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[CardProduct]
+	})
+€fibo_loan_spc_crd[CardAccount].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[PaymentCardAgreement]
+	})
+€fibo_loan_spc_crd[CardAccount].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isSignifiedBy],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[PaymentCard]
+	})
+€fibo_loan_spc_crd[CardAccount].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[isIdentifiedBy],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[PrimaryCardAccountNumber]
+	})
+€fibo_loan_spc_crd[CardAccount].€rdfs[label].'card account'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'account whose terms and conditions are defined in a card agreement that is represented by a payment card'
+€fibo_loan_spc_crd[CardAuthenticationValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_crd[MagneticStripeVerificationCodeValue]
+-[-].€rdfs[label].'card authentication value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'card verification value specifically for JCB payment cards'
+-[-].€cmns_av[abbreviation].'CAV'
+-[-].€cmns_av[adaptedFrom].'https://www.pcisecuritystandards.org/pci_security/glossary'~V
+€fibo_loan_spc_crd[CardAuthenticationValue2].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_crd[ThreeDigitVerificationCodeValue]
+-[-].€rdfs[label].'card authentication value 2'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'card verification value specifically for JCB payment cards'
+-[-].€cmns_av[adaptedFrom].'https://www.pcisecuritystandards.org/pci_security/glossary'~V
+-[-].€cmns_av[synonym].'CAV2'
+€fibo_loan_spc_crd[CardExpirationDate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_dt[ExplicitDate]
+-[-].€rdfs[label].'card expiration date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'date on which a given payment card expires'
+€fibo_loan_spc_crd[CardIdentificationNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_crd[ThreeDigitVerificationCodeValue]
+-[-].€rdfs[label].'card identification number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'card verification value specifically for American Express and Discover payment cards'
+-[-].€cmns_av[abbreviation].'CID'
+-[-].€cmns_av[adaptedFrom].'https://www.pcisecuritystandards.org/pci_security/glossary'~V
+€fibo_loan_spc_crd[CardProduct].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialProduct]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_spc_crd[hasCreditCardNetwork],
+	€owl[onClass].€fibo_loan_spc_crd[CreditCardNetwork],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_crd[CardProduct].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_loc[hasSubdivision],
+	€owl[onClass].€cmns_loc[CountrySubdivision],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_crd[CardProduct].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_spc_crd[usesCurrency],
+	€owl[onClass].€fibo_fnd_acc_cur[Currency],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_loan_spc_crd[CardProduct].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_loc[hasCountry],
+	€owl[onClass].€cmns_loc[Country],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_loan_spc_crd[CardProduct].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isExemplifiedBy],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[CardAccount]
+	})
+€fibo_loan_spc_crd[CardProduct].€rdfs[label].'card product'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'financial product involving the issuance of credit, debit, or other payment cards'
+€fibo_loan_spc_crd[CardSecurityCode].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_crd[MagneticStripeVerificationCodeValue]
+-[-].€rdfs[label].'card security code'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'card verification value specifically for American Express payment cards'
+-[-].€cmns_av[abbreviation].'CSC'
+-[-].€cmns_av[adaptedFrom].'https://www.pcisecuritystandards.org/pci_security/glossary'~V
+€fibo_loan_spc_crd[CardValidationCode].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_crd[MagneticStripeVerificationCodeValue]
+-[-].€rdfs[label].'card validation code'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'card verification code specifically for Mastercard payment cards'
+-[-].€cmns_av[abbreviation].'PAN CVC'
+-[-].€cmns_av[adaptedFrom].'https://www.pcisecuritystandards.org/pci_security/glossary'~V
+€fibo_loan_spc_crd[CardValidationCode2].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_crd[ThreeDigitVerificationCodeValue]
+-[-].€rdfs[label].'card validation code 2'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'card verification value specifically for Mastercard payment cards'
+-[-].€cmns_av[abbreviation].'PAN CVC2'
+-[-].€cmns_av[adaptedFrom].'https://www.pcisecuritystandards.org/pci_security/glossary'~V
+€fibo_loan_spc_crd[CardVerificationCodeValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cds[CodeElement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[hasTag],
+	€owl[onDataRange].€xsd[string],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_loan_spc_crd[CardVerificationCodeValue].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[PaymentCard]
+	})
+€fibo_loan_spc_crd[CardVerificationCodeValue].€rdfs[label].'card verification code or value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'code that specifies either (1) magnetic-stripe data, or (2) printed security features that are used to protect data integrity and limit alteration, counterfeiting and fraud generally'
+-[-].€cmns_av[adaptedFrom].'https://www.pcisecuritystandards.org/pci_security/glossary'~V
+€fibo_loan_spc_crd[CardVerificationValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_crd[MagneticStripeVerificationCodeValue]
+-[-].€rdfs[label].'card verification value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'card verification value specifically for Visa and Discover payment cards'
+-[-].€cmns_av[abbreviation].'CVV'
+-[-].€cmns_av[adaptedFrom].'https://www.pcisecuritystandards.org/pci_security/glossary'~V
+€fibo_loan_spc_crd[CardVerificationValue2].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_crd[ThreeDigitVerificationCodeValue]
+-[-].€rdfs[label].'card verification value 2'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'card verification value specifically for Visa payment cards'
+-[-].€cmns_av[adaptedFrom].'https://www.pcisecuritystandards.org/pci_security/glossary'~V
+-[-].€cmns_av[synonym].'CVV2'
+€fibo_loan_spc_crd[Cardholder].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_caa[CustomerAccountHolder]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[holds],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[CardAccount]
+	})
+€fibo_loan_spc_crd[Cardholder].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_fnd_oac_own[owns],
+		€owl[someValuesFrom].€fibo_loan_spc_crd[CardAccount]
+		})
+	})
+€fibo_loan_spc_crd[Cardholder].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[someValuesFrom].€fibo_loan_spc_crd[CardAccount]
+		})
+	})
+€fibo_loan_spc_crd[Cardholder].€rdfs[label].'cardholder'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'account holder to whom a payment card is issued'
+-[-].€cmns_av[adaptedFrom].'https://www.pcisecuritystandards.org/pci_security/glossary'~V
+€fibo_loan_spc_crd[CommercialCreditCardAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_crd[CreditCardAgreement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasBorrower],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€cmns_org[FormalOrganization]
+		})
+	})
+€fibo_loan_spc_crd[CommercialCreditCardAgreement].€rdfs[label].'commercial credit card agreement'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'credit card agreement for a card issued to, or in conjunction with, a formal organization, such as a small business, middle market business, local, state, or national government, or large corporation'
+-[-].€cmns_av[adaptedFrom].'https://www.fdic.gov/regulations/examinations/credit_card/pdf_version/ch2.pdf'~V
+-[-].€cmns_av[explanatoryNote].'Corporate card programs come in more than one form to serve different business needs. In general, they are contractual agreements between a sponsoring entity and a financial institution, in which the financial institution issues corporate cards to select employees of the sponsoring company.'~X
+-[-].€cmns_av[synonym].'corporate credit card agreement'
+€fibo_loan_spc_crd[ConsumerCreditCardAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_loan_spc_crd[CreditCardAgreement], €fibo_loan_spc_cns[UnsecuredConsumerLoan]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasBorrower],
+	€owl[someValuesFrom].€fibo_fnd_pas_pas[Consumer]
+	})
+€fibo_loan_spc_crd[ConsumerCreditCardAgreement].€rdfs[label].'consumer credit card agreement'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition]."credit card agreement for a card issued for household, family, or other personal expenditures that is accessed by a borrower's use of a credit card"
+-[-].€cmns_av[adaptedFrom].'https://www.law.cornell.edu/cfr/text/12/228.12'~V
+€fibo_loan_spc_crd[CreditCard].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_crd[PaymentCard]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isEvidenceFor],
+	€owl[onClass].€fibo_loan_spc_crd[CreditCardAccount],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_loan_spc_crd[CreditCard].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[CreditCardProduct]
+	})
+€fibo_loan_spc_crd[CreditCard].€rdfs[label].'credit card'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'card issued by a financial service provider that enables the cardholder to borrow funds'
+-[-].€cmns_av[adaptedFrom].'https://www.fdic.gov/regulations/examinations/credit_card/pdf_version/ch2.pdf'~V
+-[-].€cmns_av[explanatoryNote].{"In its non-physical form, a credit card represents a payment mechanism which facilitates both consumer and commercial business transactions, including purchases and cash advances. A credit card generally operates as a substitute for cash or a check and most often provides an unsecured revolving line of credit. The borrower is required to pay at least part of the card's outstanding balance each billing cycle, depending on the terms as set forth in the cardholder agreement. As the debt reduces, the available credit increases for accounts in good standing. These complex financial arrangements have ever-shifting terms and prices. A charge card differs from a credit card in that the charge card must be paid in full each month."~X, 'In physical form, a credit card traditionally is a thin, rectangular plastic card. The front of the card contains a series of numbers that are representative of various items such as the applicable network, bank, and account.', "Issuance of credit cards has the condition that the cardholder will pay back the original, borrowed amount plus any additional agreed-upon charges. The credit company provider may also grant a line of credit (LOC) to the cardholder which allows the holder to borrow money in the form of a cash advance. The issuer pre-sets borrowing limits which have a basis on the individual's credit rating."~X}
+€fibo_loan_spc_crd[CreditCardAccount].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_caa[LoanOrCreditAccount], €fibo_loan_spc_crd[CardAccount]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_caa[hasPaymentDueDate],
+	€owl[someValuesFrom].€fibo_fbc_pas_caa[PaymentDueDate]
+	})
+€fibo_loan_spc_crd[CreditCardAccount].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[CreditCardProduct]
+	})
+€fibo_loan_spc_crd[CreditCardAccount].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[CreditCardAgreement]
+	})
+€fibo_loan_spc_crd[CreditCardAccount].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isSignifiedBy],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[CreditCard]
+	})
+€fibo_loan_spc_crd[CreditCardAccount].€rdfs[label].'credit card account'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'card account whose terms and conditions are defined in a credit card agreement that is represented by a credit card'
+€fibo_loan_spc_crd[CreditCardAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_dae_dbt[CommittedCreditFacility], €fibo_loan_spc_crd[PaymentCardAgreement]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasBorrower],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[Cardholder]
+	})
+€fibo_loan_spc_crd[CreditCardAgreement].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasLender],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[IssuingFinancialInstitution]
+	})
+€fibo_loan_spc_crd[CreditCardAgreement].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isEvidencedBy],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[CreditCard]
+	})
+€fibo_loan_spc_crd[CreditCardAgreement].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[CreditCardAccount]
+	})
+€fibo_loan_spc_crd[CreditCardAgreement].€rdfs[label].'credit card agreement'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'account-specific credit facility that specifies the terms and conditions under which the credit card is offered to the cardholder by the issuer'
+€fibo_loan_spc_crd[CreditCardNetwork].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[hasTag],
+	€owl[someValuesFrom].€xsd[string]
+	})
+€fibo_loan_spc_crd[CreditCardNetwork].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[CardProduct]
+	})
+€fibo_loan_spc_crd[CreditCardNetwork].€rdfs[label].'credit card network'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'classifier for the network that authorizes, processes, and sets the terms of credit card transactions, as well as transfers payments between shoppers, merchants, and their banks'
+-[-].€skos[example].'Mastercard, Visa, American Express, Discover'
+€fibo_loan_spc_crd[CreditCardProduct].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_crd[CardProduct]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_spc_crd[hasCreditCardNetwork],
+	€owl[onClass].€fibo_loan_spc_crd[CreditCardNetwork],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_loan_spc_crd[CreditCardProduct].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isExemplifiedBy],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[CreditCardAccount]
+	})
+€fibo_loan_spc_crd[CreditCardProduct].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[CreditCard]
+	})
+€fibo_loan_spc_crd[CreditCardProduct].€rdfs[label].'credit card product'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'card product allowing the holder to purchase goods or services on credit'
+€fibo_loan_spc_crd[DebitCard].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_crd[PaymentCard]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isEvidenceFor],
+	€owl[onClass].€fibo_loan_spc_crd[DebitCardAccount],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_loan_spc_crd[DebitCard].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[DebitCardProduct]
+	})
+€fibo_loan_spc_crd[DebitCard].€rdfs[label].'debit card'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'payment card issued by a financial service provider that enables the cardholder to access funds in a demand deposit account'
+€fibo_loan_spc_crd[DebitCardAccount].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_crd[CardAccount]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[DebitCardProduct]
+	})
+€fibo_loan_spc_crd[DebitCardAccount].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isSignifiedBy],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[DebitCard]
+	})
+€fibo_loan_spc_crd[DebitCardAccount].€rdfs[label].'debit card account'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'card account that is represented by a one or more debit cards'
+€fibo_loan_spc_crd[DebitCardProduct].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_crd[CardProduct]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isExemplifiedBy],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[DebitCardAccount]
+	})
+€fibo_loan_spc_crd[DebitCardProduct].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[DebitCard]
+	})
+€fibo_loan_spc_crd[DebitCardProduct].€rdfs[label].'debit card product'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'card product card typically provided by a depository institution allowing the holder to transfer money electronically to another account when making a purchase'
+€fibo_loan_spc_crd[DiscoverNetwork].€rdf[type].{€owl[NamedIndividual], €fibo_loan_spc_crd[CreditCardNetwork]}
+-[-].€rdfs[label].'Discover network'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'credit card network and card issuer offering benefits like secondary rental car collision insurance'
+€fibo_loan_spc_crd[IssuingFinancialInstitution].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fi_fi[Issuer], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€rdfs[label].'issuing financial institution'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'issuer and financial services provider that issues payment cards or performs, facilitates, or supports issuing services including but not limited to issuing banks and issuing processors'
+-[-].€cmns_av[adaptedFrom].'https://www.pcisecuritystandards.org/pci_security/glossary'~V
+-[-].€cmns_av[synonym].'issuing bank'
+€fibo_loan_spc_crd[JCBNetwork].€rdf[type].{€owl[NamedIndividual], €fibo_loan_spc_crd[CreditCardNetwork]}
+-[-].€rdfs[label].'JCB network'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'credit card network based in Japan, with coverage throughout Asia, with strategic partners worldwide'
+-[-].€cmns_av[explanatoryNote].'JCB Co., Ltd., (formerly Japan Credit Bureau) is a credit card company based in Tokyo, Japan. As of 2020, it operates in 23 countries with over 130 million customers. In the United States, it is not a primary credit card network but has an association with the Discover Network to enable use of JCB cards.'~X
+€fibo_loan_spc_crd[MagneticStripeVerificationCodeValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_crd[CardVerificationCodeValue]
+-[-].€rdfs[label].'magnetic stripe verification code or value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition]."card verification code on a card's magnetic stripe that uses secure cryptographic processes to protect data integrity on the stripe, and reveals any alteration or counterfeiting"
+-[-].€cmns_av[adaptedFrom].'https://www.pcisecuritystandards.org/pci_security/glossary'~V
+€fibo_loan_spc_crd[MastercardNetwork].€rdf[type].{€owl[NamedIndividual], €fibo_loan_spc_crd[CreditCardNetwork]}
+-[-].€rdfs[label].'Mastercard network'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'credit card network that has its own suite of card protections and benefits, such as identity theft protection and extended warranties'
+€fibo_loan_spc_crd[PaymentCard].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_doc[LegalDocument]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_doc[hasExpirationDate],
+	€owl[onClass].€fibo_loan_spc_crd[CardExpirationDate],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_loan_spc_crd[PaymentCard].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_spc_crd[hasCardVerificationCode],
+	€owl[onClass].€fibo_loan_spc_crd[CardVerificationCodeValue],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_loan_spc_crd[PaymentCard].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_spc_crd[hasPrimaryAccountNumber],
+	€owl[onClass].€fibo_loan_spc_crd[PrimaryCardAccountNumber],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_loan_spc_crd[PaymentCard].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isEvidenceFor],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[CardAccount]
+	})
+€fibo_loan_spc_crd[PaymentCard].€rdfs[label].'payment card'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€rdfs[seeAlso].'https://www.irs.gov/payments/payment-card-transactions-faqs'~V
+-[-].€skos[definition]."legal document issued by a financial services provider that enables the cardholder to access the funds in the customer's designated bank accounts, or through a credit account and make payments by electronic funds transfer and access automated teller machines (ATMs)"~X
+-[-].€cmns_av[explanatoryNote].{'For purposes of Payment Card Industry Data Security Standard (PCI DSS), a payment card is any payment card/device that bears the logo of the founding members of PCI SSC, which are American Express, Discover Financial Services, JCB International, MasterCard, or Visa, Inc.'~X, 'The term payment card includes credit cards, debit cards, and stored-value cards, as well as payment through any distinctive marks of a payment card (such as a credit card number). A payment card is issued under an agreement that provides standards and mechanisms for settling the transactions between a merchant acquiring bank or similar entity and the providers who accept the cards as payment.'~X}
+€fibo_loan_spc_crd[PaymentCardAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_dae_dbt[CreditAgreement], €fibo_fbc_pas_caa[AccountSpecificServiceAgreement]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractParty],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[Cardholder]
+	})
+€fibo_loan_spc_crd[PaymentCardAgreement].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractParty],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[IssuingFinancialInstitution]
+	})
+€fibo_loan_spc_crd[PaymentCardAgreement].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isEvidencedBy],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[PaymentCard]
+	})
+€fibo_loan_spc_crd[PaymentCardAgreement].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_loan_spc_crd[CardAccount]
+	})
+€fibo_loan_spc_crd[PaymentCardAgreement].€rdfs[label].'payment card agreement'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'account-specific credit agreement that specifies the terms and conditions under which the payment card is offered to the cardholder by the issuer'
+€fibo_loan_spc_crd[PrimaryCardAccountNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_caa[AccountIdentifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_loan_spc_crd[CardAccount],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_loan_spc_crd[PrimaryCardAccountNumber].€rdfs[label].'primary card account number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition]."composite identifier of 14 or 16 digits embossed on a bank or payment card and encoded in the card's magnetic strip"
+-[-].€cmns_av[abbreviation].'PAN'
+-[-].€cmns_av[explanatoryNote].'The PAN identifies the issuer of the card and the account including part of the account number, and contains a check digit that verifies the authenticity of the embossed account number.'
+-[-].€cmns_av[synonym].'primary account number'
+€fibo_loan_spc_crd[SmartCard].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_crd[PaymentCard]
+-[-].€rdfs[label].'smart card'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'payment card that has integrated circuits embedded within it'
+-[-].€cmns_av[adaptedFrom].'https://www.pcisecuritystandards.org/pci_security/glossary'~V
+-[-].€cmns_av[explanatoryNote]."The circuits, also referred to as the 'chip,' contain payment card data including but not limited to data equivalent to the magnetic-stripe data."
+€fibo_loan_spc_crd[ThreeDigitVerificationCodeValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_crd[CardVerificationCodeValue]
+-[-].€rdfs[label].'three-digit verification code or value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'card verification code that is the rightmost three-digit value printed in the signature panel area on the back of the card'
+-[-].€cmns_av[adaptedFrom].'https://www.pcisecuritystandards.org/pci_security/glossary'~V
+€fibo_loan_spc_crd[VisaNetwork].€rdf[type].{€owl[NamedIndividual], €fibo_loan_spc_crd[CreditCardNetwork]}
+-[-].€rdfs[label].'Visa network'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€skos[definition].'credit card network that oversees the Visa Signature benefits associated with certain credit cards, such as premium rental car privileges and hotel perks'
+€fibo_loan_spc_crd[hasCardVerificationCode].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has card verification code'
+-[-].€rdfs[domain].€fibo_loan_spc_crd[PaymentCard]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€rdfs[range].€fibo_loan_spc_crd[CardVerificationCodeValue]
+-[-].€skos[definition].'links a credit card to either: (1) magnetic-stripe data, or (2) printed security features that are used to protect data integrity and limit alteration, counterfeiting and fraud generally'
+€fibo_loan_spc_crd[hasCreditCardNetwork].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cls[isClassifiedBy]
+-[-].€rdfs[label].'has credit card network'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€rdfs[range].€fibo_loan_spc_crd[CreditCardNetwork]
+-[-].€skos[definition].'indicates the underlying network for credit card product'
+€fibo_loan_spc_crd[hasPrimaryAccountNumber].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has primary account number'
+-[-].€rdfs[domain].€fibo_loan_spc_crd[PaymentCard]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€rdfs[range].€fibo_loan_spc_crd[PrimaryCardAccountNumber]
+-[-].€skos[definition].'specifies the account number displayed on the face of the card'
+-[-].€skos[editorialNote]."modeled independently of 'identifies' in order to circumvent circular reasoning challenges"
+€fibo_loan_spc_crd[usesCurrency].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cxtdsg[uses]
+-[-].€rdfs[label].'uses currency'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[Currency]
+-[-].€skos[definition].'indicates the currency defined for the credit card product'

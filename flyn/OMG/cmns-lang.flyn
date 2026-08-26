@@ -1,0 +1,151 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/Commons/Languages/
+
+$cmns_lang[€_Lie]=Site.Ontology.'cmns-lang'~T
+$cmns_lang[€_Lie]='cmns-lang'~T.Class.{ConstructedLanguage, FormalLanguage, HumanLanguage, Language, LanguageIdentifier, NaturalLanguage, Script, ScriptIdentifier}
+$cmns_lang[€_Lie]='cmns-lang'~T.Property.{hasLanguage}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-cds'~T.$type~T.$nom~T, $cmns_cds[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'cmns-lang'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Commons Languages Ontology'
+-.€dcterms[abstract].'This ontology, based at a very high level on ISO 639 as well as the language element of the Language Tag specified in BCP 47 (RFC 4646, RFC 4647), defines the concept of a language, and covers natural and engineered languages. It is provided in Commons as a bridge between a number of OMG ontologies, including the API4KP ontologies, the ontology associated with the Distributed Ontology, Model, and Specification Language (DOL) specification, the Languages, Countries, and Codes (LCC) specification and ontologies, and the Multiple Vocabulary Facility (MVF) ontologies, among others, and was derived from the original LCC Language Representation ontology. The model aligns with the latest ISO 639 revisions, which were formerly part of ISO-639-4, and with definitions in other ISO terminology and thesauri standards.'~X
+-.€dcterms[contributor].{'Elisa Kendall, Thematix Partners LLC', 'Pete Rivett, Federated Knowledge LLC'}
+-.€dcterms[issued].'2025-07-24T18:00:00'~S
+-.€dcterms[license]."Copyright (c) 2015-2025 Adaptive Analytics, Inc.
+		Copyright (c) 2015-2025 Object Management Group, Inc.
+		Copyright (c) 2015-2025 Thematix Partners LLC
+		Copyright (c) 2015-2017 Unisys
+		Copyright (c) 2019-2025 agnos.ai UK Ltd.
+		Copyright (c) 2022-2025 Federated Knowledge LLC
+		
+		Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€dcterms[references].{'BCP 47, Tags for Identifying Languages, see http://tools.ietf.org/html/bcp47', 'ISO 639 Code for individual languages and language groups, Second edition, 2023-11', 'http://purl.org/dc/terms/'~V, 'http://www.w3.org/2004/02/skos/core#'~V}
+-.€dcterms[title].'Commons Languages Ontology'
+-.€owl[imports].{'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/CodesAndCodeSets/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V}
+-.€owl[versionIRI].'https://www.omg.org/spec/Commons/20250801/Languages/'~V
+-.€cmns_av[copyright].{'Copyright (c) 2015-2017 Unisys', 'Copyright (c) 2015-2019 Adaptive, Inc.', 'Copyright (c) 2015-2025 Object Management Group, Inc.', 'Copyright (c) 2015-2025 Thematix Partners LLC', 'Copyright (c) 2019-2025 agnos.ai UK Ltd.'}
+€cmns_lang[ConstructedLanguage].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_lang[HumanLanguage]
+-[-].€rdfs[label].'constructed language'
+-[-].€owl[disjointWith].€cmns_lang[FormalLanguage]
+-[-].€skos[definition].'individual language whose rules are explicitly established prior to its use'
+-[-].€skos[note].{'Constructed languages do not include reconstructed languages, computer programming languages, mark-up languages or similar formal languages.', "Some constructed languages are based on one or several natural languages and are therefore not 'artificial'."}
+-[-].€cmns_av[adaptedFrom].'ISO 639 Code for individual languages and language groups, Second edition, 2023-11, clause 3.3.2'
+€cmns_lang[FormalLanguage].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_lang[Language]
+-[-].€rdfs[label].'formal language'
+-[-].€skos[definition].'language comprised of a set of finite-length strings (i.e., a body of words) constructed from a finite alphabet, following a set of methods of combining them (called a grammar), governed by precise syntactic rules'
+-[-].€cmns_av[adaptedFrom].{'Mateescu, A., Salomaa, A. (1997). Formal Languages: an Introduction and a Synopsis. In: Rozenberg, G., Salomaa, A. (eds) Handbook of Formal Languages. Springer, Berlin, Heidelberg. https://doi.org/10.1007/978-3-642-59136-5_1', 'https://mathworld.wolfram.com/FormalLanguage.html'~V}
+€cmns_lang[HumanLanguage].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_lang[Language]
+-[-].€rdfs[label].'human language'
+-[-].€skos[definition].'language that may be used to express or communicate meaning or a message between humans'
+-[-].€skos[note].'Human language was originally developed for, and mainly used in, direct communication between humans. Today its use is increasingly supported by information and communication technologies (ICTs).'
+-[-].€cmns_av[adaptedFrom].'ISO 639 Code for individual languages and language groups, Second edition, 2023-11'
+€cmns_lang[Language].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[Arrangement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[hasTextualName],
+	€owl[minCardinality].'0'~E
+	})
+€cmns_lang[Language].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[hasName],
+	€owl[onClass].€cmns_dsg[Name],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_lang[Language].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[isIdentifiedBy],
+	€owl[onClass].€cmns_lang[LanguageIdentifier],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_lang[Language].€rdfs[label].'language'
+-[-].€skos[definition].'systematic use of sounds, visual-spatial signs, characters or other written symbols or signs that can be combined to express or communicate meaning, understood by a community'
+-[-].€cmns_av[adaptedFrom].'ISO 639 Code for individual languages and language groups, Second edition, 2023-11, clause 3.1.1'
+€cmns_lang[LanguageIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_cds[CodeElement], €cmns_id[Identifier]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[hasTag],
+	€owl[someValuesFrom].€xsd[string]
+	})
+€cmns_lang[LanguageIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[someValuesFrom].€cmns_lang[Language]
+	})
+€cmns_lang[LanguageIdentifier].€rdfs[label].'language identifier'
+-[-].€skos[definition].'string of characters assigned to an individual language or a language group for the purpose of identifying it unequivocally'
+-[-].€skos[scopeNote].'In the ISO 639 language code, the string of characters consists of a string of letters.'
+-[-].€cmns_av[adaptedFrom].'ISO 639 Code for individual languages and language groups, Second edition, 2023-11, clause 3.7.10'
+-[-].€cmns_av[synonym].'language symbol'
+€cmns_lang[NaturalLanguage].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_lang[HumanLanguage]
+-[-].€rdfs[label].'natural language'
+-[-].€skos[definition].'individual language which is or was in active use in a language community, passed on from one generation of speakers to the next'
+-[-].€skos[example].'Bambara, English, Haitian Creole, Latin, LIBRAS (Língua Brasileira de Sinais/Brazilian Sign Language)'
+-[-].€cmns_av[adaptedFrom].'ISO 639 Code for individual languages and language groups, Second edition, 2023-11, clause 3.3.1'
+€cmns_lang[Script].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[Collection]
+-[-].€rdfs[label].'script'
+-[-].€skos[definition].'comprehensive set of graphic characters used for the written form of one or more individual languages'
+-[-].€skos[example].'Cyrillic, Hiragana'
+-[-].€skos[note].'A script, as opposed to an arbitrary subset of characters, is defined in distinction to other scripts; in general, readers of one script can be unable to read the glyphs of another script easily, even where there is a historical relation between them. ISO 639 language identifiers may be combined with script identifiers from ISO 15924 (e.g., BCP 47).'~X
+-[-].€cmns_av[adaptedFrom].'ISO 639 Code for individual languages and language groups, Second edition, 2023-11, clause 3.6.2'
+€cmns_lang[ScriptIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_cds[CodeElement], €cmns_id[Identifier]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[hasTag],
+	€owl[someValuesFrom].€xsd[string]
+	})
+€cmns_lang[ScriptIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[someValuesFrom].€cmns_lang[Script]
+	})
+€cmns_lang[ScriptIdentifier].€rdfs[label].'script identifier'
+-[-].€skos[definition].'string of characters assigned to represent a script unequivocally'
+-[-].€cmns_av[adaptedFrom].'ISO 639 Code for individual languages and language groups, Second edition, 2023-11, clause 3.7.10'
+-[-].€cmns_av[synonym].'script symbol'
+€cmns_lang[hasLanguage].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cxtdsg[uses]
+-[-].€rdfs[label].'has language'
+-[-].€rdfs[range].€cmns_lang[Language]
+-[-].€skos[definition].'is expressed in or uses a given language in some context'

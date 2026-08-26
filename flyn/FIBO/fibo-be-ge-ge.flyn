@@ -1,0 +1,457 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/
+
+$fibo_be_ge_ge[€_Lie]=Site.Ontology.'fibo-be-ge-ge'~T
+$fibo_be_ge_ge[€_Lie]='fibo-be-ge-ge'~T.Class.{BranchOfGovernment, DevolvedGovernment, ExecutiveBranch, FederalGovernment, FederatedSovereignty, Government, GovernmentAgency, GovernmentAppointee, GovernmentBody, GovernmentDepartment, GovernmentMinister, GovernmentOfficial, Instrumentality, Judiciary, Legislature, MunicipalEntity, MunicipalGovernment, NationalGovernment, Polity, RegionalGovernment, RegionalSovereignty, SovereignState, SupranationalEntity, TribalArea, TribalEntity, TribalGovernment}
+$fibo_be_ge_ge[€_Lie]='fibo-be-ge-ge'~T.Property.{hasFullSovereigntyOver, hasSharedSovereigntyOver, hasSovereigntyOver, isElectedBy, isInstrumentOf, isRepresentedBy}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='fibo-be-fct-fct'~T.$type~T.$nom~T, $fibo_be_fct_fct[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-be-oac-exec'~T.$type~T.$nom~T, $fibo_be_oac_exec[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-fnd-gao-obj'~T.$type~T.$nom~T, $fibo_fnd_gao_obj[€nom]=€id}
+{$id='fibo-be-le-lp'~T.$type~T.$nom~T, $fibo_be_le_lp[€nom]=€id}
+{$id='cmns-bauth'~T.$type~T.$nom~T, $cmns_bauth[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='fibo-fnd-law-cor'~T.$type~T.$nom~T, $fibo_fnd_law_cor[€nom]=€id}
+{$id='fibo-fnd-aap-ppl'~T.$type~T.$nom~T, $fibo_fnd_aap_ppl[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-ge-ge'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Government Entities Ontology'
+-.€dcterms[abstract].'This ontology defines the fundamental concepts for representing polities and government entities and their relations.'
+-.€dcterms[license]."Copyright (c) 2016-2025 EDM Council, Inc.
+Copyright (c) 2016-2025 Object Management Group, Inc.
+		
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/FunctionalEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/LegalPersons/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/Executives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/AgentsAndPeople/People/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/GoalsAndObjectives/Objectives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Law/LegalCore/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/BusinessAuthorizations/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V
+-.€skos[changeNote].{'The http://www.omg.org/spec/EDMC-FIBO/BE/20160801/GovernmentEntities/GovernmentEntities.rdf version of this ontology was added to Business Entities, per the issue resolutions identified in the FIBO BE 1.1 RTF report.', 'The http://www.omg.org/spec/EDMC-FIBO/BE/20160801/GovernmentEntities/GovernmentEntities.rdf version of this ontology was modified per the issue resolutions identified in the FIBO BE 1.2 RTF report.', 'The http://www.omg.org/spec/EDMC-FIBO/BE/20170201/GovernmentEntities/GovernmentEntities.rdf version of this ontology was modified per the FIBO 2.0 RFC to integrate LCC.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities.rdf version of the ontology was modified to remove deprecations that reflect changes made in Commons v1.2 (FBC-399) and to use new constructs from the Commons 1.3 Business Authorizations ontology (FND-401).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities.rdf version of the ontology was modified to replace hasConstituent with hasMember for better semantic consistency (FND-396) and to further reflect changes made in Commons v1.2 (FBC-338).'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities.rdf version of this ontology was modified to address text formatting hygiene issues and to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities.rdf version of this ontology was modified to augment the definition of instrumentality with additional notes.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities.rdf version of this ontology was modified to eliminate duplication of concepts in LCC and merge the countries ontology with locations.', "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities.rdf version of this ontology was modified to eliminate references to external dictionary sites that no longer resolve, revise circular or ambiguous definitions, and to eliminate 'hasPartialSovereigntyOver' in favor of 'hasSharedSovereigntyOver'."~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities.rdf version of this ontology was modified to fix spelling errors.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities.rdf version of this ontology was modified to reflect the move of hasObjective to FND to enable higher level reuse and eliminate a reasoning error.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 and loosened restrictions causing reasoning and representational challenges (FND-380).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities.rdf version of this ontology was modified to replace isAppointedBy with isDesignatedBy due to a name change in Relations, and to add a class for devolved government.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities.rdf version of this ontology was modified to to rationalize natural person and legally capable person in a new concept, competent natural person, simplify / merge the legal person and formal organization class hierarchies, and revise certain definitions, such as for supranational entity, to correspond to ISO definitions.'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2016-2025 EDM Council, Inc.', 'Copyright (c) 2016-2025 Object Management Group, Inc.'}
+€fibo_be_ge_ge[BranchOfGovernment].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[GovernmentBody]
+-[-].€rdfs[label].'branch of government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'division of the government of a state, with separate and independent powers and areas of responsibility so that the powers of one branch are not in conflict with the powers associated with the other branches'
+-[-].€cmns_av[adaptedFrom].'https://www.usa.gov/branches-of-government'~V
+€fibo_be_ge_ge[DevolvedGovernment].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[Government]
+-[-].€rdfs[label].'devolved government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'government and the politicians that that run a subnational territory with powers that may be temporary and reversible, ultimately residing with the central government'
+€fibo_be_ge_ge[ExecutiveBranch].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[BranchOfGovernment]
+-[-].€rdfs[label].'executive branch'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'the branch of government that is authorized and responsible for the daily administration of the government'
+-[-].€cmns_av[adaptedFrom].'https://www.usa.gov/branches-of-government'~V
+-[-].€cmns_av[explanatoryNote].'The executive branch executes and enforces the law.'
+€fibo_be_ge_ge[FederalGovernment].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[NationalGovernment]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[intersectionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rga[governs],
+		€owl[onClass].€cmns_loc[FederalCapitalArea],
+		€owl[minQualifiedCardinality].'0'~E
+		}),
+	€owl[intersectionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rga[governs],
+		€owl[someValuesFrom].€cmns_loc[FederalState]
+		})
+	})
+€fibo_be_ge_ge[FederalGovernment].€rdfs[label].'federal government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'union of states under a central government distinct from the individual governments of the separate states'
+-[-].€cmns_av[explanatoryNote].'A federation is a political entity characterized by a union of partially self-governing states or regions under a central (federal) government. In a federation, the self-governing status of the component states, as well as the division of power between them and the central government, are typically constitutionally entrenched and may not be altered by a unilateral decision of either party, the states or the federal political body.'~X
+€fibo_be_ge_ge[FederatedSovereignty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[SovereignState]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[intersectionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_be_ge_ge[hasFullSovereigntyOver],
+		€owl[someValuesFrom].€cmns_loc[Country]
+		}),
+	€owl[intersectionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_be_ge_ge[hasSharedSovereigntyOver],
+		€owl[someValuesFrom].€cmns_loc[FederalState]
+		})
+	})
+€fibo_be_ge_ge[FederatedSovereignty].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[intersectionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_be_ge_ge[isRepresentedBy],
+		€owl[someValuesFrom].€fibo_be_ge_ge[RegionalGovernment]
+		}),
+	€owl[intersectionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_be_ge_ge[isRepresentedBy],
+		€owl[onClass].€fibo_be_ge_ge[FederalGovernment],
+		€owl[qualifiedCardinality].'1'~E
+		})
+	})
+€fibo_be_ge_ge[FederatedSovereignty].€rdfs[label].'federated sovereignty'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'polity characterized by a union of partially self-governing states or regions under a central (federal) government'
+-[-].€cmns_av[explanatoryNote].'The federated sovereignty is the legal entity that can incur debt for a federal government, as distinct from the Federal government.'
+€fibo_be_ge_ge[Government].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_fct_fct[FunctionalEntity]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[onClass].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_be_ge_ge[BranchOfGovernment], €fibo_be_ge_ge[GovernmentAgency], €fibo_be_ge_ge[GovernmentDepartment]}
+		}),
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_be_ge_ge[Government].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[governs],
+	€owl[someValuesFrom].€cmns_loc[GeopoliticalEntity]
+	})
+€fibo_be_ge_ge[Government].€rdfs[label].'government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€owl[disjointWith].€fibo_be_ge_ge[Instrumentality]
+-[-].€skos[definition].'system by which a state or community is controlled'
+-[-].€cmns_av[explanatoryNote]."In the Commonwealth of Nations, the word government is also used more narrowly to refer to the collective group of people that exercises executive authority in a state. This usage is analogous to what is called an 'administration' in American English. Furthermore, especially in American English, the concepts of the state and the government may be used synonymously to refer to the person or group of people exercising authority over a politically organized territory."~X
+€fibo_be_ge_ge[GovernmentAgency].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[GovernmentBody]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isManagedBy],
+	€owl[onClass].€fibo_be_ge_ge[GovernmentAppointee],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_be_ge_ge[GovernmentAgency].€rdfs[label].'government agency'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€owl[disjointWith].€fibo_be_ge_ge[GovernmentDepartment]
+-[-].€skos[definition].'permanent or semi-permanent organization, often an appointed commission, in the machinery of government that is responsible for the oversight and administration of specific functions'
+-[-].€cmns_av[explanatoryNote].'There is a notable variety of agency types. Although usage differs, a government agency is normally distinct both from a department or ministry, and other types of public body established by government. The functions of an agency are normally executive in character, since different types of organizations (such as commissions) are most often constituted in an advisory role; this distinction is often blurred in practice however.'~X
+€fibo_be_ge_ge[GovernmentAppointee].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_ge_ge[GovernmentOfficial], €fibo_be_oac_exec[Executive]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_org[isDesignatedBy],
+		€owl[onClass].€fibo_be_ge_ge[GovernmentBody],
+		€owl[minQualifiedCardinality].'0'~E
+		}),
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_be_ge_ge[GovernmentAppointee].€rdfs[label].'government appointee'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'individual designated by government decree to lead, or participate in some capacity in a government body'
+€fibo_be_ge_ge[GovernmentBody].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_org[FormalOrganization]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_gao_obj[hasObjective],
+	€owl[onClass].€fibo_be_le_lp[PublicPurpose],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_be_ge_ge[GovernmentBody].€rdfs[label].'government body'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'formal organization that is an agency, instrumentality, or other body of a supranational, national, federal, state, or local government, including certain multijurisdictional agencies and departments that carry out the business of government'
+-[-].€cmns_av[explanatoryNote].'Identifying government bodies is a pre-requisite for identifying government officials. This information is needed to help ensure compliance with applicable laws relating to bribery or corruption, including the U.S. Foreign Corrupt Practices Act (FCPA), the UK Bribery Act 2010 (UKBA), the U.S. Bank Bribery Act (Bribery Act), and other anti-bribery and corruption laws in the jurisdictions where financial institutions conduct business.'~X
+€fibo_be_ge_ge[GovernmentDepartment].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[GovernmentBody]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isManagedBy],
+	€owl[onClass].€fibo_be_ge_ge[GovernmentMinister],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_be_ge_ge[GovernmentDepartment].€rdfs[label].'government department'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'specialized organization responsible for a sector of government public administration'
+€fibo_be_ge_ge[GovernmentMinister].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_ge_ge[GovernmentOfficial], €fibo_be_oac_exec[Executive]}
+-[-].€rdfs[label].'government minister'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'government official that is an executive, who is either appointed or elected to a high office in the government'
+-[-].€skos[example].'Minister of Finance, Secretary of State, Attorney General of California'
+€fibo_be_ge_ge[GovernmentOfficial].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_bauth[ResponsibleParty]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].€fibo_be_le_lp[LegallyCompetentNaturalPerson],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_be_ge_ge[GovernmentOfficial].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_col[isMemberOf],
+		€owl[onClass].€fibo_be_ge_ge[GovernmentBody],
+		€owl[minQualifiedCardinality].'0'~E
+		})
+	})
+€fibo_be_ge_ge[GovernmentOfficial].€rdfs[label].'government official'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'person elected or appointed to administer some aspect of a government'
+€fibo_be_ge_ge[Instrumentality].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_ge_ge[GovernmentBody], €cmns_org[LegalEntity]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isMandatedBy],
+	€owl[onClass].€fibo_fnd_law_cor[StatuteLaw],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_be_ge_ge[Instrumentality].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_ge_ge[isInstrumentOf],
+	€owl[someValuesFrom].€fibo_be_ge_ge[Government]
+	})
+€fibo_be_ge_ge[Instrumentality].€rdfs[label].'instrumentality'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'organization that serves a public purpose and is closely tied to a government, but is not a government agency'
+-[-].€cmns_av[explanatoryNote]."An instrumentality is a non-governmental agency that acts independently but whose obligations are backed by a government because of its role in providing a public service. Many instrumentalities are private companies, and some are chartered directly by government. Instrumentalities are subject to a unique set of laws that shape their activities. Certain organizations, such as Sallie Mae in the United States, may be considered instrumentalities from some perspectives but not others. Sallie Mae's status was changed in 2004, when it was privatized, and since that time it is no longer considered a government-sponsored enterprise (GSE)."~X
+€fibo_be_ge_ge[Judiciary].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[BranchOfGovernment]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasPart],
+	€owl[someValuesFrom].€fibo_fnd_law_cor[CourtOfLaw]
+	})
+€fibo_be_ge_ge[Judiciary].€rdfs[label].'judiciary'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'branch of government that comprises the system of courts that interprets and applies the law in the name of the supranational, national, federal, or regional government, depending on its jurisdiction'
+-[-].€cmns_av[explanatoryNote].'The judiciary also provides a mechanism for the resolution of disputes. Under the doctrine of the separation of powers, the judiciary generally does not make law (that is, in a plenary fashion, which is the responsibility of the legislature) or enforce law (which is the responsibility of the executive), but rather interprets law and applies it to the facts of each case.'~X
+€fibo_be_ge_ge[Legislature].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[BranchOfGovernment]
+-[-].€rdfs[label].'legislature'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'the law-making body of a political unit, usually a national government, that has power to enact, amend, and repeal public policy'
+-[-].€cmns_av[explanatoryNote].'Laws enacted by legislatures are known as legislation. Legislatures observe and steer governing actions and usually have exclusive authority to amend the budget or budgets involved in the process.'
+€fibo_be_ge_ge[MunicipalEntity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[Polity]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_ge_ge[hasSovereigntyOver],
+	€owl[someValuesFrom].€cmns_loc[Municipality]
+	})
+€fibo_be_ge_ge[MunicipalEntity].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_ge_ge[isRepresentedBy],
+	€owl[someValuesFrom].€fibo_be_ge_ge[MunicipalGovernment]
+	})
+€fibo_be_ge_ge[MunicipalEntity].€rdfs[label].'municipal entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'polity that typically represents a city, township, or other administrative subdivision having corporate status and powers of self-government or jurisdiction'
+-[-].€cmns_av[explanatoryNote].'Municipal entity in the sense of a legal entity, that is, what it is that incurs debt for a municipality, as distinct from the Municipal government. A municipal entity has a Government which sets laws applicable within the geographical area corresponding to its jurisdiction.'~X
+-[-].€cmns_av[synonym].'municipality'
+€fibo_be_ge_ge[MunicipalGovernment].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[Government]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[governs],
+	€owl[someValuesFrom].€cmns_loc[Municipality]
+	})
+€fibo_be_ge_ge[MunicipalGovernment].€rdfs[label].'municipal government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'regional government of a city, township, or other administrative subdivision'
+€fibo_be_ge_ge[NationalGovernment].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[Government]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[governs],
+	€owl[someValuesFrom].€cmns_loc[Country]
+	})
+€fibo_be_ge_ge[NationalGovernment].€rdfs[label].'national government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'government and the politicians that that run a country as a whole (as opposed to local government)'
+€fibo_be_ge_ge[Polity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_ge_ge[GovernmentBody], €cmns_org[LegalPerson]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_ge_ge[hasSovereigntyOver],
+	€owl[someValuesFrom].€cmns_loc[GeopoliticalEntity]
+	})
+€fibo_be_ge_ge[Polity].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_ge_ge[isRepresentedBy],
+	€owl[someValuesFrom].€fibo_be_ge_ge[Government]
+	})
+€fibo_be_ge_ge[Polity].€rdfs[label].'polity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'legal person that is a supranational entity, crown, state, or subordinate civil authority, such as a province, prefecture, county, municipality, city, or district representing the people of that entity'
+€fibo_be_ge_ge[RegionalGovernment].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[Government]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[governs],
+	€owl[someValuesFrom].€cmns_loc[GeopoliticalEntity]
+	})
+€fibo_be_ge_ge[RegionalGovernment].€rdfs[label].'regional government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'administrative body for a geographic area, such as a county, smaller town, or other similar community'
+-[-].€cmns_av[explanatoryNote].'A local government will typically only have control over their specific geographical region, and cannot pass or enforce laws that will affect a wider area. Local governments can elect officials, enact taxes, and do many other things that a national government would do, just on a smaller scale.'~X
+-[-].€cmns_av[synonym].'local government'
+€fibo_be_ge_ge[RegionalSovereignty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[Polity]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_ge_ge[hasSharedSovereigntyOver],
+	€owl[someValuesFrom].€cmns_loc[GeopoliticalEntity]
+	})
+€fibo_be_ge_ge[RegionalSovereignty].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_ge_ge[isRepresentedBy],
+	€owl[someValuesFrom].€fibo_be_ge_ge[RegionalGovernment]
+	})
+€fibo_be_ge_ge[RegionalSovereignty].€rdfs[label].'regional sovereignty'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'legal person that corresponds to an administrative division, administrative unit, administrative entity or country subdivision (or, sometimes, geopolitical division or subnational entity), that has the capacity to incur debt, issue contracts, and enter into relations with other similar entities'~X
+-[-].€skos[example].'A country may be divided into provinces, which, in turn, are divided into counties, which, in turn, may be divided in whole or in part into municipalities; and so on.'
+€fibo_be_ge_ge[SovereignState].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[Polity]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_ge_ge[hasFullSovereigntyOver],
+	€owl[someValuesFrom].€cmns_loc[Country]
+	})
+€fibo_be_ge_ge[SovereignState].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_ge_ge[isRepresentedBy],
+	€owl[someValuesFrom].€fibo_be_ge_ge[NationalGovernment]
+	})
+€fibo_be_ge_ge[SovereignState].€rdfs[label].'sovereign state'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'non-physical juridical entity that is represented by one centralized government that has sovereignty over a geographic area'
+-[-].€cmns_av[explanatoryNote].'A legal entity that is represented by one centralized government, has a permanent population, defined territory, and the capacity to enter into relations with other sovereign states.'
+€fibo_be_ge_ge[SupranationalEntity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[Polity]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_ge_ge[hasSharedSovereigntyOver],
+	€owl[someValuesFrom].€cmns_loc[Country]
+	})
+€fibo_be_ge_ge[SupranationalEntity].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_ge_ge[isRepresentedBy],
+	€owl[someValuesFrom].€fibo_be_ge_ge[GovernmentBody]
+	})
+€fibo_be_ge_ge[SupranationalEntity].€rdfs[label].'supranational entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'governmental or non-governmental entity that is established by international law or treaty or incorporated at an international level'
+-[-].€cmns_av[adaptedFrom].{'ISO 20275:2017, Financial services - Entity legal forms (ELF), First Edition, July 2017.', 'Kiljunen, Kimmo (2004). The European Constitution in the Making. Centre for European Policy Studies. pp. 21-26. ISBN 978-92-9079-493-6'}
+-[-].€cmns_av[explanatoryNote].'A supranational union is a supranational polity which lies somewhere between a confederation that is an association of states and a federation that is a state. Unlike states in a federal super-state, member states retain ultimate sovereignty, although some sovereignty is shared with, or ceded to, the supranational body.'~X
+€fibo_be_ge_ge[TribalArea].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_loc[GeopoliticalEntity]
+-[-].€rdfs[label].'tribal area'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'designation for geographic region administered by a group of indigenous people rather than by a sovereign state or regional governmental entity'
+€fibo_be_ge_ge[TribalEntity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[Polity]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_ge_ge[hasSharedSovereigntyOver],
+	€owl[someValuesFrom].€fibo_be_ge_ge[TribalArea]
+	})
+€fibo_be_ge_ge[TribalEntity].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_ge_ge[isRepresentedBy],
+	€owl[someValuesFrom].€fibo_be_ge_ge[TribalGovernment]
+	})
+€fibo_be_ge_ge[TribalEntity].€rdfs[label].'tribal entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'legal entity that represents fundamental unit of sovereign tribal (indigenous) government'
+-[-].€cmns_av[explanatoryNote].'Any indigenous group or community which is recognized as having rights and obligations independent of the central government.'
+€fibo_be_ge_ge[TribalGovernment].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[Government]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[governs],
+	€owl[someValuesFrom].€fibo_be_ge_ge[TribalArea]
+	})
+€fibo_be_ge_ge[TribalGovernment].€rdfs[label].'tribal government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'government representing a group of indigenous people that has legal authority to govern those people, including authority to legislate the existence of tribal entities'
+€fibo_be_ge_ge[hasFullSovereigntyOver].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_be_ge_ge[hasSovereigntyOver]
+-[-].€rdfs[label].'has full sovereignty over'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'relates a polity to a geopolitical entity where the polity has absolute, supreme and ultimate dominion and authority of a political state subject to no higher power, expressed within its territory in full self-government and in complete freedom from any outside influence'~X
+€fibo_be_ge_ge[hasSharedSovereigntyOver].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_be_ge_ge[hasSovereigntyOver]
+-[-].€rdfs[label].'has shared sovereignty over'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'relates a polity to a geopolitical entity where the polity exercises shared dominion and authority of a political state'
+€fibo_be_ge_ge[hasSovereigntyOver].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rga[governs]
+-[-].€rdfs[label].'has sovereignty over'
+-[-].€rdfs[domain].€fibo_be_ge_ge[Polity]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€rdfs[range].€cmns_loc[GeopoliticalEntity]
+-[-].€skos[definition].'relates a polity to a geopolitical entity where the polity exercises dominion and authority of a political state'
+€fibo_be_ge_ge[isElectedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is elected by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€owl[inverseOf].€fibo_be_oac_exec[elects]
+-[-].€skos[definition].'identifies an official or government chosen to hold office by voting'
+€fibo_be_ge_ge[isInstrumentOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is an instrument of'
+-[-].€rdfs[domain].€fibo_be_ge_ge[Instrumentality]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€rdfs[range].€fibo_be_ge_ge[Government]
+-[-].€skos[definition].'relates an instrumentality of some government to the government that it supports'
+€fibo_be_ge_ge[isRepresentedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is represented by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/'~V
+-[-].€skos[definition].'relates a system of governance to its chosen representatives'
+€fibo_fnd_aap_ppl[IdentityDocument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isIssuedBy],
+	€owl[onClass].€fibo_be_ge_ge[Government],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[NationalIdentificationNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isIssuedBy],
+	€owl[onClass].€fibo_be_ge_ge[Government],
+	€owl[qualifiedCardinality].'1'~E
+	})

@@ -1,0 +1,322 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/
+
+$fibo_fnd_oac_own[€_Lie]=Site.Ontology.'fibo-fnd-oac-own'~T
+$fibo_fnd_oac_own[€_Lie]='fibo-fnd-oac-own'~T.Class.{Asset, CapitalSurplus, EarningsBeforeInterestTaxesDepreciationAmortization, FinancialAsset, Holding, Income, IntangibleAsset, Owner, OwnersEquity, Ownership, PaidInCapital, PhysicalAsset, Portfolio, RetainedEarnings, ShareholdersEquity, TangibleAsset}
+$fibo_fnd_oac_own[€_Lie]='fibo-fnd-oac-own'~T.Property.{hasAcquisitionPrice, hasOwnedAsset, hasOwningParty, isAssetOf, isOwnedAsset, isOwnedBy, isOwningParty, owns, ownsAsset}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='fibo-fnd-dt-fd'~T.$type~T.$nom~T, $fibo_fnd_dt_fd[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-fnd-law-lcap'~T.$type~T.$nom~T, $fibo_fnd_law_lcap[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-oac-own'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Ownership Ontology'
+-.€dcterms[abstract].'This ontology defines high-level, equity and ownership-related concepts, based on basic accounting principles as they relate to equity, debt, assets and liabilities of a firm, including owner, asset and ownership along with relationships between them.'
+-.€dcterms[license]."Copyright (c) 2013-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2013-2025 Object Management Group, Inc.
+		
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Law/LegalCapacity/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Ownership/'~V
+-.€skos[changeNote].{'The http://www.omg.org/spec/EDMC-FIBO/FND/20130801/OwnershipAndControl/Ownership.rdf version of the ontology was modified per the issue resolutions identified in the FIBO FND 1.0 FTF report and in http://www.omg.org/spec/EDMC-FIBO/FND/1.0/AboutFND-1.0/.', 'The http://www.omg.org/spec/EDMC-FIBO/FND/20180801/OwnershipAndControl/Ownership.rdf version of the ontology was modified to revise the definition of Asset using the new CombinedDateTime datatype rather than xsd:dateTime to provide increased flexibility.', 'The http://www.omg.org/spec/FIBO/Foundations/20130601/OwnershipAndControl/Ownership.owl version of the ontology was revised in advance of the September 2013 New Brunswick, NJ meeting, as follows:
+	(1) to use slash style URI/IRIss (also called 303 URIs, vs. hash style) as required to support server side processing 
+	(2) to use version-independent IRIs for all definitions internally as opposed to version-specific IRIs
+	(3) to change the file suffix from .owl to .rdf to increase usability in RDF tools
+	(4) to use 4-level abbreviations and corresponding namespace prefixes for all FIBO ontologies, reflecting a family/specification/module/ontology structure
+	(5) to incorporate changes to the specification metadata to support documentation at the family, specification, module, and ontology level, similar to the abbreviations.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership.rdf version of the ontology was modified to add an explanatory note to ownership (SEC-202).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership.rdf version of the ontology was modified to add definitions for tangible and intangible asset, etc., as needed for refinement of the concept of collateral and other loan-specific concepts.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership.rdf version of the ontology was modified to address hygiene issues with respect to text formatting.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership.rdf version of the ontology was modified to better align with revisions to the situation lattice.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership.rdf version of the ontology was modified to incorporate concepts that were originally in the accounting equity ontology into this ontology to improve usability (FND-409) and to add the concept of a portfolio and holding in order to further simplify imports and improve usability and maintenance (SEC-219).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership.rdf version of the ontology was modified to integrate the concept of a situation, situational roles, and corresponding relations with the definition of ownership, and eliminate minimum cardinality of 1 in restrictions.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership.rdf version of the ontology was modified to reflect the move of hasAquisitionDate from relations to financial dates and eliminate circular definitions.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', "The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2013-2025 Object Management Group, Inc.', 'Copyright (c) 2013-2026 EDM Association dba EDM Council, Inc.'}
+€fibo_fnd_oac_own[Asset].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[Undergoer]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_own[hasAcquisitionPrice],
+	€owl[onClass].€fibo_fnd_acc_cur[Price],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€fibo_fnd_oac_own[Asset].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_fd[hasAcquisitionDate],
+	€owl[onDataRange].€cmns_dt[CombinedDateTime],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_oac_own[Asset].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_own[isAssetOf],
+	€owl[someValuesFrom].€fibo_fnd_oac_own[Owner]
+	})
+€fibo_fnd_oac_own[Asset].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_own[isOwnedAsset],
+	€owl[someValuesFrom].€fibo_fnd_oac_own[Ownership]
+	})
+€fibo_fnd_oac_own[Asset].€rdfs[label].'asset'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€skos[definition].'something of monetary value that is owned or provides benefit to some party'
+-[-].€cmns_av[adaptedFrom].'Financial Accounting Standards Board (FASB) Statement of Financial Accounting Concepts No. 6, Elements of Financial Statements, paragraph 25.'
+-[-].€cmns_av[explanatoryNote]."An asset is something that provides probable future economic benefit obtained or controlled by some party as a result of past transactions or events. An asset has three essential characteristics: (a) it embodies a probable future benefit that involves a capacity, singly or in combination with other assets, to contribute directly or indirectly to future net cash inflows, (b) a party can obtain the benefit and control others' access to it, and (c) the transaction or other event giving rise to the party's right to or control of the benefit has already occurred."~X
+-[-].€cmns_av[synonym].'economic resource'
+€fibo_fnd_oac_own[CapitalSurplus].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_own[PaidInCapital]
+-[-].€rdfs[label].'capital surplus'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€skos[definition].'capital contributed in excess of the par value (stated value) of the ownership interest issued'
+€fibo_fnd_oac_own[EarningsBeforeInterestTaxesDepreciationAmortization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[Expression]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[onClass].€cmns_org[FormalOrganization],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_oac_own[EarningsBeforeInterestTaxesDepreciationAmortization].€rdfs[label].'earnings before interest, taxes, depreciation and amortization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€skos[definition].'measure of potential cash flow that excludes the effects of capital structure, taxes and non-cash expenses'
+-[-].€cmns_av[abbreviation].'EBITDA'
+-[-].€cmns_av[explanatoryNote].{"By stripping out the non-cash depreciation and amortization expense as well as taxes and debt costs dependent on the capital structure, EBITDA attempts to represent cash profit generated by the company's operations. EBITDA is not a metric recognized under Generally Accepted Accounting Principles (GAAP). Some public companies report EBITDA in their quarterly results along with adjusted EBITDA figures typically excluding additional costs, such as stock-based compensation."~X, 'EBITDA is often used as a proxy for cash flow, as it shows how much cash a company can generate from its core operations. However, EBITDA has some limitations, such as ignoring the cost of maintaining and replacing capital assets, and being susceptible to manipulation by excluding certain expenses.'~X}
+€fibo_fnd_oac_own[FinancialAsset].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_own[TangibleAsset]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_own[hasAcquisitionPrice],
+	€owl[allValuesFrom].€fibo_fnd_acc_cur[MonetaryPrice]
+	})
+€fibo_fnd_oac_own[FinancialAsset].€rdfs[label].'financial asset'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€skos[definition].'non-physical, tangible asset whose value is derived from a contractual claim, such as bank deposits, bonds, stocks, rights, certificates, and bank balances'
+-[-].€cmns_av[explanatoryNote].'Financial assets are typically more liquid than other tangible assets, such as commodities or real estate. Financial assets may not cover all assets that might be included on a balance sheet, and do not include tangible, physical assets or intangible assets such as intellectual property.'~X
+€fibo_fnd_oac_own[Holding].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_own[Asset]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_law_lcap[hasFractionalInterest],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€xsd[decimal]
+	})
+€fibo_fnd_oac_own[Holding].€rdfs[label].'holding'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€skos[definition].'owned financial interest consisting of legal or beneficial ownership of an asset or security that confers economic rights on its owner'
+-[-].€cmns_av[explanatoryNote].'Note that there is no common, broadly accepted definition of the term holding across regulators, either within a single country such as the US, or across national jurisdictions. Typically, a holding may refer to a single asset, such as a piece of real estate, a portfolio of assets, multiple portfolios, and so forth, and may be aggregated over multiple assets.'~X
+€fibo_fnd_oac_own[Income].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[hasDatePeriod],
+	€owl[onClass].€cmns_dt[DatePeriod],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_oac_own[Income].€rdfs[label].('income'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€skos[definition].'revenue received during a period of time'
+-[-].€cmns_av[explanatoryNote].'Income includes cash or cash equivalent(s) received during some period of time in exchange for labor or services, from the sale of goods or property, or as receipts from financial investments.'
+€fibo_fnd_oac_own[IntangibleAsset].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_own[Asset]
+-[-].€rdfs[label].'intangible asset'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€owl[disjointWith].€fibo_fnd_oac_own[TangibleAsset]
+-[-].€skos[definition].'identifiable, non-monetary asset that lacks physical substance'
+-[-].€skos[example].'Intangible assets may include intellectual property, patents, copyrights, trademarks, rights-of-way (easements), brands, organizational abilities (know-how), and data.'
+-[-].€cmns_av[explanatoryNote].'Intangible assets include assets that may involve a legal claim to some future benefit, typically a claim to future cash. Intangible assets have become an increasingly larger component of the valuation for all companies, from newer social media companies to even the most established and iconic manufacturers.'~X
+€fibo_fnd_oac_own[Owner].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[Actor]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_own[isOwningParty],
+	€owl[someValuesFrom].€fibo_fnd_oac_own[Ownership]
+	})
+€fibo_fnd_oac_own[Owner].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_own[ownsAsset],
+	€owl[someValuesFrom].€fibo_fnd_oac_own[Asset]
+	})
+€fibo_fnd_oac_own[Owner].€rdfs[label].'owner'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€skos[definition].'party that is legally recognized as having the right to possess, the privilege to use, and ability to transfer any rights or privileges associated with something, as permitted by law'
+€fibo_fnd_oac_own[OwnersEquity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[Expression]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[onClass].€cmns_org[FormalOrganization],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_oac_own[OwnersEquity].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasArgument],
+	€owl[someValuesFrom].€fibo_fnd_oac_own[PaidInCapital]
+	})
+€fibo_fnd_oac_own[OwnersEquity].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasArgument],
+	€owl[someValuesFrom].€fibo_fnd_oac_own[RetainedEarnings]
+	})
+€fibo_fnd_oac_own[OwnersEquity].€rdfs[label].("owners' equity".Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€skos[definition]."owners' share in a business plus operating profit"
+-[-].€cmns_av[adaptedFrom]."Barron's Dictionary of Banking Terms, Sixth Edition, 2012."
+-[-].€cmns_av[explanatoryNote]."Owner's equity is represented by capital investments and accumulated earnings less any dividends or other financial obligations. It is typically used to talk about equity in a business, but may also refer to the net assets of a pool or special purpose vehicle."~X
+-[-].€cmns_av[synonym].{('capital'.Langue.en), ('contributed capital'.Langue.en), 'equity', 'net worth'}
+€fibo_fnd_oac_own[Ownership].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[Situation]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_own[hasOwnedAsset],
+	€owl[someValuesFrom].€fibo_fnd_oac_own[Asset]
+	})
+€fibo_fnd_oac_own[Ownership].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_own[hasOwningParty],
+	€owl[someValuesFrom].€fibo_fnd_oac_own[Owner]
+	})
+€fibo_fnd_oac_own[Ownership].€rdfs[label].('ownership'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€skos[definition].'situation in which some party holds the legal title to something (explicitly or implicitly) and has the right to transfer that title and/or possession'
+-[-].€cmns_av[explanatoryNote]."Ownership is the right to possess, use, sell, donate or give as a gift any asset or property belonging to a person known as the 'owner'. An owner can be either a beneficial owner or a legal owner."
+€fibo_fnd_oac_own[PaidInCapital].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_own[OwnersEquity]
+-[-].€rdfs[label].'paid-in capital'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€skos[definition].'assets received from investors in exchange for an ownership interest'
+€fibo_fnd_oac_own[PhysicalAsset].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_own[TangibleAsset]
+-[-].€rdfs[label].'physical asset'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€owl[disjointWith].€fibo_fnd_oac_own[FinancialAsset]
+-[-].€skos[definition].'tangible asset that has a material form, such as property, equipment, and inventory'
+-[-].€cmns_av[explanatoryNote].'Physical (tangible) assets are real items of value that are used to generate revenue for a company.'
+€fibo_fnd_oac_own[Portfolio].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[Collection]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isMemberOf],
+	€owl[onClass].€fibo_fnd_oac_own[Portfolio],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€fibo_fnd_oac_own[Portfolio].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_fnd_oac_own[Holding]
+	})
+€fibo_fnd_oac_own[Portfolio].€rdfs[label].'portfolio'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€skos[definition].'collection of holdings assembled and maintained as a unit for management purposes to achieve strategic objectives'
+-[-].€cmns_av[adaptedFrom].{'http://www.investopedia.com/terms/h/holdings.asp'~V, 'http://www.investopedia.com/terms/p/portfolio.asp'~V}
+-[-].€cmns_av[explanatoryNote].'The holdings of any given portfolio may include a variety of investment products, including stocks, bonds and mutual funds to options, futures and exchange-traded funds, and relatively esoteric instruments such as private equity and hedge funds as well as other assets of the owner, such as interests in real estate, art, or vehicles. 
+
+With respect to financial assets, the number and nature of holdings contribute to the degree of diversification of a portfolio. A mix of stocks across different sectors, bonds of different maturities, and other investments would suggest a well-diversified portfolio, while concentrated holdings in a handful of stocks within a single sector indicates a portfolio with limited diversification.'~X
+€fibo_fnd_oac_own[RetainedEarnings].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_own[OwnersEquity]
+-[-].€rdfs[label].'retained earnings'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€skos[definition].'net profits kept to accumulate in a business after dividends are paid'
+-[-].€cmns_av[explanatoryNote].'If the corporation takes a loss, then that loss is retained and called variously retained losses, accumulated losses or accumulated deficit. Retained earnings and losses are cumulative from year to year with losses offsetting earnings.'
+€fibo_fnd_oac_own[ShareholdersEquity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_own[OwnersEquity]
+-[-].€rdfs[label]."shareholders' equity"
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€skos[definition].('equity that is manifested in the form of shares in an entity, fund or structured product'.Langue.en)
+€fibo_fnd_oac_own[TangibleAsset].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_own[Asset]
+-[-].€rdfs[label].'tangible asset'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€skos[definition].'asset that is a physical, measurable resource, i.e., one that takes a physical form'
+-[-].€cmns_av[explanatoryNote]."Tangible assets include cash, cash equivalents and accounts receivables (AR), inventory, equipment, buildings and real estate, crops, and investments. Tangible assets such as art, furniture, stamps, gold, wine, toys and books of significant value may be included in an individual or organization's asset portfolio."~X
+€fibo_fnd_oac_own[hasAcquisitionPrice].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasPrice]
+-[-].€rdfs[label].'has acquisition price'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[Price]
+-[-].€skos[definition].'has a value as of the date of acquisition, expressed as an amount of money, other financial assets, or goods'
+€fibo_fnd_oac_own[hasOwnedAsset].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasUndergoer]
+-[-].€rdfs[label].'has owned asset'
+-[-].€rdfs[domain].€fibo_fnd_oac_own[Ownership]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€rdfs[range].€fibo_fnd_oac_own[Asset]
+-[-].€owl[inverseOf].€fibo_fnd_oac_own[isOwnedAsset]
+-[-].€skos[definition].'indicates the asset in an ownership situation'
+€fibo_fnd_oac_own[hasOwningParty].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasActor]
+-[-].€rdfs[label].'has owning party'
+-[-].€rdfs[domain].€fibo_fnd_oac_own[Ownership]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€rdfs[range].€fibo_fnd_oac_own[Owner]
+-[-].€owl[inverseOf].€fibo_fnd_oac_own[isOwningParty]
+-[-].€skos[definition].'identifies the actor that holds title to the asset in an ownership situation'
+€fibo_fnd_oac_own[isAssetOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[isAffectedBy]
+-[-].€rdfs[label].'is asset of'
+-[-].€rdfs[domain].€fibo_fnd_oac_own[Asset]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€rdfs[range].€fibo_fnd_oac_own[Owner]
+-[-].€skos[definition].'identifies the owner of an asset'
+€fibo_fnd_oac_own[isOwnedAsset].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[undergoes]
+-[-].€rdfs[label].'is owned asset'
+-[-].€rdfs[domain].€fibo_fnd_oac_own[Asset]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€rdfs[range].€fibo_fnd_oac_own[Ownership]
+-[-].€skos[definition].'indicates the context of ownership in which something is an asset'
+€fibo_fnd_oac_own[isOwnedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[experiencesDirectly]
+-[-].€rdfs[label].'is owned by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€rdfs[range].€cmns_pts[Party]
+-[-].€skos[definition].'indicates something that someone owns'
+€fibo_fnd_oac_own[isOwningParty].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[actsIn]
+-[-].€rdfs[label].'is owning party'
+-[-].€rdfs[domain].€fibo_fnd_oac_own[Owner]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€rdfs[range].€fibo_fnd_oac_own[Ownership]
+-[-].€skos[definition].'indicates the context of ownership in which the party plays the role of owner'
+€fibo_fnd_oac_own[owns].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[playsActiveRoleThatDirectlyAffects]
+-[-].€rdfs[label].'owns'
+-[-].€rdfs[domain].€cmns_pts[Party]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€skos[definition].'indicates something that a party holds title to and may possess'
+€fibo_fnd_oac_own[ownsAsset].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[actsOn]
+-[-].€rdfs[label].'owns asset'
+-[-].€rdfs[domain].€fibo_fnd_oac_own[Owner]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/'~V
+-[-].€rdfs[range].€fibo_fnd_oac_own[Asset]
+-[-].€owl[inverseOf].€fibo_fnd_oac_own[isAssetOf]
+-[-].€skos[definition].'identifies an asset that an owner owns'

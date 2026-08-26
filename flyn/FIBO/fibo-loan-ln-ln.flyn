@@ -1,0 +1,534 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/
+
+$fibo_loan_ln_ln[€_Lie]=Site.Ontology.'fibo-loan-ln-ln'~T
+$fibo_loan_ln_ln[€_Lie]='fibo-loan-ln-ln'~T.Class.{ClosedEndCredit, CollateralizedLoan, Comaker, CombinedLoanToValueRatio, GuaranteedLoan, IndividualPaymentTransaction, LenderLienPosition, Loan, LoanPaymentSchedule, LoanSpecificCustomerAccount, LoanToValueRatio, OpenEndCredit, OwnershipInterest, PaymentHistory, PrepaymentTerms, SecuredLoan, Servicer, TotalOutstandingPrincipal, UnsecuredLoan}
+$fibo_loan_ln_ln[€_Lie]='fibo-loan-ln-ln'~T.Individual.{FeeSimpleOwnershipInterest, FractionalOwnershipInterest, PrimaryLienPosition, SubordinateLienPosition}
+$fibo_loan_ln_ln[€_Lie]='fibo-loan-ln-ln'~T.Property.{hasBalloonPayment, hasCost, hasFirstRateChangeTerm, hasIndividualPayment, hasLoanBalance, hasNegativeAmortization, hasPaymentHistory, hasPrePaymentPenaltyTerm, hasPrincipalAmount, hasScheduledUnpaidBalance, hasTotalClosingCosts, hasTotalPointsAndFees, isAssumable, isInitiallyPayable, isInterestOnly, isServicedBy}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='fibo-fnd-oac-own'~T.$type~T.$nom~T, $fibo_fnd_oac_own[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='fibo-fnd-arr-asmt'~T.$type~T.$nom~T, $fibo_fnd_arr_asmt[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='fibo-fbc-dae-gty'~T.$type~T.$nom~T, $fibo_fbc_dae_gty[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-fbc-pas-caa'~T.$type~T.$nom~T, $fibo_fbc_pas_caa[€nom]=€id}
+{$id='fibo-fnd-pas-psch'~T.$type~T.$nom~T, $fibo_fnd_pas_psch[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-fnd-arr-doc'~T.$type~T.$nom~T, $fibo_fnd_arr_doc[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-loan-ln-ln'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Loans Ontology'
+-.€dcterms[abstract].'This ontology is the top-level, and most fundamental ontology for the LOAN module, extending the Debt ontology to define concepts common to all loans. It includes the primary obligations to fund the loan and to pay it back according to payment schedules. Kinds of loans covered in this ontology include open and closed end, secured and unsecured.'~X
+-.€dcterms[license]."Copyright (c) 2016-2025 EDM Council, Inc.
+Copyright (c) 2016-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Guaranty/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/ClientsAndAccounts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Agreements/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Assessments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Documents/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Ownership/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/ProductsAndServices/PaymentsAndSchedules/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/LOAN/LoansGeneral/Loans/'~V
+-.€skos[changeNote].{"The https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans.rdf version of this ontology was modified to clean up older deprecations (FND-399).', 'The https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans.rdf version of this ontology was modified to correct the distinction between amortization schedule and loan payment schedule and move security agreement to the debt ontology (LOAN-168) and eliminate elements that have been deprecated for more than six months (FND-386).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans.rdf version of this ontology was modified to eliminate a subproperty relationship between the principal and notional amount, which may not be appropriate (DER-127) and to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans.rdf version of this ontology was modified to move certain terms athat are general debt schedule terms to the Debt ontology (FBC-317).', "The https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans.rdf version of this ontology was modified to move the property 'has credit limit' to FBC as needed to define certain credit facilities (FBC-324).", 'The https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2016-2025 EDM Council, Inc.', 'Copyright (c) 2016-2025 Object Management Group, Inc.'}
+€fibo_fbc_dae_dbt[InterestPaymentTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_ln_ln[hasFirstRateChangeTerm],
+	€owl[onClass].€cmns_dt[ExplicitDuration],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_dae_dbt[PrincipalRepaymentTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_ln_ln[hasBalloonPayment],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€xsd[boolean]
+	})
+€fibo_fbc_dae_dbt[PrincipalRepaymentTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_ln_ln[isInitiallyPayable],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€xsd[boolean]
+	})
+€fibo_fbc_dae_dbt[SecurityAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[someValuesFrom].€fibo_loan_ln_ln[LenderLienPosition]
+	})
+€fibo_fbc_dae_dbt[SecurityAgreement].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[someValuesFrom].€fibo_loan_ln_ln[OwnershipInterest]
+	})
+€fibo_loan_ln_ln[ClosedEndCredit].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[CreditAgreement]
+-[-].€rdfs[label].'closed-end credit'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'credit agreement in which the loan principal cannot be increased after funds are dispersed in full when the loan closes'
+-[-].€cmns_av[explanatoryNote].'The loan may require regular payments that pay down principal periodically, or it may require the full payment of principal at maturity.'
+€fibo_loan_ln_ln[CollateralizedLoan].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_ln_ln[SecuredLoan]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isCollateralizedBy],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[Collateral]
+	})
+€fibo_loan_ln_ln[CollateralizedLoan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isPrimaryContractFor],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[CollateralAgreement]
+	})
+€fibo_loan_ln_ln[CollateralizedLoan].€rdfs[label].('collateralized loan'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].('secured loan that is secured with cash or other acceptable collateral (real property, securities or other assets) provided by the borrower as specified in the collateral agreement'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019.'.Langue.en)
+€fibo_loan_ln_ln[Comaker].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractThirdParty]
+-[-].€rdfs[label].'co-maker'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition]."party that signs a borrower's promissory note, providing additional security and potentially improving the quality of the debt"
+-[-].€cmns_av[explanatoryNote].{'Differences between a co-maker and co-borrower include: (1) a co-maker is not listed on the title of the asset to which the loan applies, (2) a co-maker does not have any legal ownership rights to the asset, and (3) the co-maker does not make regular payments on the loan unless the primary borrower(s) fails to do so.'~X, "The co-maker's liability is similar to that of an endorser or guarantor, but with additional risk/exposure, as they can be compelled to honor the debt much sooner and regardless of whether certain conditions are met."}
+-[-].€cmns_av[synonym].{'comaker', 'cosigner'}
+€fibo_loan_ln_ln[CombinedLoanToValueRatio].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_acc_cur[PercentageMonetaryAmount]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fnd_oac_own[Asset]
+	})
+€fibo_loan_ln_ln[CombinedLoanToValueRatio].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fnd_arr_asmt[Appraisal]
+	})
+€fibo_loan_ln_ln[CombinedLoanToValueRatio].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasArgument],
+	€owl[someValuesFrom].€fibo_fnd_arr_asmt[AppraisedValue]
+	})
+€fibo_loan_ln_ln[CombinedLoanToValueRatio].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasArgument],
+	€owl[someValuesFrom].€fibo_loan_ln_ln[TotalOutstandingPrincipal]
+	})
+€fibo_loan_ln_ln[CombinedLoanToValueRatio].€rdfs[label].'combined loan-to-value ratio'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'ratio of the total amount of debt that is secured by the asset(s) and the appraised value of the asset(s) securing the financing'
+-[-].€cmns_av[explanatoryNote].'This is particularly important for secondary loans, or for refinancing that combines outstanding loans against a given asset. Lenders use this ratio to evaluate the risk of extending a loan to a borrower(s) in cases where multiple loans are involved.'
+€fibo_loan_ln_ln[FeeSimpleOwnershipInterest].€rdf[type].{€owl[NamedIndividual], €fibo_loan_ln_ln[OwnershipInterest]}
+-[-].€rdfs[label].'fee-simple ownership interest'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'classification indicating the most common type of ownership, covering an indefinite ownership period and the freedom to transfer said ownership as desired'
+-[-].€cmns_av[explanatoryNote].{"Fee simple is the term used to represent the maximum ownership interest in real property that is allowed under the law. It can be referred to as 'complete ownership'.", 'The asset may still be subject to government regulations such as property taxes, and the owner can place voluntary encumbrances on the real estate including its use as collateral for a loan. In the case of a mortgage, fee simple can be contrasted with lease ownership, in which case the owners have complete access to the land, but they do not own it. Owners of single-family residences typically have fee simple ownership, but condo and many townhouse owners do not, as they own their individual unit but not the land on which the development is built.'~X}
+-[-].€cmns_av[synonym].'complete ownership'
+€fibo_loan_ln_ln[FractionalOwnershipInterest].€rdf[type].{€owl[NamedIndividual], €fibo_loan_ln_ln[OwnershipInterest]}
+-[-].€rdfs[label].'fractional ownership interest'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'classification indicating that several parties may share in, and mitigate the risk of, ownership of a high-value tangible asset'
+€fibo_loan_ln_ln[GuaranteedLoan].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_ln_ln[SecuredLoan]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_gty[hasGuarantor],
+	€owl[someValuesFrom].€fibo_fbc_dae_gty[Guarantor]
+	})
+€fibo_loan_ln_ln[GuaranteedLoan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_fbc_dae_gty[Guaranty]
+	})
+€fibo_loan_ln_ln[GuaranteedLoan].€rdfs[label].('guaranteed loan'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].('loan that is secured with respect to repayment of principal and interest by guaranty'.Langue.en)
+-[-].€cmns_av[explanatoryNote].{('A loan guarantee is a promise by one party to assume the debt obligation of a borrower if that borrower defaults. A guarantee can be limited or unlimited, making the guarantor liable for only a portion or all of the debt.'.Langue.en), ("In the U.S., the term 'guaranteed loan' typically refers to a loan that is backed by a federal agency, such as the Department of Veterans Affairs or the Small Business Administration. Student loans may be guaranteed by the Student Loan Marketing Association."~X.Langue.en)}
+€fibo_loan_ln_ln[IndividualPaymentTransaction].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_caa[IndividualTransaction], €fibo_fnd_pas_psch[Payment]}
+-[-].€rdfs[label].('individual payment transaction'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].('actual payment of principal, interest, fees, or other related amounts towards fulfillment of a debt obligation'.Langue.en)
+€fibo_loan_ln_ln[LenderLienPosition].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[label].'lender lien position'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'classifier indicating whether the lender has the primary lien position with respect to an asset used as collateral for the loan'
+€fibo_loan_ln_ln[Loan].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_dae_dbt[CreditAgreementRepaidPeriodically], €fibo_fbc_fi_fi[DebtInstrument]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_gty[hasGuarantor],
+	€owl[onClass].€fibo_fbc_dae_gty[Guarantor],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_ln_ln[Loan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_ln_ln[hasTotalClosingCosts],
+	€owl[onClass].€fibo_fnd_acc_cur[MonetaryAmount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_ln_ln[Loan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_ln_ln[hasTotalPointsAndFees],
+	€owl[onClass].€fibo_fnd_acc_cur[MonetaryAmount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_ln_ln[Loan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasThirdParty],
+	€owl[onClass].€fibo_fnd_agr_ctr[ContractThirdParty],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_ln_ln[Loan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[onClass].€fibo_loan_ln_ln[LenderLienPosition],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_ln_ln[Loan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_caa[hasCorrespondingAccount],
+	€owl[onClass].€fibo_loan_ln_ln[LoanSpecificCustomerAccount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_ln_ln[Loan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_ln_ln[isServicedBy],
+	€owl[onClass].€fibo_loan_ln_ln[Servicer],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_ln_ln[Loan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasMaturityDate],
+	€owl[onClass].€cmns_dt[ExplicitDate],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_ln_ln[Loan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_ln_ln[hasNegativeAmortization],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€xsd[boolean]
+	})
+€fibo_loan_ln_ln[Loan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_ln_ln[isInterestOnly],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€xsd[boolean]
+	})
+€fibo_loan_ln_ln[Loan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_ln_ln[hasPrincipalAmount],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[MonetaryAmount]
+	})
+€fibo_loan_ln_ln[Loan].€rdfs[label].'loan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'debt instrument whereby one party extends money or credit to another party (or parties) with the understanding that the borrowed money will be repaid according to the terms of the contract'
+€fibo_loan_ln_ln[LoanPaymentSchedule].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pas_psch[PaymentSchedule]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasAnticipatedNumberOfPayments],
+	€owl[someValuesFrom].€xsd[positiveInteger]
+	})
+€fibo_loan_ln_ln[LoanPaymentSchedule].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_loan_ln_ln[LoanSpecificCustomerAccount]
+	})
+€fibo_loan_ln_ln[LoanPaymentSchedule].€rdfs[label].'loan payment schedule'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'regular or explicit (ad hoc) payment schedule associated with a given loan-specific account'
+-[-].€cmns_av[explanatoryNote].'Loan payment schedules may or may not be amortization schedules, i.e., they may or may not include principal.'
+€fibo_loan_ln_ln[LoanSpecificCustomerAccount].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_caa[CustomerAccount], €fibo_fbc_pas_caa[LoanOrCreditAccount]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_ln_ln[hasLoanBalance],
+	€owl[onClass].€fibo_fbc_pas_caa[Balance],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_ln_ln[LoanSpecificCustomerAccount].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_pas_psch[hasPaymentSchedule],
+	€owl[onClass].€fibo_loan_ln_ln[LoanPaymentSchedule],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_ln_ln[LoanSpecificCustomerAccount].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_ln_ln[hasPaymentHistory],
+	€owl[onClass].€fibo_loan_ln_ln[PaymentHistory],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_ln_ln[LoanSpecificCustomerAccount].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_fpas[relatesTo],
+	€owl[someValuesFrom].€fibo_loan_ln_ln[Loan]
+	})
+€fibo_loan_ln_ln[LoanSpecificCustomerAccount].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isHeldBy],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[Borrower]
+	})
+€fibo_loan_ln_ln[LoanSpecificCustomerAccount].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isProvidedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fbc_dae_dbt[Lender], €fibo_loan_ln_ln[Servicer]}
+		})
+	})
+€fibo_loan_ln_ln[LoanSpecificCustomerAccount].€rdfs[label].'loan-specific customer account'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'account held by the borrower associated with a specific loan'
+€fibo_loan_ln_ln[LoanToValueRatio].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_acc_cur[PercentageMonetaryAmount]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fnd_oac_own[Asset]
+	})
+€fibo_loan_ln_ln[LoanToValueRatio].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[someValuesFrom].€fibo_fnd_arr_asmt[Appraisal]
+	})
+€fibo_loan_ln_ln[LoanToValueRatio].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasArgument],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[Principal]
+	})
+€fibo_loan_ln_ln[LoanToValueRatio].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasArgument],
+	€owl[someValuesFrom].€fibo_fnd_arr_asmt[AppraisedValue]
+	})
+€fibo_loan_ln_ln[LoanToValueRatio].€rdfs[label].'loan-to-value ratio'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'ratio, expressed as a percentage, between the principal amount of the loan and the appraised value of the asset securing the financing'
+-[-].€cmns_av[abbreviation].'LTV'
+€fibo_loan_ln_ln[OpenEndCredit].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[CreditAgreement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasCreditLimit],
+	€owl[onClass].€fibo_fnd_acc_cur[MonetaryAmount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_ln_ln[OpenEndCredit].€rdfs[label].'open-end credit'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€owl[disjointWith].€fibo_loan_ln_ln[ClosedEndCredit]
+-[-].€skos[definition].'credit agreement that may be extended up to an agreed credit limit and paid down at any time within the period of the line, if any, and on which interest is charged only on the outstanding balance'
+-[-].€skos[example].'Credit card and overdraft lines of credit are among the most widely used forms of open-end credit.'
+-[-].€cmns_av[explanatoryNote].'There is a credit limit most of the time, with exceptions including reverse mortgages with tenure payment. The borrower has the option of paying off the outstanding balance, without penalty, or making installment payments.'
+-[-].€cmns_av[synonym].{'charge account credit', 'revolving credit'}
+€fibo_loan_ln_ln[OwnershipInterest].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_fnd_oac_own[Ownership]
+	})
+€fibo_loan_ln_ln[OwnershipInterest].€rdfs[label].'ownership interest'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition]."classifier indicating the nature of the applicant's or borrower's ownership or leasehold interest in an asset used as collateral for the loan"
+-[-].€cmns_av[usageNote]."Note that there are a number of variations for ownership interest that represent 'corner cases', including jurisdiction-specific variants, which can be added as needed for specific applications."
+€fibo_loan_ln_ln[PaymentHistory].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_caa[TransactionRecord]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_caa[appliesToAccount],
+	€owl[someValuesFrom].€fibo_loan_ln_ln[LoanSpecificCustomerAccount]
+	})
+€fibo_loan_ln_ln[PaymentHistory].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_ln_ln[hasIndividualPayment],
+	€owl[someValuesFrom].€fibo_loan_ln_ln[IndividualPaymentTransaction]
+	})
+€fibo_loan_ln_ln[PaymentHistory].€rdfs[label].'payment history'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'record of actual payments of principal, interest, and other related amounts made by a borrower to a lender or servicer in order to fulfill their re-payment obligation'
+€fibo_loan_ln_ln[PrepaymentTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[PrincipalRepaymentTerms]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_ln_ln[hasPrePaymentPenaltyTerm],
+	€owl[someValuesFrom].€cmns_dt[ExplicitDuration]
+	})
+€fibo_loan_ln_ln[PrepaymentTerms].€rdfs[label].('pre-payment terms'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].('principal repayment terms related to payment of the loan prior to maturity'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Prepayment may or may not involve refinancing with the same lender. Prepayment terms include any prepayment penalty period, penalty amount and whether or not there is provision for waiver of the penalty, and any conditions related to making additional payments or payments over and above the expected installment payment over the lifetime of the loan.'~X.Langue.en)
+€fibo_loan_ln_ln[PrimaryLienPosition].€rdf[type].{€owl[NamedIndividual], €fibo_loan_ln_ln[LenderLienPosition]}
+-[-].€rdfs[label].'primary lien position'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].("first position in the order of seniority in which the law recognizes lenders' claims against a property".Langue.en)
+-[-].€cmns_av[synonym].'primary lien priority'
+€fibo_loan_ln_ln[SecuredLoan].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_ln_ln[Loan]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_col[comprises],
+		€owl[someValuesFrom].€fibo_fbc_dae_dbt[SecurityAgreement]
+		}),
+	€owl[unionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_col[comprises],
+		€owl[someValuesFrom].€fibo_fbc_dae_gty[Guaranty]
+		})
+	})
+€fibo_loan_ln_ln[SecuredLoan].€rdfs[label].'secured loan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'loan in which the borrower pledges some asset via a security agreement as collateral for the loan, or that is secured via third-party guarantee'
+€fibo_loan_ln_ln[Servicer].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[FinancialServiceProvider], €fibo_fnd_agr_ctr[ContractThirdParty]}
+-[-].€rdfs[label].'servicer'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'party that collects principal and interest payments on behalf of the lender'
+-[-].€cmns_av[explanatoryNote].'In cases where a loan has been securitized, the servicer is also responsible for forwarding payments to investors, filing reports with credit-rating agencies and investors, and so forth.'
+€fibo_loan_ln_ln[SubordinateLienPosition].€rdf[type].{€owl[NamedIndividual], €fibo_loan_ln_ln[LenderLienPosition]}
+-[-].€rdfs[label].'subordinate lien position'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].("secondary or lower position in the order of seniority in which the law recognizes lenders' claims against a property".Langue.en)
+€fibo_loan_ln_ln[TotalOutstandingPrincipal].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[Principal]
+-[-].€rdfs[label].'total outstanding principal'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'the principal balance of all loans secured by the property'
+€fibo_loan_ln_ln[UnsecuredLoan].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_ln_ln[Loan]
+-[-].€rdfs[label].'unsecured loan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€owl[disjointWith].€fibo_loan_ln_ln[SecuredLoan]
+-[-].€skos[definition]."loan granted based on the strength of the borrower's credit history or reputation in the community"
+€fibo_loan_ln_ln[hasBalloonPayment].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].('has balloon payment'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].('indicates whether the contractual terms include or would have included repayment of the outstanding principal sum at the end of a loan period, prior to which only partial or no payments were made on the principal'.Langue.en)
+€fibo_loan_ln_ln[hasCost].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].'has cost'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'has amount payable for principal, interest, fees or other expenses'
+-[-].€cmns_av[explanatoryNote].'This can entail adding up other prices and/or fees (e.g. 4 units * a unit price)'
+€fibo_loan_ln_ln[hasFirstRateChangeTerm].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDuration]
+-[-].€rdfs[label].'has first rate change term'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'specifies a period of time in months after origination during which the interest rate cannot change'
+-[-].€cmns_av[usageNote].'This normally applies to a variable rate loan. It may also apply to step up/step down loans that are fixed rate but whose rate changes after a pre-determined number of months.'
+€fibo_loan_ln_ln[hasIndividualPayment].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[comprises]
+-[-].€rdfs[label].'has individual payment'
+-[-].€rdfs[domain].€fibo_loan_ln_ln[PaymentHistory]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€rdfs[range].€fibo_loan_ln_ln[IndividualPaymentTransaction]
+-[-].€skos[definition].'links an actual payment of principal, interest, and other related amounts to the overall payment history for an account'
+€fibo_loan_ln_ln[hasLoanBalance].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€fibo_fbc_dae_dbt[hasOutstandingAmount], €fibo_fbc_pas_caa[hasBalance]}
+-[-].€rdfs[label].'has loan balance'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'indicates the balance with respect to the principal on the loan as of some date'
+€fibo_loan_ln_ln[hasNegativeAmortization].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].('has negative amortization'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].('indicates whether the contractual terms include or would have included a feature that allows unpaid interest to be added to the balance of unpaid principal'.Langue.en)
+€fibo_loan_ln_ln[hasPaymentHistory].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_arr_doc[hasRecord]
+-[-].€rdfs[label].'has payment history'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€rdfs[range].€fibo_loan_ln_ln[PaymentHistory]
+-[-].€skos[definition].'relates a credit agreement, loan, or commitment to any history of payments that have been made by the borrower up to the point that payment history is requested'
+€fibo_loan_ln_ln[hasPrePaymentPenaltyTerm].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDuration]
+-[-].€rdfs[label].'has pre-payment penalty term'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'relates a loan to a period of time in months after which there is no prepayment penalty'
+-[-].€cmns_av[usageNote].'A value of zero means no prepayment penalty; this avoids need for a separate boolean property about whether there is a prepayment penalty'
+€fibo_loan_ln_ln[hasPrincipalAmount].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€fibo_fbc_dae_dbt[hasPrincipal], €fibo_fnd_acc_cur[hasMonetaryAmount]}
+-[-].€rdfs[label].('has principal amount'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].('indicates the nominal amount of the loan that must be paid at or before maturity'.Langue.en)
+€fibo_loan_ln_ln[hasScheduledUnpaidBalance].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fbc_pas_caa[hasBalance]
+-[-].€rdfs[label].'has scheduled unpaid balance'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€rdfs[range].€fibo_fbc_pas_caa[Balance]
+-[-].€skos[definition].'indicates what the balance should be after a scheduled payment is made according to contract terms'
+€fibo_loan_ln_ln[hasTotalClosingCosts].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_loan_ln_ln[hasCost]
+-[-].€rdfs[label].'has total closing costs'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'indicates the total the amount paid at the closing of a real estate transaction, i.e., at the time when the title to the property is conveyed (transferred) to the buyer'
+-[-].€cmns_av[explanatoryNote].'Closing costs may be incurred by either the buyer or the seller, and may include fees paid by either or both parties for the preparation and recording of documents, title service costs, such as for title search and insurance (typically paid by the seller, depending on the jurisdiction), other recording costs, other document or transaction stamps or taxes, brokerage commissions, survey, appraisal, inspection and other such fees, home warranties, private mortgage insurance (PMI), and so forth.'~X
+€fibo_loan_ln_ln[hasTotalPointsAndFees].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_loan_ln_ln[hasCost]
+-[-].€rdfs[label].'has total points and fees'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€skos[definition].'indicates a form of pre-paid interest, charged by the lender as an alternative to charging a higher rate of interest on the mortgage loan'
+-[-].€cmns_av[explanatoryNote].'One point equals one percent of the loan principal, and usually reduces the interest rate by 1/8 percent (0.125)'
+€fibo_loan_ln_ln[isAssumable].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].('is assumable'.Langue.en)
+-[-].€rdfs[domain].€fibo_loan_ln_ln[Loan]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].('indicates whether or not another borrower may assume the payments on this loan'.Langue.en)
+€fibo_loan_ln_ln[isInitiallyPayable].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].('is initially payable'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].('indicates whether the obligation arising from the covered loan was, or in the case of an application, would have been initially payable to the financial institution'.Langue.en)
+€fibo_loan_ln_ln[isInterestOnly].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].('is interest only'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].('indicates whether the contractual terms include or would have included interest only payments'.Langue.en)
+€fibo_loan_ln_ln[isServicedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasPartyRole]
+-[-].€rdfs[label].'is performed by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/'~V
+-[-].€rdfs[range].€fibo_loan_ln_ln[Servicer]
+-[-].€skos[definition].'relates a loan to the financial service provider that services it'

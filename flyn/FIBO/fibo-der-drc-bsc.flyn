@@ -1,0 +1,494 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/
+
+$fibo_der_drc_bsc[€_Lie]=Site.Ontology.'fibo-der-drc-bsc'~T
+$fibo_der_drc_bsc[€_Lie]='fibo-der-drc-bsc'~T.Class.{CashflowExpression, CashflowFormula, CashflowTerms, ContractForDifference, CreditDerivative, DerivativeSettlementTerms, DerivativeTerms, DerivativesClearingOrganization, EconomicRateBasedDerivative, ForwardRateAgreement, InterestRateDerivative, IntroducingBroker, ObservableValue, OverTheCounterDerivativeInstrument, OverTheCounterInstrument, ParametricCashflowTerms, PayingParty, RateBasedDerivative, ReceivingParty, UnderlyingAssetValuation, UniqueProductIdentifier, UniqueProductIdentifierRegistryEntry, UniqueProductIdentifierServiceProvider, ValuationTerms}
+$fibo_der_drc_bsc[€_Lie]='fibo-der-drc-bsc'~T.Individual.{UniqueProductIdentifierReferenceDataLibrary}
+$fibo_der_drc_bsc[€_Lie]='fibo-der-drc-bsc'~T.Property.{hasAccretingNotionalAmount, hasAdditionalCosts, hasAmortizingNotionalAmount, hasConstantNotionalAmount, hasCustomNotionalAmount, hasFirstDeliveryDate, hasFirstNoticeDate, hasLastDeliveryDate, hasLastNoticeDate, hasSettlementTerms, hasTickValue, hasUnderlyingAssetPrice, hasValuationTerms, specifiesValueOf}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='fibo-fnd-utl-alx'~T.$type~T.$nom~T, $fibo_fnd_utl_alx[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='fibo-fbc-fct-fse'~T.$type~T.$nom~T, $fibo_fbc_fct_fse[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-ind-ei-ei'~T.$type~T.$nom~T, $fibo_ind_ei_ei[€nom]=€id}
+{$id='fibo-ind-ir-ir'~T.$type~T.$nom~T, $fibo_ind_ir_ir[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='fibo-sec-sec-lst'~T.$type~T.$nom~T, $fibo_sec_sec_lst[€nom]=€id}
+{$id='fibo-fnd-pas-psch'~T.$type~T.$nom~T, $fibo_fnd_pas_psch[€nom]=€id}
+{$id='fibo-fnd-pas-pas'~T.$type~T.$nom~T, $fibo_fnd_pas_pas[€nom]=€id}
+{$id='fibo-sec-sec-bsk'~T.$type~T.$nom~T, $fibo_sec_sec_bsk[€nom]=€id}
+{$id='fibo-ind-ind-ind'~T.$type~T.$nom~T, $fibo_ind_ind_ind[€nom]=€id}
+{$id='fibo-ind-fx-fx'~T.$type~T.$nom~T, $fibo_ind_fx_fx[€nom]=€id}
+{$id='fibo-fnd-arr-asmt'~T.$type~T.$nom~T, $fibo_fnd_arr_asmt[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-cxtid'~T.$type~T.$nom~T, $cmns_cxtid[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-ra'~T.$type~T.$nom~T, $cmns_ra[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-fnd-arr-doc'~T.$type~T.$nom~T, $fibo_fnd_arr_doc[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-der-drc-bsc'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Derivatives Basics Ontology'
+-.€dcterms[abstract].'This ontology defines basic terminology common to derivative and over-the-counter (OTC) contracts.'
+-.€dcterms[license]."Copyright (c) 2015-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2015-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/InstrumentPricing/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/FinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/Markets/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Agreements/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Assessments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Documents/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/ProductsAndServices/PaymentsAndSchedules/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/ProductsAndServices/ProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/Analytics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/EconomicIndicators/EconomicIndicators/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/ForeignExchange/ForeignExchange/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/Indicators/Indicators/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/InterestRates/InterestRates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/Baskets/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/SecuritiesListings/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/ContextualIdentifiers/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/DerivativesBasics/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics.rdf version of the ontology was modified to eliminate deprecated constructs that have been deprecated for a year or more (FND-407).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics.rdf version of the ontology was modified to eliminate deprecations that are more than 6 months old.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics.rdf version of the ontology was modified to move a number of properties that appear to be needed on several kinds of derivatives to this ontology for better reusability (DER-151).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics.rdf version of this ontology was modified to add the concept of a credit derivative, modify the notion of an underlying asset valuation to be a kind of value assessment, and modify the concept of valuation terms to be a subclass of derivative terms.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics.rdf version of this ontology was modified to address text formatting issues identified via hygiene testing.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics.rdf version of this ontology was modified to eliminate duplication with concepts in LCC and eliminate a redundant subclass declaration in observable value.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics.rdf version of this ontology was modified to eliminate hasThirdParty as a superproperty of hasCalculationAgent, which led to unintended reasoning consequences, added concepts and properties specific to settlement and valuation required for futures, forwards, and options, and moved general properties from forwards and swaps up to derivatives basics.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics.rdf version of this ontology was modified to extend the definition of has notional amount, covering the variations allowed by the ISO CFI standard (DER-127) and to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics.rdf version of this ontology was modified to further simplify and clarify definitions related to rate derivatives (DER-90).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics.rdf version of this ontology was modified to loosen the domain of the hasUnderlier property, which could be either an instrument or leg, refine the definition of Underlier and hasUnderlier based on recent work on swaps, add the definition of a contract for difference (CFD), simplify the contract party hierarchy where the subclasses of contract party do not add semantics, add the concepts of underlying asset valuation and calculation agent, which are needed for various derivatives (moved from forwards) and eliminate the language related to transactions as well as the distinction between an OTC contract and exchange-traded contract / listed security, given how blurry the lines are today, across derivatives.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics.rdf version of this ontology was modified to move calculation agent up to financial instruments (DER-55) and to eliminate certain constructs that are redundant and will never be materialized to reduce the number of nodes required for various contract-related constructs (FND-391).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics.rdf version of this ontology was modified to move designated contract market to the markets ontology in FBC and eliminate the notion of NonPhysicalUnderlier, which was determined to add unnecessary overhead.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics.rdf version of this ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380) and to eliminate a redundant restriction on derivative instrument (GitHub-2028).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics.rdf version of this ontology was modified to replace hasContractSize with hasLotSize.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics.rdf version of this ontology was modified to support details of ISO 4914, Financial services - Unique Product Identifier (UPI), (DER-146), and refine definitions related to underliers (DER-112).'~X, "The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary, and to move the definition of an underlier and the related property, has underlier, to financial instruments so that these concepts are also available for use in relation to pool-backed securities."~X, "The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2015-2025 Object Management Group, Inc.', 'Copyright (c) 2015-2026 EDM Association dba EDM Council, Inc.'}
+€fibo_der_drc_bsc[CashflowExpression].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[Expression]
+-[-].€rdfs[label].'cashflow expression'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'expression that specifies a calculation of a cash flow as a component of a cashflow formula'
+€fibo_der_drc_bsc[CashflowFormula].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_utl_alx[Formula]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasExpression],
+	€owl[someValuesFrom].€fibo_der_drc_bsc[CashflowExpression]
+	})
+€fibo_der_drc_bsc[CashflowFormula].€rdfs[label].'cashflow formula'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'formula for determining cashflows for a derivative instrument'
+€fibo_der_drc_bsc[CashflowTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_bsc[DerivativeTerms], €fibo_fbc_dae_dbt[DebtTerms]}
+-[-].€rdfs[label].'cashflow terms'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'terms setting out a cashflow structure of payments committed to by one party to a contract'
+-[-].€skos[editorialNote].'Swap cashflows are known as Swapstreams and are the terms for payment to and from either party. These are defined in swap transaction messages and represent the terms of the contract implied by that transaction. Options (Nordea reviews): Cashflows are defined as Payouts. This is not the same as a model of a cashflow which is a consequence of applying some legal term for payment of interest or principal, but is a commitment expressed in purely cashflow terms. Review this though. Payout terms include: Values - values can only go up or down; Static values are defined for limits and the like. i.e. Constraints (and direction) - this covers caps and floors - these are read upward or downward Conditionality Formula relations (Input and Output): - these are values - these may have a cap or a floor on them also - these also may have Multiplication - there is also fixed margin - may have addition or substraction between these Linearity in covered in the above Timing / expiry Observaton (not terms): Probability Sensitivity'~X
+€fibo_der_drc_bsc[ContractForDifference].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[DerivativeInstrument]
+-[-].€rdfs[label].('contract for difference'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].('cash-settled derivative where the parties agree to exchange on the maturity of the contract the difference between the current value of the underlying asset and the initial value of that asset when the contract is initiated'.Langue.en)
+-[-].€skos[example].('For example, suppose the initial price of share XYZ is $100 and a CFD for 1000 shares is exchanged. Both the buyer and seller must post some margin. If the price goes to $105, then the buyer gets $5,000 from the seller. If the price goes to $95, the buyer pays the seller $5,000. This contract avoids ownership of the stock and all the associated transactions issues (like stamp taxes). The contract also allows for leverage (typically 10:1) because the margin that must be posted is only a fraction of the value of the underlying asset.'~X.Langue.en)
+-[-].€cmns_av[abbreviation].('CFD'.Langue.en)
+-[-].€cmns_av[adaptedFrom].{'ISO 10962:2019, Securities and related financial instruments - Classification of financial instruments (CFI) code', 'https://www.nasdaq.com/glossary/c/contract-for-difference'~V}
+-[-].€cmns_av[explanatoryNote].("These contracts can also be on the difference of two assets' prices. They can also be on the difference of a single asset of different maturities (like a bond or futures contracts).".Langue.en)
+-[-].€cmns_av[synonym].('spread trading'.Langue.en)
+€fibo_der_drc_bsc[CreditDerivative].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[DerivativeInstrument]
+-[-].€rdfs[label].('credit derivative'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].('derivative instrument that is a privately held, negotiable bilateral contract traded over-the-counter (OTC) between two parties in a creditor/debtor relationship, enabling the creditor to effectively transfer some or all of the risk of a debtor defaulting to a third party'~X.Langue.en)
+-[-].€skos[example].('Examples include credit default swaps (CDS), collateralized debt obligations (CDO), total return swaps, and credit spread options and forwards.'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The third party accepts the risk in return for payment, known as the premium.'.Langue.en)
+€fibo_der_drc_bsc[DerivativeSettlementTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_bsc[DerivativeTerms], €fibo_fbc_pas_fpas[SettlementTerms]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_bsc[hasAdditionalCosts],
+	€owl[onClass].€fibo_fnd_acc_cur[MonetaryAmount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_drc_bsc[DerivativeSettlementTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_bsc[hasUnderlyingAssetPrice],
+	€owl[onClass].€fibo_fnd_acc_cur[MonetaryPrice],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_drc_bsc[DerivativeSettlementTerms].€rdfs[label].'derivative settlement terms'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'settlement terms specifying additional details with respect to what is to be delivered when, to whom, under what conditions at the time of settlement'
+€fibo_der_drc_bsc[DerivativeTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractualCommitment]
+-[-].€rdfs[label].'derivative terms'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'contractual terms specific to derivative contracts, including terms related to payments and delivery between parties'
+€fibo_der_drc_bsc[DerivativesClearingOrganization].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[ClearingHouse]
+-[-].€rdfs[label].'derivatives clearing organization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'clearing house that enables parties to substitute the credit of the DCO for the credit of the parties'
+-[-].€cmns_av[abbreviation].'DCO'
+-[-].€cmns_av[adaptedFrom].'http://www.cftc.gov/IndustryOversight/ClearingOrganizations/index.htm'~V
+-[-].€cmns_av[explanatoryNote].'Substitution may be done through contract novation, for example. A derivatives clearing organization (DCO) also arranges or provides, on a multilateral basis, for the settlement or netting of obligations, or otherwise provides clearing services or arrangements that mutualize or transfer credit risk among participants.'~X
+€fibo_der_drc_bsc[EconomicRateBasedDerivative].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_bsc[RateBasedDerivative]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_ind_ei_ei[EconomicIndicator]
+		})
+	})
+€fibo_der_drc_bsc[EconomicRateBasedDerivative].€rdfs[label].'economic rate-based derivative'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'rate-based derivative whose underlier is some economic indicator'
+€fibo_der_drc_bsc[ForwardRateAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_bsc[InterestRateDerivative]
+-[-].€rdfs[label].('forward rate agreement'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].('agreement to exchange an interest rate commitment on a notional amount at a future date'.Langue.en)
+-[-].€cmns_av[abbreviation].('FRA'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The FRA determines the rates to be used along with the termination date and notional value. FRAs are cash-settled with the payment based on the net difference between the interest rate of the contract and the floating rate in the market called the reference rate. The notional amount is not exchanged, but rather a cash amount based on the rate differentials and the notional value of the contract.'~X.Langue.en)
+€fibo_der_drc_bsc[InterestRateDerivative].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_bsc[RateBasedDerivative]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_ind_ir_ir[ReferenceInterestRate]
+		})
+	})
+€fibo_der_drc_bsc[InterestRateDerivative].€rdfs[label].'interest rate derivative'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'rate-based derivative whose underlier is an interest rate'
+-[-].€skos[example].'For example, interest rate derivative strategies are the simultaneous trading of two or more rate contracts in which two counterparties agree to exchange interest rate cash flows on defined dates during an agreed period, based on a specified notional amount, from a fixed rate to a floating rate, floating to fixed, fixed to fixed, or floating to floating.'~X
+-[-].€cmns_av[adaptedFrom].'ISO 10962:2019, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth edition, 2019-10'
+€fibo_der_drc_bsc[IntroducingBroker].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[NonDepositoryInstitution], €fibo_fbc_pas_fpas[Broker]}
+-[-].€rdfs[label].'introducing broker'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'broker that solicits or accepts orders for derivatives that are traded on or subject to the rules of an exchange'
+-[-].€cmns_av[abbreviation].'IB'
+-[-].€cmns_av[adaptedFrom].'http://www.cftc.gov/IndustryOversight/Intermediaries/index.htm'~V
+-[-].€cmns_av[explanatoryNote].'Introducing brokers do not accept money, securities, or property (or extend credit in lieu thereof) to margin, guarantee, or secure any trades or contracts that result or may result.'
+€fibo_der_drc_bsc[ObservableValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_doc[Specification]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasValueExpressedIn],
+	€owl[onClass].€fibo_fnd_acc_cur[Currency],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_drc_bsc[ObservableValue].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_bsc[specifiesValueOf],
+	€owl[someValuesFrom].€owl[Thing]
+	})
+€fibo_der_drc_bsc[ObservableValue].€rdfs[label].'observable value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€rdfs[seeAlso].'https://en.wikipedia.org/wiki/Fair_value'~V
+-[-].€skos[definition].'specification for the value for something discernible and for which evidence can be obtained'
+-[-].€cmns_av[explanatoryNote].'Derivatives, such as certain exotics, can be based on values ascribed to virtually anything, including weather. Typically, however, an observable value refers to something that can be readily observed in the marketplace, such as a quoted rate (e.g., interest rate, exchange rate), index value, commodity price, stock price, economic indicator, or something similar as of some point in time.'~X
+€fibo_der_drc_bsc[OverTheCounterDerivativeInstrument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_bsc[OverTheCounterInstrument], €fibo_fbc_fi_fi[DerivativeInstrument]}
+-[-].€rdfs[label].'over-the-counter derivative instrument'
+-[-].€dcterms[source].'ISO 4914:2021(en), Financial services - Unique product identifier (UPI)'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'derivative instrument that is not listed on an organized exchange'
+-[-].€skos[note]."ISO 4914 defines an OTC derivative instrument as a financial instrument that is, or would be, identified by an ISIN with the prefix 'EZ' or 'ZZ'. Details regarding how the prefix of an ISIN is determined can be found in ISO 6166:2020, Annex A."
+-[-].€cmns_av[abbreviation].'OTC derivative instrument'
+€fibo_der_drc_bsc[OverTheCounterInstrument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[FinancialInstrument]
+-[-].€rdfs[label].'over-the-counter instrument'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€owl[disjointWith].€fibo_sec_sec_lst[ListedSecurity]
+-[-].€skos[definition].'financial instrument and bilateral contract that is not listed on an organized exchange'
+-[-].€cmns_av[abbreviation].'OTC instrument'
+€fibo_der_drc_bsc[ParametricCashflowTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_bsc[CashflowTerms]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_utl_alx[hasFormula],
+	€owl[someValuesFrom].€fibo_der_drc_bsc[CashflowFormula]
+	})
+€fibo_der_drc_bsc[ParametricCashflowTerms].€rdfs[label].'parametric cashflow terms'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'terms for a set of cashflows defined according to a mathematical formula'
+€fibo_der_drc_bsc[PayingParty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_agr_ctr[ContractParty], €fibo_fnd_pas_psch[Payer], €fibo_fnd_pas_pas[Buyer]}
+-[-].€rdfs[label].'paying party'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'party responsible for making payments in a transaction specified in a contract'
+€fibo_der_drc_bsc[RateBasedDerivative].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[DerivativeInstrument]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[onClass].(^;{
+			€rdf[type].€owl[Class],
+			€owl[unionOf].{€fibo_sec_sec_bsk[BasketOfIndices], €fibo_ind_ind_ind[MarketRate], €fibo_ind_ei_ei[EconomicIndicator], €fibo_ind_fx_fx[QuotedExchangeRate]}
+			}),
+		€owl[minQualifiedCardinality].'0'~E
+		})
+	})
+€fibo_der_drc_bsc[RateBasedDerivative].€rdfs[label].'rate-based derivative'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'derivative instrument where the holder has the right but may not have the obligation, depending on the nature of the instrument, to enter into the underlying contract, or pay or receive payment related to the underlying financial rate (or rate contract) on a specified future date based on a specified future rate and term'~X
+-[-].€skos[example].'Examples of rate-based derivatives include interest rate swaps, forward rate agreements (FRAs), and interest rate options such as caps, floors, and collars.'
+-[-].€cmns_av[adaptedFrom].'ISO 10962:2019, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth edition, 2019-10'
+-[-].€cmns_av[explanatoryNote].'Rate-based derivatives derive their value from movements in some rate, e.g, an interest rate, market rate, economic indicator, statistical measure calculated over some collection of indices, rather than from traditional assets like stocks or commodities. They are commonly used by institutions to manage risks associated with interest rate fluctuations.'~X
+€fibo_der_drc_bsc[ReceivingParty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_agr_ctr[ContractParty], €fibo_fnd_pas_psch[Payee], €fibo_fnd_pas_pas[Seller]}
+-[-].€rdfs[label].'receiving counterparty'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'party that receives payments in a transaction specified in a contract'
+€fibo_der_drc_bsc[UnderlyingAssetValuation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_asmt[ValueAssessment]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasCalculationAgent],
+	€owl[onClass].€fibo_fbc_fi_fi[CalculationAgent],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_drc_bsc[UnderlyingAssetValuation].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[evaluates],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[Underlier]
+	})
+€fibo_der_drc_bsc[UnderlyingAssetValuation].€rdfs[label].('underlying asset valuation'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].('assessment activity to estimate the value of an underlying asset of a derivative'.Langue.en)
+€fibo_der_drc_bsc[UniqueProductIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fi_fi[FinancialInstrumentIdentifier], €cmns_cxtid[StructuredIdentifier]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_der_drc_bsc[OverTheCounterDerivativeInstrument],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_drc_bsc[UniqueProductIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegisteredBy],
+	€owl[someValuesFrom].€fibo_der_drc_bsc[UniqueProductIdentifierServiceProvider]
+	})
+€fibo_der_drc_bsc[UniqueProductIdentifier].€rdfs[label].'unique product identifier'
+-[-].€dcterms[source].'ISO 4914:2021(en), Financial services - Unique product identifier (UPI)'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'sequence of characters uniquely identifying an OTC derivative product that is reportable to a trade repository'
+-[-].€skos[scopeNote].'At a minimum, the UPI code is applicable to OTC derivative instruments falling under the following categories of the Classification of Financial Instruments (ISO 10962):
+		- Swaps (S)
+		- Forwards (J)
+		- Non-listed and complex listed options (H)
+		- Others (miscellaneous) (M)'~X
+-[-].€cmns_av[abbreviation].'UPI'
+-[-].€cmns_av[explanatoryNote]."The UPI code consists of 12 alphanumeric characters decomposed as follows:
+		- the two-character prefix 'QZ'
+		- nine alphanumeric characters (upper case A-Z and 0-9 only, excluding the vowel characters (A, E, I, O, U) and the character Y) without separators or special characters
+		- one alphanumeric check character (A-Z and 0-9 only, excluding the vowel characters (A, E, I, O, U) and the character Y), calculated using the method specified in Annex C of the specification document."~X
+€fibo_der_drc_bsc[UniqueProductIdentifierReferenceDataLibrary].€rdf[type].{€owl[NamedIndividual], €cmns_ra[Registry]}
+-[-].€rdfs[label].'unique product identifier reference data library'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'set of data comprised of reference data elements with specific values that together describe the product'
+-[-].€cmns_org[isManagedBy].€fibo_der_drc_bsc[UniqueProductIdentifierServiceProvider]
+€fibo_der_drc_bsc[UniqueProductIdentifierRegistryEntry].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_ra[RegistryEntry]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[allValuesFrom].€fibo_der_drc_bsc[OverTheCounterDerivativeInstrument]
+	})
+€fibo_der_drc_bsc[UniqueProductIdentifierRegistryEntry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isIncludedIn],
+	€owl[hasValue].€fibo_der_drc_bsc[UniqueProductIdentifierReferenceDataLibrary]
+	})
+€fibo_der_drc_bsc[UniqueProductIdentifierRegistryEntry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_der_drc_bsc[UniqueProductIdentifier]
+	})
+€fibo_der_drc_bsc[UniqueProductIdentifierRegistryEntry].€rdfs[label].'unique product identifier registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'entry in a unique product identifier registry'
+-[-].€cmns_av[explanatoryNote].'The Reference Data Library (RDL) is a set of reference data elements, together with their values, which is properly organized and maintained by the UPI service provider. The library associates UPI codes with the values of the reference data elements characterizing the product. Each entry in the library (the registry entry) contains a minimum number of elements as defined in the ISO standard, and may be extended by the service provider.'~X
+€fibo_der_drc_bsc[UniqueProductIdentifierServiceProvider].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_ra[RegistrationAuthority]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[registers],
+	€owl[onClass].€fibo_der_drc_bsc[UniqueProductIdentifier],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_drc_bsc[UniqueProductIdentifierServiceProvider].€rdfs[label].'unique product identifier service provider'
+-[-].€dcterms[source].'ISO 4914:2021(en), Financial services - Unique product identifier (UPI)'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'organization designated by an external body of financial regulators to assign UPIs and operate a UPI reference data library'
+-[-].€skos[scopeNote].'At the time of publication of the ISO 4914 standard, there was only one such provider, the Regulatory Oversight Committee, confirmed by the Financial Stability Board as the International Governance Body for globally harmonised identifiers used to track OTC derivatives transactions.'~X
+-[-].€cmns_av[abbreviation].'UPI service provider'
+€fibo_der_drc_bsc[ValuationTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_bsc[DerivativeTerms]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_asmt[hasDateOfAssessment],
+	€owl[someValuesFrom].€cmns_dt[ExplicitDate]
+	})
+€fibo_der_drc_bsc[ValuationTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[involves],
+	€owl[someValuesFrom].€fibo_der_drc_bsc[UnderlyingAssetValuation]
+	})
+€fibo_der_drc_bsc[ValuationTerms].€rdfs[label].'valuation terms'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'contract terms specific to valuation of the underlying asset(s)'
+€fibo_der_drc_bsc[hasAccretingNotionalAmount].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasNotionalAmount]
+-[-].€rdfs[label].('has accreting notional amount'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].'indicates that the notional amount increases through the life of the contract'
+-[-].€cmns_av[adaptedFrom].'ISO 10962:2019, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10, clause 6.8.2'
+€fibo_der_drc_bsc[hasAdditionalCosts].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].('has additional costs'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].('indicates costs, such as up front costs, brokerage fees and the like, that must be paid on delivery'.Langue.en)
+€fibo_der_drc_bsc[hasAmortizingNotionalAmount].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasNotionalAmount]
+-[-].€rdfs[label].('has amortizing notional amount'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].'indicates that the notional amount decreases through the life of the contract'
+-[-].€cmns_av[adaptedFrom].'ISO 10962:2019, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10, clause 6.8.2'
+€fibo_der_drc_bsc[hasConstantNotionalAmount].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasNotionalAmount]
+-[-].€rdfs[label].('has constant notional amount'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].'indicates that the notional amount is constant through the life of the contract'
+-[-].€cmns_av[adaptedFrom].'ISO 10962:2019, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10, clause 6.8.2'
+€fibo_der_drc_bsc[hasCustomNotionalAmount].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasNotionalAmount]
+-[-].€rdfs[label].('has custom notional amount'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].'indicates that the notional amount is customized per a notional step schedule'
+-[-].€cmns_av[adaptedFrom].'ISO 10962:2019, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019-10, clause 6.8.2'
+€fibo_der_drc_bsc[hasFirstDeliveryDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€cmns_dt[hasExplicitDate], €cmns_dt[hasStartDate]}
+-[-].€rdfs[label].('has first delivery date'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[SettlementTerms]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].('specifies the initial date in a range of dates by which the underlying asset (or some portion thereof) must be delivered in order for the terms of the contract to be fulfilled'.Langue.en)
+€fibo_der_drc_bsc[hasFirstNoticeDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€cmns_dt[hasExplicitDate], €cmns_dt[hasStartDate]}
+-[-].€rdfs[label].('has first notice date'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[SettlementTerms]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].('specifies the initial date on which a delivery notice can be issued'.Langue.en)
+€fibo_der_drc_bsc[hasLastDeliveryDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€cmns_dt[hasEndDate], €cmns_dt[hasExplicitDate]}
+-[-].€rdfs[label].('has last delivery date'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[SettlementTerms]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].('specifies the final date in a range of dates by which the underlying asset (or some portion thereof) must be delivered in order for the terms of the contract to be fulfilled'.Langue.en)
+€fibo_der_drc_bsc[hasLastNoticeDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€cmns_dt[hasEndDate], €cmns_dt[hasExplicitDate]}
+-[-].€rdfs[label].('has last notice date'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[SettlementTerms]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].('specifies the final date on which a delivery notice can be issued'.Langue.en)
+€fibo_der_drc_bsc[hasSettlementTerms].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_agr_ctr[hasContractualElement]
+-[-].€rdfs[label].('has settlement terms'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[DerivativeInstrument]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€rdfs[range].€fibo_fbc_pas_fpas[SettlementTerms]
+-[-].€skos[definition].'relates a derivative to contractual terms specific to the settlement process'
+€fibo_der_drc_bsc[hasTickValue].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].('has tick value'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[DerivativeInstrument]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].('indicates the cash value of one tick, i.e., the minimum price change of the contract'.Langue.en)
+€fibo_der_drc_bsc[hasUnderlyingAssetPrice].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasPrice]
+-[-].€rdfs[label].'has underlying asset price'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryPrice]
+-[-].€skos[definition].'specifies a price for something on which the contract is based'
+€fibo_der_drc_bsc[hasValuationTerms].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_agr_ctr[hasContractualElement]
+-[-].€rdfs[label].('has valuation terms'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[DerivativeInstrument]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€rdfs[range].€fibo_der_drc_bsc[ValuationTerms]
+-[-].€skos[definition].'relates a derivative to contractual terms specific to valuation of the underlying asset(s)'
+€fibo_der_drc_bsc[specifiesValueOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€cmns_cxtdsg[appliesTo], €cmns_doc[specifies]}
+-[-].€rdfs[label].('specifies value of'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/'~V
+-[-].€skos[definition].'relates a derivative to contractual terms specific to valuation of the underlying asset(s)'
+€fibo_fbc_fi_fi[DerivativeInstrument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasQuantityValue],
+	€owl[onClass].€cmns_qtu[ScalarQuantityValue],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[DerivativeInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_bsc[hasSettlementTerms],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[SettlementTerms]
+	})
+€fibo_fbc_fi_fi[DerivativeInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_bsc[hasValuationTerms],
+	€owl[someValuesFrom].€fibo_der_drc_bsc[ValuationTerms]
+	})
+€fibo_fbc_fi_fi[DerivativeInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[Underlier]
+	})
+€fibo_fbc_fi_fi[DerivativeInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_doc[hasExpirationDate],
+	€owl[someValuesFrom].€cmns_dt[Date]
+	})
+€fibo_fbc_fi_fi[DerivativeInstrument].€cmns_av[usageNote].'Note that the quantity value associated with the derivative represents the quantity of the underlier. The price of the underlier is included in settlement terms.'
+€fibo_fbc_fi_fi[Underlier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fbc_fi_fi[FinancialInstrument], €fibo_fnd_pas_pas[Commodity], €fibo_fbc_pas_fpas[Basket], €fibo_ind_ind_ind[MarketRate], €fibo_ind_ei_ei[EconomicIndicator], €fibo_der_drc_bsc[ObservableValue], €fibo_ind_fx_fx[QuotedExchangeRate]}
+		})
+	})

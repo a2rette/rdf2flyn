@@ -1,0 +1,1146 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/
+
+$lcc_3166_2_us[€_Lie]=Site.Ontology.'lcc-3166-2-us'~T
+$lcc_3166_2_us[€_Lie]='lcc-3166-2-us'~T.Individual.{'US-141-RegionKind'~T, District, 'US-265-RegionKind'~T, OutlyingArea, 'US-335-RegionKind'~T, State, 'US-DC-Subdivision'~T, DistrictOfColumbia, 'US-DC-RegionIdentifier'~T, 'US-DC'~T, 'US-AS-Subdivision'~T, AmericanSamoa, 'US-AS-RegionIdentifier'~T, 'US-AS'~T, 'US-GU-Subdivision'~T, Guam, 'US-GU-RegionIdentifier'~T, 'US-GU'~T, 'US-MP-Subdivision'~T, NorthernMarianaIslands, 'US-MP-RegionIdentifier'~T, 'US-MP'~T, 'US-PR-Subdivision'~T, PuertoRico, 'US-PR-RegionIdentifier'~T, 'US-PR'~T, 'US-UM-Subdivision'~T, UnitedStatesMinorOutlyingIslands, 'US-UM-RegionIdentifier'~T, 'US-UM'~T, 'US-VI-Subdivision'~T, VirginIslands, 'US-VI-RegionIdentifier'~T, 'US-VI'~T, 'US-AK-Subdivision'~T, Alaska, 'US-AK-RegionIdentifier'~T, 'US-AK'~T, 'US-AL-Subdivision'~T, Alabama, 'US-AL-RegionIdentifier'~T, 'US-AL'~T, 'US-AR-Subdivision'~T, Arkansas, 'US-AR-RegionIdentifier'~T, 'US-AR'~T, 'US-AZ-Subdivision'~T, Arizona, 'US-AZ-RegionIdentifier'~T, 'US-AZ'~T, 'US-CA-Subdivision'~T, California, 'US-CA-RegionIdentifier'~T, 'US-CA'~T, 'US-CO-Subdivision'~T, Colorado, 'US-CO-RegionIdentifier'~T, 'US-CO'~T, 'US-CT-Subdivision'~T, Connecticut, 'US-CT-RegionIdentifier'~T, 'US-CT'~T, 'US-DE-Subdivision'~T, Delaware, 'US-DE-RegionIdentifier'~T, 'US-DE'~T, 'US-FL-Subdivision'~T, Florida, 'US-FL-RegionIdentifier'~T, 'US-FL'~T, 'US-GA-Subdivision'~T, Georgia, 'US-GA-RegionIdentifier'~T, 'US-GA'~T, 'US-HI-Subdivision'~T, Hawaii, 'US-HI-RegionIdentifier'~T, 'US-HI'~T, 'US-IA-Subdivision'~T, Iowa, 'US-IA-RegionIdentifier'~T, 'US-IA'~T, 'US-ID-Subdivision'~T, Idaho, 'US-ID-RegionIdentifier'~T, 'US-ID'~T, 'US-IL-Subdivision'~T, Illinois, 'US-IL-RegionIdentifier'~T, 'US-IL'~T, 'US-IN-Subdivision'~T, Indiana, 'US-IN-RegionIdentifier'~T, 'US-IN'~T, 'US-KS-Subdivision'~T, Kansas, 'US-KS-RegionIdentifier'~T, 'US-KS'~T, 'US-KY-Subdivision'~T, Kentucky, 'US-KY-RegionIdentifier'~T, 'US-KY'~T, 'US-LA-Subdivision'~T, Louisiana, 'US-LA-RegionIdentifier'~T, 'US-LA'~T, 'US-MA-Subdivision'~T, Massachusetts, 'US-MA-RegionIdentifier'~T, 'US-MA'~T, 'US-MD-Subdivision'~T, Maryland, 'US-MD-RegionIdentifier'~T, 'US-MD'~T, 'US-ME-Subdivision'~T, Maine, 'US-ME-RegionIdentifier'~T, 'US-ME'~T, 'US-MI-Subdivision'~T, Michigan, 'US-MI-RegionIdentifier'~T, 'US-MI'~T, 'US-MN-Subdivision'~T, Minnesota, 'US-MN-RegionIdentifier'~T, 'US-MN'~T, 'US-MO-Subdivision'~T, Missouri, 'US-MO-RegionIdentifier'~T, 'US-MO'~T, 'US-MS-Subdivision'~T, Mississippi, 'US-MS-RegionIdentifier'~T, 'US-MS'~T, 'US-MT-Subdivision'~T, Montana, 'US-MT-RegionIdentifier'~T, 'US-MT'~T, 'US-NC-Subdivision'~T, NorthCarolina, 'US-NC-RegionIdentifier'~T, 'US-NC'~T, 'US-ND-Subdivision'~T, NorthDakota, 'US-ND-RegionIdentifier'~T, 'US-ND'~T, 'US-NE-Subdivision'~T, Nebraska, 'US-NE-RegionIdentifier'~T, 'US-NE'~T, 'US-NH-Subdivision'~T, NewHampshire, 'US-NH-RegionIdentifier'~T, 'US-NH'~T, 'US-NJ-Subdivision'~T, NewJersey, 'US-NJ-RegionIdentifier'~T, 'US-NJ'~T, 'US-NM-Subdivision'~T, NewMexico, 'US-NM-RegionIdentifier'~T, 'US-NM'~T, 'US-NV-Subdivision'~T, Nevada, 'US-NV-RegionIdentifier'~T, 'US-NV'~T, 'US-NY-Subdivision'~T, NewYork, 'US-NY-RegionIdentifier'~T, 'US-NY'~T, 'US-OH-Subdivision'~T, Ohio, 'US-OH-RegionIdentifier'~T, 'US-OH'~T, 'US-OK-Subdivision'~T, Oklahoma, 'US-OK-RegionIdentifier'~T, 'US-OK'~T, 'US-OR-Subdivision'~T, Oregon, 'US-OR-RegionIdentifier'~T, 'US-OR'~T, 'US-PA-Subdivision'~T, Pennsylvania, 'US-PA-RegionIdentifier'~T, 'US-PA'~T, 'US-RI-Subdivision'~T, RhodeIsland, 'US-RI-RegionIdentifier'~T, 'US-RI'~T, 'US-SC-Subdivision'~T, SouthCarolina, 'US-SC-RegionIdentifier'~T, 'US-SC'~T, 'US-SD-Subdivision'~T, SouthDakota, 'US-SD-RegionIdentifier'~T, 'US-SD'~T, 'US-TN-Subdivision'~T, Tennessee, 'US-TN-RegionIdentifier'~T, 'US-TN'~T, 'US-TX-Subdivision'~T, Texas, 'US-TX-RegionIdentifier'~T, 'US-TX'~T, 'US-UT-Subdivision'~T, Utah, 'US-UT-RegionIdentifier'~T, 'US-UT'~T, 'US-VA-Subdivision'~T, Virginia, 'US-VA-RegionIdentifier'~T, 'US-VA'~T, 'US-VT-Subdivision'~T, Vermont, 'US-VT-RegionIdentifier'~T, 'US-VT'~T, 'US-WA-Subdivision'~T, Washington, 'US-WA-RegionIdentifier'~T, 'US-WA'~T, 'US-WI-Subdivision'~T, Wisconsin, 'US-WI-RegionIdentifier'~T, 'US-WI'~T, 'US-WV-Subdivision'~T, WestVirginia, 'US-WV-RegionIdentifier'~T, 'US-WV'~T, 'US-WY-Subdivision'~T, Wyoming, 'US-WY-RegionIdentifier'~T, 'US-WY'~T}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=sm.$type~T.$nom~T, $sm[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='lcc-cr'~T.$type~T.$nom~T, $lcc_cr[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='lcc-lr'~T.$type~T.$nom~T, $lcc_lr[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'lcc-3166-2-us'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'ISO 3166-2 Subdivision Codes for United States of America (the) Ontology'
+-.€sm[copyright].{'Copyright (c) 2015-2021 Object Management Group, Inc.'~P, 'Copyright (c) 2015-2020 Adaptive Inc.'~P, 'Copyright (c) 2021 agnos.ai UK Ltd.'~P, 'Copyright (c) 2015-2021 Thematix Partners LLC'~P, 'Copyright (c) 2015-2017 Unisys'~P}
+-.€dcterms[license].'http://opensource.org/licenses/MIT'~V
+-.€sm[filename].'ISO3166-2-SubdivisionCodes-US.rdf'~P
+-.€sm[fileAbbreviation].'lcc-3166-2-us'~P
+-.€owl[versionIRI].'https://www.omg.org/spec/LCC/20211101/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+-.€sm[fileAbstract].'This ontology represents the subset of the ISO 3166 standard that includes the actual ISO 3166-2 subdivision codes for United States of America (the), with the ontology and codes for the other parts of the standard represented in models that this ontology depends on.'~X
+-.€dcterms[issued].'2021-10-30T01:57:18.464529+02:00'~S
+-.€sm[dependsOn].{'https://www.omg.org/spec/LCC/Languages/LanguageRepresentation/'~V, 'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/'~V}
+-.€sm[contentLanguage].'https://www.w3.org/TR/owl2-quick-reference/'~V
+-.€rdfs[seeAlso].{'https://www.omg.org/spec/LCC/AboutLCC/'~V, 'https://www.omg.org/spec/LCC/Countries/AboutCountries/'~V}
+-.€owl[imports].{'https://www.omg.org/spec/LCC/Languages/LanguageRepresentation/'~V, 'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/'~V}
+€lcc_3166_2_us['US-141-RegionKind'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionKind]}
+-[-].€rdfs[label].('district'.Langue.en)
+-[-].€skos[definition].'subdivision category district in the country of United States of America (the)'
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[District].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-141-RegionKind'~T]
+€lcc_3166_2_us['US-265-RegionKind'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionKind]}
+-[-].€rdfs[label].('outlying area'.Langue.en)
+-[-].€skos[definition].'subdivision category outlying area in the country of United States of America (the)'
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[OutlyingArea].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-265-RegionKind'~T]
+€lcc_3166_2_us['US-335-RegionKind'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionKind]}
+-[-].€rdfs[label].('state'.Langue.en)
+-[-].€skos[definition].'subdivision category state in the country of United States of America (the)'
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[State].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-335-RegionKind'~T]
+€lcc_3166_2_us['US-DC-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('District of Columbia'.Langue.en)
+-[-].€skos[definition].'the district of District of Columbia in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('District of Columbia'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-141-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[DistrictOfColumbia].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-DC-Subdivision'~T]
+€lcc_3166_2_us['US-DC-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the district of District of Columbia in the country of United States of America (the)'
+-[-].€rdfs[label].'US-DC'
+-[-].€lcc_lr[hasTag].'US-DC'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-DC-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-DC-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-DC'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-DC-RegionIdentifier'~T]
+€lcc_3166_2_us['US-AS-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('American Samoa (see also separate country code entry under AS)'.Langue.en)
+-[-].€skos[definition].'the outlying area of American Samoa (see also separate country code entry under AS) in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€owl[sameAs].€lcc_3166_1[AmericanSamoa]
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-265-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[AmericanSamoa].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-AS-Subdivision'~T]
+€lcc_3166_2_us['US-AS-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the outlying area of American Samoa (see also separate country code entry under AS) in the country of United States of America (the)'
+-[-].€rdfs[label].'US-AS'
+-[-].€lcc_lr[hasTag].'US-AS'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-AS-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-AS-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-AS'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-AS-RegionIdentifier'~T]
+€lcc_3166_2_us['US-GU-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Guam (see also separate country code entry under GU)'.Langue.en)
+-[-].€skos[definition].'the outlying area of Guam (see also separate country code entry under GU) in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€owl[sameAs].€lcc_3166_1[Guam]
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-265-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Guam].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-GU-Subdivision'~T]
+€lcc_3166_2_us['US-GU-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the outlying area of Guam (see also separate country code entry under GU) in the country of United States of America (the)'
+-[-].€rdfs[label].'US-GU'
+-[-].€lcc_lr[hasTag].'US-GU'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-GU-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-GU-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-GU'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-GU-RegionIdentifier'~T]
+€lcc_3166_2_us['US-MP-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Northern Mariana Islands (see also separate country code entry under MP)'.Langue.en)
+-[-].€skos[definition].'the outlying area of Northern Mariana Islands (see also separate country code entry under MP) in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€owl[sameAs].€lcc_3166_1[NorthernMarianaIslands]
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-265-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[NorthernMarianaIslands].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-MP-Subdivision'~T]
+€lcc_3166_2_us['US-MP-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the outlying area of Northern Mariana Islands (see also separate country code entry under MP) in the country of United States of America (the)'
+-[-].€rdfs[label].'US-MP'
+-[-].€lcc_lr[hasTag].'US-MP'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-MP-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-MP-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-MP'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-MP-RegionIdentifier'~T]
+€lcc_3166_2_us['US-PR-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Puerto Rico (see also separate country code entry under PR)'.Langue.en)
+-[-].€skos[definition].'the outlying area of Puerto Rico (see also separate country code entry under PR) in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€owl[sameAs].€lcc_3166_1[PuertoRico]
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-265-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[PuertoRico].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-PR-Subdivision'~T]
+€lcc_3166_2_us['US-PR-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the outlying area of Puerto Rico (see also separate country code entry under PR) in the country of United States of America (the)'
+-[-].€rdfs[label].'US-PR'
+-[-].€lcc_lr[hasTag].'US-PR'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-PR-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-PR-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-PR'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-PR-RegionIdentifier'~T]
+€lcc_3166_2_us['US-UM-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('United States Minor Outlying Islands (see also separate country code entry under UM)'.Langue.en)
+-[-].€skos[definition].'the outlying area of United States Minor Outlying Islands (see also separate country code entry under UM) in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€owl[sameAs].€lcc_3166_1[UnitedStatesMinorOutlyingIslands]
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-265-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[UnitedStatesMinorOutlyingIslands].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-UM-Subdivision'~T]
+€lcc_3166_2_us['US-UM-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the outlying area of United States Minor Outlying Islands (see also separate country code entry under UM) in the country of United States of America (the)'
+-[-].€rdfs[label].'US-UM'
+-[-].€lcc_lr[hasTag].'US-UM'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-UM-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-UM-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-UM'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-UM-RegionIdentifier'~T]
+€lcc_3166_2_us['US-VI-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Virgin Islands, U.S. (see also separate country code entry under VI)'.Langue.en)
+-[-].€skos[definition].'the outlying area of Virgin Islands, U.S. (see also separate country code entry under VI) in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€owl[sameAs].€lcc_3166_1[VirginIslandsUS]
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-265-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[VirginIslands].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-VI-Subdivision'~T]
+€lcc_3166_2_us['US-VI-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the outlying area of Virgin Islands, U.S. (see also separate country code entry under VI) in the country of United States of America (the)'
+-[-].€rdfs[label].'US-VI'
+-[-].€lcc_lr[hasTag].'US-VI'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-VI-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-VI-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-VI'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-VI-RegionIdentifier'~T]
+€lcc_3166_2_us['US-AK-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Alaska'.Langue.en)
+-[-].€skos[definition].'the state of Alaska in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Alaska'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Alaska].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-AK-Subdivision'~T]
+€lcc_3166_2_us['US-AK-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Alaska in the country of United States of America (the)'
+-[-].€rdfs[label].'US-AK'
+-[-].€lcc_lr[hasTag].'US-AK'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-AK-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-AK-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-AK'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-AK-RegionIdentifier'~T]
+€lcc_3166_2_us['US-AL-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Alabama'.Langue.en)
+-[-].€skos[definition].'the state of Alabama in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Alabama'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Alabama].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-AL-Subdivision'~T]
+€lcc_3166_2_us['US-AL-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Alabama in the country of United States of America (the)'
+-[-].€rdfs[label].'US-AL'
+-[-].€lcc_lr[hasTag].'US-AL'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-AL-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-AL-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-AL'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-AL-RegionIdentifier'~T]
+€lcc_3166_2_us['US-AR-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Arkansas'.Langue.en)
+-[-].€skos[definition].'the state of Arkansas in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Arkansas'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Arkansas].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-AR-Subdivision'~T]
+€lcc_3166_2_us['US-AR-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Arkansas in the country of United States of America (the)'
+-[-].€rdfs[label].'US-AR'
+-[-].€lcc_lr[hasTag].'US-AR'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-AR-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-AR-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-AR'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-AR-RegionIdentifier'~T]
+€lcc_3166_2_us['US-AZ-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Arizona'.Langue.en)
+-[-].€skos[definition].'the state of Arizona in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Arizona'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Arizona].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-AZ-Subdivision'~T]
+€lcc_3166_2_us['US-AZ-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Arizona in the country of United States of America (the)'
+-[-].€rdfs[label].'US-AZ'
+-[-].€lcc_lr[hasTag].'US-AZ'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-AZ-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-AZ-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-AZ'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-AZ-RegionIdentifier'~T]
+€lcc_3166_2_us['US-CA-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('California'.Langue.en)
+-[-].€skos[definition].'the state of California in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('California'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[California].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-CA-Subdivision'~T]
+€lcc_3166_2_us['US-CA-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of California in the country of United States of America (the)'
+-[-].€rdfs[label].'US-CA'
+-[-].€lcc_lr[hasTag].'US-CA'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-CA-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-CA-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-CA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-CA-RegionIdentifier'~T]
+€lcc_3166_2_us['US-CO-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Colorado'.Langue.en)
+-[-].€skos[definition].'the state of Colorado in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Colorado'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Colorado].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-CO-Subdivision'~T]
+€lcc_3166_2_us['US-CO-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Colorado in the country of United States of America (the)'
+-[-].€rdfs[label].'US-CO'
+-[-].€lcc_lr[hasTag].'US-CO'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-CO-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-CO-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-CO'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-CO-RegionIdentifier'~T]
+€lcc_3166_2_us['US-CT-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Connecticut'.Langue.en)
+-[-].€skos[definition].'the state of Connecticut in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Connecticut'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Connecticut].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-CT-Subdivision'~T]
+€lcc_3166_2_us['US-CT-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Connecticut in the country of United States of America (the)'
+-[-].€rdfs[label].'US-CT'
+-[-].€lcc_lr[hasTag].'US-CT'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-CT-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-CT-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-CT'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-CT-RegionIdentifier'~T]
+€lcc_3166_2_us['US-DE-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Delaware'.Langue.en)
+-[-].€skos[definition].'the state of Delaware in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Delaware'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Delaware].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-DE-Subdivision'~T]
+€lcc_3166_2_us['US-DE-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Delaware in the country of United States of America (the)'
+-[-].€rdfs[label].'US-DE'
+-[-].€lcc_lr[hasTag].'US-DE'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-DE-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-DE-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-DE'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-DE-RegionIdentifier'~T]
+€lcc_3166_2_us['US-FL-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Florida'.Langue.en)
+-[-].€skos[definition].'the state of Florida in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Florida'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Florida].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-FL-Subdivision'~T]
+€lcc_3166_2_us['US-FL-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Florida in the country of United States of America (the)'
+-[-].€rdfs[label].'US-FL'
+-[-].€lcc_lr[hasTag].'US-FL'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-FL-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-FL-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-FL'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-FL-RegionIdentifier'~T]
+€lcc_3166_2_us['US-GA-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Georgia'.Langue.en)
+-[-].€skos[definition].'the state of Georgia in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Georgia'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Georgia].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-GA-Subdivision'~T]
+€lcc_3166_2_us['US-GA-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Georgia in the country of United States of America (the)'
+-[-].€rdfs[label].'US-GA'
+-[-].€lcc_lr[hasTag].'US-GA'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-GA-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-GA-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-GA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-GA-RegionIdentifier'~T]
+€lcc_3166_2_us['US-HI-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Hawaii'.Langue.en)
+-[-].€skos[definition].'the state of Hawaii in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Hawaii'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Hawaii].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-HI-Subdivision'~T]
+€lcc_3166_2_us['US-HI-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Hawaii in the country of United States of America (the)'
+-[-].€rdfs[label].'US-HI'
+-[-].€lcc_lr[hasTag].'US-HI'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-HI-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-HI-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-HI'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-HI-RegionIdentifier'~T]
+€lcc_3166_2_us['US-IA-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Iowa'.Langue.en)
+-[-].€skos[definition].'the state of Iowa in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Iowa'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Iowa].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-IA-Subdivision'~T]
+€lcc_3166_2_us['US-IA-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Iowa in the country of United States of America (the)'
+-[-].€rdfs[label].'US-IA'
+-[-].€lcc_lr[hasTag].'US-IA'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-IA-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-IA-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-IA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-IA-RegionIdentifier'~T]
+€lcc_3166_2_us['US-ID-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Idaho'.Langue.en)
+-[-].€skos[definition].'the state of Idaho in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Idaho'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Idaho].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-ID-Subdivision'~T]
+€lcc_3166_2_us['US-ID-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Idaho in the country of United States of America (the)'
+-[-].€rdfs[label].'US-ID'
+-[-].€lcc_lr[hasTag].'US-ID'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-ID-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-ID-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-ID'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-ID-RegionIdentifier'~T]
+€lcc_3166_2_us['US-IL-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Illinois'.Langue.en)
+-[-].€skos[definition].'the state of Illinois in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Illinois'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Illinois].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-IL-Subdivision'~T]
+€lcc_3166_2_us['US-IL-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Illinois in the country of United States of America (the)'
+-[-].€rdfs[label].'US-IL'
+-[-].€lcc_lr[hasTag].'US-IL'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-IL-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-IL-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-IL'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-IL-RegionIdentifier'~T]
+€lcc_3166_2_us['US-IN-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Indiana'.Langue.en)
+-[-].€skos[definition].'the state of Indiana in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Indiana'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Indiana].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-IN-Subdivision'~T]
+€lcc_3166_2_us['US-IN-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Indiana in the country of United States of America (the)'
+-[-].€rdfs[label].'US-IN'
+-[-].€lcc_lr[hasTag].'US-IN'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-IN-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-IN-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-IN'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-IN-RegionIdentifier'~T]
+€lcc_3166_2_us['US-KS-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Kansas'.Langue.en)
+-[-].€skos[definition].'the state of Kansas in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Kansas'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Kansas].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-KS-Subdivision'~T]
+€lcc_3166_2_us['US-KS-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Kansas in the country of United States of America (the)'
+-[-].€rdfs[label].'US-KS'
+-[-].€lcc_lr[hasTag].'US-KS'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-KS-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-KS-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-KS'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-KS-RegionIdentifier'~T]
+€lcc_3166_2_us['US-KY-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Kentucky'.Langue.en)
+-[-].€skos[definition].'the state of Kentucky in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Kentucky'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Kentucky].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-KY-Subdivision'~T]
+€lcc_3166_2_us['US-KY-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Kentucky in the country of United States of America (the)'
+-[-].€rdfs[label].'US-KY'
+-[-].€lcc_lr[hasTag].'US-KY'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-KY-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-KY-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-KY'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-KY-RegionIdentifier'~T]
+€lcc_3166_2_us['US-LA-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Louisiana'.Langue.en)
+-[-].€skos[definition].'the state of Louisiana in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Louisiana'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Louisiana].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-LA-Subdivision'~T]
+€lcc_3166_2_us['US-LA-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Louisiana in the country of United States of America (the)'
+-[-].€rdfs[label].'US-LA'
+-[-].€lcc_lr[hasTag].'US-LA'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-LA-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-LA-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-LA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-LA-RegionIdentifier'~T]
+€lcc_3166_2_us['US-MA-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Massachusetts'.Langue.en)
+-[-].€skos[definition].'the state of Massachusetts in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Massachusetts'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Massachusetts].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-MA-Subdivision'~T]
+€lcc_3166_2_us['US-MA-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Massachusetts in the country of United States of America (the)'
+-[-].€rdfs[label].'US-MA'
+-[-].€lcc_lr[hasTag].'US-MA'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-MA-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-MA-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-MA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-MA-RegionIdentifier'~T]
+€lcc_3166_2_us['US-MD-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Maryland'.Langue.en)
+-[-].€skos[definition].'the state of Maryland in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Maryland'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Maryland].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-MD-Subdivision'~T]
+€lcc_3166_2_us['US-MD-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Maryland in the country of United States of America (the)'
+-[-].€rdfs[label].'US-MD'
+-[-].€lcc_lr[hasTag].'US-MD'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-MD-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-MD-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-MD'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-MD-RegionIdentifier'~T]
+€lcc_3166_2_us['US-ME-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Maine'.Langue.en)
+-[-].€skos[definition].'the state of Maine in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Maine'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Maine].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-ME-Subdivision'~T]
+€lcc_3166_2_us['US-ME-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Maine in the country of United States of America (the)'
+-[-].€rdfs[label].'US-ME'
+-[-].€lcc_lr[hasTag].'US-ME'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-ME-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-ME-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-ME'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-ME-RegionIdentifier'~T]
+€lcc_3166_2_us['US-MI-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Michigan'.Langue.en)
+-[-].€skos[definition].'the state of Michigan in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Michigan'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Michigan].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-MI-Subdivision'~T]
+€lcc_3166_2_us['US-MI-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Michigan in the country of United States of America (the)'
+-[-].€rdfs[label].'US-MI'
+-[-].€lcc_lr[hasTag].'US-MI'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-MI-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-MI-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-MI'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-MI-RegionIdentifier'~T]
+€lcc_3166_2_us['US-MN-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Minnesota'.Langue.en)
+-[-].€skos[definition].'the state of Minnesota in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Minnesota'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Minnesota].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-MN-Subdivision'~T]
+€lcc_3166_2_us['US-MN-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Minnesota in the country of United States of America (the)'
+-[-].€rdfs[label].'US-MN'
+-[-].€lcc_lr[hasTag].'US-MN'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-MN-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-MN-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-MN'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-MN-RegionIdentifier'~T]
+€lcc_3166_2_us['US-MO-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Missouri'.Langue.en)
+-[-].€skos[definition].'the state of Missouri in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Missouri'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Missouri].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-MO-Subdivision'~T]
+€lcc_3166_2_us['US-MO-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Missouri in the country of United States of America (the)'
+-[-].€rdfs[label].'US-MO'
+-[-].€lcc_lr[hasTag].'US-MO'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-MO-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-MO-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-MO'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-MO-RegionIdentifier'~T]
+€lcc_3166_2_us['US-MS-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Mississippi'.Langue.en)
+-[-].€skos[definition].'the state of Mississippi in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Mississippi'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Mississippi].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-MS-Subdivision'~T]
+€lcc_3166_2_us['US-MS-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Mississippi in the country of United States of America (the)'
+-[-].€rdfs[label].'US-MS'
+-[-].€lcc_lr[hasTag].'US-MS'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-MS-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-MS-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-MS'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-MS-RegionIdentifier'~T]
+€lcc_3166_2_us['US-MT-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Montana'.Langue.en)
+-[-].€skos[definition].'the state of Montana in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Montana'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Montana].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-MT-Subdivision'~T]
+€lcc_3166_2_us['US-MT-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Montana in the country of United States of America (the)'
+-[-].€rdfs[label].'US-MT'
+-[-].€lcc_lr[hasTag].'US-MT'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-MT-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-MT-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-MT'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-MT-RegionIdentifier'~T]
+€lcc_3166_2_us['US-NC-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('North Carolina'.Langue.en)
+-[-].€skos[definition].'the state of North Carolina in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('North Carolina'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[NorthCarolina].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-NC-Subdivision'~T]
+€lcc_3166_2_us['US-NC-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of North Carolina in the country of United States of America (the)'
+-[-].€rdfs[label].'US-NC'
+-[-].€lcc_lr[hasTag].'US-NC'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-NC-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-NC-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-NC'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-NC-RegionIdentifier'~T]
+€lcc_3166_2_us['US-ND-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('North Dakota'.Langue.en)
+-[-].€skos[definition].'the state of North Dakota in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('North Dakota'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[NorthDakota].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-ND-Subdivision'~T]
+€lcc_3166_2_us['US-ND-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of North Dakota in the country of United States of America (the)'
+-[-].€rdfs[label].'US-ND'
+-[-].€lcc_lr[hasTag].'US-ND'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-ND-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-ND-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-ND'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-ND-RegionIdentifier'~T]
+€lcc_3166_2_us['US-NE-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Nebraska'.Langue.en)
+-[-].€skos[definition].'the state of Nebraska in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Nebraska'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Nebraska].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-NE-Subdivision'~T]
+€lcc_3166_2_us['US-NE-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Nebraska in the country of United States of America (the)'
+-[-].€rdfs[label].'US-NE'
+-[-].€lcc_lr[hasTag].'US-NE'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-NE-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-NE-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-NE'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-NE-RegionIdentifier'~T]
+€lcc_3166_2_us['US-NH-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('New Hampshire'.Langue.en)
+-[-].€skos[definition].'the state of New Hampshire in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('New Hampshire'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[NewHampshire].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-NH-Subdivision'~T]
+€lcc_3166_2_us['US-NH-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of New Hampshire in the country of United States of America (the)'
+-[-].€rdfs[label].'US-NH'
+-[-].€lcc_lr[hasTag].'US-NH'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-NH-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-NH-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-NH'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-NH-RegionIdentifier'~T]
+€lcc_3166_2_us['US-NJ-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('New Jersey'.Langue.en)
+-[-].€skos[definition].'the state of New Jersey in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('New Jersey'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[NewJersey].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-NJ-Subdivision'~T]
+€lcc_3166_2_us['US-NJ-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of New Jersey in the country of United States of America (the)'
+-[-].€rdfs[label].'US-NJ'
+-[-].€lcc_lr[hasTag].'US-NJ'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-NJ-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-NJ-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-NJ'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-NJ-RegionIdentifier'~T]
+€lcc_3166_2_us['US-NM-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('New Mexico'.Langue.en)
+-[-].€skos[definition].'the state of New Mexico in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('New Mexico'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[NewMexico].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-NM-Subdivision'~T]
+€lcc_3166_2_us['US-NM-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of New Mexico in the country of United States of America (the)'
+-[-].€rdfs[label].'US-NM'
+-[-].€lcc_lr[hasTag].'US-NM'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-NM-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-NM-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-NM'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-NM-RegionIdentifier'~T]
+€lcc_3166_2_us['US-NV-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Nevada'.Langue.en)
+-[-].€skos[definition].'the state of Nevada in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Nevada'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Nevada].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-NV-Subdivision'~T]
+€lcc_3166_2_us['US-NV-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Nevada in the country of United States of America (the)'
+-[-].€rdfs[label].'US-NV'
+-[-].€lcc_lr[hasTag].'US-NV'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-NV-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-NV-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-NV'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-NV-RegionIdentifier'~T]
+€lcc_3166_2_us['US-NY-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('New York'.Langue.en)
+-[-].€skos[definition].'the state of New York in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('New York'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[NewYork].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-NY-Subdivision'~T]
+€lcc_3166_2_us['US-NY-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of New York in the country of United States of America (the)'
+-[-].€rdfs[label].'US-NY'
+-[-].€lcc_lr[hasTag].'US-NY'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-NY-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-NY-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-NY'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-NY-RegionIdentifier'~T]
+€lcc_3166_2_us['US-OH-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Ohio'.Langue.en)
+-[-].€skos[definition].'the state of Ohio in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Ohio'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Ohio].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-OH-Subdivision'~T]
+€lcc_3166_2_us['US-OH-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Ohio in the country of United States of America (the)'
+-[-].€rdfs[label].'US-OH'
+-[-].€lcc_lr[hasTag].'US-OH'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-OH-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-OH-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-OH'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-OH-RegionIdentifier'~T]
+€lcc_3166_2_us['US-OK-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Oklahoma'.Langue.en)
+-[-].€skos[definition].'the state of Oklahoma in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Oklahoma'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Oklahoma].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-OK-Subdivision'~T]
+€lcc_3166_2_us['US-OK-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Oklahoma in the country of United States of America (the)'
+-[-].€rdfs[label].'US-OK'
+-[-].€lcc_lr[hasTag].'US-OK'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-OK-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-OK-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-OK'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-OK-RegionIdentifier'~T]
+€lcc_3166_2_us['US-OR-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Oregon'.Langue.en)
+-[-].€skos[definition].'the state of Oregon in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Oregon'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Oregon].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-OR-Subdivision'~T]
+€lcc_3166_2_us['US-OR-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Oregon in the country of United States of America (the)'
+-[-].€rdfs[label].'US-OR'
+-[-].€lcc_lr[hasTag].'US-OR'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-OR-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-OR-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-OR'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-OR-RegionIdentifier'~T]
+€lcc_3166_2_us['US-PA-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Pennsylvania'.Langue.en)
+-[-].€skos[definition].'the state of Pennsylvania in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Pennsylvania'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Pennsylvania].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-PA-Subdivision'~T]
+€lcc_3166_2_us['US-PA-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Pennsylvania in the country of United States of America (the)'
+-[-].€rdfs[label].'US-PA'
+-[-].€lcc_lr[hasTag].'US-PA'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-PA-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-PA-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-PA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-PA-RegionIdentifier'~T]
+€lcc_3166_2_us['US-RI-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Rhode Island'.Langue.en)
+-[-].€skos[definition].'the state of Rhode Island in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Rhode Island'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[RhodeIsland].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-RI-Subdivision'~T]
+€lcc_3166_2_us['US-RI-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Rhode Island in the country of United States of America (the)'
+-[-].€rdfs[label].'US-RI'
+-[-].€lcc_lr[hasTag].'US-RI'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-RI-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-RI-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-RI'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-RI-RegionIdentifier'~T]
+€lcc_3166_2_us['US-SC-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('South Carolina'.Langue.en)
+-[-].€skos[definition].'the state of South Carolina in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('South Carolina'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[SouthCarolina].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-SC-Subdivision'~T]
+€lcc_3166_2_us['US-SC-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of South Carolina in the country of United States of America (the)'
+-[-].€rdfs[label].'US-SC'
+-[-].€lcc_lr[hasTag].'US-SC'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-SC-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-SC-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-SC'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-SC-RegionIdentifier'~T]
+€lcc_3166_2_us['US-SD-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('South Dakota'.Langue.en)
+-[-].€skos[definition].'the state of South Dakota in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('South Dakota'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[SouthDakota].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-SD-Subdivision'~T]
+€lcc_3166_2_us['US-SD-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of South Dakota in the country of United States of America (the)'
+-[-].€rdfs[label].'US-SD'
+-[-].€lcc_lr[hasTag].'US-SD'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-SD-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-SD-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-SD'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-SD-RegionIdentifier'~T]
+€lcc_3166_2_us['US-TN-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Tennessee'.Langue.en)
+-[-].€skos[definition].'the state of Tennessee in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Tennessee'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Tennessee].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-TN-Subdivision'~T]
+€lcc_3166_2_us['US-TN-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Tennessee in the country of United States of America (the)'
+-[-].€rdfs[label].'US-TN'
+-[-].€lcc_lr[hasTag].'US-TN'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-TN-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-TN-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-TN'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-TN-RegionIdentifier'~T]
+€lcc_3166_2_us['US-TX-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Texas'.Langue.en)
+-[-].€skos[definition].'the state of Texas in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Texas'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Texas].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-TX-Subdivision'~T]
+€lcc_3166_2_us['US-TX-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Texas in the country of United States of America (the)'
+-[-].€rdfs[label].'US-TX'
+-[-].€lcc_lr[hasTag].'US-TX'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-TX-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-TX-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-TX'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-TX-RegionIdentifier'~T]
+€lcc_3166_2_us['US-UT-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Utah'.Langue.en)
+-[-].€skos[definition].'the state of Utah in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Utah'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Utah].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-UT-Subdivision'~T]
+€lcc_3166_2_us['US-UT-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Utah in the country of United States of America (the)'
+-[-].€rdfs[label].'US-UT'
+-[-].€lcc_lr[hasTag].'US-UT'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-UT-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-UT-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-UT'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-UT-RegionIdentifier'~T]
+€lcc_3166_2_us['US-VA-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Virginia'.Langue.en)
+-[-].€skos[definition].'the state of Virginia in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Virginia'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Virginia].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-VA-Subdivision'~T]
+€lcc_3166_2_us['US-VA-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Virginia in the country of United States of America (the)'
+-[-].€rdfs[label].'US-VA'
+-[-].€lcc_lr[hasTag].'US-VA'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-VA-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-VA-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-VA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-VA-RegionIdentifier'~T]
+€lcc_3166_2_us['US-VT-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Vermont'.Langue.en)
+-[-].€skos[definition].'the state of Vermont in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Vermont'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Vermont].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-VT-Subdivision'~T]
+€lcc_3166_2_us['US-VT-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Vermont in the country of United States of America (the)'
+-[-].€rdfs[label].'US-VT'
+-[-].€lcc_lr[hasTag].'US-VT'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-VT-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-VT-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-VT'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-VT-RegionIdentifier'~T]
+€lcc_3166_2_us['US-WA-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Washington'.Langue.en)
+-[-].€skos[definition].'the state of Washington in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Washington'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Washington].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-WA-Subdivision'~T]
+€lcc_3166_2_us['US-WA-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Washington in the country of United States of America (the)'
+-[-].€rdfs[label].'US-WA'
+-[-].€lcc_lr[hasTag].'US-WA'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-WA-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-WA-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-WA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-WA-RegionIdentifier'~T]
+€lcc_3166_2_us['US-WI-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Wisconsin'.Langue.en)
+-[-].€skos[definition].'the state of Wisconsin in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Wisconsin'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Wisconsin].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-WI-Subdivision'~T]
+€lcc_3166_2_us['US-WI-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Wisconsin in the country of United States of America (the)'
+-[-].€rdfs[label].'US-WI'
+-[-].€lcc_lr[hasTag].'US-WI'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-WI-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-WI-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-WI'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-WI-RegionIdentifier'~T]
+€lcc_3166_2_us['US-WV-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('West Virginia'.Langue.en)
+-[-].€skos[definition].'the state of West Virginia in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('West Virginia'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[WestVirginia].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-WV-Subdivision'~T]
+€lcc_3166_2_us['US-WV-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of West Virginia in the country of United States of America (the)'
+-[-].€rdfs[label].'US-WV'
+-[-].€lcc_lr[hasTag].'US-WV'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-WV-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-WV-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-WV'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-WV-RegionIdentifier'~T]
+€lcc_3166_2_us['US-WY-Subdivision'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[CountrySubdivision]}
+-[-].€rdfs[label].('Wyoming'.Langue.en)
+-[-].€skos[definition].'the state of Wyoming in the country of United States of America (the)'
+-[-].€lcc_cr[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Wyoming'.Langue.en)
+-[-].€lcc_cr[isClassifiedBy].€lcc_3166_2_us['US-335-RegionKind'~T]
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us[Wyoming].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-WY-Subdivision'~T]
+€lcc_3166_2_us['US-WY-RegionIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €lcc_cr[GeographicRegionIdentifier]}
+-[-].€skos[definition].'subdivision code for the state of Wyoming in the country of United States of America (the)'
+-[-].€rdfs[label].'US-WY'
+-[-].€lcc_lr[hasTag].'US-WY'~P
+-[-].€lcc_lr[denotes].€lcc_3166_2_us['US-WY-Subdivision'~T]
+-[-].€lcc_lr[identifies].€lcc_3166_2_us['US-WY-Subdivision'~T]
+-[-].€lcc_lr[isMemberOf].'https://www.omg.org/spec/LCC/Countries/ISO3166-2-SubdivisionCodes/ISO3166-2-CodeSet'~V
+-[-].€rdfs[isDefinedBy].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V
+€lcc_3166_2_us['US-WY'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€owl[sameAs].€lcc_3166_2_us['US-WY-RegionIdentifier'~T]

@@ -1,0 +1,719 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/
+
+$fibo_der_drc_opt[€_Lie]=Site.Ontology.'fibo-der-drc-opt'~T
+$fibo_der_drc_opt[€_Lie]='fibo-der-drc-opt'~T.Individual.{AtTheMoney, InTheMoney, OutOfTheMoney}
+$fibo_der_drc_opt[€_Lie]='fibo-der-drc-opt'~T.Class.{BasketOption, BondOption, Butterfly, CallOption, CappedOption, Collar, CondorSpread, CoveredCall, EquityOption, ExoticOption, ExtrinsicValue, Fence, FixedIncomeOption, InterestRateOption, IntrinsicValue, IronButterfly, IronCondor, LongTermEquityAnticipationSecurity, Moneyness, OptionHolder, OptionIssuer, OptionOnFuture, OptionPremium, OptionPremiumFormula, OptionTradingStrategy, ProtectiveCollar, ProtectivePut, PutOption, RiskReversal, StandardizedOptionsTerms, Straddle, Strangle, StrikePrice, StripStrategy, VanillaOption}
+$fibo_der_drc_opt[€_Lie]='fibo-der-drc-opt'~T.Property.{hasCalculatedMarketValue, hasCapPrice, hasExerciseDateOffset, hasExercisePrice, hasExerciseSchedule, hasExerciseStyle, hasInterestAccrualDateOffset, hasOptionHolder, hasOptionWriter, hasSettlementDateOffset, hasStrikePercentageAmount, hasStrikeRate}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-der-drc-bsc'~T.$type~T.$nom~T, $fibo_der_drc_bsc[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-sec-sec-bsk'~T.$type~T.$nom~T, $fibo_sec_sec_bsk[€nom]=€id}
+{$id='fibo-fbc-fi-ip'~T.$type~T.$nom~T, $fibo_fbc_fi_ip[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-sec-dbt-bnd'~T.$type~T.$nom~T, $fibo_sec_dbt_bnd[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='fibo-der-sbd-sbd'~T.$type~T.$nom~T, $fibo_der_sbd_sbd[€nom]=€id}
+{$id='fibo-sec-dbt-ex'~T.$type~T.$nom~T, $fibo_sec_dbt_ex[€nom]=€id}
+{$id='fibo-ind-ir-ir'~T.$type~T.$nom~T, $fibo_ind_ir_ir[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='fibo-fnd-oac-own'~T.$type~T.$nom~T, $fibo_fnd_oac_own[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-be-fct-pub'~T.$type~T.$nom~T, $fibo_be_fct_pub[€nom]=€id}
+{$id='fibo-fbc-fct-mkt'~T.$type~T.$nom~T, $fibo_fbc_fct_mkt[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='fibo-fnd-dt-fd'~T.$type~T.$nom~T, $fibo_fnd_dt_fd[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-fnd-arr-doc'~T.$type~T.$nom~T, $fibo_fnd_arr_doc[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-der-drc-opt'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].('Options Ontology'.Langue.en)
+-.€dcterms[abstract].'Concepts common to all option contracts. An option gives one party (the holder) the right to purchase or sell the underlying instrument at a given time or times in the future (as determined by the exercise convention), if they choose to do so.'
+-.€dcterms[license]."Copyright (c) 2015-2025 EDM Council, Inc.
+Copyright (c) 2015-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/Publishers/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/DerivativesBasics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/InstrumentPricing/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/Markets/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Documents/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Ownership/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/Analytics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/InterestRates/InterestRates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Debt/Bonds/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Debt/ExerciseConventions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Equities/EquityInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/Baskets/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/SecuritiesListings/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/Options/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options.rdf version of the ontology was modified to replace additional concepts from several FIBO FND ontologies with their counterparts added to the Commons Ontology Library (Commons) v1.1.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options.rdf version of the ontology was modified to replace concepts from several FIBO FND ontologies with their counterparts added to the Commons Ontology Library (Commons) v1.1.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options.rdf version of this ontology was modified to further simplify and clarify definitions related to rate derivatives (DER-90).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options.rdf version of this ontology was modified to simplify and refine definitions related to underliers (DER-112).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options.rdf version of this ontology was modified to support details of ISO 4914, Financial services - Unique Product Identifier (UPI), (DER-146).', "The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary, and to move the definition of an underlier and the related property, has underlier, to financial instruments so that these concepts are also available for use in relation to pool-backed securities."~X, "The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options.rdf version of this ontology was revised to add an expiration date as an important property of an option.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options.rdf version of this ontology was revised to add an explanatory note to basket option and make it a kind of exotic option and added interest rate derivative as the parent of interest rate option; added capped option as a kind of vanilla option.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options.rdf version of this ontology was revised to add the most common options trading strategies.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options.rdf version of this ontology was revised to correct a restriction on an option with respect to an optional option premium which was not well-formed, and modified the definition of interest rate option to reflect a benchmark, and to be a specialization of vanilla option.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options.rdf version of this ontology was revised to make certain values subclasses of MonetaryAmount instead of MonetaryMeasure.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2015-2025 EDM Council, Inc.', 'Copyright (c) 2015-2025 Object Management Group, Inc.'}
+€fibo_der_drc_bsc[DerivativesClearingOrganization].€rdf[type].€owl[Class]
+-[-].€cmns_av[explanatoryNote].('For options, the derivatives clearing organization is responsible for clearing transactions for put and call options on common stocks and other equity issues, stock indexes, foreign currencies, interest rate composites and single-stock futures.'.Langue.en)
+€fibo_der_drc_opt[AtTheMoney].€rdf[type].{€owl[NamedIndividual], €fibo_der_drc_opt[Moneyness]}
+-[-].€rdfs[label].('at-the-money'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('moneyness classifier that refers to an option whose value in terms of its strike price is the same or close to the current market price of the underlying security'.Langue.en)
+-[-].€cmns_av[abbreviation].('ATM'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('An ATM option has a delta of ±0.50, positive if it is a call, negative for a put.'.Langue.en)
+€fibo_der_drc_opt[BasketOption].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_opt[ExoticOption]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_sec_sec_bsk[MixedBasket]
+		})
+	})
+€fibo_der_drc_opt[BasketOption].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_ip[hasPriceDeterminationMethod],
+	€owl[someValuesFrom].€fibo_fbc_fi_ip[PriceDeterminationMethod]
+	})
+€fibo_der_drc_opt[BasketOption].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractDuration],
+	€owl[someValuesFrom].€cmns_dt[ExplicitDuration]
+	})
+€fibo_der_drc_opt[BasketOption].€rdfs[label].('basket option'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('option whose underlying asset is a group, or basket, of commodities, securities, indices, or currencies'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("As with other options, a basket option gives the holder the right, but not the obligation, to buy or sell the basket at a specific price, on or before a certain date. This exotic option has all the characteristics of a standard option, but with the basis of the strike price on the weighted value of its components. Currency baskets are the most popular type of basket option, and they will settle in the holder's home currency. Because it involves just one transaction, a basket option often costs less than multiple single options as it saves on commissions and fees."~X.Langue.en)
+€fibo_der_drc_opt[BondOption].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_opt[FixedIncomeOption]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_sec_dbt_bnd[Bond]
+		})
+	})
+€fibo_der_drc_opt[BondOption].€rdfs[label].('bond option'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('option giving the buyer (holder) the right, but not the obligation, to buy or sell (depending on whether it is a call or a put) a bond at a certain price on or before a specified date'.Langue.en)
+€fibo_der_drc_opt[Butterfly].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_opt[OptionTradingStrategy]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_opt[hasExercisePrice],
+	€owl[onClass].€fibo_der_drc_opt[StrikePrice],
+	€owl[qualifiedCardinality].'3'~E
+	})
+€fibo_der_drc_opt[Butterfly].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_fbc_fi_fi[Option],
+	€owl[qualifiedCardinality].'4'~E
+	})
+€fibo_der_drc_opt[Butterfly].€rdfs[label].('butterfly'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('strategy that combines bull and bear spreads with a fixed risk and capped profit'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("These spreads are intended as a market-neutral strategy and pay off the most if the underlying asset does not move prior to option expiration. They involve either four calls, four puts, or a combination of puts and calls with three strike prices. Butterfly spreads pay off the most if the underlying asset price doesn't change before the option expires. The upper and lower strike prices are equal distance from the middle, or at-the-money, strike price."~X.Langue.en)
+€fibo_der_drc_opt[CallOption].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[Option]
+-[-].€rdfs[label].('call option'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('option giving the buyer (holder) the right, but not the obligation, to buy the assets specified at a fixed price or formula, on or before a specified date'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019.'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The seller (issuer) of the call option assumes the obligation of delivering the assets specified should the buyer exercise the option.'.Langue.en)
+€fibo_der_drc_opt[CappedOption].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_opt[VanillaOption]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_opt[hasCapPrice],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[MonetaryPrice]
+	})
+€fibo_der_drc_opt[CappedOption].€rdfs[label].('capped option'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('option with an established profit cap or cap price'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("The cap price is equal to the option's strike price plus a cap interval for a call option or the strike price minus a cap interval for a put option. A capped option is automatically exercised when the underlying security closes at or above (for a call) or at or below (for a put) the option's cap price."~X.Langue.en)
+€fibo_der_drc_opt[Collar].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_opt[OptionTradingStrategy]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_opt[CallOption],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_der_drc_opt[Collar].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_opt[PutOption],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_der_drc_opt[Collar].€rdfs[label].('collar'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('option trading strategy that involves buying a downside put and selling an upside call that is implemented to protect against large losses, but which also limits large upside gains'.Langue.en)
+€fibo_der_drc_opt[CondorSpread].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_opt[OptionTradingStrategy]
+-[-].€rdfs[label].('condor spread'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('non-directional options strategy that limits both gains and losses while seeking to profit from either low or high volatility'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('There are two types of condor spreads. A long condor seeks to profit from low volatility and little to no movement in the underlying asset. A short condor seeks to profit from high volatility and a sizable move in the underlying asset in either direction. A Condor Spread uses either all calls or all puts.'~X.Langue.en)
+€fibo_der_drc_opt[CoveredCall].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_opt[CallOption]
+-[-].€rdfs[label].('covered call'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('call option in which the seller (investor) owns an equivalent amount of the underlying security'.Langue.en)
+€fibo_der_drc_opt[EquityOption].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_opt[VanillaOption], €fibo_der_sbd_sbd[EquityDerivative]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_opt[hasExerciseStyle],
+	€owl[hasValue].€fibo_sec_dbt_ex[AmericanExerciseConvention]
+	})
+€fibo_der_drc_opt[EquityOption].€rdfs[label].('equity option'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('option giving the buyer (holder) the right, but not the obligation, to buy (via a call option) or sell (via a put option) the underlying equity assets specified at a pre-determined price (i.e., the strike price, fixed or calculated), on or before a specified date (the expiration date)'~X.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019.'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("For an Equity Option, one contract represents 100 shares of stock. Equity options settle in 'American style'.".Langue.en)
+€fibo_der_drc_opt[ExoticOption].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_bsc[OverTheCounterDerivativeInstrument], €fibo_fbc_fi_fi[Option]}
+-[-].€rdfs[label].('exotic option'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('option that has a non-standard payout structure or other feature'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('Commodity Futures Trading Commission (CFTC) glossary, https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/glossary_e.html'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Exotic options include Asian options and lookback options, and are mostly traded in the over-the-counter market.'.Langue.en)
+€fibo_der_drc_opt[ExtrinsicValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€rdfs[label].('extrinsic value'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€owl[disjointWith].€fibo_der_drc_opt[IntrinsicValue]
+-[-].€skos[definition].('measure of the difference between the market price of an option, called the premium, and its intrinsic value'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("Extrinsic value is also the portion of the worth that has been assigned to an option by factors other than the underlying asset's price. The opposite of extrinsic value is intrinsic value, which is the inherent worth of an option.".Langue.en)
+-[-].€cmns_av[synonym].('option time value'.Langue.en)
+€fibo_der_drc_opt[Fence].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_opt[OptionTradingStrategy]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_opt[CallOption],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_der_drc_opt[Fence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_opt[PutOption],
+	€owl[qualifiedCardinality].'2'~E
+	})
+€fibo_der_drc_opt[Fence].€rdfs[label].('fence'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('option trading strategy that uses options to limit the range of possible returns on a financial instrument'.Langue.en)
+-[-].€cmns_av[explanatoryNote].{('A fence consists of the following elements:
+- long position in a financial instrument (e.g., a share, index or currency)
+- long put (normally with a strike price close to or at the current spot price of the financial instrument)
+- short put (with a strike price lower than the bought put - e.g., 80% of the current spot price)
+- short call (with a strike price higher than the current spot price).'~X.Langue.en), ('The expiration dates of all the options are usually the same. The call strike is normally chosen in such a way that the sum total of the three option premiums is equal to zero. This investment strategy will ensure that the value of the investment at expiry will be between the strike price on the short call and the strike price on the long put. Thus, possible gains and losses (the value of the financial instrument minus the cost of acquiring it) are confined to a specified range. However, if the price of the financial instrument falls below the strike level of the sold put the investor will start participating in any further price declines of the financial instrument.'~X.Langue.en)}
+€fibo_der_drc_opt[FixedIncomeOption].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_opt[VanillaOption], €fibo_der_sbd_sbd[DebtInstrumentDerivative]}
+-[-].€rdfs[label].('fixed income option'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('option giving the buyer (holder) the right, but not the obligation, to buy (via a call option) or sell (via a put option) the underlying fixed income assets specified at a pre-determined price (i.e., the strike price, fixed or calculated), on or before a specified date (the expiration date)'~X.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019.'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Fixed income options, or debt options, are derivatives contracts that use bonds or other fixed-income securities as their underlying asset.'.Langue.en)
+€fibo_der_drc_opt[InTheMoney].€rdf[type].{€owl[NamedIndividual], €fibo_der_drc_opt[Moneyness]}
+-[-].€rdfs[label].('in-the-money'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('moneyness classifier that refers to an option that has value in a strike price that is favorable in comparison to the prevailing market price of the underlying asset'.Langue.en)
+-[-].€cmns_av[abbreviation].('ITM'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('An in-the-money call option means the option holder has the opportunity to buy the security below its current market price. An in-the-money put option means the option holder can sell the security above its current market price.'.Langue.en)
+€fibo_der_drc_opt[InterestRateOption].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_bsc[InterestRateDerivative], €fibo_der_drc_opt[VanillaOption]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_opt[hasStrikeRate],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[InterestRate]
+	})
+€fibo_der_drc_opt[InterestRateOption].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_ind_ir_ir[InterestRateBenchmark]
+		})
+	})
+€fibo_der_drc_opt[InterestRateOption].€rdfs[label].('interest rate option'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('option that giving the buyer (holder) the right, but not the obligation, to receive a cash payment if market interest rate of a reference rate is higher or lower, depending on the option, than the strike rate of the option'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The amount of the payment will be based on the difference between the market rate on the exercise date and the strike rate, multiplied by the notional principal specified in the option contract, to calculate the total payment.'.Langue.en)
+€fibo_der_drc_opt[IntrinsicValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€rdfs[label].('intrinsic value'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('measure of what an asset is worth, i.e. with respect to its current price'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('This measure is arrived at by means of an objective calculation or complex financial model. In financial analysis this term is used in conjunction with the work of identifying, as nearly as possible, the underlying value of a company and its cash flow. In options pricing it refers to the difference between the strike price of the option and the current price of the underlying asset.'~X.Langue.en)
+€fibo_der_drc_opt[IronButterfly].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_opt[Butterfly]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_opt[CallOption],
+	€owl[qualifiedCardinality].'2'~E
+	})
+€fibo_der_drc_opt[IronButterfly].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_opt[PutOption],
+	€owl[qualifiedCardinality].'2'~E
+	})
+€fibo_der_drc_opt[IronButterfly].€rdfs[label].('iron butterfly'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('butterfly strategy that consists of two call options and two put options, three strike prices and the same expiration date'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The key to using this trade as part of a successful trading strategy is to forecast a time when option prices are likely to decline in value generally. This usually occurs during periods of sideways movement or a mild upward trend.'.Langue.en)
+-[-].€cmns_av[synonym].('iron fly'.Langue.en)
+€fibo_der_drc_opt[IronCondor].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_opt[CondorSpread]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_opt[CallOption],
+	€owl[qualifiedCardinality].'2'~E
+	})
+€fibo_der_drc_opt[IronCondor].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_opt[PutOption],
+	€owl[qualifiedCardinality].'2'~E
+	})
+€fibo_der_drc_opt[IronCondor].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_opt[hasExercisePrice],
+	€owl[onClass].€fibo_der_drc_opt[StrikePrice],
+	€owl[qualifiedCardinality].'4'~E
+	})
+€fibo_der_drc_opt[IronCondor].€rdfs[label].('iron condor'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('condor strategy consisting of two puts (one long and one short) and two calls (one long and one short), and four strike prices, all with the same expiration date'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The iron condor earns the maximum profit when the underlying asset closes between the middle strike prices at expiration. In other words, the goal is to profit from low volatility in the underlying asset.'.Langue.en)
+€fibo_der_drc_opt[LongTermEquityAnticipationSecurity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_opt[EquityOption]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractDuration],
+	€owl[someValuesFrom].€cmns_dt[Duration]
+	})
+€fibo_der_drc_opt[LongTermEquityAnticipationSecurity].€rdfs[label].('long-term equity anticipation security'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('equity option that allows the holder to buy or sell shares of stock with expiration dates that are longer than one year, and typically up to three years from issue'.Langue.en)
+-[-].€cmns_av[abbreviation].('LEAP'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('By providing opportunities to control and manage risk or even to speculate, LEAPS are virtually identical to regular options. Expiration dates on LEAPs can range from nine months to three years, which is longer than the holding period for a traditional call or put option. Although they are not available on all stocks, LEAPS are available on most widely held issues.'~X.Langue.en)
+€fibo_der_drc_opt[Moneyness].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[Option]
+	})
+€fibo_der_drc_opt[Moneyness].€rdfs[label].('moneyness'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('classifier for a derivative relating its strike price to the price of its underlying asset'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("Moneyness describes the intrinsic value of an option in its current state. The term moneyness is most commonly used with put and call options and is an indicator as to the comparative value of the option with respect to its exercise/strike price. Moneyness can be measured with respect to the underlying stock or other asset's current/spot price or its future price."~X.Langue.en)
+€fibo_der_drc_opt[OptionHolder].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_own[Owner]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[holds],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[Option]
+	})
+€fibo_der_drc_opt[OptionHolder].€rdfs[label].('option holder'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('party that owns an option'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('In a call, the option holder has the right, but not the obligation, to buy the underlying asset, while, in a put, the option holder has the right to sell the underlying asset. An option holder may sell the option contract itself, at which point the buyer becomes the option holder. Once the instrument is exercised there are typically additional, relevant obligations with regard to settlement.'~X.Langue.en)
+€fibo_der_drc_opt[OptionIssuer].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[Issuer]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[someValuesFrom].€fibo_fbc_fi_fi[Option]
+		})
+	})
+€fibo_der_drc_opt[OptionIssuer].€rdfs[label].('option issuer'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('issuer granting the rights defined in the option in exchange for some consideration'.Langue.en)
+€fibo_der_drc_opt[OptionOnFuture].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_opt[VanillaOption]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_fbc_fi_fi[Future]
+		})
+	})
+€fibo_der_drc_opt[OptionOnFuture].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_dbt_ex[hasExerciseTerms],
+	€owl[someValuesFrom].€fibo_sec_dbt_ex[AmericanExerciseTerms]
+	})
+€fibo_der_drc_opt[OptionOnFuture].€rdfs[label].('option on future'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].("option that gives the holder the right, but not the obligation, to buy or sell a specific futures contract at a specified price on or before the option's expiration date".Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019.'.Langue.en)
+€fibo_der_drc_opt[OptionPremium].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_ip[MarketPrice]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasExpression],
+	€owl[onClass].€fibo_der_drc_opt[OptionPremiumFormula],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_drc_opt[OptionPremium].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_acc_cur[hasMonetaryAmount],
+	€owl[onClass].€fibo_fnd_acc_cur[MonetaryAmount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_drc_opt[OptionPremium].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasQuantityValue],
+	€owl[onClass].€fibo_fnd_acc_cur[PercentageMonetaryAmount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_drc_opt[OptionPremium].€rdfs[label].('option premium'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('current market price of an option contract'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("The option premium is the income received by the seller (writer) of an option contract to another party. In-the-money option premiums are composed of two factors: intrinsic and extrinsic value. Out-of-the-money options' premiums consist solely of extrinsic value. For stock options, the premium is quoted as a dollar amount per share, and most contracts represent the commitment of 100 shares."~X.Langue.en)
+€fibo_der_drc_opt[OptionPremiumFormula].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[Expression]
+-[-].€rdfs[label].('option premium formula'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('expression used to calculate the premium based either on the price per option or percentage of the notional amount'.Langue.en)
+€fibo_der_drc_opt[OptionTradingStrategy].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[TradingStrategy]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[Option]
+	})
+€fibo_der_drc_opt[OptionTradingStrategy].€rdfs[label].('option trading strategy'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('trading tactic involving more than one option type, strike price, or expiration date on the same underlying asset'.Langue.en)
+-[-].€cmns_av[explanatoryNote].{('Note that some trading strategies may be considered financial instruments in their own right, but most strategies are not. The critical differentiators include whether the strategy itself can be traded, whether it has a financial instrument identifier independently from the identifier(s) of the embedded instrument(s), such as a FIGI or ISIN, and so forth.'~X.Langue.en), ('Option trading strategies refer to buying calls or put options or selling calls or put options or both together for the purpose of limiting losses and/or optimizing profits. Basically, these strategies utilize one or more combinations for the best outcome possible based on defined parameters. Simple combinations include option spread trades such as vertical spreads, calendar (or horizontal) spreads, and diagonal spreads. More involved combinations include trades such as condor or butterfly spreads which are actually combinations of two vertical spreads.'~X.Langue.en)}
+€fibo_der_drc_opt[OutOfTheMoney].€rdf[type].{€owl[NamedIndividual], €fibo_der_drc_opt[Moneyness]}
+-[-].€rdfs[label].('out-of-the-money'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('moneyness classifier that refers to an option whose value in terms of its strike price is not favorable in comparison to the prevailing market price of the underlying asset'.Langue.en)
+-[-].€cmns_av[abbreviation].('OTM'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('An OTM call option will have a strike price that is higher than the market price of the underlying asset. Alternatively, an OTM put option has a strike price that is lower than the market price of the underlying asset.'.Langue.en)
+€fibo_der_drc_opt[ProtectiveCollar].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_opt[Collar]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_opt[CoveredCall],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_der_drc_opt[ProtectiveCollar].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_opt[ProtectivePut],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_der_drc_opt[ProtectiveCollar].€rdfs[label].('protective collar'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('collar that consists of a covered call and protective put'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('A protective collar consists of a long position in the underlying security, a put option purchased to hedge the downside risk on a stock, a call option written on the stock to finance the put purchase.'.Langue.en)
+€fibo_der_drc_opt[ProtectivePut].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_opt[PutOption]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_opt[hasCalculatedMarketValue],
+	€owl[someValuesFrom].€fibo_der_drc_opt[OptionPremium]
+	})
+€fibo_der_drc_opt[ProtectivePut].€rdfs[label].('protective put'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('put option giving the buyer (holder) the right, but not the obligation, to sell the assets specified at with a strike price equal or close to the current price of the underlying asset, on or before a specified date'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('A protective put is a risk management and options strategy that involves holding a long position in the underlying asset (e.g., stock). A protective put strategy is analogous to the nature of insurance. The main goal of a protective put is to limit potential losses that may result from an unexpected price drop of the underlying asset'~X.Langue.en)
+-[-].€cmns_av[synonym].('synthetic call'.Langue.en)
+€fibo_der_drc_opt[PutOption].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[Option]
+-[-].€rdfs[label].('put option'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('option giving the buyer (holder) the right, but not the obligation, to sell the assets specified at a fixed price or formula, on or before a specified date'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019.'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The seller of the put option assumes the obligation of buying the assets specified should the buyer exercise the option.'.Langue.en)
+€fibo_der_drc_opt[RiskReversal].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_opt[OptionTradingStrategy]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_opt[CallOption],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_der_drc_opt[RiskReversal].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_opt[PutOption],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_der_drc_opt[RiskReversal].€rdfs[label].('risk reversal'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('option trading strategy that consists of being short (selling) an out of the money put and being long (i.e., buying) an out of the money call, both with the same maturity'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('A risk reversal is a position which simulates profit and loss behavior of owning an underlying security; therefore, it is sometimes called a synthetic long. This is an investment strategy that amounts to both buying and selling out-of-money options simultaneously. In this strategy, the investor will first make a market hunch; if that hunch is bullish, he will want to go long. However, instead of going long on the stock, he will buy an out of the money call option, and simultaneously sell an out of the money put option. Presumably he will use the money from the sale of the put option to purchase the call option. Then as the stock goes up in price, the call option will be worth more, and the put option will be worth less.'~X.Langue.en)
+€fibo_der_drc_opt[StandardizedOptionsTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[StandardizedTerms]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_fct_pub[hasPublisher],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fbc_fct_mkt[Exchange], €fibo_der_drc_bsc[DerivativesClearingOrganization]}
+		})
+	})
+€fibo_der_drc_opt[StandardizedOptionsTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_ip[hasPriceDeterminationMethod],
+	€owl[someValuesFrom].€fibo_fbc_fi_ip[PriceDeterminationMethod]
+	})
+€fibo_der_drc_opt[StandardizedOptionsTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_der_drc_opt[VanillaOption]
+	})
+€fibo_der_drc_opt[StandardizedOptionsTerms].€rdfs[label].('standardized options terms'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('standardized contract terms established by a securities or options exchange or by an options clearing entity'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019.'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Such terms may relate to the underlying instruments, exercise price, expiration date, and contract size, for example.'.Langue.en)
+€fibo_der_drc_opt[Straddle].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_opt[OptionTradingStrategy]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_opt[CallOption],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_der_drc_opt[Straddle].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_opt[PutOption],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_der_drc_opt[Straddle].€rdfs[label].('straddle'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('neutral option trading strategy that involves simultaneously buying both a put option and a call option for the underlying security with the same strike price and the same expiration date'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The strategy is profitable only when the value of the underlier varies (rises or falls) from the strike price by more than the total premium paid.'.Langue.en)
+€fibo_der_drc_opt[Strangle].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_opt[OptionTradingStrategy]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_opt[CallOption],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_der_drc_opt[Strangle].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_opt[PutOption],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_der_drc_opt[Strangle].€rdfs[label].('strangle'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('option trading strategy in which the investor holds a position in both a call and a put option with different strike prices, but with the same expiration date and underlying asset'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('A strangle is a good strategy if you think the underlying security will experience a large price movement in the near future but are unsure of the direction. However, it is profitable mainly if the asset swings sharply in price.'.Langue.en)
+€fibo_der_drc_opt[StrikePrice].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_acc_cur[MonetaryPrice]
+-[-].€rdfs[label].('strike price'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('price at which a lot of the underlying asset may be bought or sold when the contract is exercised'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('For call options, the strike price is the price at which the security may be purchased by the option holder; for put options, the strike price is the price at which the security may be sold.'.Langue.en)
+€fibo_der_drc_opt[StripStrategy].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_opt[OptionTradingStrategy]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_opt[CallOption],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_der_drc_opt[StripStrategy].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_opt[PutOption],
+	€owl[qualifiedCardinality].'2'~E
+	})
+€fibo_der_drc_opt[StripStrategy].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_fd[hasSchedule],
+	€owl[someValuesFrom].€fibo_fnd_dt_fd[Schedule]
+	})
+€fibo_der_drc_opt[StripStrategy].€rdfs[label].('strip strategy'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('option trading strategy that involves a sequential set of options with periodic reset dates, such that each period between resets behaves like an individual option'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Typically, a strip is a strategy that involves being long in one call position and two put options, all with the same strike price on a single underlying stock. The investor who adopts this strategy believes that the underlying price of the stock will plummet in the near-term future. All three of the options will have the same expiration date and the same strike price. If the investor is correct and the price drastically decreases, the puts will pay out substantially. If the investor is wrong and the price of the underlying asset increases, the call option will mitigate the loss. The period between resets may be called a Caplet or Floorlet.'~X.Langue.en)
+€fibo_der_drc_opt[VanillaOption].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[Option]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_ip[hasPriceDeterminationMethod],
+	€owl[someValuesFrom].€fibo_fbc_fi_ip[PriceDeterminationMethod]
+	})
+€fibo_der_drc_opt[VanillaOption].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractDuration],
+	€owl[someValuesFrom].€cmns_dt[ExplicitDuration]
+	})
+€fibo_der_drc_opt[VanillaOption].€rdfs[label].('vanilla option'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€skos[definition].('common option giving the buyer (holder) the right, but not the obligation, to buy (via a call option) or sell (via a put option) the underlying assets specified at a pre-determined price (i.e., the strike price, fixed or calculated), on or before a specified date (the expiration date)'~X.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Vanilla options include call or put options that have no special or unusual features, and are typically exchange traded.'.Langue.en)
+€fibo_der_drc_opt[hasCalculatedMarketValue].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasPrice]
+-[-].€rdfs[label].('has calculated market value'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[Option]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€rdfs[range].€fibo_der_drc_opt[OptionPremium]
+-[-].€skos[definition].('indicates a calculated price as of some relative date considered the market value of the option at that point in time'.Langue.en)
+-[-].€cmns_av[synonym].('has premium'.Langue.en)
+€fibo_der_drc_opt[hasCapPrice].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€fibo_fnd_acc_cur[hasMonetaryAmount], €fibo_fnd_acc_cur[hasPrice]}
+-[-].€rdfs[label].('has cap price'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryPrice]
+-[-].€skos[definition].('price at which the contract may be exercised'.Langue.en)
+€fibo_der_drc_opt[hasExerciseDateOffset].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDuration]
+-[-].€rdfs[label].('has exercise date offset'.Langue.en)
+-[-].€rdfs[domain].€fibo_der_drc_opt[StripStrategy]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€rdfs[range].€cmns_dt[Duration]
+-[-].€skos[definition].('indicates the period in days between the reset date and the exercise date'.Langue.en)
+€fibo_der_drc_opt[hasExercisePrice].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasPrice]
+-[-].€rdfs[label].('has exercise price'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€rdfs[range].€fibo_der_drc_opt[StrikePrice]
+-[-].€skos[definition].('specifies a predetermined price at which the holder commits to buy or sell an underlying asset'.Langue.en)
+-[-].€cmns_av[synonym].('has strike price'.Langue.en)
+€fibo_der_drc_opt[hasExerciseSchedule].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_dt_fd[hasSchedule]
+-[-].€rdfs[label].('has exercise schedule'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[Option]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€rdfs[range].€fibo_fnd_dt_fd[Schedule]
+-[-].€skos[definition].('links an option to the schedule specified in the contract that constrains when it may be exercised'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('An exercise schedule may be as simple as a single date or date period. However, in more complex cases, it may be an ad hoc schedule of individual dates, or a regular schedule of periodic exercise dates.'.Langue.en)
+€fibo_der_drc_opt[hasExerciseStyle].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cls[isClassifiedBy]
+-[-].€rdfs[label].'has exercise style'
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[Option]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€rdfs[range].€fibo_sec_dbt_ex[ExerciseConvention]
+-[-].€skos[definition].'indicates the exercise convention specified for the option'
+€fibo_der_drc_opt[hasInterestAccrualDateOffset].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDuration]
+-[-].€rdfs[label].('has interest accrual date offset'.Langue.en)
+-[-].€rdfs[domain].€fibo_der_drc_opt[StripStrategy]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€rdfs[range].€cmns_dt[Duration]
+-[-].€skos[definition].('indicates the period in days between each reset date and the commencement of interest accrual for the next period'.Langue.en)
+€fibo_der_drc_opt[hasOptionHolder].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_agr_ctr[hasContractParty]
+-[-].€rdfs[label].'has option holder'
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[Option]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€rdfs[range].€fibo_der_drc_opt[OptionHolder]
+-[-].€skos[definition].'indicates the owner of the option'
+€fibo_der_drc_opt[hasOptionWriter].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_agr_ctr[hasContractParty]
+-[-].€rdfs[label].'has option writer'
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[Option]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€rdfs[range].€fibo_der_drc_opt[OptionIssuer]
+-[-].€skos[definition].'indicates the issuer of the option'
+-[-].€cmns_av[explanatoryNote].('Typically, the option writer collects the premium when the option is initially sold.'.Langue.en)
+€fibo_der_drc_opt[hasSettlementDateOffset].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDuration]
+-[-].€rdfs[label].('has settlement date offset'.Langue.en)
+-[-].€rdfs[domain].€fibo_der_drc_opt[StripStrategy]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€rdfs[range].€cmns_dt[Duration]
+-[-].€skos[definition].('indicats the period in days between each reset date and the corresponding settlement date'.Langue.en)
+€fibo_der_drc_opt[hasStrikePercentageAmount].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasPrice]
+-[-].€rdfs[label].('has strike percentage amount'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[PercentageMonetaryAmount]
+-[-].€skos[definition].('indicates a strike price or level expressed as a percentage of the value of the underlying asset'.Langue.en)
+€fibo_der_drc_opt[hasStrikeRate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[hasQuantityValue]
+-[-].€rdfs[label].('has strike rate'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/'~V
+-[-].€rdfs[range].€cmns_qtu[Ratio]
+-[-].€skos[definition].('rate at which the contract may be exercised'.Langue.en)
+€fibo_fbc_fi_fi[Option].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_opt[hasOptionHolder],
+	€owl[onClass].€fibo_der_drc_opt[OptionHolder],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[Option].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_opt[hasCalculatedMarketValue],
+	€owl[onClass].€fibo_der_drc_opt[OptionPremium],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[Option].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_opt[hasExercisePrice],
+	€owl[someValuesFrom].€fibo_der_drc_opt[StrikePrice]
+	})
+€fibo_fbc_fi_fi[Option].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_opt[hasExerciseSchedule],
+	€owl[someValuesFrom].€fibo_fnd_dt_fd[Schedule]
+	})
+€fibo_fbc_fi_fi[Option].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_opt[hasExerciseStyle],
+	€owl[someValuesFrom].€fibo_sec_dbt_ex[ExerciseConvention]
+	})
+€fibo_fbc_fi_fi[Option].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_opt[hasOptionWriter],
+	€owl[someValuesFrom].€fibo_der_drc_opt[OptionIssuer]
+	})
+€fibo_fbc_fi_fi[Option].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_ip[hasLotSize],
+	€owl[someValuesFrom].€xsd[decimal]
+	})
+€fibo_fbc_fi_fi[Option].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_doc[hasExpirationDate],
+	€owl[someValuesFrom].€cmns_dt[Date]
+	})

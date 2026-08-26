@@ -1,0 +1,164 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/
+
+$fibo_sec_dbt_ex[€_Lie]=Site.Ontology.'fibo-sec-dbt-ex'~T
+$fibo_sec_dbt_ex[€_Lie]='fibo-sec-dbt-ex'~T.Individual.{AmericanExerciseConvention, BermudanExerciseConvention, CanaryExerciseConvention, EuropeanExerciseConvention}
+$fibo_sec_dbt_ex[€_Lie]='fibo-sec-dbt-ex'~T.Class.{AmericanExerciseTerms, BermudanExerciseTerms, CanaryExerciseTerms, EuropeanExerciseTerms, ExerciseConvention, ExerciseTerms}
+$fibo_sec_dbt_ex[€_Lie]='fibo-sec-dbt-ex'~T.Property.{hasExerciseDate, hasExerciseTerms, hasExerciseWindow}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-fnd-dt-bd'~T.$type~T.$nom~T, $fibo_fnd_dt_bd[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-sec-dbt-ex'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].('Exercise Conventions Ontology'.Langue.en)
+-.€dcterms[abstract].'This ontology defines the various kinds of exercise conventions that are common to debt and options instruments. They are distinguished primarily in terms of the date period during which an optional contract clause may be exercised.'
+-.€dcterms[license]."Copyright (c) 2015-2025 EDM Council, Inc.
+Copyright (c) 2015-2025 Object Management Group, Inc.
+		
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/BusinessDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Debt/ExerciseConventions/'~V
+-.€skos[changeNote].{"The https://spec.edmcouncil.org/fibo/ontology/Debt/ExerciseConventions.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions.rdf version of this ontology was added to support integration of Bonds and Options in SEC and DER, respectively.', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions.rdf version of this ontology was modified to add the hasExerciseTerms property.', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions.rdf version of this ontology was modified to eliminate duplication of concepts in LCC.', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions.rdf version of this ontology was modified to loosen the domain of hasExerciseTerms to allow for entitlements to have such terms.', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions.rdf version of this ontology was modified to revise the definition of American exercise terms to say that an option with such terms may be exercised on or before the expiration date of the contract.'~X, "The https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2015-2025 EDM Council, Inc.', 'Copyright (c) 2015-2025 Object Management Group, Inc.'}
+€fibo_sec_dbt_ex[AmericanExerciseConvention].€rdf[type].{€owl[NamedIndividual], €fibo_sec_dbt_ex[ExerciseConvention]}
+-[-].€rdfs[label].('American exercise convention'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/'~V
+-[-].€skos[definition].('exercise convention that stipulates that an option may be exercised anytime between the purchase date and date of expiration'.Langue.en)
+€fibo_sec_dbt_ex[AmericanExerciseTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_dbt_ex[ExerciseTerms]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[uses],
+	€owl[hasValue].€fibo_sec_dbt_ex[AmericanExerciseConvention]
+	})
+€fibo_sec_dbt_ex[AmericanExerciseTerms].€rdfs[label].('American exercise terms'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/'~V
+-[-].€owl[disjointWith].{€fibo_sec_dbt_ex[BermudanExerciseTerms], €fibo_sec_dbt_ex[EuropeanExerciseTerms]}
+-[-].€skos[definition].('exercise terms that stipulate that an option may be exercised on or before the date of expiration'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Under certain circumstances, early exercise may be advantageous to the option holder.'.Langue.en)
+€fibo_sec_dbt_ex[BermudanExerciseConvention].€rdf[type].{€owl[NamedIndividual], €fibo_sec_dbt_ex[ExerciseConvention]}
+-[-].€rdfs[label].('Bermudan exercise convention'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/'~V
+-[-].€skos[definition].('exercise convention that stipulates that an option may be exercised anytime between the purchase date and date of expiration'.Langue.en)
+€fibo_sec_dbt_ex[BermudanExerciseTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_dbt_ex[ExerciseTerms]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[uses],
+	€owl[hasValue].€fibo_sec_dbt_ex[BermudanExerciseConvention]
+	})
+€fibo_sec_dbt_ex[BermudanExerciseTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_dbt_ex[hasExerciseDate],
+	€owl[someValuesFrom].€cmns_dt[ExplicitDate]
+	})
+€fibo_sec_dbt_ex[BermudanExerciseTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_dbt_ex[hasExerciseWindow],
+	€owl[someValuesFrom].€cmns_dt[DatePeriod]
+	})
+€fibo_sec_dbt_ex[BermudanExerciseTerms].€rdfs[label].('Bermudan exercise terms'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/'~V
+-[-].€owl[disjointWith].€fibo_sec_dbt_ex[EuropeanExerciseTerms]
+-[-].€skos[definition].('exercise terms that stipulate that an option may only be exercised on predetermined dates within some exercise window, often on one day each month or at the date of expiration'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The Bermuda option is named as such because its exercise dates are more flexible than European options and less flexible than American options. Thus, it is in the middle, just like Bermuda is between Europe and America. Bermuda options are also referred to as Mid-Atlantic, Quasi American, or Semi-American options.'~X.Langue.en)
+€fibo_sec_dbt_ex[CanaryExerciseConvention].€rdf[type].{€owl[NamedIndividual], €fibo_sec_dbt_ex[ExerciseConvention]}
+-[-].€rdfs[label].('canary exercise convention'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/'~V
+-[-].€skos[definition].('exercise/call convention that stipulates that an option may only be exercised on predetermined dates until the first step is reached, but not after that point'.Langue.en)
+€fibo_sec_dbt_ex[CanaryExerciseTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_dbt_ex[BermudanExerciseTerms]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[uses],
+	€owl[hasValue].€fibo_sec_dbt_ex[CanaryExerciseConvention]
+	})
+€fibo_sec_dbt_ex[CanaryExerciseTerms].€rdfs[label].('canary exercise terms'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/'~V
+-[-].€skos[definition].('exercise terms that stipulate that an option may only be exercised on predetermined dates until the first step is reached, but not after that point'.Langue.en)
+€fibo_sec_dbt_ex[EuropeanExerciseConvention].€rdf[type].{€owl[NamedIndividual], €fibo_sec_dbt_ex[ExerciseConvention]}
+-[-].€rdfs[label].('European exercise convention'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/'~V
+-[-].€skos[definition].('exercise convention that stipulates that an option may only be exercised at the date of expiration'.Langue.en)
+€fibo_sec_dbt_ex[EuropeanExerciseTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_dbt_ex[ExerciseTerms]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[uses],
+	€owl[hasValue].€fibo_sec_dbt_ex[EuropeanExerciseConvention]
+	})
+€fibo_sec_dbt_ex[EuropeanExerciseTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_dbt_ex[hasExerciseDate],
+	€owl[onClass].€cmns_dt[ExplicitDate],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_sec_dbt_ex[EuropeanExerciseTerms].€rdfs[label].('European exercise terms'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/'~V
+-[-].€skos[definition].('exercise terms that stipulate that an option may only be exercised at the date of expiration'.Langue.en)
+€fibo_sec_dbt_ex[ExerciseConvention].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_bd[Convention]
+-[-].€rdfs[label].('exercise convention'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/'~V
+-[-].€skos[definition].('convention that determines when the holder or future holder of an option can implement the rights defined in the option'.Langue.en)
+€fibo_sec_dbt_ex[ExerciseTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractualCommitment]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[uses],
+	€owl[someValuesFrom].€fibo_sec_dbt_ex[ExerciseConvention]
+	})
+€fibo_sec_dbt_ex[ExerciseTerms].€rdfs[label].('exercise terms'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/'~V
+-[-].€skos[definition].('contract terms specific to the conditions, conventions and other stipulations related to the exercise of an option or entitlement'.Langue.en)
+€fibo_sec_dbt_ex[hasExerciseDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasExplicitDate]
+-[-].€rdfs[label].('has exercise date'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].('indicates a date on which an option may be exercised as specified in the terms of the contract'.Langue.en)
+€fibo_sec_dbt_ex[hasExerciseTerms].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_agr_ctr[hasContractualElement]
+-[-].€rdfs[label].('has exercise terms'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[DerivativeInstrument]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/'~V
+-[-].€rdfs[range].€fibo_sec_dbt_ex[ExerciseTerms]
+-[-].€skos[definition].('links a derivative, such as an option or entitlement, to any exercise terms that are specified therein'.Langue.en)
+€fibo_sec_dbt_ex[hasExerciseWindow].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].('has exercise window'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/'~V
+-[-].€rdfs[range].€cmns_dt[DatePeriod]
+-[-].€skos[definition].('indicates a period of time during which the option may be exercised as specified in the terms of the contract'.Langue.en)

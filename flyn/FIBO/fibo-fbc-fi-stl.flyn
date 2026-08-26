@@ -1,0 +1,212 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement/
+
+$fibo_fbc_fi_stl[€_Lie]=Site.Ontology.'fibo-fbc-fi-stl'~T
+$fibo_fbc_fi_stl[€_Lie]='fibo-fbc-fi-stl'~T.Class.{CashSettlementTerms, DeliveryMethod, PhysicalSettlementTerms, Settlement, SettlementConvention, SettlementEvent}
+$fibo_fbc_fi_stl[€_Lie]='fibo-fbc-fi-stl'~T.Individual.{DeliveryInCash, DeliveryMethod, ElectAtExerciseMethod, NonDeliverableMethod, PhysicalDeliveryMethod}
+$fibo_fbc_fi_stl[€_Lie]='fibo-fbc-fi-stl'~T.Property.{hasDeliveryMethod, hasPreferredSettlementCurrency, hasSettlementAmount, isFractionalEligible, isFullyAutomatedSecuritiesTransferApplicable}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='fibo-fbc-fi-ip'~T.$type~T.$nom~T, $fibo_fbc_fi_ip[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='fibo-fnd-gao-obj'~T.$type~T.$nom~T, $fibo_fnd_gao_obj[€nom]=€id}
+{$id='fibo-fnd-dt-bd'~T.$type~T.$nom~T, $fibo_fnd_dt_bd[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='fibo-fnd-arr-asmt'~T.$type~T.$nom~T, $fibo_fnd_arr_asmt[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fbc-fi-stl'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].('Settlement Ontology'.Langue.en)
+-.€dcterms[abstract].'This ontology defines high-level concepts for settlement that are applicable across FIBO domain areas, such as for loans, securities, and derivatives.'
+-.€dcterms[license]."Copyright (c) 2018-2025 EDM Council, Inc.
+Copyright (c) 2018-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/InstrumentPricing/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/BusinessDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/Occurrences/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/GoalsAndObjectives/Objectives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/Settlement/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', "The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement.rdf version of this ontology was revised to better integrate settlement with the overall lifecycle of a contract (FBC-317)', "The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement.rdf version of this ontology was revised to integrate the notion of a value assessment with a settlement event and to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement.rdf version of this ontology was revised to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2018-2025 EDM Council, Inc.', 'Copyright (c) 2018-2025 Object Management Group, Inc.'}
+€fibo_fbc_fi_stl[CashSettlementTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[SettlementTerms]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_stl[hasDeliveryMethod],
+	€owl[hasValue].€fibo_fbc_fi_stl[DeliveryInCash]
+	})
+€fibo_fbc_fi_stl[CashSettlementTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_acc_cur[hasPrice],
+	€owl[onClass].€fibo_fbc_fi_ip[SecurityPrice],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_stl[CashSettlementTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_stl[hasSettlementAmount],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[MonetaryAmount]
+	})
+€fibo_fbc_fi_stl[CashSettlementTerms].€rdfs[label].('cash settlement terms'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement/'~V
+-[-].€skos[definition].'contractual commitment to settle in cash'
+-[-].€cmns_av[explanatoryNote].'Note that the security price represents a price per share or per lot, whereas the settlement amount represents a total.'
+€fibo_fbc_fi_stl[DeliveryInCash].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fi_stl[DeliveryMethod]}
+-[-].€rdfs[label].'delivery in cash'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement/'~V
+-[-].€skos[definition].'commitment to deliver an amount of money at the earliest available date as per settlement convention'
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_fbc_fi_stl[DeliveryMethod].€rdf[type].{€owl[Class], €fibo_fnd_agr_ctr[ContractualCommitment]}
+-[-].€rdfs[subClassOf].€fibo_fnd_gao_obj[DistributionStrategy]
+-[-].€rdfs[label].('delivery method'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement/'~V
+-[-].€skos[definition].'method and commitment to transfer a commodity, currency, security, cash or another instrument as defined in the settlement terms of the contract'
+€fibo_fbc_fi_stl[ElectAtExerciseMethod].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fi_stl[DeliveryMethod]}
+-[-].€rdfs[label].('elect at exercise method'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement/'~V
+-[-].€skos[definition].('commitment to determine the delivery strategy at the time of exercise'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_fbc_fi_stl[NonDeliverableMethod].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fi_stl[DeliveryMethod]}
+-[-].€rdfs[label].('non-deliverable method'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement/'~V
+-[-].€skos[definition].('commitment with respect to synthetic options on foreign exchange forwards that are based on non-convertible or thinly traded currencies'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_fbc_fi_stl[PhysicalDeliveryMethod].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fi_stl[DeliveryMethod]}
+-[-].€rdfs[label].('physical delivery method'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement/'~V
+-[-].€skos[definition].('commitment to settle an obligation through the receipt or delivery of the actual underlying instrument(s) or other asset, such as a commodity, instead of through cash settlement'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_fbc_fi_stl[PhysicalSettlementTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[SettlementTerms]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_stl[hasDeliveryMethod],
+	€owl[hasValue].€fibo_fbc_fi_stl[PhysicalDeliveryMethod]
+	})
+€fibo_fbc_fi_stl[PhysicalSettlementTerms].€rdfs[label].('physical settlement terms'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement/'~V
+-[-].€skos[definition].('commitment to deliver the actual underlying asset on the specified delivery date, rather than cash'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('If you sell a gold futures contract of say 100 troy ounces then you have to deliver real gold to the buyer on the mutually agreed date. Most derivatives are not actually exercised, but are traded out before their delivery date. However, physical delivery still occurs with some trades: it is most common with commodities, but can also occur with other financial instruments.'~X.Langue.en)
+€fibo_fbc_fi_stl[Settlement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[ContractLifecycleEvent]
+-[-].€rdfs[label].('settlement'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement/'~V
+-[-].€skos[definition].'act of finalizing a transaction, including but not limited to finalizing accounting, exchanging consideration, and/or legally recording documents, as applicable'
+€fibo_fbc_fi_stl[SettlementConvention].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_bd[Convention]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasNumericValue],
+	€owl[someValuesFrom].€xsd[positiveInteger]
+	})
+€fibo_fbc_fi_stl[SettlementConvention].€rdfs[label].'settlement convention'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement/'~V
+-[-].€skos[definition].'convention employed to determine the closing date (from the stated settlement date) in the process of settling a transaction on which securities or interests in securities are delivered, usually against (in simultaneous exchange for) payment of some consideration'~X
+-[-].€cmns_av[explanatoryNote]."This is often stated in the form 'T+n' where n is the number of business days from the specified settlement date (T)."
+€fibo_fbc_fi_stl[SettlementEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[ContractLifecycleEventOccurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_acc_cur[hasPrice],
+	€owl[onClass].€fibo_fbc_fi_ip[SecurityPrice],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_stl[SettlementEvent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[involves],
+	€owl[onClass].€fibo_fnd_arr_asmt[ValueAssessment],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_stl[SettlementEvent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[onClass].€fibo_fbc_fi_stl[Settlement],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fi_stl[SettlementEvent].€rdfs[label].('settlement event'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement/'~V
+-[-].€skos[definition].'specific event involving the finalization a transaction or portion thereof, including but not limited to finalizing accounting, exchanging consideration, and/or legally recording documents, as applicable'
+€fibo_fbc_fi_stl[hasDeliveryMethod].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_gao_obj[hasStrategy]
+-[-].€rdfs[label].('has settlement method'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[SettlementTerms]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement/'~V
+-[-].€rdfs[range].€fibo_fbc_fi_stl[DeliveryMethod]
+-[-].€skos[definition].'specifies the strategy for settlement from a delivery perspective'
+€fibo_fbc_fi_stl[hasPreferredSettlementCurrency].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasCurrency]
+-[-].€rdfs[label].'has preferred settlement currency'
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[SettlementTerms]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[Currency]
+-[-].€skos[definition].'indicates the preferred currency for settlement purposes'
+-[-].€cmns_av[explanatoryNote].'This property should only be used in cases where the settlement currency is distinct from the currency in which the instrument is denominated.'
+€fibo_fbc_fi_stl[hasSettlementAmount].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].('has settlement amount'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[SettlementTerms]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].'indicates the monetary amount required for cash settlement'
+€fibo_fbc_fi_stl[isFractionalEligible].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'is fractional eligible'
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[SettlementTerms]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates whether the security can contain fractional share/amounts'
+€fibo_fbc_fi_stl[isFullyAutomatedSecuritiesTransferApplicable].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'is fully automated securities transfer applicable'
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[SettlementTerms]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates whether the security is to be held at the transfer agent as part of the FAST (Fully Automated Securities Transfer) program'
+-[-].€cmns_av[abbreviation].'is FAST applicable'
+-[-].€cmns_av[explanatoryNote].'The Fast Automated Securities Transfer Program (FAST) is a contract between DTC (and its subsidiaries) and transfer agents whereby FAST agents act as custodians for DTC.'
+€fibo_fbc_pas_fpas[SettlementTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_stl[hasDeliveryMethod],
+	€owl[someValuesFrom].€fibo_fbc_fi_stl[DeliveryMethod]
+	})
+€fibo_fbc_pas_fpas[SettlementTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fbc_fi_stl[Settlement]
+	})
+€fibo_fbc_pas_fpas[SettlementTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[specifies],
+	€owl[someValuesFrom].€fibo_fbc_fi_stl[SettlementConvention]
+	})

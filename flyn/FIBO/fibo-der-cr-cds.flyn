@@ -1,0 +1,358 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/
+
+$fibo_der_cr_cds[€_Lie]=Site.Ontology.'fibo-der-cr-cds'~T
+$fibo_der_cr_cds[€_Lie]='fibo-der-cr-cds'~T.Class.{AssetBackedCreditDefaultSwap, BasketCreditDefaultSwap, BasketOfCreditDefaultSwaps, CashSettlementMethod, ContingentCreditDefaultSwap, CreditDefaultSwap, CreditDefaultSwapIndex, CreditEventNotice, CreditProtectionTerms, DeliverableObligation, DeliverableObligationBuyer, DeliverableObligationSeller, EscrowAgent, IndexCreditDefaultSwap, IndexTrancheCreditDefaultSwap, LoanCreditDefaultSwap, MultiNameCreditDefaultSwap, NotifyingParty, SettlementAuction, SingleNameCreditDefaultSwap, TriggeringEvent}
+$fibo_der_cr_cds[€_Lie]='fibo-der-cr-cds'~T.Property.{allowsSubstitution, hasContractPrice, hasMinimumQuotationAmount, hasQuotationMethod, hasScheduledTerminationDate}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-fnd-dt-fd'~T.$type~T.$nom~T, $fibo_fnd_dt_fd[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-fbc-fi-ip'~T.$type~T.$nom~T, $fibo_fbc_fi_ip[€nom]=€id}
+{$id='fibo-der-drc-bsc'~T.$type~T.$nom~T, $fibo_der_drc_bsc[€nom]=€id}
+{$id='fibo-der-drc-swp'~T.$type~T.$nom~T, $fibo_der_drc_swp[€nom]=€id}
+{$id='fibo-fnd-dt-oc'~T.$type~T.$nom~T, $fibo_fnd_dt_oc[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='fibo-ind-mkt-bas'~T.$type~T.$nom~T, $fibo_ind_mkt_bas[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-fnd-pas-pas'~T.$type~T.$nom~T, $fibo_fnd_pas_pas[€nom]=€id}
+{$id='fibo-fnd-oac-own'~T.$type~T.$nom~T, $fibo_fnd_oac_own[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='fibo-fbc-fi-stl'~T.$type~T.$nom~T, $fibo_fbc_fi_stl[€nom]=€id}
+{$id='fibo-fnd-arr-doc'~T.$type~T.$nom~T, $fibo_fnd_arr_doc[€nom]=€id}
+{$id='fibo-fbc-dae-cre'~T.$type~T.$nom~T, $fibo_fbc_dae_cre[€nom]=€id}
+{$id='fibo-be-fct-pub'~T.$type~T.$nom~T, $fibo_be_fct_pub[€nom]=€id}
+{$id='fibo-fbc-fct-mkt'~T.$type~T.$nom~T, $fibo_fbc_fct_mkt[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-der-cr-cds'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].('Credit Default Swaps Ontology'.Langue.en)
+-.€dcterms[abstract].'Credit default swaps are financial instruments that allow the transfer of credit risk among market participants, potentially facilitating greater efficiency in the pricing and distribution/offset of credit risk. They are bilateral contracts in which one party (the protection seller) agrees to provide payment(s) to the other party (the protection buyer) should a credit event occur against the underlying. The underlier for a CDS may be a specified debt (the reference obligation), a specific debt issuer (reference entity), in which case the credit events involving the entity is what triggers the payment, a basket of reference entities and/or reference obligations, or a credit index (reference index). This ontology defines the concept of a basic credit default swap as well as more specific kinds of CDS and specifies related details.'~X
+-.€dcterms[license]."Copyright (c) 2013-2025 EDM Council, Inc.
+Copyright (c) 2013-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/Publishers/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/DerivativesBasics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/Swaps/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/CreditEvents/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/InstrumentPricing/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/Settlement/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/Markets/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Documents/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/Occurrences/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Ownership/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/ProductsAndServices/ProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/MarketIndices/BasketIndices/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps.rdf version of the ontology was modified to eliminate a subproperty relationship between the contract price and notional amount, which may not be appropriate (DER-127), and to replace concepts from several FIBO FND ontologies with their counterparts added to the Commons Ontology Library (Commons) v1.1.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps.rdf version of the ontology was modified to replace additional concepts from FIBO FND with their counterparts in the Commons Ontology Library (Commons) v1.1.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps.rdf version of the ontology was modified to replace hasConstituent with hasMember for better semantic consistency (FND-396) and to correct a label on has scheduled termination date (SEC-200).'~X, "The https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps.rdf version of this ontology was modified to add the concept of a credit default swap index.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps.rdf version of this ontology was modified to move the nominal for auction market from CDS to the pricing ontology (its IRI was that of the instrument pricing ontology but it was mistakenly in the CDS ontology) and simplify the definition (DER-140).'~X, "The https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps.rdf version of this ontology was modified to move the property, 'is conferred on' to the Legal Capacity ontology and to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2013-2025 EDM Council, Inc.', 'Copyright (c) 2013-2025 Object Management Group, Inc.'}
+€fibo_der_cr_cds[AssetBackedCreditDefaultSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_cr_cds[CreditDefaultSwap]
+-[-].€rdfs[label].('asset-backed credit default swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('credit default swap whose underlying reference obligation is an asset-backed security rather than corporate credit'.Langue.en)
+-[-].€cmns_av[abbreviation].('ABCDS'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('In the case of an ABCDS, the buyer receives protection for defaults on asset-backed securities or tranches of securities, rather than protecting against the default of a particular issuer. Asset-backed securities are securities backed by a pool of loans or receivables, such as auto loans, home equity loans or credit cards loans.'~X.Langue.en)
+€fibo_der_cr_cds[BasketCreditDefaultSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_cr_cds[MultiNameCreditDefaultSwap]
+-[-].€rdfs[label].('basket credit default swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('credit default swap that references a bespoke, synthetic portfolio of underlying assets whose components have been agreed to for a specific OTC derivative by the parties to the transaction'.Langue.en)
+-[-].€cmns_av[adaptedFrom].{'Draft paper on Credit Default Swaps from the Federal Reserve Board, available at https://www.federalreserve.gov/econres/feds/files/2022023pap.pdf', 'ISO 10962:2019, Securities and related financial instruments - Classification of financial instruments (CFI) code'}
+€fibo_der_cr_cds[BasketOfCreditDefaultSwaps].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[WeightedBasket], €fibo_fnd_dt_fd[DatedStructuredCollection]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_der_cr_cds[CreditDefaultSwap]
+	})
+€fibo_der_cr_cds[BasketOfCreditDefaultSwaps].€rdfs[label].('basket of credit default swaps'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('basket of reference obligations are credit default swap instruments'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Note that the CDS Index is broken down into tranches depending on different types of credits, for example, investment grade and high yield. Tranches are defined by attachment and detachment points for the index loss distribution. It means that when default events occur the lower-level tranches absorb the loss up to the detachment point, before moving to the next senior tranche.'~X.Langue.en)
+€fibo_der_cr_cds[CashSettlementMethod].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_ip[PriceDeterminationMethod]
+-[-].€rdfs[label].('cash settlement method'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('strategy for calculating or otherwise establishing a reference final price for the contract'.Langue.en)
+-[-].€cmns_av[adaptedFrom].'ISO 10962:2019, Securities and related financial instruments - Classification of financial instruments (CFI) code'
+-[-].€cmns_av[explanatoryNote].('The method may include an independently administered synthetic auction process that sets the reference final price.'.Langue.en)
+€fibo_der_cr_cds[ContingentCreditDefaultSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_cr_cds[CreditDefaultSwap]
+-[-].€rdfs[label].('contingent credit default swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('credit default swap in which an additional triggering event is required'.Langue.en)
+-[-].€cmns_av[abbreviation].('CCDS'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('In a contingent credit default swap, the trigger requires both a credit event (as in a traditional credit default swap) and another specified event. The additional specified event is usually a significant movement in an index covering equities, commodities, interest rates, or some other overall measure of the economy or relevant industry.'~X.Langue.en)
+€fibo_der_cr_cds[CreditDefaultSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_bsc[CreditDerivative], €fibo_der_drc_swp[Swap]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_oc[hasOccurrence],
+	€owl[onClass].€fibo_der_cr_cds[SettlementAuction],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_cr_cds[CreditDefaultSwap].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_cr_cds[hasContractPrice],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[MonetaryPrice]
+	})
+€fibo_der_cr_cds[CreditDefaultSwap].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractualElement],
+	€owl[someValuesFrom].€fibo_der_cr_cds[CreditProtectionTerms]
+	})
+€fibo_der_cr_cds[CreditDefaultSwap].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[specifies],
+	€owl[someValuesFrom].€fibo_der_cr_cds[TriggeringEvent]
+	})
+€fibo_der_cr_cds[CreditDefaultSwap].€rdfs[label].('credit default swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('bilateral contract in which one party (protection seller) agrees to provide payment to the other party (protection buyer) should a credit event occur against the underlying, which could be a specified debt (the reference obligation), a specific debt issuer (reference entity), a basket of reference entities and/or reference obligations, or a credit index (reference index)'~X.Langue.en)
+-[-].€cmns_av[abbreviation].('CDS'.Langue.en)
+-[-].€cmns_av[adaptedFrom].'ISO 10962:2019, Securities and related financial instruments - Classification of financial instruments (CFI) code'
+-[-].€cmns_av[explanatoryNote].{('According to a 2022 working paper from the Federal Reserve, "credit default swaps (CDS) are, by far, the most common type of credit derivative. They are financial instruments that allow the transfer of credit risk among market participants, potentially facilitating greater efficiency in the pricing and distribution of credit risk. In its most basic form, a CDS is a contract where a \'protection buyer\' agrees to make periodic payments (the CDS \'spread\' or premium) over a predetermined number of years (the maturity or term of the CDS) to a \'protection seller\' in exchange for a payment from the protection seller in the event of default by a \'reference entity.\' CDS premiums tend to be paid quarterly and are set as a percentage of the total amount of protection bought (the \'notional amount\' of the contract). CDS maturities generally range from one to ten years, with the five-year maturity being particularly common." See https://www.federalreserve.gov/econres/feds/files/2022023pap.pdf for more detail.'~X.Langue.en), ('Note that the effective date of the contract indicates the starting date of the credit protection defined therein.'.Langue.en)}
+€fibo_der_cr_cds[CreditDefaultSwapIndex].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_ind_mkt_bas[ReferenceIndex]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isBasedOn],
+	€owl[someValuesFrom].€fibo_der_cr_cds[BasketOfCreditDefaultSwaps]
+	})
+€fibo_der_cr_cds[CreditDefaultSwapIndex].€rdfs[label].('credit default swap index'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('index whose underlying reference obligations are credit default swap instruments'.Langue.en)
+€fibo_der_cr_cds[CreditEventNotice].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_doc[Notice]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[isAbout],
+	€owl[someValuesFrom].€fibo_der_cr_cds[TriggeringEvent]
+	})
+€fibo_der_cr_cds[CreditEventNotice].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isProvidedBy],
+	€owl[someValuesFrom].€fibo_der_cr_cds[NotifyingParty]
+	})
+€fibo_der_cr_cds[CreditEventNotice].€rdfs[label].('credit event notice'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('irrevocable written or verbal notice that states that a triggering event has occurred'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Notices of certain kinds of credit events are required as a condition of a credit default swap. Such notices are sent from a notifying party (either the buyer or the seller) to the counterparty. They provide information that assists the contract parties in determining whether a triggering credit event has occurred.'~X.Langue.en)
+€fibo_der_cr_cds[CreditProtectionTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_bsc[DerivativeTerms]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_cr_cds[hasScheduledTerminationDate],
+	€owl[onClass].€cmns_dt[ExplicitDate],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_cr_cds[CreditProtectionTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_cr_cds[allowsSubstitution],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€xsd[boolean]
+	})
+€fibo_der_cr_cds[CreditProtectionTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_pas_pas[hasBuyer],
+	€owl[someValuesFrom].€fibo_der_cr_cds[DeliverableObligationBuyer]
+	})
+€fibo_der_cr_cds[CreditProtectionTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_pas_pas[hasSeller],
+	€owl[someValuesFrom].€fibo_der_cr_cds[DeliverableObligationSeller]
+	})
+€fibo_der_cr_cds[CreditProtectionTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[specifies],
+	€owl[someValuesFrom].€fibo_der_cr_cds[DeliverableObligation]
+	})
+€fibo_der_cr_cds[CreditProtectionTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[specifies],
+	€owl[someValuesFrom].€fibo_der_cr_cds[TriggeringEvent]
+	})
+€fibo_der_cr_cds[CreditProtectionTerms].€rdfs[label].('credit protection terms'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('legal terms that define triggering events and associated conditions related to settlement'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Note that there may be additional payment schedules or a more complex calculation formula required depending on the terms of the contract.'.Langue.en)
+-[-].€cmns_av[synonym].('contingent leg'.Langue.en)
+€fibo_der_cr_cds[DeliverableObligation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_own[Asset]
+-[-].€rdfs[label].('deliverable asset'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('asset that must be delivered as a part of the process of settling a credit default swap'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('If the reference obligation is a bond, the deliverable asset (obligation) may be a different bond. If it is a loan, the deliverable asset may involve assigment of a loan.'.Langue.en)
+€fibo_der_cr_cds[DeliverableObligationBuyer].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_agr_ctr[ContractParty], €fibo_fnd_pas_pas[Buyer]}
+-[-].€rdfs[label].('deliverable obligation buyer'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('contract party that is obliged to purchase a deliverable obligation (asset) if a triggering event occurs, depending on the event and the contract'.Langue.en)
+€fibo_der_cr_cds[DeliverableObligationSeller].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_agr_ctr[ContractParty], €fibo_fnd_pas_pas[Seller]}
+-[-].€rdfs[label].('deliverable obligation seller'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('contract party that is obliged to sell a deliverable obligation (asset) if a triggering event occurs, depending on the event and the contract'.Langue.en)
+€fibo_der_cr_cds[EscrowAgent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[RegisteredAgent], €fibo_fnd_agr_ctr[ContractThirdParty]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[holds],
+	€owl[someValuesFrom].€fibo_der_cr_cds[DeliverableObligation]
+	})
+€fibo_der_cr_cds[EscrowAgent].€rdfs[label].('escrow agent'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('third party that holds an asset or funds before they are formally transferred from one party to another party, per the terms of a contract, within some specified time period and/or when a triggering event occurs'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Use of an escrow agent is one possible mechanism that may be used in some cases, as specified in a credit default swap contract, for delivery purposes.'.Langue.en)
+€fibo_der_cr_cds[IndexCreditDefaultSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_cr_cds[MultiNameCreditDefaultSwap]
+-[-].€rdfs[label].('index credit default swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('credit default swap that references a family of standardized credit derivative indices, where the underlying reference entities are a defined basket of credit from a particular geographic region (e.g. Asia, North America, Europe), and/or credit rating level (e.g. emerging markets, high yield, investment grade)'~X.Langue.en)
+-[-].€cmns_av[adaptedFrom].{'Draft paper on Credit Default Swaps from the Federal Reserve Board, available at https://www.federalreserve.gov/econres/feds/files/2022023pap.pdf', 'ISO 10962:2019, Securities and related financial instruments - Classification of financial instruments (CFI) code'}
+-[-].€cmns_av[explanatoryNote].('Credit default indices trade in standard maturities, and the reference entities are typically the most liquid; the reference portfolio is reassessed periodically to maintain this.'.Langue.en)
+€fibo_der_cr_cds[IndexTrancheCreditDefaultSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_cr_cds[MultiNameCreditDefaultSwap]
+-[-].€rdfs[label].('index tranche credit default swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('credit default swap that references a synthetic collateralized debt obligation (CDO) based on a credit index where each tranche references a different segment of the loss distribution of the underlying index'.Langue.en)
+-[-].€cmns_av[adaptedFrom].'ISO 10962:2019, Securities and related financial instruments - Classification of financial instruments (CFI) code'
+-[-].€cmns_av[explanatoryNote].('Each tranche has a different priority of claims on the principal and interest flows from the collateral pool, and is traditionally portioned into rising levels of seniority.'.Langue.en)
+€fibo_der_cr_cds[LoanCreditDefaultSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_cr_cds[CreditDefaultSwap]
+-[-].€rdfs[label].('loan credit default swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('credit default swap whose underlying reference obligation is limited strictly to syndicated secured loans, rather than any type of corporate debt'.Langue.en)
+-[-].€cmns_av[abbreviation].('LCDS'.Langue.en)
+€fibo_der_cr_cds[MultiNameCreditDefaultSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_cr_cds[CreditDefaultSwap]
+-[-].€rdfs[label].('multi-name credit default swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('credit default swap that references more than one obligation or borrower'.Langue.en)
+-[-].€cmns_av[adaptedFrom].{'Draft paper on Credit Default Swaps from the Federal Reserve Board, available at https://www.federalreserve.gov/econres/feds/files/2022023pap.pdf', 'ISO 10962:2019, Securities and related financial instruments - Classification of financial instruments (CFI) code'}
+-[-].€cmns_av[explanatoryNote].('For instance, a multiname contract could be written to cover defaults in a reference portfolio (such as in the case of a basket credit default swap) or, as has been increasingly common over the past couple of decades,be based on an index of commonly negotiated single-name CDS. The latter are generally called CDS indexes.'~X.Langue.en)
+-[-].€cmns_av[synonym].'multiname credit default swap'
+€fibo_der_cr_cds[NotifyingParty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_fnd_agr_ctr[ContractParty], €fibo_fnd_agr_ctr[ContractThirdParty]}
+	})
+€fibo_der_cr_cds[NotifyingParty].€rdfs[label].('notifying party'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('party responsible for issuing one or more formal notices indicating that an event that is relevant to a given contract has taken place'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The notifying party is the party that notifies the other party when a credit or other triggering event has occurred by means of a credit event notice. If more than one party is referenced as being the notifying party then either party may notify the other of such an occurrence.'~X.Langue.en)
+€fibo_der_cr_cds[SettlementAuction].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_stl[SettlementEvent]
+-[-].€rdfs[label].('settlement auction'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('independently administered synthetic auction process on a set of defined deliverable obligations that sets the reference final price that can be used to facilitate cash settlement of all covered transactions following a credit event'.Langue.en)
+-[-].€cmns_av[adaptedFrom].'ISO 10962:2019, Securities and related financial instruments - Classification of financial instruments (CFI) code'
+€fibo_der_cr_cds[SingleNameCreditDefaultSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_cr_cds[CreditDefaultSwap]
+-[-].€rdfs[label].('single name credit default swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('credit default swap whose underlying risk is a single reference obligation, or a single reference entity, such as a corporation or a sovereign borrower'.Langue.en)
+-[-].€cmns_av[adaptedFrom].{'Draft paper on Credit Default Swaps from the Federal Reserve Board, available at https://www.federalreserve.gov/econres/feds/files/2022023pap.pdf', 'ISO 10962:2019, Securities and related financial instruments - Classification of financial instruments (CFI) code'}
+€fibo_der_cr_cds[TriggeringEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[Occurrence]
+-[-].€rdfs[label].('triggering event'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€skos[definition].('event that relates to or triggers some aspect of a credit default swap'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("A triggering event is typically a credit event, but could be anything that happens in the marketplace. For example, a weather-specific contract could be triggered by a hurricane - which wouldn't be considered a credit event per se.".Langue.en)
+€fibo_der_cr_cds[allowsSubstitution].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].('allows substitution'.Langue.en)
+-[-].€rdfs[domain].€fibo_der_cr_cds[CreditProtectionTerms]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].('indicates whether it is possible to substitute other obligations in place of the specified deliverable obligation'.Langue.en)
+€fibo_der_cr_cds[hasContractPrice].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasPrice]
+-[-].€rdfs[label].('has contract price'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryPrice]
+-[-].€skos[definition].('specifies a predetermined price at which the buyer purchases the credit default swap contract'.Langue.en)
+€fibo_der_cr_cds[hasMinimumQuotationAmount].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].('has minimum quotation amount'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_fi_stl[CashSettlementTerms]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].('indicates a minimum intended threshold amount of outstanding principal balance of the reference obligation for which the quote should be obtained'.Langue.en)
+€fibo_der_cr_cds[hasQuotationMethod].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fbc_fi_ip[hasPriceDeterminationMethod]
+-[-].€rdfs[label].('has quotation method'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_fi_stl[CashSettlementTerms]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€rdfs[range].€fibo_der_cr_cds[CashSettlementMethod]
+-[-].€skos[definition].('indicates the nature of the pricing quotations to be requested from banks and/or dealers when determining the market value of the reference obligation for purposes of cash settlement'.Langue.en)
+€fibo_der_cr_cds[hasScheduledTerminationDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_arr_doc[hasTerminationDate]
+-[-].€rdfs[label].('has scheduled termination date'.Langue.en)
+-[-].€rdfs[domain].€fibo_der_cr_cds[CreditProtectionTerms]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].('date on which credit protection is due to expire as agreed by both parties'.Langue.en)
+€fibo_fbc_dae_cre[ObligationSpecificCreditEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_cr_cds[TriggeringEvent]
+€fibo_fbc_fi_stl[CashSettlementTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_cr_cds[hasQuotationMethod],
+	€owl[onClass].€fibo_der_cr_cds[CashSettlementMethod],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_stl[CashSettlementTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_der_drc_bsc[ValuationTerms],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_stl[CashSettlementTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_cr_cds[hasMinimumQuotationAmount],
+	€owl[onClass].€fibo_fnd_acc_cur[MonetaryAmount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_stl[CashSettlementTerms].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_ip[hasPricingSource],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_be_fct_pub[Publisher], €fibo_fbc_pas_fpas[FinancialServiceProvider], €fibo_fbc_pas_fpas[Dealer], €fibo_fbc_fi_ip[PricingModel], €fibo_fbc_fct_mkt[Exchange], €fibo_fbc_fi_ip[CompositeMarket]}
+		})
+	})
+€fibo_fbc_fi_stl[CashSettlementTerms].€cmns_av[explanatoryNote].('Note that the valuation determined via the appraisal of the underlying asset may include a quotation that is either an upper limit to the outstanding principal balance of the reference obligation for which the quote should be obtained, or a floating rate payer calculation amount.'~X.Langue.en)
+€fibo_fbc_fi_stl[PhysicalSettlementTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[specifies],
+	€owl[onClass].€fibo_der_cr_cds[EscrowAgent],
+	€owl[minQualifiedCardinality].'0'~E
+	})

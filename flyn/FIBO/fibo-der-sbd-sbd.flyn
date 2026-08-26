@@ -1,0 +1,195 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/
+
+$fibo_der_sbd_sbd[€_Lie]=Site.Ontology.'fibo-der-sbd-sbd'~T
+$fibo_der_sbd_sbd[€_Lie]='fibo-der-sbd-sbd'~T.Class.{BasketOfDebtInstruments, CapitalizedLeaseObligationDebtBasket, ContributionDebtBasket, CreditFacilityDebtBasket, DebtInstrumentDerivative, EquityDerivative, GeneralDebtBasket, IncrementalFacilityDebtBasket, LocalLinesOfCreditDebtBasket, 'Non-GuarantorDebtBasket'~T, RatioDebtBasket, SecurityBasedDerivative}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-sec-sec-bsk'~T.$type~T.$nom~T, $fibo_sec_sec_bsk[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-sec-dbt-dbti'~T.$type~T.$nom~T, $fibo_sec_dbt_dbti[€nom]=€id}
+{$id='fibo-ind-mkt-bas'~T.$type~T.$nom~T, $fibo_ind_mkt_bas[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-der-sbd-sbd'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Security-Based Derivatives Ontology'
+-.€dcterms[abstract].'This ontology defines common concepts for derivatives based on securities as their underliers, including those based on indices or baskets of these assets.'
+-.€dcterms[license]."Copyright (c) 2016-2025 EDM Council, Inc.
+Copyright (c) 2016-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/DerivativesBasics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/Swaps/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/Indicators/Indicators/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/MarketIndices/BasketIndices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Debt/DebtInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Equities/EquityInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/Baskets/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives.rdf version of the ontology was modified to eliminate long-time deprecated concepts (FND-399).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives.rdf version of the ontology was modified to replace hasConstituent with hasMember for better semantic consistency (FND-396).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives.rdf version of this ontology was modified to augment the concept of a basket of debt instruments with several variants (SEC-181).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives.rdf version of this ontology was modified to simplify and refine definitions related to underliers (DER-112).', "The https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary, to move the definition of an underlier and the related property, has underlier, to financial instruments so that these concepts are also available for use in relation to pool-backed securities."~X, "The https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2016-2025 EDM Council, Inc.', 'Copyright (c) 2016-2025 Object Management Group, Inc.'}
+€fibo_der_sbd_sbd[BasketOfDebtInstruments].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_bsk[BasketOfSecurities]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_col[comprises],
+		€owl[allValuesFrom].€fibo_fbc_fi_fi[DebtInstrument]
+		})
+	})
+€fibo_der_sbd_sbd[BasketOfDebtInstruments].€rdfs[label].('basket of debt instruments'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/'~V
+-[-].€skos[definition].('basket of securities whose constituents are debt instruments'.Langue.en)
+€fibo_der_sbd_sbd[CapitalizedLeaseObligationDebtBasket].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_sbd_sbd[BasketOfDebtInstruments]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_col[comprises],
+		€owl[allValuesFrom].€fibo_fbc_dae_dbt[Lease]
+		})
+	})
+€fibo_der_sbd_sbd[CapitalizedLeaseObligationDebtBasket].€rdfs[label].('capitalized lease obligation debt basket'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/'~V
+-[-].€skos[definition].('basket of debt instruments whose constituents are contracts entitling a renter the temporary use of an asset and, in accounting terms, has asset ownership characteristics'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('A capitalized lease obligation basket is increasingly broadly drafted to include indebtedness incurred to finance the purchase, improvement, repair, renewal etc. of property (including the purchase of stock of a person owning such property).'.Langue.en)
+€fibo_der_sbd_sbd[ContributionDebtBasket].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_sbd_sbd[BasketOfDebtInstruments]
+-[-].€rdfs[label].('contribution debt basket'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/'~V
+-[-].€skos[definition].('basket of debt instruments that allows a company to incur an amount of indebtedness that is equal to (or in top tier sponsor transactions in the U.S., up to two times) the amount of equity contributed to the group'.Langue.en)
+-[-].€cmns_av[explanatoryNote].{('A non-guarantor debt basket is often also permitted to be secured by assets of a subsidiary other than the issuer/borrower or guarantors.'.Langue.en), ('In U.S. law, a non-guarantor debt basket is a shared basket in an amount not to exceed the greater of $150,000,000 and 20% of Consolidated EBITDA for the most recently ended Test Period at any time outstanding that may be used for (A) the incurrence of certain Indebtedness by Restricted Subsidiaries that are not Loan Parties under Sections 6.01(a)(xii), 6.01(a)(xix) and 6.01(a)(xx) and (B) Secured Cash Management Obligations of any Restricted Subsidiary that is not a Loan Party.'~X.Langue.en)}
+€fibo_der_sbd_sbd[CreditFacilityDebtBasket].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_sbd_sbd[BasketOfDebtInstruments]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_col[comprises],
+		€owl[allValuesFrom].€fibo_fbc_dae_dbt[CreditFacility]
+		})
+	})
+€fibo_der_sbd_sbd[CreditFacilityDebtBasket].€rdfs[label].('credit facility debt basket'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/'~V
+-[-].€skos[definition].('basket of securities whose constituents are credit agreements that allow the borrower to periodically take out money over an extended period of time rather than reapplying for a loan every time they need funds'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The credit facility debt basket consists of a number of credit facilities including revolving loans/line of credit, committed facilities, letters of credit and most retail credit accounts. The first port of call for issuers is the credit facility debt basket. In addition to the fixed dollar (or euro) amounts, credit facility debt baskets in senior secured notes and indentures typically provide for a grower component that is the greater of the fixed dollar/euro amount and a percentage of total assets, total tangible assets or EBITDA.'~X.Langue.en)
+€fibo_der_sbd_sbd[DebtInstrumentDerivative].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_sbd_sbd[SecurityBasedDerivative]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].(^;{
+			€rdf[type].€owl[Class],
+			€owl[unionOf].{€fibo_der_sbd_sbd[BasketOfDebtInstruments], €fibo_sec_dbt_dbti[TradableDebtInstrument], €fibo_ind_mkt_bas[CreditIndex], €fibo_ind_mkt_bas[BasketOfCreditRisks]}
+			})
+		})
+	})
+€fibo_der_sbd_sbd[DebtInstrumentDerivative].€rdfs[label].'debt instrument derivative'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/'~V
+-[-].€skos[definition].'security-based derivative whose underlier is a debt observable'
+€fibo_der_sbd_sbd[EquityDerivative].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_sbd_sbd[SecurityBasedDerivative]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].(^;{
+			€rdf[type].€owl[Class],
+			€owl[unionOf].{€fibo_ind_mkt_bas[BasketOfEquities], €fibo_fbc_fi_fi[EquityInstrument], €fibo_ind_mkt_bas[EquityIndex]}
+			})
+		})
+	})
+€fibo_der_sbd_sbd[EquityDerivative].€rdfs[label].'equity derivative'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/'~V
+-[-].€skos[definition].'security-based derivative whose underlier is based on equities (e.g. shares, basket of equities or index) or their cashflow(s)'
+€fibo_der_sbd_sbd[GeneralDebtBasket].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_sbd_sbd[BasketOfDebtInstruments]
+-[-].€rdfs[label].('general debt basket'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/'~V
+-[-].€skos[definition].('basket of debt instruments that provides additional capacity for potential funding and does not require the proceeds to be used for any particular purpose'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The general debt basket has increasingly become a basket for additional secured debt. Lenders providing funding to companies need to carefully consider whether any previous debt incurred by the company using this basket has reduced the available capacity.'.Langue.en)
+€fibo_der_sbd_sbd[IncrementalFacilityDebtBasket].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_sbd_sbd[CreditFacilityDebtBasket]
+-[-].€rdfs[label].('incremental facility debt basket'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/'~V
+-[-].€skos[definition].('basket of credit facilities whose constituents are extensible, allowing companies to borrow an additional term loan or revolving credit facility (or increase the commitments applicable thereto) under the same credit agreement subject to certain parameters'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("The incremental debt basket is available to borrowers and guarantors only; it cannot be used by non-guarantor entities to raise indebtedness. The size of the incremental debt basket varies depending on the size and creditworthiness of the credit group. The principle of a basket consists of allowing the borrower, up to a maximum determined amount, to make restricted payments, disposals or investments, or take on incremental debt. Commonly, a basket is expressed as subject to restrictions based on a fixed ('hard cap') amount (e.g., may not exceed EUR 5,000,000)."~X.Langue.en)
+-[-].€cmns_av[synonym].('builder basket'.Langue.en)
+€fibo_der_sbd_sbd[LocalLinesOfCreditDebtBasket].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_sbd_sbd[BasketOfDebtInstruments]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_col[comprises],
+		€owl[allValuesFrom].€fibo_fbc_dae_dbt[RevolvingLineOfCredit]
+		})
+	})
+€fibo_der_sbd_sbd[LocalLinesOfCreditDebtBasket].€rdfs[label].('local lines of credit debt basket'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/'~V
+-[-].€skos[definition].('basket of debt instruments that may be relevant for companies with international operations, often permitting debt to be incurred by a non-guarantor restricted subsidiary'.Langue.en)
+€fibo_der_sbd_sbd['Non-GuarantorDebtBasket'~T].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_sbd_sbd[BasketOfDebtInstruments]
+-[-].€rdfs[label].('non-guarantor debt basket'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/'~V
+-[-].€skos[definition].('basket of debt instruments that include a provision allowing certain subsidiaries within a corporate group, which are not part of the loan guarantee, to incur a specified amount of indebtedness'.Langue.en)
+-[-].€cmns_av[explanatoryNote].{('A non-guarantor debt basket is often also permitted to be secured by assets of a subsidiary other than the issuer/borrower or guarantors.'.Langue.en), ('In U.S. law, a non-guarantor debt basket is a shared basket in an amount not to exceed the greater of $150,000,000 and 20% of Consolidated EBITDA for the most recently ended Test Period at any time outstanding that may be used for (A) the incurrence of certain Indebtedness by Restricted Subsidiaries that are not Loan Parties under Sections 6.01(a)(xii), 6.01(a)(xix) and 6.01(a)(xx) and (B) Secured Cash Management Obligations of any Restricted Subsidiary that is not a Loan Party.'~X.Langue.en)}
+€fibo_der_sbd_sbd[RatioDebtBasket].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_sbd_sbd[BasketOfDebtInstruments]
+-[-].€rdfs[label].('ratio debt basket'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/'~V
+-[-].€skos[definition].('basket of debt instruments whose constituents are specified based on a leverage ratio based on total debt rather than only secured debt'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The ratio basket provides different ratio tests depending on the type of indebtedness being incurred (for example, first lien leverage ratio in respect of first lien indebtedness, senior secured leverage ratio in respect of indebtedness secured by a junior lien and a total net leverage ratio or interest coverage ratio in respect of unsecured indebtedness). A ratio basket would typically allow the borrower to incur debt secured on a senior secured basis subject to a maximum senior secured leverage ratio and unsecured debt subject to a maximum total leverage ratio.'~X.Langue.en)
+€fibo_der_sbd_sbd[SecurityBasedDerivative].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[DerivativeInstrument]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].(^;{
+			€rdf[type].€owl[Class],
+			€owl[unionOf].{€fibo_sec_sec_bsk[BasketOfSecurities], €fibo_fbc_fi_fi[Security], €fibo_ind_mkt_bas[ReferenceIndex]}
+			})
+		})
+	})
+€fibo_der_sbd_sbd[SecurityBasedDerivative].€rdfs[label].('security-based derivative'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/'~V
+-[-].€skos[definition].'derivative instrument whose underlier is based on a security, including collections of securities and indices based on securities'

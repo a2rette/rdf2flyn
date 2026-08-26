@@ -1,0 +1,1157 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/
+
+$fibo_fbc_fct_cra[€_Lie]=Site.Ontology.'fibo-fbc-fct-cra'~T
+$fibo_fbc_fct_cra[€_Lie]='fibo-fbc-fct-cra'~T.Individual.{'BGCPartnersInc-US-DE'~T, BGCPartnersIncBusinessEntityIdentifier, BGCPartnersIncDateEstablished, BGCPartnersIncHeadquartersAddress, BSDRBusinessEntityIdentifier, BSDRDateEstablished, BSDRHeadquartersAddress, 'BSDRLLC-US-DE'~T, BloombergBusinessEntityIdentifier, BloombergDateEstablished, BloombergFinanceBusinessEntityIdentifier, BloombergFinanceDateEstablished, BloombergFinanceLP, 'BloombergFinanceLP-US-DE'~T, BloombergFinanceLPAsLocalOperatingUnit, BloombergFinanceOwnership, BloombergHeadquartersAddress, BloombergLP, 'BloombergLP-US-DE'~T, BusinessEntityData, 'BusinessEntityData-NL'~T, BusinessEntityDataHeadquartersAddress, BusinessEntityDataLegalAddress, ChicagoMercantileExchangeBusinessEntityIdentifier, ChicagoMercantileExchangeDateEstablished, ChicagoMercantileExchangeHeadquartersAddress, 'ChicagoMercantileExchangeInc-US-DE'~T, Clearstream, ClearstreamBankingHeadquartersAddress, ClearstreamBankingLegalAddress, ClearstreamBankingSA, 'DTC-US-NY'~T, 'DTCC-US-DE'~T, DTCCDataRepositoryBusinessEntityIdentifier, DTCCDataRepositoryDateEstablished, DTCCDataRepositoryHeadquartersAddress, 'DTCCDataRepositoryLLC-US-NY'~T, DTCCDataRepositoryOwnership, DTCCHeadquartersAddress, DTCCLegalAddress, DTCHeadquartersAndLegalAddress, DepositoryTrustAndClearingCorporation, DepositoryTrustCompany, DepositoryTrustCompanyOwnership, Euroclear, EuroclearHeadquartersAddress, EuroclearLegalAddress, EuroclearSANV, GlobalLEIIndex, GlobalMarketsEntityIdentifierRegistry, 'HerausgebergemeinschaftWertpapier-MitteilungenKepplerLehmann'~T, 'HerausgebergemeinschaftWertpapier-MitteilungenKepplerLehmannGmbHAndCoKG-DE'~T, ICEBenchmarkAdministration, 'ICETradeVaultLLC-US-DE'~T, ICETradeVaultLLCBusinessEntityIdentifier, ICETradeVaultLLCDateEstablished, ICETradeVaultLLCHeadquartersAddress, IntercontinentalExchange, IntercontinentalExchangeBusinessEntityIdentifier, IntercontinentalExchangeDateEstablished, IntercontinentalExchangeDateRegistered, IntercontinentalExchangeHeadquartersAddress, 'IntercontinentalExchangeInc-US-DE'~T, LondonStockExchange, LondonStockExchangeAsLocalOperatingUnit, LondonStockExchangeHeadquartersAddress, LondonStockExchangeLegalAddress, LondonStockExchangePlc, LondonStockExchangeUnaVistaRegistry, LuxCSD, LuxCSDAsLocalOperatingUnit, LuxCSDLEIRegistry, LuxCSDSA, SIXFinancialInformation, SIXFinancialInformationAG, SIXFinancialInformationAsLocalOperatingUnit, SIXGroup, SIXGroupAG, SIXGroupAGHeadquartersAddress, SPGlobal, SPGlobalBusinessEntityIdentifier, SPGlobalDateEstablished, SPGlobalHeadquartersAddress, 'SPGlobalInc-US-NY'~T, ThomsonReuters, ThomsonReutersCorporation, ThomsonReutersDateEstablished, 'ThomsonReutersHeadquartersAddress-CA'~T, 'ThomsonReutersHeadquartersAddress-US'~T, ThomsonReutersLegalAddress, 'UBIsecureOy-FI'~T, UBIsecureOyDateEstablished, UBIsecureOyHeadquartersAddress, UbisecureAsLocalOperatingUnit, WMDatenserviceEntityIdentifierRegistry, WMGruppeHeadquartersAndLegalAddress}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='gleif-L1-data'~T.$type~T.$nom~T, $gleif_L1_data[€nom]=€id}
+{$id='fibo-be-le-lei'~T.$type~T.$nom~T, $fibo_be_le_lei[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-ra'~T.$type~T.$nom~T, $cmns_ra[€nom]=€id}
+{$id='fibo-fbc-fct-breg'~T.$type~T.$nom~T, $fibo_fbc_fct_breg[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='fibo-be-le-cb'~T.$type~T.$nom~T, $fibo_be_le_cb[€nom]=€id}
+{$id='fibo-be-le-fbo'~T.$type~T.$nom~T, $fibo_be_le_fbo[€nom]=€id}
+{$id='fibo-fbc-fct-fse'~T.$type~T.$nom~T, $fibo_fbc_fct_fse[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-fnd-plc-adr'~T.$type~T.$nom~T, $fibo_fnd_plc_adr[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='fibo-fbc-fct-bci'~T.$type~T.$nom~T, $fibo_fbc_fct_bci[€nom]=€id}
+{$id='lcc-3166-2-us'~T.$type~T.$nom~T, $lcc_3166_2_us[€nom]=€id}
+{$id='fibo-be-plc-plc'~T.$type~T.$nom~T, $fibo_be_plc_plc[€nom]=€id}
+{$id='fibo-be-oac-cctl'~T.$type~T.$nom~T, $fibo_be_oac_cctl[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-be-ptr-ptr'~T.$type~T.$nom~T, $fibo_be_ptr_ptr[€nom]=€id}
+{$id='fibo-be-oac-opty'~T.$type~T.$nom~T, $fibo_be_oac_opty[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='fibo-be-fct-pub'~T.$type~T.$nom~T, $fibo_be_fct_pub[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-be-tr-tr'~T.$type~T.$nom~T, $fibo_be_tr_tr[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='lcc-3166-2-ca'~T.$type~T.$nom~T, $lcc_3166_2_ca[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fbc-fct-cra'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Commercial Registration Authorities Ontology'
+-.€dcterms[abstract].'This ontology specifies definitions for a number of organizations that provide broad based data services, including registration services, such as market data providers, instrument identifier issuers, organizations that provide exchanges in multiple countries, and the like. It is not intended to be exhaustive, but covers the primary LOUs for LEI issuance among others. Note that this ontology only provides reference data, no additional semantics.'~X
+-.€dcterms[license]."Copyright (c) 2017-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2017-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/Publishers/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/CorporateBodies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/FormalBusinessOrganizations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/LEIEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/ControlParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/CorporateControl/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/OwnershipParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/Partnerships/Partnerships/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/Trusts/Trusts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/BusinessCentersIndividuals/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/BusinessRegistries/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/FinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/Markets/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/Addresses/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V, 'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V, 'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntitiesIndividuals.rdf version of the ontology was modified to merge details from the old corporations ontology into corporate bodies for consistency and useability (BE-259).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntitiesIndividuals.rdf version of the ontology was modified to refine and streamline the definitions of some service providers (SEC-205).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntitiesIndividuals.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntitiesIndividuals.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntitiesIndividuals.rdf version of the ontology was renamed to improve clarity, moved from the North American jurisdiction-level to the Functional Entities module, augmented with additional international organizations, and better aligned with the GLEIF LEI repository for broader FIBO usage (FND-407).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntitiesIndividuals.rdf version of this ontology was added via the FIBO 2.0 RFC.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntitiesIndividuals.rdf version of this ontology was modified to normalize a few labels and definitions, revise GLEIF LEI registration data, eliminate duplication of concepts in LCC, simplify addresses, and merge countries with locations in FND.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntitiesIndividuals.rdf version of this ontology was modified to reflect revisions to the GLEIF LEI representation for validation level.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntitiesIndividuals.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntitiesIndividuals.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntitiesIndividuals.rdf version of this ontology was revised to improve the representation of some of the LEI data.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntitiesIndividuals.rdf version of this ontology was revised to make incorporation and registration dates explicit and to replace references to the legacy LCC UnitedStates country representation with UnitedStatesOfAmerica.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntitiesIndividuals.rdf version of this ontology was revised to replace uses of hasTag in Relations with hasTag from LCC, as the more complex union of datatypes in the Relations concept is not needed here.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntitiesIndividuals.rdf version of this ontology was revised to update the LEI URIs to the new form published by the GLEIF on data.world.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2017-2025 Object Management Group, Inc.', 'Copyright (c) 2017-2026 EDM Association dba EDM Council, Inc.'}
+€gleif_L1_data['L-213800D1EI4B9WTWWD28'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'London Stock Exchange plc. legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for London Stock Exchange plc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'213800D1EI4B9WTWWD28'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra[LondonStockExchangePlc]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[LondonStockExchangeAsLocalOperatingUnit]
+€gleif_L1_data['L-213800D1EI4B9WTWWD28-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'London Stock Exchange plc. legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier Global LEI Index registry entry for London Stock Exchange plc.'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2013-09-13T00:00:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-213800WAVVOPS85N2205'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2026-04-30T10:59:21.827000'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-09-18T00:00:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-213800D1EI4B9WTWWD28'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-213800D1EI4B9WTWWD28'~T]
+€gleif_L1_data['L-222100T6ICDIY8V4VX70'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'LuxCSD S.A. legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for LuxCSD S.A.'
+-[-].€fibo_fnd_rel_rel[hasTag].'222100T6ICDIY8V4VX70'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra[LuxCSDSA]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[LuxCSDAsLocalOperatingUnit]
+€gleif_L1_data['L-222100T6ICDIY8V4VX70-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'LuxCSD S.A. legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier Global LEI Index registry entry for LuxCSD S.A.'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2014-06-03T01:45:01.523000'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-213800WAVVOPS85N2205'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2026-01-20T10:57:59.257000'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2027-03-17T00:00:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-222100T6ICDIY8V4VX70'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-222100T6ICDIY8V4VX70'~T]
+€gleif_L1_data['L-506700D369548LQDC335'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'SIX Financial Information AG legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for SIX Financial Information AG'
+-[-].€fibo_fnd_rel_rel[hasTag].'506700D369548LQDC335'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra[SIXFinancialInformationAG]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra['HerausgebergemeinschaftWertpapier-MitteilungenKepplerLehmann'~T]
+€gleif_L1_data['L-506700D369548LQDC335-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'SIX Financial Information AG legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for SIX Financial Information AG'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2019-06-17T00:00:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-506700LOLO7M6V0E4247'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-06-12T15:09:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-07-15T00:00:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-506700D369548LQDC335'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-506700D369548LQDC335'~T]
+€gleif_L1_data['L-5299000J2N45DDNE4Y28'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Herausgebergemeinschaft Wertpapier-Mitteilungen Keppler, Lehmann GmbH & Co. KG legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Herausgebergemeinschaft Wertpapier-Mitteilungen Keppler, Lehmann GmbH & Co. KG'
+-[-].€fibo_fnd_rel_rel[hasTag].'5299000J2N45DDNE4Y28'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['HerausgebergemeinschaftWertpapier-MitteilungenKepplerLehmannGmbHAndCoKG-DE'~T]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra['HerausgebergemeinschaftWertpapier-MitteilungenKepplerLehmann'~T]
+€gleif_L1_data['L-5299000J2N45DDNE4Y28-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Herausgebergemeinschaft Wertpapier-Mitteilungen Keppler, Lehmann GmbH & Co. KG legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for Herausgebergemeinschaft Wertpapier-Mitteilungen Keppler, Lehmann GmbH & Co. KG'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2013-04-03T13:47:18+02:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-213800WAVVOPS85N2205'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2026-03-19T17:04:56+01:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2027-04-14T10:44:35+02:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-5299000J2N45DDNE4Y28'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-5299000J2N45DDNE4Y28'~T]
+€gleif_L1_data['L-529900T8BM49AURSDO55'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Ubisecure Oy legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Ubisecure Oy'
+-[-].€fibo_fnd_rel_rel[hasTag].'529900T8BM49AURSDO55'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['UBIsecureOy-FI'~T]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[UbisecureAsLocalOperatingUnit]
+€gleif_L1_data['L-529900T8BM49AURSDO55-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Ubisecure Oy legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for Ubisecure Oy'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2016-08-04T11:00:36'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-529900T8BM49AURSDO55'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2026-06-09T15:12:35'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2027-06-28T18:34:06'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-529900T8BM49AURSDO55'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-529900T8BM49AURSDO55'~T]
+€gleif_L1_data['L-529900ZMNQFCPP762W05'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'SIX Group AG legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for SIX Group AG'
+-[-].€fibo_fnd_rel_rel[hasTag].'529900ZMNQFCPP762W05'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra[SIXGroupAG]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra['HerausgebergemeinschaftWertpapier-MitteilungenKepplerLehmann'~T]
+€gleif_L1_data['L-529900ZMNQFCPP762W05-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'SIX Group AG legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for SIX Group AG'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2013-12-09T09:40:03+01:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5299000J2N45DDNE4Y28'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-12-10T01:01:15+01:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2027-02-07T00:00:00+01:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-529900ZMNQFCPP762W05'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-529900ZMNQFCPP762W05'~T]
+€gleif_L1_data['L-5493000F4ZO33MV32P92'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Intercontinental Exchange legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Intercontinental Exchange'
+-[-].€fibo_fnd_rel_rel[hasTag].'5493000F4ZO33MV32P92'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['IntercontinentalExchangeInc-US-DE'~T]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[BloombergFinanceLPAsLocalOperatingUnit]
+€gleif_L1_data['L-5493000F4ZO33MV32P92-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Intercontinental Exchange legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for Intercontinental Exchange'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2013-12-10T03:07:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-11-19T16:44:35'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-11-22T15:21:34'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-5493000F4ZO33MV32P92'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-5493000F4ZO33MV32P92'~T]
+€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Bloomberg Finance LP legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Bloomberg Finance LP'
+-[-].€fibo_fnd_rel_rel[hasTag].'5493001KJTIIGC8Y1R12'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['BloombergFinanceLP-US-DE'~T]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[BloombergFinanceLPAsLocalOperatingUnit]
+€gleif_L1_data['L-5493001KJTIIGC8Y1R12-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Bloomberg Finance L.P. legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for Bloomberg Finance L.P.'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-12-06T20:55:22'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2026-01-05T14:20:40'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2027-01-25T16:50:02'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+€gleif_L1_data['L-549300561UZND4C7B569'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Thomson Reuters Corporation legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Thomson Reuters Corporation'
+-[-].€fibo_fnd_rel_rel[hasTag].'549300561UZND4C7B569'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra[ThomsonReutersCorporation]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[BloombergFinanceLPAsLocalOperatingUnit]
+€gleif_L1_data['L-549300561UZND4C7B569-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Thomson Reuters Corporation legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for Thomson Reuters Corporation'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2013-03-01T16:35:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-10-31T16:23:14'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-11-14T18:00:33'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-549300561UZND4C7B569'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-549300561UZND4C7B569'~T]
+€gleif_L1_data['L-5493006SPIZKPPCPBB70'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'BSDR LLC legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for BSDR LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'5493006SPIZKPPCPBB70'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['BSDRLLC-US-DE'~T]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[BloombergFinanceLPAsLocalOperatingUnit]
+€gleif_L1_data['L-5493006SPIZKPPCPBB70-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'BSDR LLC legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for BSDR LLC'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2014-05-16T01:31:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2026-01-05T14:20:40.283000'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2027-01-16T12:17:04.161000'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-5493006SPIZKPPCPBB70'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-5493006SPIZKPPCPBB70'~T]
+€gleif_L1_data['L-549300B56MD0ZC402L06'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Bloomberg L.P. legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Bloomberg L.P.'
+-[-].€fibo_fnd_rel_rel[hasTag].'549300B56MD0ZC402L06'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['BloombergLP-US-DE'~T]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[BloombergFinanceLPAsLocalOperatingUnit]
+€gleif_L1_data['L-549300B56MD0ZC402L06-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Bloomberg L.P. legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier Global LEI Index registry entry for Bloomberg L.P.'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-12-06T21:00:04'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2026-01-05T14:20:38'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2027-01-25T16:50:01'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-549300B56MD0ZC402L06'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-549300B56MD0ZC402L06'~T]
+€gleif_L1_data['L-549300CBNW05DILT6870'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Euroclear SA/NV legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Euroclear SA/NV'
+-[-].€fibo_fnd_rel_rel[hasTag].'549300CBNW05DILT6870'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra[EuroclearSANV]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[BusinessEntityData]
+€gleif_L1_data['L-549300CBNW05DILT6870-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Euroclear SA/NV legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier Global LEI Index registry entry for Euroclear SA/NV'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2014-01-07T03:04:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-213800WAVVOPS85N2205'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2026-03-02T12:06:57.180000'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2027-04-28T00:00:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-549300CBNW05DILT6870'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-549300CBNW05DILT6870'~T]
+€gleif_L1_data['L-549300H9ZM7RDBM87W85'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'DTCC Data Repository (U.S) LLC legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for DTCC Data Repository (U.S) LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'549300H9ZM7RDBM87W85'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['DTCCDataRepositoryLLC-US-NY'~T]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[BloombergFinanceLPAsLocalOperatingUnit]
+€gleif_L1_data['L-549300H9ZM7RDBM87W85-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'DTCC Data Repository (U.S) LLC legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for DTCC Data Repository (U.S) LLC'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2013-08-26T18:40:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2026-03-16T12:11:33.448000'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2027-03-24T19:21:54.118000'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-549300H9ZM7RDBM87W85'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-549300H9ZM7RDBM87W85'~T]
+€gleif_L1_data['L-549300HBJLRO8YFMI370'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'The Depository Trust Company legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for The Depository Trust Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'MLDY5N6PZ58ZE60QU102'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['DTC-US-NY'~T]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[BloombergFinanceLPAsLocalOperatingUnit]
+€gleif_L1_data['L-549300HBJLRO8YFMI370-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'DTC legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for The Depository Trust & Clearing Corporation'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2017-12-29T15:32:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2026-03-16T12:11:35'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2027-03-24T19:21:54'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelEntitySuppliedOnly]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-549300HBJLRO8YFMI370'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-549300HBJLRO8YFMI370'~T]
+€gleif_L1_data['L-549300KE78SX8RVDNO58'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'ICE Trade Vault, LLC legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for ICE Trade Vault, LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'549300KE78SX8RVDNO58'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['ICETradeVaultLLC-US-DE'~T]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[BloombergFinanceLPAsLocalOperatingUnit]
+€gleif_L1_data['L-549300KE78SX8RVDNO58-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'ICE Trade Vault, LLC legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for ICE Trade Vault, LLC'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2013-09-25T03:02:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-11-11T13:56:56.904000'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-11-15T00:00:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-549300KE78SX8RVDNO58'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-549300KE78SX8RVDNO58'~T]
+€gleif_L1_data['L-549300OL514RA0SXJJ44'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Clearstream Banking S.A. legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Clearstream Banking S.A.'
+-[-].€fibo_fnd_rel_rel[hasTag].'549300OL514RA0SXJJ44'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra[ClearstreamBankingSA]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[LuxCSDAsLocalOperatingUnit]
+€gleif_L1_data['L-549300OL514RA0SXJJ44-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Clearstream Banking S.A. legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier Global LEI Index registry entry for Clearstream Banking S.A.'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2015-01-09T22:33:24.097000'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-213800WAVVOPS85N2205'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2026-04-22T13:20:07.243000'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2027-06-07T00:00:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-549300OL514RA0SXJJ44'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-549300OL514RA0SXJJ44'~T]
+€gleif_L1_data['L-EVK05KS7XY1DEII3R011'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Business Entity Data (BED) B.V. legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Business Entity Data (BED) B.V.'
+-[-].€fibo_fnd_rel_rel[hasTag].'EVK05KS7XY1DEII3R011'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['BusinessEntityData-NL'~T]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[BusinessEntityData]
+€gleif_L1_data['L-EVK05KS7XY1DEII3R011-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Business Entity Data (BED) B.V. legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier Global LEI Index registry entry for Business Entity Data (BED) B.V.'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T15:54:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-213800WAVVOPS85N2205'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2024-12-16T17:06:10.993000'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2024-06-27T00:00:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-EVK05KS7XY1DEII3R011'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-EVK05KS7XY1DEII3R011'~T]
+€gleif_L1_data['L-MLDY5N6PZ58ZE60QU102'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'The Depository Trust & Clearing Corporation legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for The Depository Trust & Clearing Corporation'
+-[-].€fibo_fnd_rel_rel[hasTag].'MLDY5N6PZ58ZE60QU102'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['DTCC-US-DE'~T]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[BloombergFinanceLPAsLocalOperatingUnit]
+€gleif_L1_data['L-MLDY5N6PZ58ZE60QU102-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'The Depository Trust & Clearing Corporation legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for The Depository Trust & Clearing Corporation'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T15:50:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2026-03-16T12:11:35'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2027-03-24T19:21:58'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-MLDY5N6PZ58ZE60QU102'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-MLDY5N6PZ58ZE60QU102'~T]
+€gleif_L1_data['L-SNZ2OJLFK8MNNCLQOF39'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Chicago Mercantile Exchange, Inc. legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for Chicago Mercantile Exchange, Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'SNZ2OJLFK8MNNCLQOF39'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['ChicagoMercantileExchangeInc-US-DE'~T]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[BloombergFinanceLPAsLocalOperatingUnit]
+€gleif_L1_data['L-SNZ2OJLFK8MNNCLQOF39-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Chicago Mercantile Exchange, Inc. legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for Chicago Mercantile Exchange, Inc.'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T15:53:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-10-27T20:06:28.028000'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-11-09T00:00:00'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-SNZ2OJLFK8MNNCLQOF39'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-SNZ2OJLFK8MNNCLQOF39'~T]
+€gleif_L1_data['L-TF1LXM1YNB81WKUH5G19'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'BGC Partners, Inc. legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for BGC Partners, Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'TF1LXM1YNB81WKUH5G19'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['BGCPartnersInc-US-DE'~T]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[BloombergFinanceLPAsLocalOperatingUnit]
+€gleif_L1_data['L-TF1LXM1YNB81WKUH5G19-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'BGC Partners, Inc. legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for BGC Partners, Inc.'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T15:55:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2026-05-08T15:17:29.611000'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-07-29T13:52:24.968000'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-TF1LXM1YNB81WKUH5G19'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-TF1LXM1YNB81WKUH5G19'~T]
+€gleif_L1_data['L-Y6X4K52KMJMZE7I7MY94'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'S&P Global, Inc. legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for S&P Global, Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'Y6X4K52KMJMZE7I7MY94'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['SPGlobalInc-US-NY'~T]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[BloombergFinanceLPAsLocalOperatingUnit]
+€gleif_L1_data['L-Y6X4K52KMJMZE7I7MY94-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'S&P Global legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier registry entry for S&P Global, Inc.'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2012-06-06T15:51:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2012-06-06T15:51:00'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2027-01-31T09:26:57'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-Y6X4K52KMJMZE7I7MY94'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-Y6X4K52KMJMZE7I7MY94'~T]
+€fibo_fbc_fct_cra['BGCPartnersInc-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[StockCorporation]}
+-[-].€rdfs[label].'BGC Partners, Inc. US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'legal entity that is a Delaware Corporation'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[BGCPartnersIncHeadquartersAddress]
+-[-].€fibo_fbc_fct_breg[hasPriorLegalName].'Cantor Fitzgerald'
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_fbc_fct_cra[BGCPartnersIncDateEstablished]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'BGC Partners, Inc. US-DE'
+€fibo_fbc_fct_cra[BGCPartnersIncBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'BGC Partners, Inc. business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'Delaware Division of Corporations business entity identifier for BGC Partners, Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'3051512'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['BGCPartnersInc-US-DE'~T]
+€fibo_fbc_fct_cra[BGCPartnersIncDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[Date]}
+-[-].€rdfs[label].'BGC Partners, Inc. date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'date that BGC Partners, Inc. was incorporated with the Delaware Division of Corporations'
+-[-].€cmns_dt[hasDateValue].'1999-06-03'~D
+€fibo_fbc_fct_cra[BGCPartnersIncHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'BGC Partners, Inc. headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'registered address identified as the headquarters address for BGC Partners, Inc.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'55 Water Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'10041'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[New_York]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NewYork]
+€fibo_fbc_fct_cra[BSDRBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'BSDR LLC business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'Delaware Division of Corporations business entity identifier for BSDR LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'5202500'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['BSDRLLC-US-DE'~T]
+€fibo_fbc_fct_cra[BSDRDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[Date]}
+-[-].€rdfs[label].'BSDR date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'date that BSDR LLC was established'
+-[-].€cmns_dt[hasDateValue].'2012-08-22'~D
+€fibo_fbc_fct_cra[BSDRHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'BSDR LLC headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'headquarters address for BSDR LLC'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'731 Lexington Avenue'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'10022'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[New_York]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NewYork]
+€fibo_fbc_fct_cra['BSDRLLC-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_plc_plc[PrivateCompanyWithLimitedLiability]}
+-[-].€rdfs[label].'BSDR LLC US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'http://www.bloombergsdr.com/'~V
+-[-].€skos[definition].'BSDR LLC legal entity that is a Delaware Limited Liability Company'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[BSDRHeadquartersAddress]
+-[-].€fibo_be_oac_cctl[hasDomesticUltimateParent].€fibo_fbc_fct_cra[BloombergLP]
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_fbc_fct_cra[BSDRDateEstablished]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'BSDR LLC'
+-[-].€cmns_id[isIdentifiedBy].€fibo_fbc_fct_cra[BSDRBusinessEntityIdentifier]
+€fibo_fbc_fct_cra[BloombergBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'Bloomberg L.P. business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'Delaware Division of Corporations business entity identifier for Bloomberg L.P.'
+-[-].€fibo_fnd_rel_rel[hasTag].'2110234'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['BloombergLP-US-DE'~T]
+€fibo_fbc_fct_cra[BloombergDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Bloomberg date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'date that Bloomberg L.P. was established'
+-[-].€cmns_dt[hasDateValue].'1986-12-09'~D
+€fibo_fbc_fct_cra[BloombergFinanceBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'Bloomberg Finance L.P. business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'Delaware Division of Corporations business entity identifier for Bloomberg Finance L.P.'
+-[-].€fibo_fnd_rel_rel[hasTag].'4348344'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['BloombergFinanceLP-US-DE'~T]
+€fibo_fbc_fct_cra[BloombergFinanceDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Bloomberg Finance L.P. date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'date that Bloomberg Finance L.P. was established'
+-[-].€cmns_dt[hasDateValue].'2007-06-05'~D
+€fibo_fbc_fct_cra[BloombergFinanceLP].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€rdfs[label].'Bloomberg Finance L.P.'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'Bloomberg Finance L.P. functional entity, which is the professional services and financial data management part of the Bloomberg organization'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra['BloombergFinanceLP-US-DE'~T]
+€fibo_fbc_fct_cra['BloombergFinanceLP-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_ptr_ptr[LimitedPartnership]}
+-[-].€rdfs[label].'Bloomberg Finance L.P. US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'http://www.bloomberg.com/'~V
+-[-].€skos[definition].'Bloomberg Finance L.P. legal entity that is a Delaware Limited Partnership'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[BloombergHeadquartersAddress]
+-[-].€fibo_be_oac_cctl[hasDomesticUltimateParent].€fibo_fbc_fct_cra[BloombergLP]
+-[-].€fibo_be_oac_opty[hasDirectOwnership].€fibo_fbc_fct_cra[BloombergFinanceOwnership]
+-[-].€fibo_be_oac_opty[hasDirectOwningEntity].€fibo_fbc_fct_cra['BloombergLP-US-DE'~T]
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_fbc_fct_cra[BloombergFinanceDateEstablished]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Bloomberg Finance L.P.'
+€fibo_fbc_fct_cra[BloombergFinanceLPAsLocalOperatingUnit].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LocalOperatingUnit]}
+-[-].€rdfs[label].'Bloomberg Finance L.P. as local operating unit'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'Bloomberg Finance L.P. functional entity that is a legal entity identifier (LEI) local operating unit (LOU) registrar'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra['BloombergFinanceLP-US-DE'~T]
+€fibo_fbc_fct_cra[BloombergFinanceOwnership].€rdf[type].{€owl[NamedIndividual], €fibo_be_oac_opty[DirectConsolidation]}
+-[-].€rdfs[label].'Bloomberg Finance ownership'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'entity ownership context for Bloomberg Finance, a wholly owned subsidiary of Bloomberg L.P.'
+-[-].€fibo_be_le_lei[hasOwnershipPercentage].'100.0'~A
+-[-].€fibo_be_oac_opty[hasOwnedEntity].€fibo_fbc_fct_cra['BloombergFinanceLP-US-DE'~T]
+-[-].€fibo_be_oac_opty[hasOwningEntity].€fibo_fbc_fct_cra['BloombergLP-US-DE'~T]
+-[-].€fibo_fnd_agr_ctr[isQualifiedBy].€fibo_be_le_lei[GenerallyAcceptedAccountingPrinciples]
+€fibo_fbc_fct_cra[BloombergHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Bloomberg headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'headquarters address for Bloomberg L.P.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'731 Lexington Avenue'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'10022'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[New_York]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NewYork]
+€fibo_fbc_fct_cra[BloombergLP].€rdf[type].{€owl[NamedIndividual], €fibo_be_fct_pub[MarketDataProvider], €fibo_fbc_pas_fpas[FinancialServiceProvider], €cmns_ra[RegistrationAuthority]}
+-[-].€rdfs[label].'Bloomberg L.P.'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'Bloomberg L.P. functional entity, which is a global business and financial information services and news provider as well as a FIGI registration authority'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra['BloombergLP-US-DE'~T]
+€fibo_fbc_fct_cra['BloombergLP-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_ptr_ptr[LimitedPartnership]}
+-[-].€rdfs[label].'Bloomberg L.P. US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'http://www.bloomberg.com/'~V
+-[-].€skos[definition].'Bloomberg L.P. legal entity that is a Delaware Limited Partnership'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[BloombergHeadquartersAddress]
+-[-].€fibo_be_oac_cctl[hasSubsidiary].€fibo_fbc_fct_cra[BloombergFinanceLP]
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_fbc_fct_cra[BloombergDateEstablished]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Bloomberg L.P.'
+€fibo_fbc_fct_cra[BusinessEntityData].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LocalOperatingUnit]}
+-[-].€rdfs[label].'Business Entity Data (BED) B.V.'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'https://www.gmeiutility.org/'~V
+-[-].€skos[definition].'Business Entity Data (BED) B.V.'
+-[-].€cmns_av[explanatoryNote].'wholly-owned subsidiary of DTCC that owns and operates the Global Market Entity Identifier Utility (GMEI) legal entity identifier (LEI) solution in the federated Global LEI system (GLEIS)'
+-[-].€cmns_org[manages].€fibo_fbc_fct_cra[GlobalMarketsEntityIdentifierRegistry]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra['BusinessEntityData-NL'~T]
+€fibo_fbc_fct_cra['BusinessEntityData-NL'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[PrivatelyHeldCompany]}
+-[-].€rdfs[label].'Business Entity Data (BED) B.V. NL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'Business Entity Data (BED) B.V. legal entity that is a privately held company in the Netherlands'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[BusinessEntityDataHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_fbc_fct_cra[BusinessEntityDataLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].('Besloten Vennootschap'.Langue.nl)
+-[-].€fibo_be_oac_cctl[hasGlobalUltimateParent].€fibo_fbc_fct_cra[DepositoryTrustAndClearingCorporation]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Business Entity Data (BED) B.V.'
+€fibo_fbc_fct_cra[BusinessEntityDataHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Business Entity Data (BED) B.V. headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'headquarters address for Business Entity Data (BED) B.V.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].('Bernhardplein 200'.Langue.nl)
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'1097 JB'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Netherlands]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Amsterdam]
+€fibo_fbc_fct_cra[BusinessEntityDataLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Business Entity Data (BED) B.V. legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'legal address for Business Entity Data (BED) B.V.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'Prins Bernhardplein 200'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'1097 JB'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Netherlands]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Amsterdam]
+€fibo_fbc_fct_cra[ChicagoMercantileExchangeBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'Chicago Mercantile Exchange (CME) business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'Delaware Division of Corporations business entity identifier for Chicago Mercantile Exchange, Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'3151025'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['ChicagoMercantileExchangeInc-US-DE'~T]
+€fibo_fbc_fct_cra[ChicagoMercantileExchangeDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[Date]}
+-[-].€rdfs[label].'Chicago Mercantile Exchange (CME) date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'date that Chicago Mercantile Exchange (CME) was established as a Delaware Corporation'
+-[-].€cmns_dt[hasDateValue].'1999-12-30'~D
+€fibo_fbc_fct_cra[ChicagoMercantileExchangeHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'Chicago Mercantile Exchange (CME) headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'headquarters address for Chicago Mercantile Exchange (CME)'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'20 South Wacker Drive'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'60606'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Chicago]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Illinois]
+€fibo_fbc_fct_cra['ChicagoMercantileExchangeInc-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[StockCorporation]}
+-[-].€rdfs[label].'Chicago Mercantile Exchange, Inc. US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'http://www.cmegroup.com/company/cme.html'~V
+-[-].€skos[definition].'Chicago Mercantile Exchange legal entity that is a Delaware Corporation'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[ChicagoMercantileExchangeHeadquartersAddress]
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_fbc_fct_cra[ChicagoMercantileExchangeDateEstablished]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Chicago Mercantile Exchange, Inc.'
+-[-].€cmns_id[isIdentifiedBy].€fibo_fbc_fct_cra[ChicagoMercantileExchangeBusinessEntityIdentifier]
+€fibo_fbc_fct_cra[Clearstream].€rdf[type].{€owl[NamedIndividual], €fibo_be_fct_pub[Publisher], €fibo_fbc_fct_fse[CentralCounterpartyClearingHouse], €fibo_fbc_fct_fse[CentralSecuritiesDepository], €fibo_fbc_fct_fse[ClearingBank], €cmns_ra[RegistrationAuthority]}
+-[-].€rdfs[label].'Clearstream Banking'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'http://www.clearstream.com/clearstream-en/about-clearstream'~V
+-[-].€skos[definition].'Clearstream functional entity, which is an international central securities depository (ICSD) based in Luxembourg, providing post-trade infrastructure and securities services for the international market and 56 domestic markets worldwide'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra[ClearstreamBankingSA]
+€fibo_fbc_fct_cra[ClearstreamBankingHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Clearstream Banking S.A. headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'headquarters address for Clearstream Banking S.A.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'42, Avenue J.F. Kennedy'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'L-1855'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Luxembourg]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Luxembourg]
+€fibo_fbc_fct_cra[ClearstreamBankingLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Clearstream Banking S.A. legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'legal address for Clearstream Banking S.A.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'42, Avenue J.F. Kennedy'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'L-1855'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Luxembourg]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Luxembourg]
+€fibo_fbc_fct_cra[ClearstreamBankingSA].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[StockCorporation]}
+-[-].€rdfs[label].'Clearstream Banking S.A.'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'https://www.euroclear.com/about/en/ourgovernancestructure.html'~V
+-[-].€skos[definition].'Euroclear legal entity that provides post-trade infrastructure and securities services in Europe and internationally'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[ClearstreamBankingHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_fbc_fct_cra[ClearstreamBankingLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].'Societe Anonyme'
+-[-].€fibo_be_oac_cctl[hasSubsidiary].€fibo_fbc_fct_cra[LuxCSD]
+-[-].€fibo_fbc_fct_breg[hasPriorLegalName].'Cedel Bank S.A.'
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Clearstream Banking S.A.'
+-[-].€cmns_av[explanatoryNote].'The company offers asset services, cash and banking services, connectivity, global securities financing, investment fund services, issuance, IT solutions, settlement, and market coverage services. It also provides post-trade infrastructure services for the German securities industry; and manages, safe keeps, and administers the securities that it holds on behalf of its customers. Clearstream Banking S.A was formerly known as Cedel Bank S.A. and changed its name to Clearstream Banking S.A. in March 2002. The company was founded in 1970 and is based in Luxembourg.'~X
+€fibo_fbc_fct_cra['DTC-US-NY'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_tr_tr[Trust]}
+-[-].€rdfs[label].'The Depository Trust Company US-NY'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'Depository Trust Company legal entity that is a limited-purpose trust company under New York State banking law'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[DTCHeadquartersAndLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_fbc_fct_cra[DTCHeadquartersAndLegalAddress]
+-[-].€fibo_be_oac_cctl[hasDomesticUltimateParent].€fibo_fbc_fct_cra[DepositoryTrustAndClearingCorporation]
+-[-].€fibo_be_oac_opty[hasDirectOwnership].€fibo_fbc_fct_cra[DepositoryTrustCompanyOwnership]
+-[-].€fibo_be_oac_opty[hasDirectOwningEntity].€fibo_fbc_fct_cra['DTCC-US-DE'~T]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Depository Trust Company'
+€fibo_fbc_fct_cra['DTCC-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[StockCorporation]}
+-[-].€rdfs[label].'DTCC US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'The Depository Trust & Clearing Corporation (DTCC) legal entity that is a Delaware corporation'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[DTCCHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_fbc_fct_cra[DTCCLegalAddress]
+-[-].€fibo_be_oac_cctl[hasSubsidiary].{€fibo_fbc_fct_cra[BusinessEntityData], €fibo_fbc_fct_cra[DepositoryTrustCompany]}
+-[-].€fibo_fnd_rel_rel[hasLegalName].'DTCC INC.'
+€fibo_fbc_fct_cra[DTCCDataRepositoryBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'business entity identifier for DTCC Data Repository (U.S) LLC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'New York State Division of Corporations business entity identifier for DTCC Data Repository (U.S.) LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'4156912'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['DTCCDataRepositoryLLC-US-NY'~T]
+€fibo_fbc_fct_cra[DTCCDataRepositoryDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[Date]}
+-[-].€rdfs[label].'DTCC Data Repository (U.S) LLC date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'date that DTCC Data Repository (U.S) LLC was established'
+-[-].€cmns_dt[hasDateValue].'2011-10-24'~D
+€fibo_fbc_fct_cra[DTCCDataRepositoryHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'DTCC Data Repository (U.S) LLC headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'headquarters address for DTCC Data Repository (U.S) LLC'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'55 Water Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'10041'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[New_York]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NewYork]
+€fibo_fbc_fct_cra['DTCCDataRepositoryLLC-US-NY'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_plc_plc[PrivateCompanyWithLimitedLiability]}
+-[-].€rdfs[label].'DTCC Data Repository (U.S) LLC US-NY'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'http://www.dtcc.com/about/businesses-and-subsidiaries/ddr-us'~V
+-[-].€skos[definition].'DTCC Data Repository (U.S) LLC legal entity that is a New York Limited Liability Company'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[DTCCDataRepositoryHeadquartersAddress]
+-[-].€fibo_be_oac_cctl[hasDomesticUltimateParent].€fibo_fbc_fct_cra[DepositoryTrustAndClearingCorporation]
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_fbc_fct_cra[DTCCDataRepositoryDateEstablished]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'DTCC Data Repository (U.S) LLC'
+-[-].€cmns_id[isIdentifiedBy].€fibo_fbc_fct_cra[DTCCDataRepositoryBusinessEntityIdentifier]
+€fibo_fbc_fct_cra[DTCCDataRepositoryOwnership].€rdf[type].{€owl[NamedIndividual], €fibo_be_oac_opty[DirectConsolidation]}
+-[-].€rdfs[label].'DTCC Data Repository ownership'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'entity ownership context for the DTCC Data Repository, a wholly owned subsidiary of the Depository Trust & Clearing Corporation'
+-[-].€fibo_be_le_lei[hasOwnershipPercentage].'100.0'~A
+-[-].€fibo_be_oac_opty[hasOwnedEntity].€fibo_fbc_fct_cra['DTCCDataRepositoryLLC-US-NY'~T]
+-[-].€fibo_be_oac_opty[hasOwningEntity].€fibo_fbc_fct_cra['DTCC-US-DE'~T]
+-[-].€fibo_fnd_agr_ctr[isQualifiedBy].€fibo_be_le_lei[GenerallyAcceptedAccountingPrinciples]
+€fibo_fbc_fct_cra[DTCCHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'The Depository Trust & Clearing Corporation headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'headquarters address for the The Depository Trust & Clearing Corporation'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'570 Washington Boulevard'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'07310'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Jersey_City]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NewJersey]
+€fibo_fbc_fct_cra[DTCCLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'The Depository Trust & Clearing Corporation legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'legal address for the The Depository Trust & Clearing Corporation'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'C/O General Counsel'
+-[-].€fibo_fnd_plc_adr[hasAddressLine2].'55 Water Street'
+-[-].€fibo_fnd_plc_adr[hasAddressLine3].'19th Floor'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'10041'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[New_York]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NewYork]
+€fibo_fbc_fct_cra[DTCHeadquartersAndLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'DTC headquarters and legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'headquarters and legal address for The Depository Trust Company'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'55 Water Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'10041'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[New_York]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NewYork]
+€fibo_fbc_fct_cra[DepositoryTrustAndClearingCorporation].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€rdfs[label].'The Depository Trust & Clearing Corporation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'http://www.dtcc.com/about/businesses-and-subsidiaries'~V
+-[-].€skos[definition].'Depository Trust & Clearing Corporation'
+-[-].€cmns_av[abbreviation].'DTCC'
+-[-].€cmns_av[explanatoryNote]."DTCC is a global financial services organization focused on developing solutions to secure today's marketplace, while shaping the future of our industry, whose mission includes risk mitigation, creation of market efficiencies, and cost reduction. They are a large financial services holding company, developing trade repositories and building global capabilities across the spectrum of asset classes."~X
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra['DTCC-US-DE'~T]
+€fibo_fbc_fct_cra[DepositoryTrustCompany].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[CentralCounterpartyClearingHouse], €fibo_fbc_fct_fse[CentralSecuritiesDepository], €cmns_ra[RegistrationAuthority]}
+-[-].€rdfs[label].'Depository Trust Company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'http://www.dtcc.com/about/businesses-and-subsidiaries/dtc.aspx'~V
+-[-].€skos[definition].'central counterparty clearing house (CCP), securities depository, and registration authority (RA) functional entity for The Depository Trust Company'
+-[-].€cmns_av[abbreviation].'DTC'
+-[-].€cmns_av[explanatoryNote]."DTCC's subsidiary, The Depository Trust Company (DTC), established in 1973, was created to reduce costs and provide clearing and settlement efficiencies by immobilizing securities and making 'book-entry' changes to ownership of the securities.
+
+DTC brings efficiency to the securities industry by retaining custody of more than 3.5 million securities issues valued at US$37.2 trillion, including securities issued in the US and more than 131 countries and territories."~X
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra['DTC-US-NY'~T]
+€fibo_fbc_fct_cra[DepositoryTrustCompanyOwnership].€rdf[type].{€owl[NamedIndividual], €fibo_be_oac_opty[DirectConsolidation]}
+-[-].€rdfs[label].'Depository Trust Company ownership'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'entity ownership context for the Depository Trust Company, a wholly owned subsidiary of the Depository Trust & Clearing Corporation'
+-[-].€fibo_be_le_lei[hasOwnershipPercentage].'100.0'~A
+-[-].€fibo_be_oac_opty[hasOwnedEntity].€fibo_fbc_fct_cra['DTC-US-NY'~T]
+-[-].€fibo_be_oac_opty[hasOwningEntity].€fibo_fbc_fct_cra['DTCC-US-DE'~T]
+-[-].€fibo_fnd_agr_ctr[isQualifiedBy].€fibo_be_le_lei[GenerallyAcceptedAccountingPrinciples]
+€fibo_fbc_fct_cra[Euroclear].€rdf[type].{€owl[NamedIndividual], €fibo_be_fct_pub[Publisher], €fibo_fbc_fct_fse[CentralCounterpartyClearingHouse], €fibo_fbc_fct_fse[CentralSecuritiesDepository], €fibo_fbc_fct_fse[ClearingBank], €cmns_ra[RegistrationAuthority]}
+-[-].€rdfs[label].'Euroclear'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'https://www.euroclear.com/en.html'~V
+-[-].€skos[definition].'Euroclear functional entity, which is a global clearing house, central securities depository, and custodian that specializes in the settlement of securities transactions as well as the safekeeping and asset servicing of these securities'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra[EuroclearSANV]
+€fibo_fbc_fct_cra[EuroclearHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Euroclear SA/NV headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'headquarters address for Euroclear SA/NV'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].('Boulevard du Roi Albert II 1'.Langue.fr)
+-[-].€fibo_fnd_plc_adr[hasAddressLine2].'Saint-Josse-ten-Noode'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'1210'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Belgium]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Brussels]
+€fibo_fbc_fct_cra[EuroclearLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Euroclear SA/NV legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'legal address for Euroclear SA/NV'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].('Boulevard du Roi Albert II 1'.Langue.fr)
+-[-].€fibo_fnd_plc_adr[hasAddressLine2].'Saint-Josse-ten-Noode'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'1210'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Belgium]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Brussels]
+€fibo_fbc_fct_cra[EuroclearSANV].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[StockCorporation]}
+-[-].€rdfs[label].'Euroclear SA/NV'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'https://www.euroclear.com/en/about/our-structure.html'~V
+-[-].€skos[definition]."Euroclear legal entity that is the parent company of the international and national central securities depositories ((I)CSDs) of the Euroclear group of companies; it owns the group's shared securities processing platforms and delivers a range of services to the group's depositories"~X
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[ClearstreamBankingHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_fbc_fct_cra[ClearstreamBankingLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].'Societe Anonyme/Naamloze Vennootschap'
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Euroclear SA/NV'
+€fibo_fbc_fct_cra[GlobalLEIIndex].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistry]}
+-[-].€rdfs[label].'Global LEI Index'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'https://www.gleif.org/en/lei-data/global-lei-index'~V
+-[-].€skos[definition].'Global LEI Index registry, which contains historical and current LEI records including related reference data in one authoritative, central repository'
+€fibo_fbc_fct_cra[GlobalMarketsEntityIdentifierRegistry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistry]}
+-[-].€rdfs[label].'Global Markets Entity Identifier registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'https://www.gmeiutility.org/'~V
+-[-].€skos[definition].'Global Markets Entity Identifier (GMEI) registry. The GMEI utility is a pre-Local Operating Unit of the Global Legal Entity Identifier System (GLEIS).'
+-[-].€cmns_av[abbreviation].'GMEI registry'
+€fibo_fbc_fct_cra['HerausgebergemeinschaftWertpapier-MitteilungenKepplerLehmann'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LocalOperatingUnit]}
+-[-].€rdfs[label].'Herausgebergemeinschaft Wertpapier-Mitteilungen Keppler, Lehmann'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'https://www.wm-leiportal.org/?lang=en'~V
+-[-].€skos[definition]."subdivision of Herausgebergemeinschaft Wertpapier-Mitteilungen Keppler, Lehmann that operates the WM Datenservice, Europe's largest registry for the Legal Entity Identifier (LEI)"
+-[-].€cmns_org[manages].€fibo_fbc_fct_cra[WMDatenserviceEntityIdentifierRegistry]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra['HerausgebergemeinschaftWertpapier-MitteilungenKepplerLehmannGmbHAndCoKG-DE'~T]
+€fibo_fbc_fct_cra['HerausgebergemeinschaftWertpapier-MitteilungenKepplerLehmannGmbHAndCoKG-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[PrivatelyHeldCompany]}
+-[-].€rdfs[label].'Herausgebergemeinschaft Wertpapier-Mitteilungen Keppler, Lehmann GmbH & Co. KG'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'https://www.wmgruppe.de/index.php'~V
+-[-].€skos[definition].'Herausgebergemeinschaft Wertpapier-Mitteilungen Keppler, Lehmann GmbH & Co. KG legal entity that is a privately held company in Germany'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[WMGruppeHeadquartersAndLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_fbc_fct_cra[WMGruppeHeadquartersAndLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].('Gesellschaft mit beschränkter Haftung & Compagnie Kommanditgesellschaft'.Langue.de)
+-[-].€fibo_fbc_fct_breg[hasTradingOrOperationalName].'WM Gruppe'
+-[-].€fibo_fnd_rel_rel[hasLegalName].('Herausgebergemeinschaft Wertpapier-Mitteilungen Keppler, Lehmann GmbH & Co. KG'.Langue.de)
+€fibo_fbc_fct_cra[ICEBenchmarkAdministration].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[Instrumentality]}
+-[-].€rdfs[label].'ICE Benchmark Administration'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'ICE Benchmark Administration Limited (IBA) was established in July 2013 following an announcement by the Hogg Tendering Advisory Committee, an independent committee set up by the UK government to select the new administrator for the London Interbank Offered Rate (LIBOR).'~X
+-[-].€fibo_fnd_utl_av[definitionOrigin].'https://www.theice.com/iba.jhtml'~V
+-[-].€cmns_av[abbreviation].'IBA'
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_cra[IntercontinentalExchange]
+€fibo_fbc_fct_cra['ICETradeVaultLLC-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_plc_plc[PrivateCompanyWithLimitedLiability]}
+-[-].€rdfs[label].'ICE Trade Vault, LLC US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'https://www.icetradevault.com/'~V
+-[-].€skos[definition].'ICE Trade Vault, LLC legal entity that is a Delaware Limited Liability Company'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[ICETradeVaultLLCHeadquartersAddress]
+-[-].€fibo_be_oac_cctl[hasDomesticUltimateParent].€fibo_fbc_fct_cra[IntercontinentalExchange]
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_fbc_fct_cra[ICETradeVaultLLCDateEstablished]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'ICE Trade Vault, LLC'
+-[-].€cmns_id[isIdentifiedBy].€fibo_fbc_fct_cra[ICETradeVaultLLCBusinessEntityIdentifier]
+€fibo_fbc_fct_cra[ICETradeVaultLLCBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'business entity identifier for ICE Trade Vault, LLC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'Delaware Division of Corporations business entity identifier for ICE Trade Vault, LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'4960384'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['ICETradeVaultLLC-US-DE'~T]
+€fibo_fbc_fct_cra[ICETradeVaultLLCDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[Date]}
+-[-].€rdfs[label].'ICE Trade Vault, LLC date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'date that ICE Trade Vault, LLC was established'
+-[-].€cmns_dt[hasDateValue].'2011-03-28'~D
+€fibo_fbc_fct_cra[ICETradeVaultLLCHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'ICE Trade Vault, LLC headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'headquarters address for ICE Trade Vault, LLC'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'5660 New Northside Drive'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'30328'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Atlanta]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Georgia]
+€fibo_fbc_fct_cra[IntercontinentalExchange].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€rdfs[label].'Intercontinental Exchange'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'http://www.theice.com/'~V
+-[-].€skos[definition].'Intercontinental Exchange functional entity, which owns exchanges for financial and commodity markets, and operates 23 regulated exchanges and marketplaces'
+-[-].€cmns_av[abbreviation].'ICE'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra['IntercontinentalExchangeInc-US-DE'~T]
+€fibo_fbc_fct_cra[IntercontinentalExchangeBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'Intercontinental Exchange, Inc. business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'Delaware Division of Corporations business entity identifier for Intercontinental Exchange, Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'5298907'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['IntercontinentalExchangeInc-US-DE'~T]
+€fibo_fbc_fct_cra[IntercontinentalExchangeDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Intercontinental Exchange date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'date that Intercontinental Exchange was established'
+-[-].€cmns_dt[hasDateValue].'2000-05-11'~D
+€fibo_fbc_fct_cra[IntercontinentalExchangeDateRegistered].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Intercontinental Exchange date registered'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'date that Intercontinental Exchange, Inc. was registered as a legal entity with the Delaware Division of Corporations'
+-[-].€cmns_dt[hasDateValue].'2013-03-06'~D
+€fibo_fbc_fct_cra[IntercontinentalExchangeHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Intercontinental Exchange headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'headquarters address for Intercontinental Exchange, Inc.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'5660 New Northside Drive NW'
+-[-].€fibo_fnd_plc_adr[hasAddressLine2].'3rd Floor'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'30328'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Atlanta]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Georgia]
+€fibo_fbc_fct_cra['IntercontinentalExchangeInc-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[StockCorporation]}
+-[-].€rdfs[label].'Intercontinental Exchange, Inc. US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'http://www.theice.com/'~V
+-[-].€skos[definition].'Intercontinental Exchange legal entity that is a Delaware Corporation'
+-[-].€fibo_be_le_cb[hasDateOfRegistration].€fibo_fbc_fct_cra[IntercontinentalExchangeDateRegistered]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[IntercontinentalExchangeHeadquartersAddress]
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_fbc_fct_cra[IntercontinentalExchangeDateEstablished]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Intercontinental Exchange, Inc.'
+€fibo_fbc_fct_cra[LondonStockExchange].€rdf[type].{€owl[NamedIndividual], €fibo_be_fct_pub[Publisher], €fibo_fbc_pas_fpas[FinancialServiceProvider], €cmns_ra[RegistrationAuthority]}
+-[-].€rdfs[label].'London Stock Exchange'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'http://www.londonstockexchange.com/home/homepage.htm'~V
+-[-].€skos[definition].'London Stock Exchange functional entity, which is a global business and financial information services and news provider, a securities exchange, and the SEDOL code issuer and registration authority'
+-[-].€cmns_av[abbreviation].'LSE'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra[LondonStockExchangePlc]
+€fibo_fbc_fct_cra[LondonStockExchangeAsLocalOperatingUnit].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LocalOperatingUnit]}
+-[-].€rdfs[label].'London Stock Exchange as local operating unit'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'http://www.londonstockexchange.com/home/homepage.htm'~V
+-[-].€skos[definition].'London Stock Exchange functional entity that is an LEI Local Operating Unit (LOU) registrar'
+-[-].€cmns_org[manages].€fibo_fbc_fct_cra[LondonStockExchangeUnaVistaRegistry]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra[LondonStockExchangePlc]
+€fibo_fbc_fct_cra[LondonStockExchangeHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'London Stock Exchange plc. headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'headquarters address for London Stock Exchange plc.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'10 Paternoster Square'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'EC4M 7LS'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedKingdomOfGreatBritainAndNorthernIreland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[London]
+€fibo_fbc_fct_cra[LondonStockExchangeLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'London Stock Exchange plc. legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'legal address for London Stock Exchange plc.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'10 Paternoster Square'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'EC4M 7LS'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedKingdomOfGreatBritainAndNorthernIreland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[London]
+€fibo_fbc_fct_cra[LondonStockExchangePlc].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'London Stock Exchange plc.'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'http://www.londonstockexchange.com/home/homepage.htm'~V
+-[-].€skos[definition].'London Stock Exchange plc. legal entity'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[LondonStockExchangeHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_fbc_fct_cra[LondonStockExchangeLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].'Public Limited Company'
+-[-].€fibo_fnd_rel_rel[hasLegalName].'London Stock Exchange plc.'
+€fibo_fbc_fct_cra[LondonStockExchangeUnaVistaRegistry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistry]}
+-[-].€rdfs[label].'London Stock Exchange UnaVista Registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'https://www.lseg.com/LEI'~V
+-[-].€skos[definition].'UnaVista registry service provided by the London Stock Exchange supporting LEI registration'
+€fibo_fbc_fct_cra[LuxCSD].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[CentralSecuritiesDepository]}
+-[-].€rdfs[label].'Lux CSD'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'http://www.luxcsd.com/luxcsd-en/'~V
+-[-].€skos[definition]."Lux CSD functional entity, which provides Luxembourg's financial community with issuing and central bank settlement as well as custody services for a wide range of securities including investment funds"
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra[LuxCSDSA]
+€fibo_fbc_fct_cra[LuxCSDAsLocalOperatingUnit].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LocalOperatingUnit]}
+-[-].€rdfs[label].'Lux CSD'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'http://www.luxcsd.com/luxcsd-en/'~V
+-[-].€skos[definition].'Lux CSD functional entity that is an LEI Local Operating Unit (LOU) registrar'
+-[-].€cmns_org[manages].€fibo_fbc_fct_cra[LuxCSDLEIRegistry]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra[LuxCSDSA]
+€fibo_fbc_fct_cra[LuxCSDLEIRegistry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistry]}
+-[-].€rdfs[label].'Lux CSD LEI Registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'http://www.luxcsd.com/luxcsd-en/products-and-services/luxembourg-lei-service'~V
+-[-].€skos[definition].'LuxCDS LEI registry; LuxCSD has been issuing ISO 17442:2012 compliant LEIs with the prefix 2221 since September 2014'
+€fibo_fbc_fct_cra[LuxCSDSA].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[StockCorporation]}
+-[-].€rdfs[label].'LuxCSD S.A.'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'http://www.luxcsd.com/luxcsd-en/'~V
+-[-].€skos[definition].'Lux CSD legal entity'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[ClearstreamBankingHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_fbc_fct_cra[ClearstreamBankingLegalAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].'Societe Anonyme'
+-[-].€fibo_fnd_rel_rel[hasLegalName].'LuxCSD S.A.'
+-[-].€cmns_av[explanatoryNote].'The European Central Bank (ECB) approved LuxCSD for its Securities Settlement System (SSS).'
+€fibo_fbc_fct_cra[SIXFinancialInformation].€rdf[type].{€owl[NamedIndividual], €fibo_be_fct_pub[Publisher], €fibo_fbc_pas_fpas[FinancialServiceProvider], €cmns_ra[RegistrationAuthority]}
+-[-].€rdfs[label].'SIX Financial Information'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition]."SIX Financial Information functional entity, which provides market data gathered from the world's major trading venues directly and in real-time, and is the Valoren issuer and registration authority as well as the national numbering agency (NNA) for Switzerland, Belgium, and Liechtenstein, and the former TELEKURS ID financial instrument identifier issuer and registration authority"~X
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra[SIXFinancialInformationAG]
+€fibo_fbc_fct_cra[SIXFinancialInformationAG].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'SIX Financial Information AG'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'https://www.six-group.com/en/home.html'~V
+-[-].€skos[definition].'SIX Financial Information AG legal entity'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[SIXGroupAGHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].'Public Limited Company'
+-[-].€fibo_be_oac_cctl[hasGlobalUltimateParent].€fibo_fbc_fct_cra[SIXGroup]
+-[-].€fibo_fbc_fct_breg[hasPriorLegalName].{'Telekurs AG', 'Telekurs Holding AG', 'Telekurs Holding Ltd.', 'Telekurs Holding SA', 'Telekurs Ltd', 'Telekurs SA'}
+-[-].€fibo_fbc_fct_breg[hasTradingOrOperationalName].{'SIX Financial Information Ltd', 'SIX SIX Financial Information SA'}
+-[-].€fibo_fnd_rel_rel[hasLegalName].'SIX Financial Information AG'
+-[-].€cmns_av[explanatoryNote].'The company name SIX is an abbreviation and stands for Swiss Infrastructure and Exchange.'
+€fibo_fbc_fct_cra[SIXFinancialInformationAsLocalOperatingUnit].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LocalOperatingUnit]}
+-[-].€rdfs[label].'SIX Financial Information'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'SIX Financial Information functional entity that is an LEI Local Operating Unit (LOU) registrar'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra[SIXFinancialInformationAG]
+€fibo_fbc_fct_cra[SIXGroup].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€rdfs[label].'SIX Group'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'SIX Group functional entity, which offers exchange services, financial information and banking services with the aim of increasing efficiency, quality and innovative capacity along the entire Swiss banking value chain'
+-[-].€cmns_av[abbreviation].'SIX'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra[SIXGroupAG]
+€fibo_fbc_fct_cra[SIXGroupAG].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'SIX Group AG'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'https://www.six-group.com/en/home.html'~V
+-[-].€skos[definition].'SIX Group AG legal entity'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[SIXGroupAGHeadquartersAddress]
+-[-].€fibo_be_le_lei[hasLegalFormAbbreviation].'Public Limited Company'
+-[-].€fibo_be_oac_cctl[hasSubsidiary].€fibo_fbc_fct_cra[SIXFinancialInformation]
+-[-].€fibo_fbc_fct_breg[hasTradingOrOperationalName].{'SIX Group Ltd', 'SIX Group SA'}
+-[-].€fibo_fnd_rel_rel[hasLegalName].'SIX Group AG'
+-[-].€cmns_av[explanatoryNote].'The company name SIX is an abbreviation and stands for Swiss Infrastructure and Exchange.'
+€fibo_fbc_fct_cra[SIXGroupAGHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'SIX Group AG headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'headquarters address for SIX Group AG'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'Hardturmstrasse 201'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'8005'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Switzerland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Zurich]
+€fibo_fbc_fct_cra[SPGlobal].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€rdfs[label].'S&P Global'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'S&P Global functional entity that is a global data, research, benchmark, and analytics provider, including S&P Dow Jones Indices, S&P Global Platts (commodities and energy market data), S&P Global Ratings, and S&P Global Market Intelligence (which manages CUSIP Global Services) divisions'~X
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra['SPGlobalInc-US-NY'~T]
+€fibo_fbc_fct_cra[SPGlobalBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'S&P Global Inc. business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'New York Division of Corporations business entity identifier for S&P Global Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'99979'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['SPGlobalInc-US-NY'~T]
+€fibo_fbc_fct_cra[SPGlobalDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'S&P Global date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'date that S&P Global was established'
+-[-].€cmns_av[explanatoryNote].'The data established reflects the historical establishment of McGraw-Hill Publishing Company, Inc., including intermediate name and ownership changes.'
+-[-].€cmns_dt[hasDateValue].'1925-12-29'~D
+€fibo_fbc_fct_cra[SPGlobalHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'S&P Global headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'headquarters address for S&P Global, as represented in the New York Division of Corporations repository'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'55 Water Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'10041'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[New_York]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NewYork]
+€fibo_fbc_fct_cra['SPGlobalInc-US-NY'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[StockCorporation]}
+-[-].€rdfs[label].'S&P Global Inc. US-NY'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'http://www.spglobal.com/'~V
+-[-].€skos[definition].'S&P Global legal entity that is a New York Domestic Business Corporation'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[SPGlobalHeadquartersAddress]
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_fbc_fct_cra[SPGlobalDateEstablished]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'S&P Global Inc.'
+-[-].€fibo_fnd_rel_rel[wasFormerlyKnownAs].{'McGraw Hill Financial, Inc.', 'The McGraw-Hill Companies, Inc.'}
+€fibo_fbc_fct_cra[ThomsonReuters].€rdf[type].{€owl[NamedIndividual], €fibo_be_fct_pub[Publisher], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€rdfs[label].'Thomson Reuters'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'Thomson Reuters functional entity, which is a global business and financial information services and news provider'
+-[-].€cmns_av[explanatoryNote]."Note that in 2018, the market data subsidiary of Thomson Reuters became Refinitiv, which then sold a 55% stake to Blackstone Group LP in August 2018. In October 2019, Blackstone and Thomson Reuters announced the sale of the company to London Stock Exchange Group. LSEG completed the USD $27 billion purchase from the two previous owners in late January 2021, and Refinitiv is now a subsidiary of LSEG. The well-known financial instrument identifier called a 'RIC code' has been a Refinitiv branded code since its founding."~X
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra[ThomsonReutersCorporation]
+€fibo_fbc_fct_cra[ThomsonReutersCorporation].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[StockCorporation]}
+-[-].€rdfs[label].'Thomson Reuters Corporation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€rdfs[seeAlso].'https://www.thomsonreuters.com/en.html'~V
+-[-].€skos[definition].'Thomson Reuters legal entity, founded in Toronto with operating headquarters in New York that is both a Canadian and U.S. entity listed on both the Toronto Stock Exchange and New York Stock Exchange'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].{€fibo_fbc_fct_cra['ThomsonReutersHeadquartersAddress-CA'~T], €fibo_fbc_fct_cra['ThomsonReutersHeadquartersAddress-US'~T]}
+-[-].€fibo_be_le_lei[hasLegalAddress].€fibo_fbc_fct_cra[ThomsonReutersLegalAddress]
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_fbc_fct_cra[ThomsonReutersDateEstablished]
+-[-].€fibo_fnd_rel_rel[hasLegalName].{'Thomson Reuters Corporation', 'Thomson Reuters PLC'}
+€fibo_fbc_fct_cra[ThomsonReutersDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Thomson Reuters date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'date that Thomson Reuters was established'
+-[-].€cmns_av[explanatoryNote].'The data established reflects the date that the Thomson Corporation merged with (purchased) the Reuters Group'
+-[-].€cmns_dt[hasDateValue].'2008-04-17'~D
+€fibo_fbc_fct_cra['ThomsonReutersHeadquartersAddress-CA'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Thomson Reuters Corporation Canadian headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'Canadian headquarters address for Thomson Reuters Corporation'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'Bay Adelaide Centre'
+-[-].€fibo_fnd_plc_adr[hasAddressLine2].'333 Bay Street'
+-[-].€fibo_fnd_plc_adr[hasAddressLine3].'Suite 400'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'M5H 2R2'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Canada]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Toronto]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_ca[Ontario]
+€fibo_fbc_fct_cra['ThomsonReutersHeadquartersAddress-US'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Thomson Reuters headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'headquarters address for Thomson Reuters Corporation'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'3 Times Square'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'10036'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[New_York]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NewYork]
+€fibo_fbc_fct_cra[ThomsonReutersLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Thomson Reuters legal domicile address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'Canadian legal domicile address for Thomson Reuters'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'Bay Adelaide Centre'
+-[-].€fibo_fnd_plc_adr[hasAddressLine2].'333 Bay Street'
+-[-].€fibo_fnd_plc_adr[hasAddressLine3].'Suite 400'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'M5H 2R2'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Canada]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Toronto]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_ca[Ontario]
+€fibo_fbc_fct_cra['UBIsecureOy-FI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_plc_plc[PrivateLimitedCompany]}
+-[-].€rdfs[label].'Ubisecure Oy FI'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'Ubisecure Oy FI legal entity that is a Finnish private limited company'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_cra[UBIsecureOyHeadquartersAddress]
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_fbc_fct_cra[UBIsecureOyDateEstablished]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Ubisecure Oy'
+€fibo_fbc_fct_cra[UBIsecureOyDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Ubisecure Oy date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'date that Ubisecure Oy was established'
+-[-].€cmns_dt[hasDateValue].'2002-02-14'~D
+€fibo_fbc_fct_cra[UBIsecureOyHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Ubisecure Oy headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'headquarters address for Ubisecure Oy'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'Tekniikantie 14'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'02150'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Finland]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Espoo]
+-[-].€cmns_loc[hasSubdivision].'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-FI/FI-18-Subdivision'~V
+€fibo_fbc_fct_cra[UbisecureAsLocalOperatingUnit].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LocalOperatingUnit]}
+-[-].€rdfs[label].'Ubisecure Oy as local operating unit'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'Ubisecure Oy functional entity that is a legal entity identifier (LEI) local operating unit (LOU) registrar'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra['UBIsecureOy-FI'~T]
+€fibo_fbc_fct_cra[WMDatenserviceEntityIdentifierRegistry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistry]}
+-[-].€rdfs[label].'WM Datenservice Registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'WM Datenservice LEI registry'
+€fibo_fbc_fct_cra[WMGruppeHeadquartersAndLegalAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Herausgebergemeinschaft Wertpapier-Mitteilungen Keppler, Lehmann (WM Gruppe) headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V
+-[-].€skos[definition].'headquarters and legal address for Herausgebergemeinschaft Wertpapier-Mitteilungen Keppler, Lehmann (WM Gruppe)'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'Duesseldorfer Strasse 16'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'60329'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[Germany]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Frankfurt]

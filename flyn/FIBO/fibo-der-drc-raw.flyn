@@ -1,0 +1,503 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/
+
+$fibo_der_drc_raw[€_Lie]=Site.Ontology.'fibo-der-drc-raw'~T
+$fibo_der_drc_raw[€_Lie]='fibo-der-drc-raw'~T.Class.{AllotmentRight, AllotmentRightFormula, BarrierInstrumentBasedMiniFutureCertificate, BarrierUnderlyingMiniFutureCertificate, BasketWarrant, BondPurchaseRight, BondSubscriptionRight, CallPutWarrant, CallWarrant, CombinedInstrumentsPurchaseRight, CombinedInstrumentsSubscriptionRight, CommodityWarrant, CommonConvertibleSharePurchaseRight, CommonConvertibleShareSubscriptionRight, CommonSharePurchaseRight, CommonShareSubscriptionRight, CompanyWarrant, ConstantLeverageCertificate, CoveredWarrant, CurrencyWarrant, DebtWarrant, EquityWarrant, ExchangeTradedWarrant, ExoticWarrant, IndexWarrant, LongMiniFutureCertificate, MiniFutureCertificate, NakedWarrant, PerpetualWarrant, PreferredConvertibleSharePurchaseRight, PreferredConvertibleShareSubscriptionRight, PreferredSharePurchaseRight, PreferredShareSubscriptionRight, PrivateWarrant, PublicWarrant, PurchaseRight, PutWarrant, ShortMiniFutureCertificate, StructuredWarrant, SubscriptionRight, TraditionalWarrant, Warrant}
+$fibo_der_drc_raw[€_Lie]='fibo-der-drc-raw'~T.Property.{hasConversionRatio, hasOversubscribeOption}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-der-sbd-sbd'~T.$type~T.$nom~T, $fibo_der_sbd_sbd[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-sec-sec-bsk'~T.$type~T.$nom~T, $fibo_sec_sec_bsk[€nom]=€id}
+{$id='fibo-sec-dbt-bnd'~T.$type~T.$nom~T, $fibo_sec_dbt_bnd[€nom]=€id}
+{$id='fibo-der-drc-comm'~T.$type~T.$nom~T, $fibo_der_drc_comm[€nom]=€id}
+{$id='fibo-sec-eq-eq'~T.$type~T.$nom~T, $fibo_sec_eq_eq[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='fibo-fbc-fct-fse'~T.$type~T.$nom~T, $fibo_fbc_fct_fse[€nom]=€id}
+{$id='fibo-der-drc-cur'~T.$type~T.$nom~T, $fibo_der_drc_cur[€nom]=€id}
+{$id='fibo-be-le-cb'~T.$type~T.$nom~T, $fibo_be_le_cb[€nom]=€id}
+{$id='fibo-sec-sec-lst'~T.$type~T.$nom~T, $fibo_sec_sec_lst[€nom]=€id}
+{$id='fibo-ind-ei-ei'~T.$type~T.$nom~T, $fibo_ind_ei_ei[€nom]=€id}
+{$id='fibo-ind-mkt-bas'~T.$type~T.$nom~T, $fibo_ind_mkt_bas[€nom]=€id}
+{$id='fibo-der-drc-exo'~T.$type~T.$nom~T, $fibo_der_drc_exo[€nom]=€id}
+{$id='fibo-sec-dbt-ex'~T.$type~T.$nom~T, $fibo_sec_dbt_ex[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-sec-sec-iss'~T.$type~T.$nom~T, $fibo_sec_sec_iss[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-der-drc-raw'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].('Rights and Warrants Ontology'.Langue.en)
+-.€dcterms[abstract].'The Rights and Warrants ontology covers a range of financial instruments providing the holder with the privilege to subscribe to or receive specific assets on terms specified. These include rights (privileges) extended to existing security holders to make new securities available to them at reduced prices or for free, and warrants whereby the holder can purchase or sell back a given quantity of the instrument, commodity or currency during a specified period at a pre-defined price.'~X
+-.€dcterms[license]."Copyright (c) 2015-2025 EDM Council, Inc.
+Copyright (c) 2015-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/CorporateBodies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/CommoditiesContracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/CurrencyContracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/DerivativesBasics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/ExoticOptions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/FinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/EconomicIndicators/EconomicIndicators/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/MarketIndices/BasketIndices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Debt/Bonds/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Debt/ExerciseConventions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Equities/EquityInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/Baskets/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/SecuritiesIssuance/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/SecuritiesListings/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/RightsAndWarrants/'~V
+-.€skos[changeNote].{"The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants.rdf version of the ontology was modified to align the definition of 'bond with warrant' with the CFI definition (SEC-207) and to adjust the class hierarchy and add definitions related to certain specific kinds of warrants (DER-150, DER-152 and DER-153)."~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants.rdf version of this ontology was modified to add concepts including mini-future certificate and constant leverage certificate.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants.rdf version of this ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants.rdf version of this ontology was modified to simplify and refine definitions related to underliers (DER-112).', "The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary, to move the definition of an underlier and the related property, has underlier, to financial instruments so that these concepts are also available for use in relation to pool-backed securities."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2015-2025 EDM Council, Inc.', 'Copyright (c) 2015-2025 Object Management Group, Inc.'}
+€fibo_der_drc_raw[AllotmentRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_sbd_sbd[EquityDerivative], €fibo_fbc_fi_fi[Entitlement]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasExpression],
+	€owl[someValuesFrom].€fibo_der_drc_raw[AllotmentRightFormula]
+	})
+€fibo_der_drc_raw[AllotmentRight].€rdfs[label].('allotment right'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('privileges allotted to existing security holders, entitling them to receive new securities free of charge'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Allotment generally means the distribution of equity, particularly shares granted to a participating underwriting firm during an initial public offering (IPO).'.Langue.en)
+-[-].€cmns_av[synonym].('bonus right'.Langue.en)
+€fibo_der_drc_raw[AllotmentRightFormula].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[Expression]
+-[-].€rdfs[label].('allotment right formula'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('rule applied to calculate the number of securities for an allotment right, typically based on the number of these instruments that the holder holds'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Note that there may be a combination of a rule expressed in text as well as an expression or more complex formula embedded in a contract for making this determination.'.Langue.en)
+€fibo_der_drc_raw[BarrierInstrumentBasedMiniFutureCertificate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[MiniFutureCertificate]
+-[-].€rdfs[label].('barrier instrument-based mini-future certificate'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('mini-future certificate that immediately expires if the barrier instrument trading price level is breached during product lifetime'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[BarrierUnderlyingMiniFutureCertificate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[MiniFutureCertificate]
+-[-].€rdfs[label].('barrier underlying mini-future certificate'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('mini-future certificate that immediately expires if the barrier underlying level is breached during product lifetime'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[BasketWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[Warrant]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_sec_sec_bsk[BasketOfSecurities]
+		})
+	})
+€fibo_der_drc_raw[BasketWarrant].€rdfs[label].('basket warrant'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('warrant that permits the holder to acquire a package or group of assets at a specified price during a specified period'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[BondPurchaseRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[PurchaseRight]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_sec_dbt_bnd[Bond]
+		})
+	})
+€fibo_der_drc_raw[BondPurchaseRight].€rdfs[label].('bond purchase right'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].("purchase right that gives a prospective acquiree's bondholders the right to buy bonds of the firm or bonds of anyone who acquires the firm at a deep discount to their fair market value".Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[BondSubscriptionRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[SubscriptionRight]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_sec_dbt_bnd[Bond]
+		})
+	})
+€fibo_der_drc_raw[BondSubscriptionRight].€rdfs[label].('bond subscription right'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('subscription right entitling existing bond holders to subscribe to new securities at a price normally lower than the prevailing market price'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[CallPutWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_raw[CallWarrant], €fibo_der_drc_raw[PutWarrant]}
+-[-].€rdfs[label].('call put warrant'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('warrant that either does not specify call or put features, or that explicitly includes both a call and put feature'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019.'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("The call and put code, 'B', in the CFI stands for 'Both', meaning such a warrant embodies characteristics of both a call and a put. This can appear in structured warrants or exotic warrants where payout may depend on movements in either direction (or give the holder a choice at certain triggers)."~X.Langue.en)
+-[-].€cmns_av[synonym].('straddle warrant'.Langue.en)
+€fibo_der_drc_raw[CallWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[Warrant]
+-[-].€rdfs[label].('call warrant'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('warrant giving the buyer (holder) the right, but not the obligation, to acquire specific underlying assets during a specified period at a specified price'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019.'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Exercising a call warrant whose underlying instrument is an equity involves buying new shares directly from the company, causing dilution.'.Langue.en)
+€fibo_der_drc_raw[CombinedInstrumentsPurchaseRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[PurchaseRight]
+-[-].€rdfs[label].('combined instruments purchase right'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].("purchase right that gives a prospective acquiree's holders of multiple securities the right to buy securities of the firm or securities of anyone who acquires the firm at a deep discount to their fair market value".Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[CombinedInstrumentsSubscriptionRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[SubscriptionRight]
+-[-].€rdfs[label].('combined instruments subscription right'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('subscription right entitling existing holders of multiple securities to subscribe to new securities at a price normally lower than the prevailing market price'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[CommodityWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_comm[CommodityDerivative], €fibo_der_drc_raw[Warrant]}
+-[-].€rdfs[label].('commodity warrant'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('warrant that permits the holder to acquire a specified amount of a commodity during a specified period at a specified price'.Langue.en)
+-[-].€skos[example].('Commodity Warrants Australia (CWA) sells warrants based on 12 commodities and financial markets - crude oil, gold, silver, live cattle, corn, orange juice, soy, coffee, cocoa, the Dow Jones Industrial Average, the NASDAQ Composite Index and the S&P 500 Index.'~X.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[CommonConvertibleSharePurchaseRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[PurchaseRight]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_sec_eq_eq[ConvertibleCommonShare]
+		})
+	})
+€fibo_der_drc_raw[CommonConvertibleSharePurchaseRight].€rdfs[label].('common convertible share purchase right'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].("purchase right that gives a prospective acquiree's common, convertible shareholders the right to buy common, convertible shares of the firm or common, convertible shares of anyone who acquires the firm at a deep discount to their fair market value".Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[CommonConvertibleShareSubscriptionRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[SubscriptionRight]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_sec_eq_eq[ConvertibleCommonShare]
+		})
+	})
+€fibo_der_drc_raw[CommonConvertibleShareSubscriptionRight].€rdfs[label].('common convertible share subscription right'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('subscription right entitling existing common convertible shareholders to subscribe to new securities at a price normally lower than the prevailing market price'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[CommonSharePurchaseRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[PurchaseRight]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_sec_eq_eq[CommonShare]
+		})
+	})
+€fibo_der_drc_raw[CommonSharePurchaseRight].€rdfs[label].('common share purchase right'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].("purchase right that gives a prospective acquiree's common shareholders the right to buy common shares of the firm or common shares of anyone who acquires the firm at a deep discount to their fair market value".Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[CommonShareSubscriptionRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[SubscriptionRight]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_sec_eq_eq[CommonShare]
+		})
+	})
+€fibo_der_drc_raw[CommonShareSubscriptionRight].€rdfs[label].('common share subscription right'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('subscription right entitling existing common shareholders to subscribe to new securities at a price normally lower than the prevailing market price'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[CompanyWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€owl[deprecated].'true'~B
+-[-].€owl[equivalentClass].€fibo_der_drc_raw[EquityWarrant]
+€fibo_der_drc_raw[ConstantLeverageCertificate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_sbd_sbd[SecurityBasedDerivative], €fibo_fbc_fi_fi[Entitlement], €fibo_fbc_fi_fi[Option]}
+-[-].€rdfs[label].('constant leverage certificate'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('entitlement that combines the structure of an open-end certificate with a leverage option with no fixed term, making leverage available without a term restriction, without a knock-out barrier dependency'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[CoveredWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[Warrant]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isIssuedBy],
+	€owl[someValuesFrom].€fibo_fbc_fct_fse[FinancialInstitution]
+	})
+€fibo_der_drc_raw[CoveredWarrant].€rdfs[label].('covered warrant'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('warrant that gives the holder the right, but not the obligation, to buy (call warrant) or to sell (put warrant) an underlying asset at a specified price (the strike or exercise price) by a predetermined date, issued without an accompanying security by a third party that holds as many securities as would be required if all the warrants are exercised'~X.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+-[-].€cmns_av[explanatoryNote].{('Covered warrants are very similar to options in that they can be created to allow holders to benefit from either rising prices or falling prices, by having both put and call warrants. They can also be created on a wide variety of underlying instruments, not just equities and they are fairly standardised and are mostly traded on exchanges. The main difference is that warrants tend to have longer maturity dates, typically measured in years instead of months (as with options), and are easier to access for individuals as they can be bought and sold in the same way as shares in the stock exchange.'~X.Langue.en), ('In contrast to traditional equity warrants, with covered warrants, no new issuance of common stock occurs if the warrant is exercised. The underlying shares of common stock are usually either owned by the issuer of the covered warrants or the issuer has a mechanism, such as owning equity warrants for the underlying shares, through which they can obtain the shares.'~X.Langue.en)}
+€fibo_der_drc_raw[CurrencyWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_cur[CurrencyDerivative], €fibo_der_drc_raw[Warrant]}
+-[-].€rdfs[label].('currency warrant'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('warrant that permits the holder to acquire a specified amount in a certain currency at a specified exchange rate during a specified period'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[DebtWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_raw[Warrant], €fibo_der_sbd_sbd[DebtInstrumentDerivative]}
+-[-].€rdfs[label].('debt warrant'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('warrant that permits the holder to acquire a specified amount of a debt instrument or related debt observable a specified period at a specified price'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[EquityWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_raw[CallWarrant], €fibo_der_drc_raw[TraditionalWarrant], €fibo_der_sbd_sbd[EquityDerivative]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isIssuedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[allValuesFrom].€fibo_be_le_cb[StockCorporation]
+		})
+	})
+€fibo_der_drc_raw[EquityWarrant].€rdfs[label].('equity warrant'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€rdfs[seeAlso].'https://www.lawinsider.com/dictionary/company-warrant'~V
+-[-].€skos[definition].('warrant that permits the holder to acquire a specified amount of an equity instrument during a specified period at a specified price'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('An equity warrant typically enables a buyer to purchase shares of capital stock issued by the corporation whose equity is the underlying asset.'.Langue.en)
+-[-].€cmns_av[synonym].('company warrant'.Langue.en)
+€fibo_der_drc_raw[ExchangeTradedWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_raw[PublicWarrant], €fibo_sec_sec_lst[ListedSecurity]}
+-[-].€rdfs[label].('exchange-traded warrant'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('warrant that is listed on a securities exchange'.Langue.en)
+€fibo_der_drc_raw[ExoticWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[Warrant]
+-[-].€rdfs[label].('exotic warrant'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('warrant that gives the holder the right (but not the obligation) to buy (or sometimes sell) an underlying asset under non-standard or complex conditions, often involving additional features not found in a plain vanilla (standard) warrant'.Langue.en)
+-[-].€cmns_av[explanatoryNote].{("Exotic warrants may be created by investment banks as part of structured products to meet specific investor needs. They are often identified with an 'X' in their English stock short name.".Langue.en), ('Features of an exotic warrant may include (1) non-standard payoffs, such as path-dependent or condition-based payouts, (2) variations in the underlying asset(s), which may include equities, indices, currencies, interest rates, baskets of assets, etc., and (3) embedded optionality in terms of features such as barriers, lookbacks, digitals, or dual-currency terms.'~X.Langue.en)}
+€fibo_der_drc_raw[IndexWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[Warrant]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[onClass].(^;{
+			€rdf[type].€owl[Class],
+			€owl[unionOf].{€fibo_ind_ei_ei[EconomicIndicator], €fibo_ind_mkt_bas[ReferenceIndex]}
+			}),
+		€owl[minQualifiedCardinality].'0'~E
+		})
+	})
+€fibo_der_drc_raw[IndexWarrant].€rdfs[label].('index warrant'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('warrant that permits the holder to acquire a specified amount based on the performance of an index during a specified period at a specified price'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[LongMiniFutureCertificate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[MiniFutureCertificate]
+-[-].€rdfs[label].('long mini-future certificate'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('mini-future certificate that typically entitles the holder to acquire specific underlying assets during a specified period at a specified price'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[MiniFutureCertificate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_exo[BarrierOption], €fibo_der_sbd_sbd[SecurityBasedDerivative], €fibo_fbc_fi_fi[Entitlement]}
+-[-].€rdfs[label].('mini-future certificate'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('entitlement that combines the structure of an open-end certificate with a leverage option with no fixed term, making leverage available without a term restriction, and whose payoff depends on whether or not the underlying asset has reached or exceeded a predetermined price'~X.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The price of a mini-future always corresponds to its intrinsic value, i.e. the capital outlay, plus the bid-ask spread. The financing costs associated with building up the leverage effect are offset against the capital outlay on a daily basis, thereby eliminating the need for a premium. Investors have to pay only financing costs they actually utilize. In contrast to options, factors like volatility have no influence at all on the price of mini-futures.'~X.Langue.en)
+€fibo_der_drc_raw[NakedWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[Warrant]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isIssuedBy],
+	€owl[someValuesFrom].€fibo_fbc_fct_fse[FinancialInstitution]
+	})
+€fibo_der_drc_raw[NakedWarrant].€rdfs[label].('naked warrant'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€owl[disjointWith].€fibo_der_drc_raw[CoveredWarrant]
+-[-].€skos[definition].('warrant that gives the holder the right, but not the obligation, to buy (call warrant) or to sell (put warrant) an underlying asset at a specified price (the strike or exercise price) by a predetermined date, issued without an accompanying security by a third party that does not hold as many securities as would be required if all the warrants are exercised'~X.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[PerpetualWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[Warrant]
+-[-].€rdfs[label].'perpetual warrant'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].'warrant without an expiration date, giving the holder the right, but not the obligation, to buy (call warrant) or to sell (put warrant) an underlying asset at a certain strike price'
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The strike price, in the case of a perpetual warrant, is usually higher than the market value of the underlying asset at the time of issue.'.Langue.en)
+€fibo_der_drc_raw[PreferredConvertibleSharePurchaseRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[PurchaseRight]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_sec_eq_eq[ConvertiblePreferredShare]
+		})
+	})
+€fibo_der_drc_raw[PreferredConvertibleSharePurchaseRight].€rdfs[label].('preferred convertible share purchase right'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].("purchase right that gives a prospective acquiree's preferred, convertible shareholders the right to buy preferred, convertible shares of the firm or preferred, convertible shares of anyone who acquires the firm at a deep discount to their fair market value".Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[PreferredConvertibleShareSubscriptionRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[SubscriptionRight]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_sec_eq_eq[ConvertiblePreferredShare]
+		})
+	})
+€fibo_der_drc_raw[PreferredConvertibleShareSubscriptionRight].€rdfs[label].('preferred convertible share subscription right'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('subscription right entitling existing preferred, convertible shareholders to subscribe to new securities at a price normally lower than the prevailing market price'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[PreferredSharePurchaseRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[PurchaseRight]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_sec_eq_eq[PreferredShare]
+		})
+	})
+€fibo_der_drc_raw[PreferredSharePurchaseRight].€rdfs[label].('preferred share purchase right'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].("purchase right that gives a prospective acquiree's preferred shareholders the right to buy preferred shares of the firm or preferred shares of anyone who acquires the firm at a deep discount to their fair market value".Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[PreferredShareSubscriptionRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[SubscriptionRight]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_sec_eq_eq[PreferredShare]
+		})
+	})
+€fibo_der_drc_raw[PreferredShareSubscriptionRight].€rdfs[label].('preferred share subscription right'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('subscription right entitling existing preferred shareholders to subscribe to new securities at a price normally lower than the prevailing market price'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[PrivateWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_raw[Warrant], €fibo_fbc_fi_fi[NonNegotiableSecurity]}
+-[-].€rdfs[label].'private warrant'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].'warrant that is not tradable'
+€fibo_der_drc_raw[PublicWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_raw[Warrant], €fibo_fbc_fi_fi[NegotiableSecurity]}
+-[-].€rdfs[label].'public warrant'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].'warrant that may be traded over the counter (OTC) or through an exchange'
+€fibo_der_drc_raw[PurchaseRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[Entitlement]
+-[-].€rdfs[label].('purchase right'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].("anti-takeover device that gives a prospective acquiree's shareholders the right to buy shares of the firm or shares of anyone who acquires the firm at a deep discount to their fair market value".Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The underlying is usually shares but this not necessarily the case. Also known as "Poison Pill".'.Langue.en)
+€fibo_der_drc_raw[PutWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[Warrant]
+-[-].€rdfs[label].('put warrant'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('warrant giving the buyer (holder) the right, but not the obligation, to sell the assets specified (i.e., acquire cash in exchange for the underlying assets, such as stock) back to the issuer at a fixed price or formula, on or before a specified date'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, 2019.'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('A put warrant is essentially a company-issued option to sell shares back to the issuer.'.Langue.en)
+€fibo_der_drc_raw[ShortMiniFutureCertificate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[MiniFutureCertificate]
+-[-].€rdfs[label].('short mini-future certificate'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('mini-future certificate that entitles the holder to acquire cash in exchange for specific underlying assets'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+€fibo_der_drc_raw[StructuredWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[Warrant]
+-[-].€rdfs[label].('structured warrant'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€rdfs[seeAlso].'https://www.phillipnova.com.sg/wp-content/uploads/2023/08/Structured-Warrants-Product-Info-Sheet.pdf'~V
+-[-].€skos[definition].('warrant that is listed on an exchange, offering investors a way to participate in the price performance of an underlying asset without buying it directly'.Langue.en)
+-[-].€cmns_av[explanatoryNote].{('Unlike company-issued warrants, which are tied to corporate fundraising, structured warrants are issued by third-party financial institutions such as investment banks or brokers. They can be based on a variety of underlying assets, including individual company shares, a basket of shares, or an index.'~X.Langue.en), ('When structured warrants are exercised, they are typically cash-settled and do not lead to the creation of new shares, thus avoiding dilution of existing shareholders. This is in contrast with company-issued stock options, which can potentially lead to the issuance of new shares, which might dilute the value for existing shareholders.'~X.Langue.en)}
+€fibo_der_drc_raw[SubscriptionRight].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[Entitlement]
+-[-].€rdfs[label].('subscription right'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('privileges allotted to existing security holders, entitling them to subscribe to new securities at a price normally lower than the prevailing market price'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("A subscription rights issue increases the number of shares in the market, thus leading to a dilution in each share's value.".Langue.en)
+-[-].€cmns_av[synonym].{('anti-dilution right'.Langue.en), ('preemptive right'.Langue.en), ('subscription privilege'.Langue.en)}
+€fibo_der_drc_raw[TraditionalWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_raw[Warrant]
+-[-].€rdfs[label].('traditional warrant'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€owl[disjointWith].{€fibo_der_drc_raw[CoveredWarrant], €fibo_der_drc_raw[NakedWarrant]}
+-[-].€skos[definition].('warrant that gives the holder the right, but not the obligation, to buy (call warrant) or to sell (put warrant) an underlying asset at a specified price (the strike or exercise price) by a predetermined date, issued by the issuer of the underlying instrument'~X.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+-[-].€cmns_av[synonym].('vanilla warrant'.Langue.en)
+€fibo_der_drc_raw[Warrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[Entitlement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_dbt_ex[hasExerciseTerms],
+	€owl[someValuesFrom].€fibo_sec_dbt_ex[ExerciseTerms]
+	})
+€fibo_der_drc_raw[Warrant].€rdfs[label].('warrant'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€skos[definition].('entitlement that permits the holder to purchase a specified amount of a financial instrument, commodity, currency or other asset during a specified period at a specified price'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fourth Edition, October 2019'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Warrants are for any kind of instrument. Warrants may be privately issued and may not necessarily be traded on an exchange.'.Langue.en)
+€fibo_der_drc_raw[hasConversionRatio].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[hasNumericValue]
+-[-].€rdfs[label].('has conversion ratio'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[Entitlement]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€skos[definition].('indicates the factor used to determine the number of warrants needed in order to buy or sell a specific number of securities or investment units'.Langue.en)
+€fibo_der_drc_raw[hasOversubscribeOption].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].('has oversubscribe option'.Langue.en)
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[Entitlement]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].('indicates whether the holders of the rights instrument may get securities in the event that other right holders choose not to subscribe'.Langue.en)
+€fibo_fbc_fi_fi[Entitlement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_sec_iss[isIssuedInForm],
+	€owl[onClass].€fibo_sec_sec_iss[SecurityForm],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_sec_dbt_bnd[BondWithWarrant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[involves],
+	€owl[someValuesFrom].€fibo_der_drc_raw[Warrant]
+	})

@@ -1,0 +1,205 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/
+
+$fibo_der_sbd_eqs[€_Lie]=Site.Ontology.'fibo-der-sbd-eqs'~T
+$fibo_der_sbd_eqs[€_Lie]='fibo-der-sbd-eqs'~T.Class.{DispersionSwapIndexConstituentsLeg, DispersionSwapIndexLeg, DividendLeg, DividendSwap, EquityCorrelationSwap, EquityPriceReturnSwap, EquityReturnLeg, EquitySwap, EquityTotalReturnSwap, EquityVarianceSwap, EquityVolatilitySwap, QualifyingDividendPeriod, SpecialDividendLegTerms}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-der-drc-swp'~T.$type~T.$nom~T, $fibo_der_drc_swp[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-ind-mkt-bas'~T.$type~T.$nom~T, $fibo_ind_mkt_bas[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-der-sbd-sbd'~T.$type~T.$nom~T, $fibo_der_sbd_sbd[€nom]=€id}
+{$id='fibo-der-drc-bsc'~T.$type~T.$nom~T, $fibo_der_drc_bsc[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-der-sbd-eqs'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].('Equity Swaps Ontology'.Langue.en)
+-.€dcterms[abstract].'This ontology defines concepts specific to swap contracts in which one leg gives some form of return on an equity asset, including dividend returns, total asset returns equity dispersion and correlation measurement terms. Many of these return calculations are based on a variety of calculation methods and may vary widely.'~X
+-.€dcterms[license]."Copyright (c) 2016-2025 EDM Council, Inc.
+Copyright (c) 2016-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/DerivativesBasics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/Swaps/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/Analytics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/MarketIndices/BasketIndices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Equities/EquityInstruments/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/SecurityBasedDerivatives/EquitySwaps/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps.rdf version of this ontology was modified to add the concept of a high-level equity swap as well as an equity volatility swap per the ISO CFI standard and to add references to the CFI where appropriate.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps.rdf version of this ontology was modified to fix spelling errors.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps.rdf version of this ontology was modified to simplify and refine definitions related to underliers (DER-112).', "The https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary, and to move the definition of an underlier and the related property, has underlier, to financial instruments so that these concepts are also available for use in relation to pool-backed securities."~X, "The https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/ version of this ontology was modified to eliminate deprecated swap elements.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2016-2025 EDM Council, Inc.', 'Copyright (c) 2016-2025 Object Management Group, Inc.'}
+€fibo_der_sbd_eqs[DispersionSwapIndexConstituentsLeg].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_swp[DispersionLeg]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_ind_mkt_bas[BasketOfEquities]
+		})
+	})
+€fibo_der_sbd_eqs[DispersionSwapIndexConstituentsLeg].€rdfs[label].('dispersion swap index constituents leg'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/'~V
+-[-].€skos[definition].('dispersion leg whose underlier is a defined set of constituents of a given equity index'.Langue.en)
+€fibo_der_sbd_eqs[DispersionSwapIndexLeg].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_swp[DispersionLeg]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_ind_mkt_bas[ReferenceIndex]
+		})
+	})
+€fibo_der_sbd_eqs[DispersionSwapIndexLeg].€rdfs[label].('dispersion swap index leg'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/'~V
+-[-].€skos[definition].('dispersion leg whose underlier is an equity index'.Langue.en)
+€fibo_der_sbd_eqs[DividendLeg].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_swp[SimpleReturnLeg]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractualElement],
+	€owl[onClass].€fibo_der_sbd_eqs[SpecialDividendLegTerms],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_sbd_eqs[DividendLeg].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].(^;{
+			€rdf[type].€owl[Class],
+			€owl[unionOf].{€fibo_ind_mkt_bas[BasketOfEquities], €fibo_fbc_fi_fi[EquityInstrument], €fibo_ind_mkt_bas[EquityIndex]}
+			})
+		})
+	})
+€fibo_der_sbd_eqs[DividendLeg].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[hasDatePeriod],
+	€owl[someValuesFrom].€fibo_der_sbd_eqs[QualifyingDividendPeriod]
+	})
+€fibo_der_sbd_eqs[DividendLeg].€rdfs[label].('dividend leg'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/'~V
+-[-].€skos[definition].('floating leg of a dividend swap'.Langue.en)
+-[-].€cmns_av[usageNote].('Note that both dividend swaps and some statistical swaps can be based on a dividend stream/leg.'.Langue.en)
+€fibo_der_sbd_eqs[DividendSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_sbd_eqs[EquitySwap]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_swp[hasLeg],
+	€owl[someValuesFrom].€fibo_der_sbd_eqs[DividendLeg]
+	})
+€fibo_der_sbd_eqs[DividendSwap].€rdfs[label].('dividend swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/'~V
+-[-].€skos[definition].('equity swap that has at least one leg whose underlier is a dividend stream'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fifth edition, 2021-06-15'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Dividend swaps include those that are fixed-term contracts between two parties where one party makes an interest rate payment for each interval and the other party pays the total dividends received as pay-out by a selected underlying asset.'.Langue.en)
+€fibo_der_sbd_eqs[EquityCorrelationSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_swp[CorrelationSwap], €fibo_der_sbd_eqs[EquitySwap]}
+-[-].€rdfs[label].('equity correlation swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/'~V
+-[-].€skos[definition].('correlation swap that allows one to hedge risks associated with the observed average correlation of a collection of underlying equity products'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The underlier for the leg can be any of (1) dividend stream for a single stock, (2) change in value for a single share, (3) change in value for a basket of shares, (4) change in value for an index, (5) value of a dividend stream for a basket of shares, or (6) comparison of the change in value of a given share or basket or index against something else - for example, a single share against an index, which is the thing you are cross-correlating with the volatility of the share.'~X.Langue.en)
+€fibo_der_sbd_eqs[EquityPriceReturnSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_swp[ReturnSwap], €fibo_der_sbd_eqs[EquitySwap]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_swp[hasReturnLeg],
+	€owl[someValuesFrom].€fibo_der_sbd_eqs[EquityReturnLeg]
+	})
+€fibo_der_sbd_eqs[EquityPriceReturnSwap].€rdfs[label].('equity price return swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/'~V
+-[-].€skos[definition].('return swap whose return leg underlier is based on equities'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fifth edition, 2021-06-15'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('A price return equity swap is similar to a total return swap, except that dividends are not passed through to the buyer).'.Langue.en)
+€fibo_der_sbd_eqs[EquityReturnLeg].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_swp[ReturnLeg]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].(^;{
+			€rdf[type].€owl[Class],
+			€owl[unionOf].{€fibo_ind_mkt_bas[BasketOfEquities], €fibo_fbc_fi_fi[EquityInstrument], €fibo_ind_mkt_bas[EquityIndex]}
+			})
+		})
+	})
+€fibo_der_sbd_eqs[EquityReturnLeg].€rdfs[label].('equity return leg'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/'~V
+-[-].€skos[definition].('return leg whose income is based on equities'.Langue.en)
+€fibo_der_sbd_eqs[EquitySwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_swp[Swap], €fibo_der_sbd_sbd[EquityDerivative]}
+-[-].€rdfs[label].('equity swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/'~V
+-[-].€skos[definition].('swap whose payments are linked to the change in value of underlying equities (e.g. shares, basket of equities or index) or their cashflow(s)'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fifth edition, 2021-06-15'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Equity swaps can be physically or cash settled.'.Langue.en)
+€fibo_der_sbd_eqs[EquityTotalReturnSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_swp[TotalReturnSwap], €fibo_der_sbd_eqs[EquitySwap]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_swp[hasReturnLeg],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[intersectionOf].{€fibo_der_sbd_eqs[EquityReturnLeg], €fibo_der_drc_swp[TotalReturnLeg]}
+		})
+	})
+€fibo_der_sbd_eqs[EquityTotalReturnSwap].€rdfs[label].('equity total return swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/'~V
+-[-].€skos[definition].('total return swap whose return leg underlier is based on equities'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fifth edition, 2021-06-15'.Langue.en)
+€fibo_der_sbd_eqs[EquityVarianceSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_swp[DispersionSwap], €fibo_der_sbd_eqs[EquitySwap]}
+-[-].€rdfs[label].('equity variance swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/'~V
+-[-].€skos[definition].('dispersion swap in which the parties agree to exchange payments based on the difference between (i) the realized variance of the price changes of a specified equity underlier over a stated observation period and (ii) a fixed amount of variance that is agreed when the contract is executed'~X.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fifth edition, 2021-06-15'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("An equity variance swap is a forward swap that uses the variance (being the volatility squared) of an underlying's price movement over a period as the basis for the payoff calculation.".Langue.en)
+€fibo_der_sbd_eqs[EquityVolatilitySwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_swp[DispersionSwap], €fibo_der_sbd_eqs[EquitySwap]}
+-[-].€rdfs[label].('equity volatility swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/'~V
+-[-].€skos[definition].('dispersion swap that is a forward contract on the variability of movements in the price of its underlying equities'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fifth edition, 2021-06-15'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("An equity volatility swap is a measure of the amount by which an asset's price is expected to fluctuate over a given period of time; it is normally measured by the annual standard deviation of daily price changes.".Langue.en)
+€fibo_der_sbd_eqs[QualifyingDividendPeriod].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_dt[ExplicitDatePeriod]
+-[-].€rdfs[label].('qualifying dividend period'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/'~V
+-[-].€skos[definition].('date period over which the sum of all qualifying dividends paid by the relevant issuers as identified in the swap terms is calculated'.Langue.en)
+€fibo_der_sbd_eqs[SpecialDividendLegTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_bsc[CashflowTerms]
+-[-].€rdfs[label].('special dividend leg terms'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/'~V
+-[-].€skos[definition].('terms that are invoked if special dividend and memorial dividends are applicable'.Langue.en)

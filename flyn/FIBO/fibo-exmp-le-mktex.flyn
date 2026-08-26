@@ -1,0 +1,435 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/
+
+$fibo_exmp_le_mktex[€_Lie]=Site.Ontology.'fibo-exmp-le-mktex'~T
+$fibo_exmp_le_mktex[€_Lie]='fibo-exmp-le-mktex'~T.Individual.{CBOEGlobalMarketsBusinessEntityIdentifier, CBOEGlobalMarketsDateEstablished, CBOEGlobalMarketsHeadquartersAddress, 'CBOEGlobalMarketsInc-US-DE'~T, ChicagoBoardOptionsExchange, ChicagoBoardOptionsExchangeAsServiceProvider, ChicagoBoardOptionsExchangeDateEstablished, IntercontinentalExchangeHoldings, NYSEAmericanOptions, NYSEAmericanOptionsAsServiceProvider, NYSEAmericanOptionsBusinessEntityIdentifier, NYSEAmericanOptionsDateEstablished, 'NYSEAmericanOptionsLLC-US-DE'~T, NYSEArca, NYSEArcaAsServiceProvider, NYSEArcaBusinessEntityIdentifier, NYSEArcaDateEstablished, NYSEArcaHoldings, NYSEArcaHoldingsBusinessEntityIdentifier, 'NYSEArcaHoldingsInc-US-DE'~T, NYSEArcaHoldingsIncDateEstablished, 'NYSEArcaInc-US-DE'~T, NYSEArcaIncDateEstablished, NYSEArcaIncHeadquartersAddress, NYSEDark, NYSEGroup, NYSEGroupBusinessEntityIdentifier, NYSEGroupDateEstablished, 'NYSEGroupInc-US-DE'~T, NYSEHoldings, NYSEHoldingsBusinessEntityIdentifier, NYSEHoldingsDateEstablished, 'NYSEHoldingsLLC-US-DE'~T, NewYorkStockExchange, NewYorkStockExchangeAsServiceProvider, NewYorkStockExchangeDateEstablished, NewYorkStockExchangeHeadquartersAddress, 'NewYorkStockExchangeLLC-US-NY'~T, NewYorkStockExchangeLLCBusinessEntityIdentifier, NewYorkStockExchangeLLCDateEstablished, 'UnitedAgentGroup-Delaware'~T, 'UnitedAgentGroup-NewYork'~T, 'UnitedAgentGroupInc-US-DE'~T, 'UnitedAgentGroupInc-US-DE-BusinessEntityIdentifier'~T, 'UnitedAgentGroupInc-US-DE-HeadquartersAddress'~T, 'UnitedAgentGroupInc-US-NY'~T, 'UnitedAgentGroupInc-US-NY-BusinessEntityIdentifier'~T, 'UnitedAgentGroupInc-US-NY-HeadquartersAddress'~T}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-be-le-cb'~T.$type~T.$nom~T, $fibo_be_le_cb[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-ra'~T.$type~T.$nom~T, $cmns_ra[€nom]=€id}
+{$id='fibo-fbc-fct-usjrga'~T.$type~T.$nom~T, $fibo_fbc_fct_usjrga[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-fnd-plc-adr'~T.$type~T.$nom~T, $fibo_fnd_plc_adr[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='fibo-fbc-fct-bci'~T.$type~T.$nom~T, $fibo_fbc_fct_bci[€nom]=€id}
+{$id='lcc-3166-2-us'~T.$type~T.$nom~T, $lcc_3166_2_us[€nom]=€id}
+{$id='fibo-be-le-fbo'~T.$type~T.$nom~T, $fibo_be_le_fbo[€nom]=€id}
+{$id='fibo-fbc-fct-fse'~T.$type~T.$nom~T, $fibo_fbc_fct_fse[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-fbc-fct-mkt'~T.$type~T.$nom~T, $fibo_fbc_fct_mkt[€nom]=€id}
+{$id='fibo-fbc-fct-mkti'~T.$type~T.$nom~T, $fibo_fbc_fct_mkti[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-be-oac-cpty'~T.$type~T.$nom~T, $fibo_be_oac_cpty[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-fbc-fct-cra'~T.$type~T.$nom~T, $fibo_fbc_fct_cra[€nom]=€id}
+{$id='fibo-fbc-fct-breg'~T.$type~T.$nom~T, $fibo_fbc_fct_breg[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-be-plc-plc'~T.$type~T.$nom~T, $fibo_be_plc_plc[€nom]=€id}
+{$id='fibo-be-oac-cctl'~T.$type~T.$nom~T, $fibo_be_oac_cctl[€nom]=€id}
+{$id='fibo-be-ge-usj'~T.$type~T.$nom~T, $fibo_be_ge_usj[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-exmp-le-mktex'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'US Markets and Exchanges Individuals'
+-.€dcterms[abstract].'This ontology includes extended individuals (examples that are more complete) for a sampling of markets operating in the US corresponding to the ISO 10383 Codes for exchanges and market identification (MIC).'
+-.€dcterms[license]."Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2018-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/CorporateBodies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/FormalBusinessOrganizations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/ControlParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/CorporateControl/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/BusinessCentersIndividuals/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/BusinessRegistries/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/FinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/Markets/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/MarketsIndividuals/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/Addresses/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V, 'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USMarketsAndExchangesIndividuals.rdf version of the ontology was modified to address revised service provider links in the markets individuals ontology (FBC-335).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USMarketsAndExchangesIndividuals.rdf version of the ontology was modified to improve clarity, reflect migration of the original US Financial Services Entities Individuals to Commercial Registration Authorities, and for better alignment with the GLEIF LEI repository for broader FIBO usage (FND-407).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USMarketsAndExchangesIndividuals.rdf version of the ontology was modified to merge details from the old corporations ontology into corporate bodies for consistency and useability (BE-259).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USMarketsAndExchangesIndividuals.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USMarketsAndExchangesIndividuals.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USMarketsAndExchangesIndividuals.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USMarketsAndExchangesIndividuals.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USMarketsAndExchangesIndividuals.rdf version of this ontology was revised to replace references to the legacy LCC UnitedStates country representation with UnitedStatesOfAmerica.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USMarketsAndExchangesIndividuals.rdf version of this ontology was revised to replace uses of hasTag in Relations with hasTag from LCC, as the more complex union of datatypes in the Relations concept is not needed here.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USMarketsAndExchangesIndividuals.rdf version of this ontology was revised to restructure the various markets individuals per the changes to the markets ontology and replace references to revised individuals in the markets individuals ontology where appropriate.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USMarketsAndExchangesIndividuals/ version of this ontology was modified to eliminate duplication of concepts in LCC, to simplify addresses, and to merge countries with locations in FND.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USMarketsAndExchangesIndividuals/ version of this ontology was modified to support revisions of the MIC codes as of 11 January 2019, including the new URI strategy, and to move the registry definitions to a new international financial organizations ontology.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FunctionalEntities/NorthAmericanEntities/USMarketsAndExchangesIndividuals.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2018-2025 Object Management Group, Inc.', 'Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.'}
+€fibo_exmp_le_mktex[CBOEGlobalMarketsBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'CBOE Global Markets, Inc. business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'Delaware Division of Corporations business entity identifier for CBOE Global Markets, Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'4205301'
+-[-].€cmns_id[identifies].€fibo_exmp_le_mktex['CBOEGlobalMarketsInc-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+€fibo_exmp_le_mktex[CBOEGlobalMarketsDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'CBOE Global Markets date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'date that CBOE Global Markets, Inc. was established per their registration with the Delaware Division of Corporations'
+-[-].€cmns_dt[hasDateValue].'2006-08-15'~D
+€fibo_exmp_le_mktex[CBOEGlobalMarketsHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'CBOE Global Markets headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'the headquarters address for CBOE Global Markets, Inc.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'400 South LaSalle Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'60605'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Chicago]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Illinois]
+€fibo_exmp_le_mktex['CBOEGlobalMarketsInc-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[StockCorporation]}
+-[-].€rdfs[label].'CBOE Global Markets, Inc. US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€rdfs[seeAlso].'http://www.bloomberg.com/'~V
+-[-].€skos[definition].'the CBOE Global Markets, Inc. legal entity that is a Delaware corporation'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_mktex[CBOEGlobalMarketsHeadquartersAddress]
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_exmp_le_mktex[CBOEGlobalMarketsDateEstablished]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationTrustCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'CBOE Global Markets, Inc.'
+€fibo_exmp_le_mktex[ChicagoBoardOptionsExchange].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[OperatingLevelMarket]}
+-[-].€owl[sameAs].€fibo_fbc_fct_mkti['Facility-XCBO'~T]
+-[-].€rdfs[label].'Chicago Board Options Exchange'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition]."Chicago Board Options Exchange operating-level market founded in 1973 that is the world's largest options market with contracts focusing on individual equities, indexes, and interest rates"
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_exmp_le_mktex[ChicagoBoardOptionsExchangeDateEstablished]
+-[-].€fibo_fbc_fct_mkt[hasFacilityAcronym].'CBOE'
+-[-].€fibo_fbc_fct_mkt[operatesInCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€fibo_fbc_fct_mkt[operatesInMunicipality].€fibo_fbc_fct_bci[Chicago]
+-[-].€fibo_fnd_rel_rel[hasFormalName].'Chicago Board Options Exchange'
+-[-].€cmns_org[hasWebsite].'https://www.cboe.com/'~V
+-[-].€cmns_org[isManagedBy].€fibo_exmp_le_mktex[ChicagoBoardOptionsExchangeAsServiceProvider]
+€fibo_exmp_le_mktex[ChicagoBoardOptionsExchangeAsServiceProvider].€rdf[type].{€owl[NamedIndividual], €fibo_be_oac_cpty[DeJureControllingInterestParty], €fibo_be_oac_cpty[EntityControllingParty], €fibo_fbc_fct_fse[HoldingCompany], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€owl[sameAs].€fibo_fbc_fct_mkti['ServiceProvider-L-529900RLNSGA90UPEH54'~T]
+-[-].€rdfs[label].'Chicago Board Options Exchange as service provider'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition]."Chicago Board Options Exchange (CBOE) in its role as a financial service provider and holding company, which is one of the world's largest exchange holding companies, offering cutting-edge trading and investment solutions to investors around the world. CBOE offers trading across a diverse range of products in multiple asset classes and geographies, including options, futures, U.S. and European equities, exchange-traded products (ETPs), global foreign exchange (FX), and multi-asset volatility products. Our trading venues include the largest options exchange in the U.S. and the largest stock exchange by value traded in Europe. In addition, the company is the second-largest stock exchange operator in the U.S. and a leading market globally for ETP trading."~X
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_mktex['CBOEGlobalMarketsInc-US-DE'~T]
+€fibo_exmp_le_mktex[ChicagoBoardOptionsExchangeDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Chicago Board Options Exchange date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'date that the Chicago Board Options Exchange was established'
+-[-].€cmns_dt[hasDateValue].'1973-04-26'~D
+€fibo_exmp_le_mktex[IntercontinentalExchangeHoldings].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[HoldingCompany], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€rdfs[label].'Intercontinental Exchange Holdings'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€rdfs[seeAlso].'http://www.theice.com/'~V
+-[-].€skos[definition].'Intercontinental Exchange holding company and financial service provider that owns exchanges for financial and commodity markets, and operates 23 regulated exchanges and marketplaces'
+-[-].€cmns_av[abbreviation].'ICE'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_cra['IntercontinentalExchangeInc-US-DE'~T]
+€fibo_exmp_le_mktex[NYSEAmericanOptions].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketSegmentLevelMarket]}
+-[-].€owl[sameAs].€fibo_fbc_fct_mkti['Facility-AMXO'~T]
+-[-].€rdfs[label].'NYSE American Options'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'NYSE (New York Stock Exchange) American Options segment-level market that is an options trading platform under the name AMEX options exchange which facilitates trading of the options on domestic stocks; American depository receipts; broad-based, industry sector, and international indexes; exchange traded funds; HOLDRS; LEAPS; and equity and index FLEX options'~X
+-[-].€fibo_fbc_fct_breg[hasPriorLegalName].{'American Stock Exchange', 'NYSE Amex Options'}
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_exmp_le_mktex[NYSEAmericanOptionsDateEstablished]
+-[-].€fibo_fbc_fct_mkt[hasFacilityAcronym].'NYSE'
+-[-].€fibo_fbc_fct_mkt[operatesInCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€fibo_fbc_fct_mkt[operatesInMunicipality].€fibo_fbc_fct_bci[New_York]
+-[-].€fibo_fnd_rel_rel[hasFormalName].'NYSE American Options'
+-[-].€cmns_col[isPartOf].€fibo_exmp_le_mktex[NewYorkStockExchange]
+-[-].€cmns_org[hasWebsite].'https://www.nyse.com/markets/american-options'~V
+-[-].€cmns_org[isManagedBy].€fibo_exmp_le_mktex[NYSEAmericanOptionsAsServiceProvider]
+€fibo_exmp_le_mktex[NYSEAmericanOptionsAsServiceProvider].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€owl[sameAs].€fibo_fbc_fct_mkti['ServiceProvider-L-5493000F4ZO33MV32P92'~T]
+-[-].€rdfs[label].'NYSE American Options as service provider'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'NYSE (New York Stock Exchange) American Options functional entity that operates an options trading platform under the name AMEX options exchange, facilitating trading of options on domestic stocks; American depository receipts; broad-based, industry sector, and international indexes; exchange traded funds; HOLDRS; LEAPS; and equity and index FLEX options'~X
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_mktex['NYSEAmericanOptionsLLC-US-DE'~T]
+€fibo_exmp_le_mktex[NYSEAmericanOptionsBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'NYSE American Options, LLC business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'the Delaware Division of Corporations business entity identifier for NYSE American Options LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'4982468'
+-[-].€cmns_id[identifies].€fibo_exmp_le_mktex['NYSEAmericanOptionsLLC-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+€fibo_exmp_le_mktex[NYSEAmericanOptionsDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'NYSE American Options LLC date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'date that NYSE American Options LLC was established'
+-[-].€cmns_dt[hasDateValue].'2011-05-13'~D
+€fibo_exmp_le_mktex['NYSEAmericanOptionsLLC-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_plc_plc[PrivateCompanyWithLimitedLiability]}
+-[-].€rdfs[label].'NYSE American Options LLC US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'the NYSE American Options LLC legal entity that is a Delaware limited liability company'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_mktex[NewYorkStockExchangeHeadquartersAddress]
+-[-].€fibo_be_oac_cctl[hasDomesticUltimateParent].€fibo_fbc_fct_cra[IntercontinentalExchange]
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_exmp_le_mktex[NYSEAmericanOptionsDateEstablished]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_exmp_le_mktex['UnitedAgentGroup-Delaware'~T]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'NYSE American Options LLC'
+€fibo_exmp_le_mktex[NYSEArca].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[MarketSegmentLevelMarket]}
+-[-].€owl[sameAs].€fibo_fbc_fct_mkti['Facility-ARCX'~T]
+-[-].€rdfs[label].'NYSE Arca'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'NYSE Arca functional entity that is an electronic stock market, supporting trading of equity securities and options products listed in the United States, including trading exchange-traded funds (ETFs) and exchange-listed securities'
+-[-].€fibo_fbc_fct_breg[hasPriorLegalName].'The Archipelago Exchange'
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_exmp_le_mktex[NYSEArcaDateEstablished]
+-[-].€fibo_fbc_fct_mkt[hasFacilityAcronym].'NYSE'
+-[-].€fibo_fbc_fct_mkt[operatesInCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€fibo_fbc_fct_mkt[operatesInMunicipality].€fibo_fbc_fct_bci[Chicago]
+-[-].€fibo_fnd_rel_rel[hasFormalName].'NYSE Arca'
+-[-].€cmns_col[isPartOf].€fibo_exmp_le_mktex[NewYorkStockExchange]
+-[-].€cmns_org[hasWebsite].'https://www.nyse.com/'~V
+-[-].€cmns_org[isManagedBy].€fibo_exmp_le_mktex[NYSEArcaAsServiceProvider]
+€fibo_exmp_le_mktex[NYSEArcaAsServiceProvider].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€owl[sameAs].€fibo_fbc_fct_mkti['ServiceProvider-L-5493000F4ZO33MV32P92'~T]
+-[-].€rdfs[label].'NYSE Arca as service provider'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'NYSE (New York Stock Exchange) Arca functional entity that operates an electronic stock market, supporting trading of equity securities and options products listed in the United States, including trading exchange-traded funds (ETFs) and exchange-listed securities'~X
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_mktex['NYSEArcaInc-US-DE'~T]
+€fibo_exmp_le_mktex[NYSEArcaBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'NYSE Arca, Inc. business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'the Delaware Division of Corporations business entity identifier for NYSE Arca, Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'787634'
+-[-].€cmns_id[identifies].€fibo_exmp_le_mktex['NYSEArcaInc-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+€fibo_exmp_le_mktex[NYSEArcaDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'NYSE Arca date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'the date that NYSE Arca was established'
+-[-].€cmns_dt[hasDateValue].'1882'
+€fibo_exmp_le_mktex[NYSEArcaHoldings].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[HoldingCompany], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€rdfs[label].'NYSE Arca Holdings'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'NYSE Group holding company and financial service provider that operates three listings exchanges, NYSE, NYSE American and NYSE Arca, each of which has a unique market model designed for corporate and ETF issuers, as well as NYSE National, which is a trading venue but not a listings market'~X
+-[-].€cmns_org[hasWebsite].'https://www.nyse.com/'~V
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_mktex['NYSEArcaHoldingsInc-US-DE'~T]
+€fibo_exmp_le_mktex[NYSEArcaHoldingsBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'NYSE Arca Holdings, Inc. business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'the Delaware Division of Corporations business entity identifier for NYSE Arca Holdings, Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'3703898'
+-[-].€cmns_id[identifies].€fibo_exmp_le_mktex['NYSEArcaHoldingsInc-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+€fibo_exmp_le_mktex['NYSEArcaHoldingsInc-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[StockCorporation]}
+-[-].€rdfs[label].'NYSE Arca Holdings, Inc. US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'NYSE Arca Holdings, Inc. legal entity that is a Delaware corporation'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_mktex[NYSEArcaIncHeadquartersAddress]
+-[-].€fibo_be_oac_cpty[hasMajorityControllingParty].€fibo_exmp_le_mktex[NYSEGroup]
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_exmp_le_mktex[NYSEArcaHoldingsIncDateEstablished]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationTrustCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'NYSE Arca Holdings, Inc.'
+€fibo_exmp_le_mktex[NYSEArcaHoldingsIncDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'NYSE Arca Holdings, Inc. date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'date that NYSE Arca Holdings, Inc. was established as a Delaware corporation'
+-[-].€cmns_dt[hasDateValue].'2003-09-15'~D
+€fibo_exmp_le_mktex['NYSEArcaInc-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[StockCorporation]}
+-[-].€rdfs[label].'NYSE Arca, Inc. US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'the NYSE Arca, Inc. legal entity that is a Delaware corporation'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_mktex[NYSEArcaIncHeadquartersAddress]
+-[-].€fibo_be_oac_cpty[hasMajorityControllingParty].€fibo_exmp_le_mktex[NYSEArcaHoldings]
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_exmp_le_mktex[NYSEArcaIncDateEstablished]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_exmp_le_mktex['UnitedAgentGroup-Delaware'~T]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'NYSE Arca, Inc.'
+€fibo_exmp_le_mktex[NYSEArcaIncDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'NYSE Arca, Inc. date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'date that NYSE Arca, Inc. was established as a Delaware corporation'
+-[-].€cmns_dt[hasDateValue].'1972-12-21'~D
+€fibo_exmp_le_mktex[NYSEArcaIncHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'NYSE Arca, Inc. headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'the headquarters address for NYSE Arca, Inc.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'100 South Wacker Drive'
+-[-].€fibo_fnd_plc_adr[hasAddressLine2].'Suite 1800'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'60606'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Chicago]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Illinois]
+€fibo_exmp_le_mktex[NYSEDark].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[DarkPool], €fibo_fbc_fct_mkt[MarketSegmentLevelMarket]}
+-[-].€owl[sameAs].€fibo_fbc_fct_mkti['Facility-NYSD'~T]
+-[-].€rdfs[label].'NYSE Dark'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'NYSE Dark segment-level market that is a segment of the NYSE involved in trading of dark pools'
+-[-].€fibo_fbc_fct_mkt[hasFacilityAcronym].'NYSEDARK'
+-[-].€fibo_fbc_fct_mkt[operatesInCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€fibo_fbc_fct_mkt[operatesInMunicipality].€fibo_fbc_fct_bci[New_York]
+-[-].€fibo_fnd_rel_rel[hasFormalName].'NYSE Dark'
+-[-].€cmns_col[isPartOf].€fibo_exmp_le_mktex[NewYorkStockExchange]
+-[-].€cmns_org[hasWebsite].'https://www.nyse.com/'~V
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_cra[IntercontinentalExchange]
+€fibo_exmp_le_mktex[NYSEGroup].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[HoldingCompany], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€rdfs[label].'NYSE Group'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'NYSE Group functional entity that operates three listings exchanges, NYSE, NYSE American and NYSE Arca, each of which has a unique market model designed for corporate and ETF issuers, as well as NYSE National, which is a trading venue but not a listings market'~X
+-[-].€cmns_org[hasWebsite].'https://www.nyse.com/'~V
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_mktex['NYSEGroupInc-US-DE'~T]
+€fibo_exmp_le_mktex[NYSEGroupBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'NYSE Group, Inc. business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'the Delaware Division of Corporations business entity identifier for NYSE Group, Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'4160866'
+-[-].€cmns_id[identifies].€fibo_exmp_le_mktex['NYSEGroupInc-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+€fibo_exmp_le_mktex[NYSEGroupDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'NYSE Group, Inc. date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'the date that NYSE Group, Inc. was established'
+-[-].€cmns_dt[hasDateValue].'2006-05-19'~D
+€fibo_exmp_le_mktex['NYSEGroupInc-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[StockCorporation]}
+-[-].€rdfs[label].'NYSE Group, Inc. US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'NYSE Group, Inc. legal entity that is a Delaware corporation'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_mktex[NewYorkStockExchangeHeadquartersAddress]
+-[-].€fibo_be_oac_cpty[hasMajorityControllingParty].€fibo_exmp_le_mktex[NYSEHoldings]
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_exmp_le_mktex[NYSEGroupDateEstablished]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_exmp_le_mktex['UnitedAgentGroup-Delaware'~T]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'NYSE Group, Inc.'
+€fibo_exmp_le_mktex[NYSEHoldings].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[HoldingCompany], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€rdfs[label].'NYSE Holdings'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'NYSE Holdings functional entity that through its subsidiaries, operates stock exchanges, including the New York Stock Exchange (NYSE), NYSE Arca, Inc., and NYSE MKT LLC in the United States; and European based exchanges comprising Euronext N.V. - the London, Paris, Amsterdam, Brussels, and Lisbon stock exchanges, as well as the NYSE Liffe derivatives markets in London, Paris, Amsterdam, Brussels, and Lisbon'~X
+-[-].€cmns_org[hasWebsite].'https://www.nyse.com/'~V
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_mktex['NYSEHoldingsLLC-US-DE'~T]
+€fibo_exmp_le_mktex[NYSEHoldingsBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'NYSE Holdings LLC business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'Delaware Division of Corporations business entity identifier for NYSE Holdings LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'5257784'
+-[-].€cmns_id[identifies].€fibo_exmp_le_mktex['NYSEHoldingsLLC-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+€fibo_exmp_le_mktex[NYSEHoldingsDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[Date]}
+-[-].€rdfs[label].'NYSE Holdings LLC date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'the date that NYSE Holdings LLC was established as a Delaware limited liability company'
+-[-].€cmns_dt[hasDateValue].'2012-12-12'~D
+€fibo_exmp_le_mktex['NYSEHoldingsLLC-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_plc_plc[PrivateCompanyWithLimitedLiability]}
+-[-].€rdfs[label].'NYSE Holdings LLC US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'the NYSE Holdings LLC legal entity that is a Delaware limited liability company'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_mktex[NewYorkStockExchangeHeadquartersAddress]
+-[-].€fibo_be_oac_cctl[hasDomesticUltimateParent].€fibo_fbc_fct_cra[IntercontinentalExchange]
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_exmp_le_mktex[NYSEHoldingsDateEstablished]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_exmp_le_mktex['UnitedAgentGroup-Delaware'~T]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'NYSE Group, Inc.'
+€fibo_exmp_le_mktex[NewYorkStockExchange].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_mkt[OperatingLevelMarket]}
+-[-].€owl[sameAs].€fibo_fbc_fct_mkti['Facility-XNYS'~T]
+-[-].€rdfs[label].'New York Stock Exchange'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'New York Stock Exchange operating-level market founded in 1792 that is a market place for trading of common stock and other securities'
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_exmp_le_mktex[NewYorkStockExchangeDateEstablished]
+-[-].€fibo_fbc_fct_mkt[hasFacilityAcronym].'NYSE'
+-[-].€fibo_fbc_fct_mkt[operatesInCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€fibo_fbc_fct_mkt[operatesInMunicipality].€fibo_fbc_fct_bci[New_York]
+-[-].€fibo_fnd_rel_rel[hasFormalName].'New York Stock Exchange'
+-[-].€cmns_av[explanatoryNote].'The New York Stock Exchange is a leading global cash equity exchange. It is the leading equity exchange for initial public offerings, or IPOs, globally, and enables companies seeking to raise capital to become publicly listed through the IPO process upon meeting exchange listing standards. In addition to common stocks, preferred stocks and warrants, the NYSE lists structured products, such as capital securities and mandatory convertible securities. In addition, NYSE operates NYSE Bonds, an electronic trading platform with transparent pricing for debt securities, including corporate bonds.'~X
+-[-].€cmns_org[hasWebsite].'https://www.nyse.com/'~V
+-[-].€cmns_org[isManagedBy].€fibo_exmp_le_mktex[NewYorkStockExchangeAsServiceProvider]
+€fibo_exmp_le_mktex[NewYorkStockExchangeAsServiceProvider].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€owl[sameAs].€fibo_fbc_fct_mkti['ServiceProvider-L-5493000F4ZO33MV32P92'~T]
+-[-].€rdfs[label].'New York Stock Exchange as service provider'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'New York Stock Exchange (NYSE) functional entity that manages the NYSE operating-level market'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_mktex['NewYorkStockExchangeLLC-US-NY'~T]
+€fibo_exmp_le_mktex[NewYorkStockExchangeDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'New York Stock Exchange date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'date that the New York Stock Exchange was founded'
+-[-].€cmns_dt[hasDateValue].'1792-05-17'~D
+€fibo_exmp_le_mktex[NewYorkStockExchangeHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'New York Stock Exchange headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'headquarters address for the New York Stock Exchange'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'11 Wall Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'10005'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[New_York]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NewYork]
+€fibo_exmp_le_mktex['NewYorkStockExchangeLLC-US-NY'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_plc_plc[PrivateCompanyWithLimitedLiability]}
+-[-].€rdfs[label].'New York Stock Exchange LLC US-NY'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'New York Stock Exchange LLC legal entity that is a New York domestic limited liability company, which is the successor organization to New York Stock Exchange, Inc.'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_mktex[NewYorkStockExchangeHeadquartersAddress]
+-[-].€fibo_be_oac_cpty[hasMajorityControllingParty].€fibo_exmp_le_mktex[NYSEGroup]
+-[-].€fibo_fbc_fct_breg[hasPriorLegalName].'New York Stock Exchange Inc.'
+-[-].€fibo_fbc_fct_fse[hasDateEstablished].€fibo_exmp_le_mktex[NewYorkStockExchangeLLCDateEstablished]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_exmp_le_mktex['UnitedAgentGroup-NewYork'~T]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'New York Stock Exchange LLC'
+€fibo_exmp_le_mktex[NewYorkStockExchangeLLCBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'New York Stock Exchange LLC business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'the New York Department of State Division of Corporations business entity identifier for New York Stock Exchange LLC'
+-[-].€fibo_fnd_rel_rel[hasTag].'3230916'
+-[-].€cmns_id[identifies].€fibo_exmp_le_mktex['NewYorkStockExchangeLLC-US-NY'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NewYorkBusinessEntitiesRegistry]
+€fibo_exmp_le_mktex[NewYorkStockExchangeLLCDateEstablished].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'New York Stock Exchange LLC date established'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'date that the New York Stock Exchange LLC was established as a New York limited liability company'
+-[-].€cmns_dt[hasDateValue].'2005-07-14'~D
+€fibo_exmp_le_mktex['UnitedAgentGroup-Delaware'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[AgentForServiceOfProcess], €fibo_fbc_pas_fpas[ThirdPartyAgent]}
+-[-].€rdfs[label].'United Agent Group - Delaware'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'registration and legal agency role of the Delaware-based, United Agent Group subsidiary of Corporate Creations Network, Inc., which has operating units throughout the US'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_mktex['UnitedAgentGroupInc-US-DE'~T]
+€fibo_exmp_le_mktex['UnitedAgentGroup-NewYork'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[AgentForServiceOfProcess], €fibo_fbc_pas_fpas[ThirdPartyAgent]}
+-[-].€rdfs[label].'United Agent Group - New York'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'registration and legal agency role of the New York-based, United Agent Group subsidiary of Corporate Creations Network, Inc., which has operating units throughout the US'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_mktex['UnitedAgentGroupInc-US-NY'~T]
+€fibo_exmp_le_mktex['UnitedAgentGroupInc-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'United Agent Group Inc. US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'United Agent Group Inc. legal entity, registered in Delaware, that provides registered agent and incorporation services'
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_mktex['UnitedAgentGroupInc-US-DE-HeadquartersAddress'~T]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'United Agent Group Inc.'
+€fibo_exmp_le_mktex['UnitedAgentGroupInc-US-DE-BusinessEntityIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'United Agent Group Inc. US-DE business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'Delaware Department of Corporations business entity identifier for the United Agent Group Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'5991300'
+-[-].€cmns_id[identifies].€fibo_exmp_le_mktex['UnitedAgentGroupInc-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+€fibo_exmp_le_mktex['UnitedAgentGroupInc-US-DE-HeadquartersAddress'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'United Agent Group Inc. US-DE headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'headquarters address for the United Agent Group Inc. US-DE'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'3411 Silverside Road'
+-[-].€fibo_fnd_plc_adr[hasAddressLine2].'Tatnall Building STE 104'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'19810'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Wilmington]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Delaware]
+€fibo_exmp_le_mktex['UnitedAgentGroupInc-US-NY'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'United Agent Group Inc. US-NY'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'United Agent Group Inc. legal entity, registered in New York, that provides registered agent and incorporation services'
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfNewYorkJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_exmp_le_mktex['UnitedAgentGroupInc-US-NY-HeadquartersAddress'~T]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'United Agent Group Inc.'
+€fibo_exmp_le_mktex['UnitedAgentGroupInc-US-NY-BusinessEntityIdentifier'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'United Agent Group Inc. US-NY business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'New York Department of State Division of Corporations business entity identifier for the United Agent Group Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'4914572'
+-[-].€cmns_id[identifies].€fibo_exmp_le_mktex['UnitedAgentGroupInc-US-NY'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NewYorkBusinessEntitiesRegistry]
+€fibo_exmp_le_mktex['UnitedAgentGroupInc-US-NY-HeadquartersAddress'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'United Agent Group Inc. US-NY headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/'~V
+-[-].€skos[definition].'headquarters address for the United Agent Group Inc. US-NY'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'15 North Mill Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'10960'
+-[-].€cmns_loc[hasCityName].'Nyack'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NewYork]

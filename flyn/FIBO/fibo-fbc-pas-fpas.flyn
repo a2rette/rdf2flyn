@@ -1,0 +1,1167 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/
+
+$fibo_fbc_pas_fpas[€_Lie]=Site.Ontology.'fibo-fbc-pas-fpas'~T
+$fibo_fbc_pas_fpas[€_Lie]='fibo-fbc-pas-fpas'~T.Class.{AgencyAgreement, AgentForServiceOfProcess, Basket, BasketConstituent, Broker, BrokerDealer, Catalog, ContractLifecycle, ContractLifecycleEvent, ContractLifecycleEventOccurrence, ContractLifecycleOccurrence, ContractLifecycleStage, ContractLifecycleStageOccurrence, Dealer, Exposure, ExposureBearer, ExposureSituation, FinancialExposure, FinancialIntermediationService, FinancialProduct, FinancialProductCatalog, FinancialService, FinancialServiceProvider, Holding, LegalAgent, LicensedAgent, Offeree, Offering, Offeror, Position, ProductLifecycle, ProductLifecycleEvent, ProductLifecycleEventOccurrence, ProductLifecycleOccurrence, ProductLifecycleStage, ProductLifecycleStageOccurrence, RegisteredAgent, RegulatedCommodity, SettlementTerms, ThirdPartyAgent, Trade, TradeIdentifier, TradeLifecycle, TradeLifecycleEvent, TradeLifecycleEventOccurrence, TradeLifecycleOccurrence, TradeLifecycleStage, TradeLifecycleStageOccurrence, Trader, TradingStrategy, UniqueTransactionIdentifier, WeightedBasket, WeightedBasketConstituent}
+$fibo_fbc_pas_fpas[€_Lie]='fibo-fbc-pas-fpas'~T.Individual.{AmendedTrade, ClearedTrade, ClosedTrade, MaturedTrade, OpenTrade, TerminatedTrade}
+$fibo_fbc_pas_fpas[€_Lie]='fibo-fbc-pas-fpas'~T.Property.{exposesIn, facilitates, hasExposedParty, hasExposureTo, hasGeneratingEntity, hasGeneratingEntityIdentifier, hasLegalAgent, hasNominalNumberOfUnits, hasOffering, hasOfferingAmount, hasOfferingPrice, hasOfferingUnits, hasSelectingParty, hasSelectionCriteria, hasSettlementDate, hasTradeDate, isEmbodiedIn, isExposedPartyIn, isExposedTo, isExposureOf, isFacilitatedBy, isOfferingOf, relatesTo}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-be-fct-fct'~T.$type~T.$nom~T, $fibo_be_fct_fct[€nom]=€id}
+{$id='fibo-be-fct-pub'~T.$type~T.$nom~T, $fibo_be_fct_pub[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='fibo-fnd-pas-pas'~T.$type~T.$nom~T, $fibo_fnd_pas_pas[€nom]=€id}
+{$id='fibo-fnd-arr-lif'~T.$type~T.$nom~T, $fibo_fnd_arr_lif[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-fnd-oac-own'~T.$type~T.$nom~T, $fibo_fnd_oac_own[€nom]=€id}
+{$id='fibo-fnd-law-lcap'~T.$type~T.$nom~T, $fibo_fnd_law_lcap[€nom]=€id}
+{$id='cmns-bauth'~T.$type~T.$nom~T, $cmns_bauth[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='fibo-fnd-gao-obj'~T.$type~T.$nom~T, $fibo_fnd_gao_obj[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='fibo-fnd-utl-alx'~T.$type~T.$nom~T, $fibo_fnd_utl_alx[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='cmns-txt'~T.$type~T.$nom~T, $cmns_txt[€nom]=€id}
+{$id='fibo-fnd-dt-fd'~T.$type~T.$nom~T, $fibo_fnd_dt_fd[€nom]=€id}
+{$id='fibo-be-oac-opty'~T.$type~T.$nom~T, $fibo_be_oac_opty[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fbc-pas-fpas'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Financial Products and Services Ontology'
+-.€dcterms[abstract].'This ontology defines concepts that extend the Foundations (FND) Products and Services concepts specifically for the financial industry, including financial product, financial service, and financial service provider.'
+-.€dcterms[license]."Copyright (c) 2015-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2015-2025 Object Management Group, Inc.
+		
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/FunctionalEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/Publishers/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/LEIEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/OwnershipParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Lifecycles/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/GoalsAndObjectives/Objectives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Law/LegalCapacity/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Ownership/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/ProductsAndServices/ProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/Analytics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/BusinessAuthorizations/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/Commons/TextDatatype/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices.rdf version of the ontology was modified to add the concept of a contract lifecycle, as distinct from a product or trade lifecycle (FBC-317).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices.rdf version of the ontology was modified to eliminate a redundant restriction (GitHub-2028).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices.rdf version of the ontology was modified to eliminate certain constructs that are redundant and will never be materialized to reduce the number of nodes required for various contract-related constructs (FND-391).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices.rdf version of the ontology was modified to eliminate deprecations that are more than 6 months old and to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices.rdf version of the ontology was modified to leverage new constructs from the Commons 1.3 Business Authorizations ontology (FND-401).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices.rdf version of the ontology was modified to make the concept of a holding more generally applicable and available in the ownership ontology and refine the definition of position (SEC-219).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices.rdf version of the ontology was modified to reconcile shareholding with equity position (BE-254), and to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices.rdf version of the ontology was modified to replace hasConstituent with hasMember for better semantic consistency (FND-396).', "The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices.rdf version of this ontology was revised to augment the representation of institutions based on their definitions in the law, and to clarify and extend definitions related to non-bank financial institutions.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/ version of this ontology was modified as a part of organizational hierarchy simplification and to correct a logical inconsistency with respect to the representation of baskets.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/ version of this ontology was modified by the FIBO 2.0 RFC, including, but not limited to, the addition of lifecycle events, concepts related to trade settlement, and the definition of a unique transaction identifier (UTI).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/ version of this ontology was modified to add a property to describe the criteria for including something in a basket, if that criteria is known, and to point to a party that is responsible for determining that criteria.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/ version of this ontology was modified to add the notion of a weighted basket, whose consituents are weighted.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/ version of this ontology was modified to eliminate deprecated elements.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/ version of this ontology was modified to eliminate duplication with concepts in LCC and eliminated a redundant superclass on FinancialServiceProvider.', "The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/ version of this ontology was modified to eliminate references to external dictionary sites that no longer resolve, eliminate circular and ambiguous definitions, and revise definitions that referenced 'face value' improperly."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/ version of this ontology was modified to fix spelling errors.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/ version of this ontology was modified to reflect issue resolutions detailed in the FIBO FBC 1.0 FTF report.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/ version of this ontology was modified to rename ownership related properties for consistent alignment with the ownership situational pattern, add a definition for trading strategy, and loosen the constraint on offeree for offering to be optional.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/ version of this ontology was modified to replace hasDefinition with isDefinedIn to clarify intent.', "The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/ version of this ontology was modified to replace the property 'characterizes' with 'describes' with respect to restrictions on catalogs, and to correct the label on terminated trade."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/ version of this ontology was modified to revise the definition of a unique transaction identifier to align with ISO 23897 and to address text formatting issues.'~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2015-2025 Object Management Group, Inc.', 'Copyright (c) 2015-2026 EDM Association dba EDM Council, Inc.'}
+€fibo_fbc_pas_fpas[AgencyAgreement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[WrittenContract]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractParty],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[RegisteredAgent]
+	})
+€fibo_fbc_pas_fpas[AgencyAgreement].€rdfs[label].'agency agreement'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[seeAlso].'http://www.sos.state.tx.us/corp/registeredagents.shtml'~V
+-[-].€skos[definition].'agreement that designates a party as a registered agent to represent and act on behalf of another party in some, typically legal, financial, or medical capacity'
+€fibo_fbc_pas_fpas[AgentForServiceOfProcess].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[RegisteredAgent]
+-[-].€rdfs[label].'agent for service of process'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[seeAlso].{'http://www.law.cornell.edu/wex/agent_for_service_of_process'~V, 'http://www.sos.state.tx.us/corp/registeredagents.shtml'~V}
+-[-].€skos[definition]."registered agent (person or organization) designated by a business entity, such as a corporation, to receive legal correspondence on behalf of the business entity in the jurisdiction in which the agent's address is located"
+-[-].€cmns_av[explanatoryNote]."The person may be an officer of the corporation or a third party, such as the corporation's attorney, or a company providing such agency services."
+€fibo_fbc_pas_fpas[AmendedTrade].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[TradeLifecycleStage]}
+-[-].€rdfs[label].'amended trade'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'stage in the lifecycle of a trade indicating that a change or addition has been made to the terms of the trade, leaving the original terms largely intact'
+€fibo_fbc_pas_fpas[Basket].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[Collection]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_fpas[hasSelectingParty],
+	€owl[onClass].€cmns_pts[Party],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_pas_fpas[Basket].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_fpas[hasSelectionCriteria],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€xsd[string]
+	})
+€fibo_fbc_pas_fpas[Basket].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[BasketConstituent]
+	})
+€fibo_fbc_pas_fpas[Basket].€rdfs[label].'basket'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'collection of goods, services, or other things (e.g., financial contracts) that can be purchased and sold in some marketplace'
+-[-].€cmns_av[explanatoryNote].{'A basket may be associated with a specific market sector, and may be delineated for the purposes of statistical analysis, such as for calculating CPI. According to the US Bureau of Labor Statistics (BLS), with respect to the CPI, a market basket is a package of goods and services that consumers purchase for day-to-day living. The weight of each item is based on the amount of expenditure reported by a sample of households.'~X, 'From a securities perspective, a basket is a collection of products or securities that are designated to mimic the performance of a market. For investors, the market basket is the principal idea behind index funds, which are essentially a broad sample of stocks, bonds or other securities in the market; this provides investors with a benchmark against which to compare their investment returns.'~X}
+€fibo_fbc_pas_fpas[BasketConstituent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[Constituent]
+-[-].€rdfs[label].'basket constituent'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isConstituentOf],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[Basket]
+	})
+€fibo_fbc_pas_fpas[BasketConstituent].€skos[definition].'component of a basket'
+€fibo_fbc_pas_fpas[Broker].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractThirdParty]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_fbc_pas_fpas[LicensedAgent], €fibo_fbc_pas_fpas[ThirdPartyAgent]}
+	})
+€fibo_fbc_pas_fpas[Broker].€rdfs[label].'broker'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'any party that acts as an intermediary between a buyer and a seller, usually charging a commission'
+-[-].€cmns_av[adaptedFrom].'17 CFR 45.1, Definitions - see the definition of agent'
+-[-].€cmns_av[explanatoryNote].'A broker that specializes in stocks, bonds, commodities, or certain derivatives must be registered with the exchange in which the securities are traded.'
+€fibo_fbc_pas_fpas[BrokerDealer].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_fct_fct[FunctionalEntity]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_fbc_pas_fpas[Broker], €fibo_fbc_pas_fpas[Dealer]}
+	})
+€fibo_fbc_pas_fpas[BrokerDealer].€rdfs[label].'broker-dealer'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'any party in the business of buying and selling securities, operating as both a broker and a dealer, depending on the transaction'
+-[-].€cmns_av[adaptedFrom].'Office of Financial Research (OFR) Annual Report, 2012, Glossary'
+€fibo_fbc_pas_fpas[Catalog].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_fct_pub[Publication]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[isIdentifiedBy],
+	€owl[allValuesFrom].€cmns_id[Identifier]
+	})
+€fibo_fbc_pas_fpas[Catalog].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[describes],
+	€owl[someValuesFrom].€fibo_fnd_pas_pas[Product]
+	})
+€fibo_fbc_pas_fpas[Catalog].€rdfs[label].'catalog'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'publication including a list of products available for sale with their descriptions and possibly prices'
+€fibo_fbc_pas_fpas[ClearedTrade].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[TradeLifecycleStage]}
+-[-].€rdfs[label].'cleared trade'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'stage in the lifecycle of a trade indicating that a third-party clearing house, acting as an intermediary, has reconciled the orders involved in the trade'
+-[-].€cmns_av[explanatoryNote].'Clearing validates the availability of funds, records the transfer, and in the case of securities ensures the delivery of the security to the buyer.'
+€fibo_fbc_pas_fpas[ClosedTrade].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[TradeLifecycleStage]}
+-[-].€rdfs[label].'closed trade'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'stage in the lifecycle of a trade indicating that the trade has been finalized, and that there is no longer a corresponding open position on the books of the trader, eliminating any exposure'
+€fibo_fbc_pas_fpas[ContractLifecycle].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[Lifecycle]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[hasStage],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ContractLifecycleStage]
+	})
+€fibo_fbc_pas_fpas[ContractLifecycle].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[isLifecycleOf],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[Contract]
+	})
+€fibo_fbc_pas_fpas[ContractLifecycle].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ContractLifecycleStage]
+	})
+€fibo_fbc_pas_fpas[ContractLifecycle].€rdfs[label].'contract lifecycle'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'lifecycle of an agreement, including, but not limited to a credit agreement, financial instrument, or other formal contract, from initial stages through retirement'
+-[-].€cmns_av[explanatoryNote].'Certain business agreements, such as partnership agreements,may involve planning, drafting/review/revision, execution and management, renewal, and possibly sunsetting phases. Financial contracts, such as loans and other instruments have specific stages and events during the execution and management phase, i.e. from the effective date of the contract through maturity and redemption.'~X
+€fibo_fbc_pas_fpas[ContractLifecycleEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[LifecycleEvent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[succeeds],
+	€owl[onClass].€fibo_fbc_pas_fpas[ContractLifecycleEvent],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_pas_fpas[ContractLifecycleEvent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[onClass].€fibo_fbc_pas_fpas[ContractLifecycleEventOccurrence],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_pas_fpas[ContractLifecycleEvent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ContractLifecycleStage]
+	})
+€fibo_fbc_pas_fpas[ContractLifecycleEvent].€rdfs[label].'contract lifecycle event'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'kind of event that occurs during one or more stages of the lifecycle of an agreement'
+-[-].€skos[example].'a call notification or coupon payment as a part of a bond lifecycle'
+€fibo_fbc_pas_fpas[ContractLifecycleEventOccurrence].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[LifecycleEventOccurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[onClass].€fibo_fbc_pas_fpas[ContractLifecycleEvent],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_pas_fpas[ContractLifecycleEventOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ContractLifecycleEvent]
+	})
+€fibo_fbc_pas_fpas[ContractLifecycleEventOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ContractLifecycleStageOccurrence]
+	})
+€fibo_fbc_pas_fpas[ContractLifecycleEventOccurrence].€rdfs[label].'contract lifecycle event occurrence'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'actual occurrence of an event during a specific stage of a specific contract lifecycle'
+€fibo_fbc_pas_fpas[ContractLifecycleOccurrence].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[LifecycleOccurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[onClass].€fibo_fbc_pas_fpas[ContractLifecycle],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_pas_fpas[ContractLifecycleOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[hasStage],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ContractLifecycleStageOccurrence]
+	})
+€fibo_fbc_pas_fpas[ContractLifecycleOccurrence].€rdfs[label].'contract lifecycle occurrence'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'realization of the lifecycle of a specific contract'
+€fibo_fbc_pas_fpas[ContractLifecycleStage].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[LifecycleStage]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[succeeds],
+	€owl[onClass].€fibo_fbc_pas_fpas[ContractLifecycleStage],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_pas_fpas[ContractLifecycleStage].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[isStageOf],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ContractLifecycle]
+	})
+€fibo_fbc_pas_fpas[ContractLifecycleStage].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[Contract]
+	})
+€fibo_fbc_pas_fpas[ContractLifecycleStage].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ContractLifecycleEvent]
+	})
+€fibo_fbc_pas_fpas[ContractLifecycleStage].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ContractLifecycle]
+	})
+€fibo_fbc_pas_fpas[ContractLifecycleStage].€rdfs[label].'contract lifecycle stage'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'phase in the lifecycle of an agreement'
+€fibo_fbc_pas_fpas[ContractLifecycleStageOccurrence].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[LifecycleStageOccurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[onClass].€fibo_fbc_pas_fpas[ContractLifecycleStage],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_pas_fpas[ContractLifecycleStageOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[isStageOf],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ContractLifecycleOccurrence]
+	})
+€fibo_fbc_pas_fpas[ContractLifecycleStageOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ContractLifecycleEventOccurrence]
+	})
+€fibo_fbc_pas_fpas[ContractLifecycleStageOccurrence].€rdfs[label].'contract lifecycle stage occurrence'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'realization, from start to finish of a phase in an occurrence of a specific contract lifecycle'
+€fibo_fbc_pas_fpas[Dealer].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_org[ServiceProvider]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_fnd_pas_pas[Buyer], €fibo_fnd_pas_pas[Seller]}
+	})
+€fibo_fbc_pas_fpas[Dealer].€rdfs[label].'dealer'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'any party that purchases goods or services for resale and acts on their own behalf in a transaction'
+-[-].€cmns_av[explanatoryNote].'A dealer is a counterparty or principal in the transaction with the customer.'
+€fibo_fbc_pas_fpas[Exposure].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[Undergoer]
+-[-].€rdfs[label].'exposure'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'means by which an individual or organization is unprotected and open to damage, danger, risk of suffering a loss, or uncertainty'
+-[-].€skos[example].'Examples include financial exposure, credit exposure, legal exposure, credit rating exposure, reputational exposure, and so forth.'
+€fibo_fbc_pas_fpas[ExposureBearer].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[Actor]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_fpas[isExposedPartyIn],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ExposureSituation]
+	})
+€fibo_fbc_pas_fpas[ExposureBearer].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_fpas[isExposedTo],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[Exposure]
+	})
+€fibo_fbc_pas_fpas[ExposureBearer].€rdfs[label].'exposure bearer'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'party subject to influence or risk arising from a specific contract, instrument, or arrangement'
+-[-].€skos[note].'Note that the name given to the party at risk is dependent on the jurisdiction and nature of the risk. Different regulations use differing terminology for this party, and exposure bearer is considered more general that some synonyms.'
+-[-].€cmns_av[synonym].{'exposed party', 'risk bearer', 'risk-bearing party'}
+€fibo_fbc_pas_fpas[ExposureSituation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[Situation]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_fpas[hasExposedParty],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ExposureBearer]
+	})
+€fibo_fbc_pas_fpas[ExposureSituation].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_fpas[hasExposureTo],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[Exposure]
+	})
+€fibo_fbc_pas_fpas[ExposureSituation].€rdfs[label].('exposure situation'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'state of affairs in which some party is subject to influence or risk arising from a specific contract, instrument, or arrangement'
+€fibo_fbc_pas_fpas[FinancialExposure].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[Exposure]
+-[-].€rdfs[label].'financial exposure'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'the extent to which an individual or organization is open to risk of suffering a loss in a transaction, or with respect to some investment or set of investments, e.g., some holding; the amount one stands to lose in that transaction or investment'
+-[-].€skos[example].'Examples in banking include the total amount of unsecured loans, the amount of loans advanced to a single borrower, group, industry, or country, and the probability of loss from devaluation, revaluation, or foreign exchange fluctuations.'
+-[-].€skos[note].'Financial exposure may be related to a holding, involving ownership, or may involve rights or obligations related to borrowing or derivatives.'
+€fibo_fbc_pas_fpas[FinancialIntermediationService].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialService]
+-[-].€rdfs[label].'financial intermediation service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'any financial service in which a third party (the intermediary) matches lenders and investors with entrepreneurs and other borrowers in need of capital'
+-[-].€fibo_fnd_utl_av[definitionOrigin].'Office of Financial Research (OFR) Annual Report, 2012, Glossary'
+-[-].€cmns_av[explanatoryNote]."Often investors and borrowers do not have precisely matching needs, and the intermediary's capital is put at risk to transform the credit risk and maturity of the liabilities to meet the needs of investors."
+€fibo_fbc_pas_fpas[FinancialProduct].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pas_pas[Product]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isProvidedBy],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+	})
+€fibo_fbc_pas_fpas[FinancialProduct].€rdfs[label].'financial product'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'product provided to consumers and businesses by financial institutions such as banks, insurance companies, brokerage firms, consumer finance companies, and investment companies'
+€fibo_fbc_pas_fpas[FinancialProductCatalog].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[Catalog]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[describes],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[FinancialProduct]
+	})
+€fibo_fbc_pas_fpas[FinancialProductCatalog].€rdfs[label].'financial product catalog'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'catalog of financial products and/or services available for sale with their description and other product details'
+-[-].€cmns_av[adaptedFrom].'Nordea Bank'
+€fibo_fbc_pas_fpas[FinancialService].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_org[Service]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isProvidedBy],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+	})
+€fibo_fbc_pas_fpas[FinancialService].€rdfs[label].'financial service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'service provided to consumers and businesses by financial institutions such as banks, insurance companies, brokerage firms, consumer finance companies, and investment companies'
+€fibo_fbc_pas_fpas[FinancialServiceProvider].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_fct_fct[FunctionalBusinessEntity], €cmns_org[ServiceProvider]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].€cmns_org[LegalEntity],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_pas_fpas[FinancialServiceProvider].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[provides],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[FinancialService]
+	})
+€fibo_fbc_pas_fpas[FinancialServiceProvider].€rdfs[label].'financial service provider'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'functional entity either licensed to provide financial services to consumers and/or businesses or established by law to provide financial services, such as a central bank'
+€fibo_fbc_pas_fpas[Holding].€rdf[type].€owl[Class]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€owl[deprecated].'true'~B
+-[-].€owl[equivalentClass].€fibo_fnd_oac_own[Holding]
+€fibo_fbc_pas_fpas[LegalAgent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[AgentRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_fnd_law_lcap[hasCapacity],
+		€owl[someValuesFrom].€fibo_fnd_law_lcap[DelegatedLegalAuthority]
+		})
+	})
+€fibo_fbc_pas_fpas[LegalAgent].€rdfs[label].'legal agent'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'any party that has been legally empowered to act on behalf of another party'
+-[-].€cmns_av[adaptedFrom].'17 CFR 45.1, Definitions - see the definition of agent'
+€fibo_fbc_pas_fpas[LicensedAgent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[LegalAgent], €fibo_fnd_law_lcap[Licensee], €cmns_bauth[ResponsibleParty]}
+-[-].€rdfs[label].'licensed agent'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'any individual who is licensed to perform a legally binding function, and who has been legally empowered to act on behalf of another party'
+-[-].€skos[example].'Insurance agents, realtors, financial advisors, certain attorneys, and brokers are examples of legal agents.'
+-[-].€cmns_av[adaptedFrom].'17 CFR 45.1, Definitions - see the definition of agent'
+€fibo_fbc_pas_fpas[MaturedTrade].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[TradeLifecycleStage]}
+-[-].€rdfs[label].'matured trade'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'stage in the lifecycle of a trade indicating that the trade, and related instrument(s) has ended (expired)'
+€fibo_fbc_pas_fpas[Offeree].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[someValuesFrom].€fibo_fbc_pas_fpas[Offering]
+		})
+	})
+€fibo_fbc_pas_fpas[Offeree].€rdfs[label].'offeree'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'party that receives an offer from something from someone (i.e., an offerer) based on the terms of the offering'
+€fibo_fbc_pas_fpas[Offering].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[hasPartyRole],
+	€owl[onClass].€fibo_fbc_pas_fpas[Offeree],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_pas_fpas[Offering].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isIssuedBy],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[Offeror]
+	})
+€fibo_fbc_pas_fpas[Offering].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€owl[Thing]
+	})
+€fibo_fbc_pas_fpas[Offering].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[hasPartyRole],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[Offeror]
+	})
+€fibo_fbc_pas_fpas[Offering].€rdfs[label].'offering'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'expression of interest in providing something to someone that is contingent upon acceptance, forbearance, or some other consideration, as might be desired by an offeree(s)'
+-[-].€cmns_av[explanatoryNote].'The making of an offer is the first of three steps in the traditional process of forming a valid contract: an offer, an acceptance of the offer, and an exchange of consideration. (Consideration is the act of doing something or promising to do something that a person is not legally required to do, or the forbearance or the promise to forbear from doing something that he or she has the legal right to do.)'~X
+-[-].€cmns_av[usageNote]."An offering may or may not be considered a 'state of affairs' or situation, depending on the circumstances. In some cases such as a prospectus or other offering in the context of financial services, an offering may also be classified as a situation. Users may choose to model an individual offering as both an offering and situation, depending on the circumstances, in other words."~X
+€fibo_fbc_pas_fpas[Offeror].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[issues],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[Offering]
+	})
+€fibo_fbc_pas_fpas[Offeror].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[someValuesFrom].€fibo_fbc_pas_fpas[Offering]
+		})
+	})
+€fibo_fbc_pas_fpas[Offeror].€rdfs[label].'offeror'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'party that proposes to make something available to someone (i.e., an offeree) based on the terms of the offering'
+€fibo_fbc_pas_fpas[OpenTrade].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[TradeLifecycleStage]}
+-[-].€rdfs[label].'open trade'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'stage in the lifecycle of a trade indicating that the trade has been established and there is an associated open position on the books of the trader as a consequence'
+€fibo_fbc_pas_fpas[Position].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[FinancialExposure]
+-[-].€rdfs[label].'position'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'financial exposure resulting from owning, borrowing, shorting, or entering into a contract (e.g., derivatives)'
+-[-].€cmns_av[explanatoryNote].{'A position can be long or short, and it can be in any asset class, such as stocks, bonds, futures, or options. A position can be open (current) or closed (past), but in general use, unless a position is specifically referred to as closed, the assumption is that it references an open position.'~X, "Regulators use 'position' when speaking about exposure with respect to 
+- CFTC futures/options positions
+- Basel risk-weighted exposures
+- Short-selling regulations (net short position)
+- Derivatives reporting (swap positions)
+
+A position may exist without a holding (e.g., short sale, swap exposure). A holding always implies a long position, but a position does not always imply a holding."~X}
+€fibo_fbc_pas_fpas[ProductLifecycle].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[Lifecycle]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[hasStage],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ProductLifecycleStage]
+	})
+€fibo_fbc_pas_fpas[ProductLifecycle].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[isLifecycleOf],
+	€owl[someValuesFrom].€fibo_fnd_pas_pas[Product]
+	})
+€fibo_fbc_pas_fpas[ProductLifecycle].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ProductLifecycleStage]
+	})
+€fibo_fbc_pas_fpas[ProductLifecycle].€rdfs[label].'product lifecycle'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'lifecycle specific to a product or product family'
+-[-].€skos[example].'The product life cycle describes the period of time over which an item is developed, brought to market and eventually removed from the market. The cycle is broken into four stages: introduction, growth, maturity and decline. The idea of the product life cycle is used in marketing to decide when it is appropriate to advertise, reduce prices, explore new markets or create new packaging.'~X
+€fibo_fbc_pas_fpas[ProductLifecycleEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[LifecycleEvent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[succeeds],
+	€owl[onClass].€fibo_fbc_pas_fpas[ProductLifecycleEvent],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_pas_fpas[ProductLifecycleEvent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[onClass].€fibo_fbc_pas_fpas[ProductLifecycleEventOccurrence],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_pas_fpas[ProductLifecycleEvent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ProductLifecycleStage]
+	})
+€fibo_fbc_pas_fpas[ProductLifecycleEvent].€rdfs[label].'product lifecycle event'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'kind of event that occurs during one or more stages of a product lifecycle'
+€fibo_fbc_pas_fpas[ProductLifecycleEventOccurrence].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[LifecycleEventOccurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[onClass].€fibo_fbc_pas_fpas[ProductLifecycleEvent],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_pas_fpas[ProductLifecycleEventOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ProductLifecycleStageOccurrence]
+	})
+€fibo_fbc_pas_fpas[ProductLifecycleEventOccurrence].€rdfs[label].'product lifecycle event occurrence'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'actual occurrence of an event that happens during a specific stage of a specific product lifecycle'
+€fibo_fbc_pas_fpas[ProductLifecycleOccurrence].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[LifecycleOccurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[onClass].€fibo_fbc_pas_fpas[ProductLifecycle],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_pas_fpas[ProductLifecycleOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[hasStage],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ProductLifecycleStageOccurrence]
+	})
+€fibo_fbc_pas_fpas[ProductLifecycleOccurrence].€rdfs[label].'product lifecycle occurrence'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'realization of the lifecycle of a specific product'
+€fibo_fbc_pas_fpas[ProductLifecycleStage].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[LifecycleStage]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[succeeds],
+	€owl[onClass].€fibo_fbc_pas_fpas[ProductLifecycleStage],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_pas_fpas[ProductLifecycleStage].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[isStageOf],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ProductLifecycle]
+	})
+€fibo_fbc_pas_fpas[ProductLifecycleStage].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_fnd_pas_pas[Product]
+	})
+€fibo_fbc_pas_fpas[ProductLifecycleStage].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ProductLifecycleEvent]
+	})
+€fibo_fbc_pas_fpas[ProductLifecycleStage].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ProductLifecycle]
+	})
+€fibo_fbc_pas_fpas[ProductLifecycleStage].€rdfs[label].'product lifecycle stage'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'phase in a product lifecycle'
+-[-].€skos[example].'research and development phase of a product lifecycle or the introduction phase in a marketing lifecycle, growth stage in an economic lifecycle for a product'
+€fibo_fbc_pas_fpas[ProductLifecycleStageOccurrence].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[LifecycleStageOccurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[onClass].€fibo_fbc_pas_fpas[ProductLifecycleStage],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_pas_fpas[ProductLifecycleStageOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[isStageOf],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ProductLifecycleOccurrence]
+	})
+€fibo_fbc_pas_fpas[ProductLifecycleStageOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[ProductLifecycleEventOccurrence]
+	})
+€fibo_fbc_pas_fpas[ProductLifecycleStageOccurrence].€rdfs[label].'product lifecycle stage occurrence'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'realization of a specific stage in the lifecycle of a given product'
+€fibo_fbc_pas_fpas[RegisteredAgent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[LegalAgent], €fibo_fnd_agr_ctr[ContractParty]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[intersectionOf].(^;{
+			€rdf[type].€owl[Restriction],
+			€owl[onProperty].€cmns_pts[isAPartyTo],
+			€owl[someValuesFrom].€fibo_fbc_pas_fpas[AgencyAgreement]
+			}),
+		€owl[intersectionOf].(^;{
+			€rdf[type].€owl[Restriction],
+			€owl[onProperty].€cmns_rga[isRecognizedIn],
+			€owl[someValuesFrom].€cmns_rga[Jurisdiction]
+			})
+		})
+	})
+€fibo_fbc_pas_fpas[RegisteredAgent].€rdfs[label].'registered agent'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[seeAlso].{'http://www.sos.state.tx.us/corp/registeredagents.shtml'~V, 'https://thelawdictionary.org/agent/'~V}
+-[-].€skos[definition].'legal agent designated by some party to represent them and act on their behalf under a formal agency agreement'
+-[-].€cmns_av[explanatoryNote].'Agency capacity, as specified in an agency agreement, may include power of attorney, the ability to act as an agent in certain kinds of transactions such as real estate, tax, audit or other financial or legal transactions, as a fiduciary, including as a trustee or legal guardian, for service of process, and so forth.'~X
+-[-].€cmns_av[synonym].{'resident agent', 'statutory agent'}
+€fibo_fbc_pas_fpas[RegulatedCommodity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pas_pas[Commodity]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[isRegulatedBy],
+	€owl[allValuesFrom].€cmns_rga[RegulatoryAgency]
+	})
+€fibo_fbc_pas_fpas[RegulatedCommodity].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[isGovernedBy],
+	€owl[someValuesFrom].€cmns_rga[Jurisdiction]
+	})
+€fibo_fbc_pas_fpas[RegulatedCommodity].€rdfs[label].'regulated commodity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'commodity under the jurisdiction of the regulatory agency, such as the Commodities Futures Trading Commission (CFTF) in the United States, which includes any commodity traded in an organized contracts market'
+-[-].€cmns_av[explanatoryNote].'The CFTC polices matters of information and disclosure, fair trading practices, registration of firms and individuals, protection of customer funds, record keeping, and maintenance of orderly options and futures markets in the United States.'
+€fibo_fbc_pas_fpas[SettlementTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractualCommitment]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_fpas[hasSettlementDate],
+	€owl[allValuesFrom].€cmns_dt[Date]
+	})
+€fibo_fbc_pas_fpas[SettlementTerms].€rdfs[label].'settlement terms'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'contract terms that define the commitment to and mechanism for settling one or more sides of a transaction'
+-[-].€cmns_av[explanatoryNote].'In general, settlement involves arrangement of disposition of property, typically for legal reasons. With respect to financial transactions, it involves completion of a trade, either between brokers or agents, or between a broker and client. This may include settlement in cash, either for the entire transaction or for the cash leg of a transaction, either now or at some specified time in the future.'~X
+€fibo_fbc_pas_fpas[TerminatedTrade].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[TradeLifecycleStage]}
+-[-].€rdfs[label].'terminated trade'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'stage in the trade lifecycle in which the trade has been terminated early, i.e., prior to maturity'
+-[-].€cmns_av[explanatoryNote].'Early termination may be triggered by a position sell or early termination provision, such as auto call/cancel, knock-out, etc.'
+€fibo_fbc_pas_fpas[ThirdPartyAgent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[LegalAgent], €fibo_fnd_law_lcap[Licensee], €cmns_org[ServiceProvider]}
+-[-].€rdfs[label].'third-party agent'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'any service provider that is licensed to perform a legally binding function and has been legally empowered to act on behalf of another party'
+-[-].€cmns_av[adaptedFrom].'17 CFR 45.1, Definitions - see the definition of agent'
+-[-].€cmns_av[usageNote].'Note that third-party agent is defined as a service provider (organization) acting in an agency capacity, such as a law firm, accountancy, or investment bank. This is distinct from the concept of an individual (licensed agent), for example one who works for a broker-dealer, that is a registered agent licensed to sell securities.'~X
+€fibo_fbc_pas_fpas[Trade].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[Situation]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[succeeds],
+	€owl[onClass].€fibo_fbc_pas_fpas[Trade],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_pas_fpas[Trade].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[isIdentifiedBy],
+	€owl[onClass].€fibo_fbc_pas_fpas[TradeIdentifier],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_pas_fpas[Trade].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isCharacterizedBy],
+	€owl[onClass].€fibo_fbc_pas_fpas[TradeLifecycle],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_pas_fpas[Trade].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_fpas[isFacilitatedBy],
+	€owl[onClass].€fibo_fbc_pas_fpas[Trader],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_pas_fpas[Trade].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_fpas[isEmbodiedIn],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[Contract]
+	})
+€fibo_fbc_pas_fpas[Trade].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_pas_pas[hasBuyer],
+	€owl[someValuesFrom].€fibo_fnd_pas_pas[Buyer]
+	})
+€fibo_fbc_pas_fpas[Trade].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_pas_pas[hasSeller],
+	€owl[someValuesFrom].€fibo_fnd_pas_pas[Seller]
+	})
+€fibo_fbc_pas_fpas[Trade].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[involves],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fnd_pas_pas[Good], €cmns_org[Service], €fibo_fnd_agr_ctr[Contract]}
+		})
+	})
+€fibo_fbc_pas_fpas[Trade].€rdfs[label].'trade'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'situation that realizes an agreement between parties participating in a voluntary action of buying and selling goods and services'
+-[-].€cmns_av[adaptedFrom].'Deutsche Bank Presentation on the Lifecycle of a Trade, available at http://www.slideshare.net/ahaline/23512555-tradelifecycle'
+-[-].€cmns_av[explanatoryNote].{'The advent of money as a medium of exchange has allowed trade to be conducted in a manner that is much simpler and effective compared to earlier forms of trade, such as bartering. In financial markets, trading also can mean performing a transaction that involves the selling and purchasing of a security.'~X, 'The seller must deliver the commodity sold to the buyer; the buyer must pay the agreed purchase price, which could be in the form of other goods or services, on the agreed date.', 'Trading activities typically include (a) regularly underwriting or dealing in securities; interest rate, foreign exchange rate, commodity, equity, and credit derivative contracts; other financial instruments; and other assets for resale, (b) acquiring or taking positions in such items principally for the purpose of selling in the near term or otherwise with the intent to resell in order to profit from short-term price movements, and (c) acquiring or taking positions in such items as an accommodation to customers or for other trading purposes. (Source: Instructions for Preparation of Consolidated Reports of Condition and Income (FFIEC 031 and 041), Schedule RC-D - Trading Assets and Liabilities, 2013.'~X}
+€fibo_fbc_pas_fpas[TradeIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[Identifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[Trade]
+	})
+€fibo_fbc_pas_fpas[TradeIdentifier].€rdfs[label].'trade identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'sequence of characters identifying a trade within some context'
+-[-].€skos[note].'Note that a given trade may consist of multiple transactions, and thus there may be multiple identifiers for such transactions associated with a specific trade.'
+€fibo_fbc_pas_fpas[TradeLifecycle].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[Lifecycle]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[hasStage],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[TradeLifecycleStage]
+	})
+€fibo_fbc_pas_fpas[TradeLifecycle].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[isLifecycleOf],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[Trade]
+	})
+€fibo_fbc_pas_fpas[TradeLifecycle].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[TradeLifecycleStage]
+	})
+€fibo_fbc_pas_fpas[TradeLifecycle].€rdfs[label].'trade lifecycle'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'lifecycle that defines the evolution of a trade, from initiation through settlement'
+-[-].€skos[example].'The trade life cycle covers the period of time over which a trade is initiated, typically as a part of a broader deal, is consumated, processed and executed, is settled or closed for other reasons, and is reported. Parts of a trade lifecycle may include or overlap with the lifecycle of one or more contracts.'~X
+€fibo_fbc_pas_fpas[TradeLifecycleEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[LifecycleEvent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[succeeds],
+	€owl[onClass].€fibo_fbc_pas_fpas[TradeLifecycleEvent],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_pas_fpas[TradeLifecycleEvent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[onClass].€fibo_fbc_pas_fpas[TradeLifecycleEventOccurrence],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_pas_fpas[TradeLifecycleEvent].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[TradeLifecycleStage]
+	})
+€fibo_fbc_pas_fpas[TradeLifecycleEvent].€rdfs[label].'trade lifecycle event'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'kind of event that occurs during one or more stages of the lifecycle of a trade'
+€fibo_fbc_pas_fpas[TradeLifecycleEventOccurrence].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[LifecycleEventOccurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[succeeds],
+	€owl[onClass].€fibo_fbc_pas_fpas[TradeLifecycleEventOccurrence],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_pas_fpas[TradeLifecycleEventOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[onClass].€fibo_fbc_pas_fpas[TradeLifecycleEvent],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_pas_fpas[TradeLifecycleEventOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[TradeLifecycleStageOccurrence]
+	})
+€fibo_fbc_pas_fpas[TradeLifecycleEventOccurrence].€rdfs[label].'trade lifecycle event occurrence'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'realization of an event that happens during a specific stage of a specific trade lifecycle'
+€fibo_fbc_pas_fpas[TradeLifecycleOccurrence].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[LifecycleOccurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[onClass].€fibo_fbc_pas_fpas[TradeLifecycle],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_pas_fpas[TradeLifecycleOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[hasStage],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[TradeLifecycleStageOccurrence]
+	})
+€fibo_fbc_pas_fpas[TradeLifecycleOccurrence].€rdfs[label].'trade lifecycle occurrence'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'realization of the lifecycle for a specific trade'
+€fibo_fbc_pas_fpas[TradeLifecycleStage].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[LifecycleStage]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[succeeds],
+	€owl[onClass].€fibo_fbc_pas_fpas[TradeLifecycleStage],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_pas_fpas[TradeLifecycleStage].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[isStageOf],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[TradeLifecycle]
+	})
+€fibo_fbc_pas_fpas[TradeLifecycleStage].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[Trade]
+	})
+€fibo_fbc_pas_fpas[TradeLifecycleStage].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[TradeLifecycleEvent]
+	})
+€fibo_fbc_pas_fpas[TradeLifecycleStage].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[TradeLifecycle]
+	})
+€fibo_fbc_pas_fpas[TradeLifecycleStage].€rdfs[label].'trade lifecycle stage'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'phase in the lifecycle of a trade'
+€fibo_fbc_pas_fpas[TradeLifecycleStageOccurrence].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[LifecycleStageOccurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[succeeds],
+	€owl[onClass].€fibo_fbc_pas_fpas[TradeLifecycleStageOccurrence],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_pas_fpas[TradeLifecycleStageOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[onClass].€fibo_fbc_pas_fpas[TradeLifecycleStage],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_pas_fpas[TradeLifecycleStageOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[isStageOf],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[TradeLifecycleOccurrence]
+	})
+€fibo_fbc_pas_fpas[TradeLifecycleStageOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[TradeLifecycleEventOccurrence]
+	})
+€fibo_fbc_pas_fpas[TradeLifecycleStageOccurrence].€rdfs[label].'trade lifecycle stage occurrence'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'realization of a phase in the lifecycle of a specific trade'
+€fibo_fbc_pas_fpas[Trader].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_org[ServiceProvider]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_fpas[facilitates],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[Trade]
+	})
+€fibo_fbc_pas_fpas[Trader].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_fnd_law_lcap[hasCapacity],
+		€owl[someValuesFrom].€fibo_fnd_law_lcap[ContractualCapability]
+		})
+	})
+€fibo_fbc_pas_fpas[Trader].€rdfs[label].'trader'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'party that engages in the transfer of financial assets in any financial market on behalf of a client or the financial services provider'
+€fibo_fbc_pas_fpas[TradingStrategy].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_gao_obj[Strategy]
+-[-].€rdfs[label].'trading strategy'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'approach used for buying and selling in the securities markets'
+-[-].€cmns_av[explanatoryNote].'A trading strategy is a plan whose aim is to make a profit or hedge against risk, based on rules and other criteria used when making trading decisions. A trading strategy may be simple or complex, and involve considerations such as investment style (e.g., value vs. growth), market cap, technical indicators, fundamental analysis, industry sector, level of portfolio diversification, time horizon or holding period, risk tolerance, leverage, tax considerations, and so on.'~X
+€fibo_fbc_pas_fpas[UniqueTransactionIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[TradeIdentifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_pas_fpas[hasGeneratingEntity],
+	€owl[someValuesFrom].€cmns_org[LegalEntity]
+	})
+€fibo_fbc_pas_fpas[UniqueTransactionIdentifier].€rdfs[label].'unique transaction identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'sequence of characters identifying a financial transaction uniquely whenever useful and agreed by the parties or community involved in the transaction'
+-[-].€cmns_av[abbreviation].'UTI'
+-[-].€cmns_av[adaptedFrom].{'Harmonization of the Unique Transaction Identifier - Technical Guidance, 20 Feb 2017, described in https://www.bis.org/cpmi/publ/d158.pdf', 'ISO 23897:2020, Financial services - Unique transaction identifier (UTI)'}
+-[-].€cmns_av[explanatoryNote].'In particular, a UTI will help to ensure the consistent aggregation of OTC derivatives and other securities transactions by minimising the likelihood that the same transaction will be counted more than once (for instance, because it is reported by more than one counterparty to a transaction, or to more than one trade repository (TR)).'~X
+€fibo_fbc_pas_fpas[WeightedBasket].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[Basket], €cmns_col[StructuredCollection]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_fbc_pas_fpas[WeightedBasketConstituent]
+	})
+€fibo_fbc_pas_fpas[WeightedBasket].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasExpression],
+	€owl[someValuesFrom].€fibo_fnd_utl_alx[WeightingFunction]
+	})
+€fibo_fbc_pas_fpas[WeightedBasket].€rdfs[label].'weighted basket'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'basket whose constituents have some relative importance with respect to one another'
+€fibo_fbc_pas_fpas[WeightedBasketConstituent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[BasketConstituent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_utl_alx[hasWeight],
+	€owl[onDataRange].€xsd[decimal],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_pas_fpas[WeightedBasketConstituent].€rdfs[label].'weighted basket constituent'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'component of a basket whose relative importance with respect to other basket constituents is known'
+€fibo_fbc_pas_fpas[exposesIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[undergoes]
+-[-].€rdfs[label].'exposes in'
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[Exposure]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[range].€fibo_fbc_pas_fpas[ExposureSituation]
+-[-].€skos[definition].'indicates the state of affairs in which exposure occurs'
+€fibo_fbc_pas_fpas[facilitates].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[playsActivePartyIn]
+-[-].€rdfs[label].'facilitates'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'acts as an enabler in a situation in which an event, a task, a conversation or something else occurs'
+€fibo_fbc_pas_fpas[hasExposedParty].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasActor]
+-[-].€rdfs[label].'has exposed party'
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[ExposureSituation]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[range].€fibo_fbc_pas_fpas[ExposureBearer]
+-[-].€owl[inverseOf].€fibo_fbc_pas_fpas[isExposedPartyIn]
+-[-].€skos[definition].'indicates the party subject to influence or risk in'
+€fibo_fbc_pas_fpas[hasExposureTo].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasUndergoer]
+-[-].€rdfs[label].'has exposure to'
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[ExposureSituation]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[range].€fibo_fbc_pas_fpas[Exposure]
+-[-].€owl[inverseOf].€fibo_fbc_pas_fpas[exposesIn]
+-[-].€skos[definition].'involves influence or risk from'
+€fibo_fbc_pas_fpas[hasGeneratingEntity].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_rel_rel[generates]
+-[-].€rdfs[label].'has generating entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[range].€cmns_org[LegalEntity]
+-[-].€skos[definition].'specifies a legal entity that generates something'
+€fibo_fbc_pas_fpas[hasGeneratingEntityIdentifier].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has generating entity identifier'
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[UniqueTransactionIdentifier]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€owl[propertyChainAxiom].{€fibo_fbc_pas_fpas[hasGeneratingEntity], €cmns_id[isIdentifiedBy]}
+-[-].€skos[definition].'specifies an identifier for the entity that generated a unique transaction identifier'
+-[-].€cmns_av[explanatoryNote]."Note that the range of is identified by must be that entity's LEI in the context of a UTI."
+€fibo_fbc_pas_fpas[hasLegalAgent].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasPartyRole]
+-[-].€rdfs[label].'has registered agent'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[range].€fibo_fbc_pas_fpas[LegalAgent]
+-[-].€skos[definition].'identifies a party as one that has the legal, medical or financial capacity to act on behalf of someone else under specific circumstances'
+€fibo_fbc_pas_fpas[hasNominalNumberOfUnits].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasAmount]
+-[-].€rdfs[label].'has nominal number of units'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[range].€xsd[integer]
+-[-].€skos[definition].'indicates the base number of units of something associated with some offering'
+€fibo_fbc_pas_fpas[hasOffering].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has offering'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[range].€fibo_fbc_pas_fpas[Offering]
+-[-].€owl[inverseOf].€fibo_fbc_pas_fpas[isOfferingOf]
+-[-].€skos[definition].'relates something to a voluntary but conditional promise submitted by a buyer or seller (offeror) to another (offeree) for acceptance, and which becomes legally enforceable if accepted by the offeree'
+€fibo_fbc_pas_fpas[hasOfferingAmount].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasNotionalAmount]
+-[-].€rdfs[label].'has offering amount'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].'indicates the notional monetary amount, determined based on reference data, market rates or some other agreed method associated with some offering'
+€fibo_fbc_pas_fpas[hasOfferingPrice].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasPrice]
+-[-].€rdfs[label].'has offering price'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryPrice]
+-[-].€skos[definition].'indicates the price associated with an offering, which may be an explicit or calculated price'
+€fibo_fbc_pas_fpas[hasOfferingUnits].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasAmount]
+-[-].€rdfs[label].'has offering units'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[range].€xsd[integer]
+-[-].€skos[definition].'indicates the actual number of units of something, including any premium on the number of units, associated with some offering'
+€fibo_fbc_pas_fpas[hasSelectingParty].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasParty]
+-[-].€rdfs[label].'has selecting party'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[range].€cmns_pts[Party]
+-[-].€skos[definition].'indicates the person(s) or organization(s) responsible for determining the contents of a basket'
+€fibo_fbc_pas_fpas[hasSelectionCriteria].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_txt[hasTextValue]
+-[-].€rdfs[label].'has selection criteria'
+-[-].€rdfs[domain].€cmns_col[Collection]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'describes the methodology or program used to determine the membership of a collection'
+€fibo_fbc_pas_fpas[hasSettlementDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasEndDate]
+-[-].€rdfs[label].'has settlement date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[range].€fibo_fnd_dt_fd[CalculatedDate]
+-[-].€skos[definition].'indicates the date by which an executed order or transaction must be settled'
+-[-].€cmns_av[explanatoryNote].'Settlement might involve either a buyer paying in cash or a seller delivering the relevant instrument(s) and receiving the proceeds as specified by the terms of a given transaction.'
+€fibo_fbc_pas_fpas[hasTradeDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDate]
+-[-].€rdfs[label].'has trade date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[range].€cmns_dt[Date]
+-[-].€skos[definition].'indicates the date on which a security or other instrument-specific trade actually takes place'
+€fibo_fbc_pas_fpas[isEmbodiedIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is embodied in'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€owl[inverseOf].€fibo_fnd_rel_rel[embodies]
+-[-].€skos[definition].'identifies the representation or tangible form of something in some context'
+€fibo_fbc_pas_fpas[isExposedPartyIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[actsIn]
+-[-].€rdfs[label].'is exposed party in'
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[ExposureBearer]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[range].€fibo_fbc_pas_fpas[ExposureSituation]
+-[-].€skos[definition].'indicates the state of affairs in which the party bears the risk'
+€fibo_fbc_pas_fpas[isExposedTo].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[actsOn]
+-[-].€rdfs[label].'is exposed to'
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[ExposureBearer]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[range].€fibo_fbc_pas_fpas[Exposure]
+-[-].€owl[inverseOf].€fibo_fbc_pas_fpas[isExposureOf]
+-[-].€skos[definition].'is subject to influence or risk from'
+€fibo_fbc_pas_fpas[isExposureOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[isAffectedBy]
+-[-].€rdfs[label].'is exposure of'
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[Exposure]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€rdfs[range].€fibo_fbc_pas_fpas[ExposureBearer]
+-[-].€skos[definition].'is the influence or risk borne by'
+€fibo_fbc_pas_fpas[isFacilitatedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasActiveParty]
+-[-].€rdfs[label].'is facilitated by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€owl[inverseOf].€fibo_fbc_pas_fpas[facilitates]
+-[-].€skos[definition].'identifies someone or something that expedites some event, transaction, conversation or something else in some context'
+€fibo_fbc_pas_fpas[isOfferingOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is offering of'
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[Offering]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'relates an offering to one or things that are the subject of the offer'
+€fibo_fbc_pas_fpas[relatesTo].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'relates to'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/'~V
+-[-].€skos[definition].'has a logical or causal connection with'
+€fibo_fnd_agr_ctr[BreachOfContract].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[ContractLifecycleEvent]
+€fibo_fnd_agr_ctr[BreachOfCovenant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[ContractLifecycleEvent]
+€fibo_fnd_oac_own[Portfolio].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isHeldBy],
+	€owl[allValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_be_oac_opty[Investor], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+		})
+	})
+€fibo_fnd_oac_own[Portfolio].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isManagedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_be_oac_opty[Investor], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+		})
+	})
+€fibo_fnd_pas_pas[Product].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isCharacterizedBy],
+	€owl[onClass].€fibo_fbc_pas_fpas[Catalog],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_pas_pas[Product].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[hasLifecycle],
+	€owl[onClass].€fibo_fbc_pas_fpas[ProductLifecycle],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_dt[precedes].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fbc_pas_fpas[relatesTo]
+€cmns_dt[succeeds].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fbc_pas_fpas[relatesTo]

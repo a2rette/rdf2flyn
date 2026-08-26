@@ -1,0 +1,254 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/
+
+$fibo_fnd_dt_oc[€_Lie]=Site.Ontology.'fibo-fnd-dt-oc'~T
+$fibo_fnd_dt_oc[€_Lie]='fibo-fnd-dt-oc'~T.Class.{Calculation, CalculationEvent, Occurrence, OccurrenceBasedDate, OccurrenceKind}
+$fibo_fnd_dt_oc[€_Lie]='fibo-fnd-dt-oc'~T.Property.{hasEventDate, hasEventDateValue, hasInput, hasOccurrence, hasOutput, isInputTo, isOutputFrom, isTriggeredBy}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-dt-fd'~T.$type~T.$nom~T, $fibo_fnd_dt_fd[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-dt-oc'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Occurrences Ontology'
+-.€dcterms[abstract].'This ontology extends definitions of date and schedule concepts from the FinancialDates ontology with concepts defining occurrences (i.e., event-related concepts) for use in other FIBO ontologies.'
+-.€dcterms[license]."Copyright (c) 2014-2025 EDM Council, Inc.
+		Copyright (c) 2014-2025 Object Management Group, Inc.
+		
+		Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/Occurrences/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', "The https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences.rdf version of this ontology was modified to eliminate elements that have been deprecated for several quarters (FND-386).', "The https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/ version of this ontology was revised to address hygiene errors with respect to text formatting.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/ version of this ontology was revised to address the issue resolutions in the FIBO 2.0 RFC, primarily to add properties that are relevant to the inputs and outputs from processes, events, systems and the like.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/ version of this ontology was revised to eliminate duplication of concepts in LCC, and eliminate unnecessary complexity in restrictions.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/ version of this ontology was revised to eliminate the hasDescription property, which can easily supported using an annotation or isDescribedBy, depending on the situation, clarify the formal definition of occurrence kind, and correct circular and/or non-ISO 704 compliant definitions.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/ version of this ontology was revised to fix spelling errors.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/ version of this ontology was revised to make use of the new composite date type added to Financial Dates.', 'This ontology was added to Foundations in advance of the December 2014 Long Beach meeting in support of the SEC specification. It is also needed to provide temporal relationships for Ownership and Control.
+
+These three ontologies are designed for use together:
+
+	* FinancialDates -- financial Dates and Schedules
+	* BusinessDates -- business day adjustments
+	* Occurrences -- occurrences (events) and kinds of occurrences
+
+They are modularized this way to minimize the ontological committments that are imposed upon ontologies that rely upon them. Ontologies can import FinancialDates alone, or FinancialDates + BusinessDates, or FinancialDates + Occurrences, or all three together.'~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2014-2025 EDM Council, Inc.', 'Copyright (c) 2014-2025 Object Management Group, Inc.'}
+€fibo_fnd_dt_fd[AdHocScheduleEntry].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_oc[hasOccurrence],
+	€owl[onClass].€fibo_fnd_dt_oc[Occurrence],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_dt_fd[RegularSchedule].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_oc[hasOccurrence],
+	€owl[onClass].€fibo_fnd_dt_oc[Occurrence],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_dt_fd[RegularSchedule].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_fnd_dt_oc[OccurrenceKind],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_dt_fd[RelativeDate].€rdf[type].€owl[Class]
+-[-].€owl[disjointWith].€fibo_fnd_dt_oc[OccurrenceBasedDate]
+€fibo_fnd_dt_fd[ScheduleStub].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_oc[hasOccurrence],
+	€owl[onClass].€fibo_fnd_dt_oc[Occurrence],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_dt_fd[ScheduleStub].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_fnd_dt_oc[OccurrenceKind],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_dt_fd[SpecifiedDate].€rdf[type].€owl[Class]
+-[-].€owl[disjointWith].€fibo_fnd_dt_oc[OccurrenceBasedDate]
+€fibo_fnd_dt_oc[Calculation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[Occurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasExpression],
+	€owl[onClass].€cmns_qtu[Expression],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_dt_oc[Calculation].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasQuantityValue],
+	€owl[onClass].€cmns_qtu[ScalarQuantityValue],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_dt_oc[Calculation].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasQuantityValueRange],
+	€owl[onClass].€cmns_qtu[ScalarQuantityValueRange],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_dt_oc[Calculation].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[onClass].€fibo_fnd_dt_oc[CalculationEvent],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_dt_oc[Calculation].€rdfs[label].'calculation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/'~V
+-[-].€skos[definition].'actual execution of some computation, computational process, or operation that was scheduled or triggered by something'
+€fibo_fnd_dt_oc[CalculationEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[OccurrenceKind]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_fnd_dt_oc[Calculation]
+	})
+€fibo_fnd_dt_oc[CalculationEvent].€rdfs[label].'calculation event'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/'~V
+-[-].€skos[definition].'kind of event that is either scheduled or triggered by something, such as a related financial event, that causes a calculation to be performed'
+-[-].€skos[note].{'A calculation event may be prescriptive, that occurs within a specified period, or ad hoc.', 'A calculation event related to a debt instrument might be a rate reset event, calculation of interest subsequent to a rate change, an amortization calculation, calculation of interest and/or recalculation of principal due to a late payment, etc. A calculation event related to an investment might involve the adjustment of the number of shares owned, such as a redemption or dividend related event.'~X}
+€fibo_fnd_dt_oc[Occurrence].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[holdsDuring],
+		€owl[onClass].€cmns_dt[DatePeriod],
+		€owl[qualifiedCardinality].'1'~E
+		}),
+	€owl[unionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_fnd_dt_oc[hasEventDate],
+		€owl[onClass].€cmns_dt[Date],
+		€owl[qualifiedCardinality].'1'~E
+		}),
+	€owl[unionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_fnd_dt_oc[hasEventDateValue],
+		€owl[onDataRange].€cmns_dt[CombinedDateTime],
+		€owl[qualifiedCardinality].'1'~E
+		})
+	})
+€fibo_fnd_dt_oc[Occurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isClassifiedBy],
+	€owl[onClass].€fibo_fnd_dt_oc[OccurrenceKind],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_dt_oc[Occurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_loc[hasLocation],
+	€owl[onClass].€cmns_loc[Location],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_dt_oc[Occurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[onClass].€fibo_fnd_dt_oc[OccurrenceKind],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_dt_oc[Occurrence].€rdfs[label].'occurrence'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/'~V
+-[-].€skos[definition].'happening of an OccurrenceKind, i.e., an event'
+-[-].€cmns_av[explanatoryNote].'Each occurrence has a date time stamp, which identifies when the event occurred, and, optionally, a location (possibly virtual), that identifies where the occurrence happened.'
+-[-].€cmns_av[synonym].'event'
+-[-].€cmns_av[usageNote]."In order for other ontologies to accept FinancialDates without committing to the particular notions of 'Occurrence' and 'OccurrenceKind' that is modeled here, all aspects of Occurrences are captured in this ontology."
+€fibo_fnd_dt_oc[OccurrenceBasedDate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_fd[CalculatedDate]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_oc[isTriggeredBy],
+	€owl[onClass].€fibo_fnd_dt_oc[OccurrenceKind],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_dt_oc[OccurrenceBasedDate].€rdfs[label].'occurrence-based date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/'~V
+-[-].€skos[definition].'calculated date that is defined with respect to the occurrence of some occurrence kind'
+-[-].€cmns_av[explanatoryNote]."The 'hasDateValue' property of an OccurrenceBasedDate is not set until the Occurrence happens. The 'triggeredBy' property relates an OccurrenceBasedDate to the OccurrenceKind that gives the meaning of the OccurrenceBasedDate."
+€fibo_fnd_dt_oc[OccurrenceKind].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€fibo_fnd_dt_oc[Occurrence]
+	})
+€fibo_fnd_dt_oc[OccurrenceKind].€rdfs[label].'occurrence kind'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/'~V
+-[-].€skos[definition].'classifier that specifies the general nature of an occurrence (event)'
+-[-].€skos[example].{'loan origination', 'trade settlement'}
+-[-].€cmns_av[explanatoryNote].'As types (or categories) of events, OccurenceKinds do not happen; OccurenceKinds describe Occurrences which happen and exemplify an OccurenceKind. As occurrences are things that actually happen, they have an actual date where as OccurenceKinds do not have an actual date.'~X
+-[-].€cmns_av[usageNote]."In order for other ontologies to accept FinancialDates without committing to the particular notions of 'Occurrence' and 'OccurrenceKind' that is modeled here, all aspects of Occurrences are captured in this ontolog"
+€fibo_fnd_dt_oc[hasEventDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasDate]
+-[-].€rdfs[label].'has event date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/'~V
+-[-].€rdfs[range].€cmns_dt[Date]
+-[-].€skos[definition].'identifies a date associated with an event (occurrence)'
+€fibo_fnd_dt_oc[hasEventDateValue].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has event date value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/'~V
+-[-].€rdfs[range].€cmns_dt[CombinedDateTime]
+-[-].€skos[definition].'identifies a date or date and time value associated with an event (occurrence)'
+€fibo_fnd_dt_oc[hasInput].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has input'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/'~V
+-[-].€owl[inverseOf].€fibo_fnd_dt_oc[isInputTo]
+-[-].€skos[definition].'relates something (e.g. an occurrence) to something that is used as an input to some activity or process'
+€fibo_fnd_dt_oc[hasOccurrence].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has occurrence'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/'~V
+-[-].€rdfs[range].€fibo_fnd_dt_oc[Occurrence]
+-[-].€skos[definition].'identifies events of a given occurrence kind, typically as they occur in a schedule'
+€fibo_fnd_dt_oc[hasOutput].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has output'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/'~V
+-[-].€owl[inverseOf].€fibo_fnd_dt_oc[isOutputFrom]
+-[-].€skos[definition].'relates something (e.g. an occurrence) to something that is the result of some activity or process'
+€fibo_fnd_dt_oc[isInputTo].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is input to'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/'~V
+-[-].€skos[definition].'indicates a precondition, requirement, or other contribution (e.g., data) to some activity, process, system, report, analysis, etc.'
+€fibo_fnd_dt_oc[isOutputFrom].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is output from'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/'~V
+-[-].€skos[definition].'indicates post condition or other product of some activity, process, system, report, analysis, etc.'
+€fibo_fnd_dt_oc[isTriggeredBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is triggered by'
+-[-].€rdfs[domain].€fibo_fnd_dt_oc[OccurrenceBasedDate]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/'~V
+-[-].€rdfs[range].€fibo_fnd_dt_oc[OccurrenceKind]
+-[-].€skos[definition].'is activated or initiated by'
+-[-].€cmns_av[explanatoryNote].'An OccurrenceBasedDate is triggered by an Occurrence that exemplifies the OccurrenceKind.'

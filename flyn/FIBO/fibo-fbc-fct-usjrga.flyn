@@ -1,0 +1,1510 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/
+
+$fibo_fbc_fct_usjrga[€_Lie]=Site.Ontology.'fibo-fbc-fct-usjrga'~T
+$fibo_fbc_fct_usjrga[€_Lie]='fibo-fbc-fct-usjrga'~T.Individual.{ABABusinessEntityIdentifier, ABAHeadquartersAddress, ABAIINRegistry, ABARTNRegistry, 'AccuityInc-US-DE'~T, AccuityIncBusinessEntityIdentifier, AccuityIncHeadquartersAddress, AmericanBankersAssociation, AmericanBankersAssociationRTNRegistrar, AmericanBankersAssociationRegistrationAuthority, BloombergLPRSSDIdentifier, BoardOfGovernorsOfTheFederalReserveSystem, CFTCIndustryFilingsRepository, CaliforniaBankingRegulator, CaliforniaBusinessEntitiesRegistry, CaliforniaBusinessProgramsDivision, CaliforniaBusinessRegistrar, CaliforniaBusinessRegistrationIdentifierScheme, CaliforniaBusinessRegistrationService, CaliforniaDepartmentOfBusinessOversight, CaliforniaRegistrationAuthorityCode, CommoditiesFuturesAndDerivativesRegulator, CommodityFuturesTradingCommission, ConsumerFinanceRegulator, ConsumerFinancialProtectionBureau, CorporationServiceCompany, 'CorporationServiceCompany-US-DE'~T, CorporationServiceCompanyAddress, CorporationServiceCompanyBusinessEntityIdentifier, CorporationTrustCompany, 'CorporationTrustCompany-US-DE'~T, CorporationTrustCompanyBusinessEntityIdentifier, CorporationTrustCompanyHeadquartersAddress, DTCCINCBusinessEntityIdentifier, DTCFDICCertificateNumber, DTCRSSDIdentifier, DTCRTN, DelawareBusinessEntitiesRegistry, DelawareBusinessRegistrationIdentifierScheme, DelawareBusinessRegistrationService, DelawareCorporationsRegulator, DelawareDivisionOfCorporations, DelawareRegistrationAuthorityCode, EDGARRepository, FDICBusinessEntityIdentifier, FDICInstitutionDirectory, FarmCreditAdministration, FarmCreditRegulator, FederalDepositInsuranceCorporation, FederalDepositInsurerAndRegulator, FederalFinancialInstitutionsExaminationCouncil, FederalFinancialInstitutionsExaminationRegulator, FederalHousingFinanceAgency, FederalHousingFinanceRegulator, FederalReserveBankOfAtlanta, FederalReserveBankOfBoston, FederalReserveBankOfChicago, FederalReserveBankOfCleveland, FederalReserveBankOfDallas, FederalReserveBankOfKansasCity, FederalReserveBankOfMinneapolis, FederalReserveBankOfNewYork, 'FederalReserveBankOfNewYork-US-NY'~T, FederalReserveBankOfNewYorkAddress, FederalReserveBankOfPhiladelphia, FederalReserveBankOfRichmond, FederalReserveBankOfSanFrancisco, FederalReserveBankOfStLouis, FederalReserveBoard, FederalReserveEighthDistrict, FederalReserveEighthDistrictIdentifier, FederalReserveEleventhDistrict, FederalReserveEleventhDistrictIdentifier, FederalReserveFifthDistrict, FederalReserveFifthDistrictIdentifier, FederalReserveFirstDistrict, FederalReserveFirstDistrictIdentifier, FederalReserveFourthDistrict, FederalReserveFourthDistrictIdentifier, FederalReserveNinthDistrict, FederalReserveNinthDistrictIdentifier, FederalReserveRegulatoryAgencyAndCentralBank, FederalReserveSecondDistrict, FederalReserveSecondDistrictIdentifier, FederalReserveSeventhDistrict, FederalReserveSeventhDistrictIdentifier, FederalReserveSixthDistrict, FederalReserveSixthDistrictIdentifier, FederalReserveSystem, FederalReserveSystemAsMemberBearingOrganization, FederalReserveSystemMembership, FederalReserveTenthDistrict, FederalReserveTenthDistrictIdentifier, FederalReserveThirdDistrict, FederalReserveThirdDistrictIdentifier, FederalReserveTwelfthDistrict, FederalReserveTwelfthDistrictIdentifier, FederalStabilityMonitorAndRegulator, FinancialIndustryRegulator, FinancialIndustryRegulatoryAuthority, FinancialStabilityOversightCouncil, MassachusettsBusinessRegistrar, MassachusettsBusinessRegistrationIdentifierScheme, MassachusettsBusinessRegistrationService, MassachusettsCorporationRegistry, MassachusettsCorporationsDivision, MassachusettsRegistrationAuthorityCode, NationalBankingRegulator, NationalCreditUnionAdministration, NationalCreditUnionInsurerAndRegulator, NationalInformationCenterRepository, NewYorkBusinessEntitiesRegistry, NewYorkBusinessRegistrationIdentifierScheme, NewYorkBusinessRegistrationService, NewYorkCorporationsRegulator, NewYorkDivisionOfCorporations, NewYorkRegistrationAuthorityCode, OfficeOfTheComptrollerOfTheCurrency, OfficeOfThriftSupervision, OhioBusinessFilingPortal, OhioBusinessRegistrar, OhioBusinessRegistrationIdentifierScheme, OhioBusinessRegistrationService, OhioBusinessServicesDivision, OhioRegistrationAuthorityCode, SecuritiesAndExchangeCommission, SecuritiesAndExchangeRegulator, SouthDakotaBusinessInformationRegistry, SouthDakotaBusinessRegistrationIdentifierScheme, SouthDakotaBusinessRegistrationService, SouthDakotaCorporationsDivision, SouthDakotaCorporationsRegulator, SouthDakotaRegistrationAuthorityCode, ThriftRegulator, USDepartmentOfTheTreasury, UniformBankPerformanceReportRepository}
+$fibo_fbc_fct_usjrga[€_Lie]='fibo-fbc-fct-usjrga'~T.Class.{ABAIINRegistryEntry, ABARTNRegistryEntry, EmployerIdentificationNumber, EmployerIdentificationNumberingScheme, FDICCertificateNumber, FDICRegistryEntry, FederalGovernmentEntity, FederalReserveDistrict, FederalReserveDistrictBank, FederalReserveDistrictIdentifier, FederalReserveSystemMember, FederalReserveSystemNonMemberInstitution, IssuerIdentificationNumber, NICRegistryEntry, 'NonDepositoryTrustCompany-MemberInstitution'~T, 'NonDepositoryTrustCompany-NonMemberInstitution'~T, PrimaryFederalRegulator, ResearchStatisticsSupervisionDiscountIdentifier, RoutingTransitNumber, StateGovernmentEntity, StateMemberBank, TaxpayerIdentificationNumber, TaxpayerIdentificationNumberingScheme}
+$fibo_fbc_fct_usjrga[€_Lie]='fibo-fbc-fct-usjrga'~T.Property.{hasPrimaryFederalRegulator, hasSecondaryFederalRegulator}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='gleif-L1-data'~T.$type~T.$nom~T, $gleif_L1_data[€nom]=€id}
+{$id='fibo-be-le-lei'~T.$type~T.$nom~T, $fibo_be_le_lei[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-ra'~T.$type~T.$nom~T, $cmns_ra[€nom]=€id}
+{$id='fibo-fbc-fct-cra'~T.$type~T.$nom~T, $fibo_fbc_fct_cra[€nom]=€id}
+{$id='fibo-fbc-fct-breg'~T.$type~T.$nom~T, $fibo_fbc_fct_breg[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-fbc-fct-usfse'~T.$type~T.$nom~T, $fibo_fbc_fct_usfse[€nom]=€id}
+{$id='fibo-be-le-cb'~T.$type~T.$nom~T, $fibo_be_le_cb[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='fibo-be-ge-usj'~T.$type~T.$nom~T, $fibo_be_ge_usj[€nom]=€id}
+{$id='fibo-fnd-plc-adr'~T.$type~T.$nom~T, $fibo_fnd_plc_adr[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='fibo-fbc-fct-bci'~T.$type~T.$nom~T, $fibo_fbc_fct_bci[€nom]=€id}
+{$id='lcc-3166-2-us'~T.$type~T.$nom~T, $lcc_3166_2_us[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='fibo-fbc-fct-fse'~T.$type~T.$nom~T, $fibo_fbc_fct_fse[€nom]=€id}
+{$id='fibo-be-le-fbo'~T.$type~T.$nom~T, $fibo_be_le_fbo[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='fibo-fnd-pty-pty'~T.$type~T.$nom~T, $fibo_fnd_pty_pty[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fbc-fct-usjrga'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'US Regulatory Agencies Ontology'
+-.€dcterms[abstract].'This ontology extends the primary regulatory agencies ontology in FBC with additional regulators that are specific to the United States and augments certain U.S. financial services entities based on who regulates them.'
+-.€dcterms[license]."Copyright (c) 2015-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2015-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/CorporateBodies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/FormalBusinessOrganizations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/LEIEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/Executives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/BusinessCentersIndividuals/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/BusinessRegistries/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/CommercialRegistrationAuthorities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/FinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Parties/Parties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/Addresses/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V, 'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies.rdf version of the ontology was modified to further reflect changes made in Commons v1.2 (FBC-338) and eliminate unused references and streamline representation (SEC-205).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies.rdf version of the ontology was modified to improve clarity, eliminate circularity due to migration of the original US Financial Services Entities Individuals to Commercial Registration Authorities, and for better alignment with the GLEIF LEI repository for broader FIBO usage (FND-407).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies.rdf version of the ontology was modified to merge details from the old corporations ontology into corporate bodies for consistency and useability (BE-259).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary and augmented to support better mapping to the NIC repository."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), to eliminate redundancies in FIBO, and to augment the number and nature of financial institution entity types to cover more of the National Information Center (NIC) repository managed by the FFIEC."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies.rdf version of this ontology was revised to add a restriction on PrimaryFederalRegulator to say that it must be a government body.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies.rdf version of this ontology was revised to add tax identification number, employer identification number, federal government entity and state government entity.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies.rdf version of this ontology was revised to correct a restriction defining state government entities and to make federal reserve district identifier a subclass of geographic region identifier and fix spelling errors.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies.rdf version of this ontology was revised to eliminate dead links and address text formatting issues identified by hygiene testing.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies.rdf version of this ontology was revised to eliminate references to external dictionary sites that no longer resolve and clean up circular and ambiguous definitions.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies.rdf version of this ontology was revised to reflect the move of certain organization-specific concepts from BE to FND.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies.rdf version of this ontology was revised to replace uses of hasTag in Relations with hasTag from LCC, as the more complex union of datatypes in the Relations concept is not needed here.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/USJurisdiction/USRegulatoryAgencies.rdf version of this ontology was modified per the FIBO 2.0 RFC.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/USJurisdiction/USRegulatoryAgencies.rdf version of this ontology was modified per the issue resolutions identified in the FIBO FBC 1.0 FTF report.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/USJurisdiction/USRegulatoryAgencies.rdf version of this ontology was modified to integrate a financial services provider identifier for certain banking identifiers, add a property for secondary federal regulator, add individual registration schemes for state-specific business registries, improve on some definitions, normalize some of the labels, eliminate duplication of concepts in LCC, to simplify addresses, merge countries with locations in FND, eliminte the redundant notion of an InstitutionType, which can be determined using a SPARQL query or classification and results in a very large disjunction, and correct a couple of improperly defined annotations.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies.rdf version of the ontology was modified to eliminate deprecations that are more than 6 months old, primarily related to name changes to better map to the legislation that defines the concepts.'~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 Object Management Group, Inc.', 'Copyright (c) 2020-2026 EDM Association dba EDM Council, Inc.'}
+€gleif_L1_data['L-254900Y8NKGV541U8Q32'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Federal Reserve Bank of New York legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for the Federal Reserve Bank of New York'
+-[-].€fibo_fnd_rel_rel[hasTag].'254900Y8NKGV541U8Q32'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga['FederalReserveBankOfNewYork-US-NY'~T]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[BloombergFinanceLPAsLocalOperatingUnit]
+€gleif_L1_data['L-254900Y8NKGV541U8Q32-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Federal Reserve Bank of New York legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier for the Federal Reserve Bank of New York'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2017-10-05T21:46:14.433000'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-5493001KJTIIGC8Y1R12'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-07-28T13:45:44.152000'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-07-28T13:45:44.152000'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelEntitySuppliedOnly]
+-[-].€cmns_col[comprises].{€gleif_L1_data['L-254900Y8NKGV541U8Q32'~T], €gleif_L1_data['L-254900Y8NKGV541U8Q32-LEI'~T]}
+-[-].€cmns_doc[records].€gleif_L1_data['L-254900Y8NKGV541U8Q32'~T]
+€gleif_L1_data['L-549300NOPSIMGJNT8J31'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_lei[LegalEntityIdentifier]}
+-[-].€rdfs[label].'Corporation Service Company legal entity identifier'
+-[-].€skos[definition].'legal entity identifier for the Corporation Service Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'549300NOPSIMGJNT8J31'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga['CorporationServiceCompany-US-DE'~T]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_cra[UbisecureAsLocalOperatingUnit]
+€gleif_L1_data['L-549300NOPSIMGJNT8J31-LEI'~T].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[LegalEntityIdentifierRegistryEntry]}
+-[-].€rdfs[label].'Corporation Service Company legal entity identifier registry entry'
+-[-].€skos[definition].'legal entity identifier for Corporation Service Company'
+-[-].€fibo_fbc_fct_breg[hasInitialRegistrationDate].'2013-08-14T02:34:00'~S
+-[-].€fibo_fbc_fct_breg[hasManagingLocalOperatingUnit].€gleif_L1_data['L-529900T8BM49AURSDO55'~T]
+-[-].€fibo_fbc_fct_breg[hasRegistrationRevisionDate].'2025-11-08T08:10:59'~S
+-[-].€fibo_fbc_fct_breg[hasRegistrationStatus].€fibo_fbc_fct_breg[IssuedStatus]
+-[-].€fibo_fbc_fct_breg[hasRenewalDate].'2026-12-14T20:44:04'~S
+-[-].€fibo_fbc_fct_breg[hasValidationLevel].€fibo_fbc_fct_breg[EntityValidationLevelFullyCorroborated]
+-[-].€cmns_col[comprises].€gleif_L1_data['L-549300NOPSIMGJNT8J31'~T]
+-[-].€cmns_doc[records].€gleif_L1_data['L-549300NOPSIMGJNT8J31'~T]
+€fibo_fbc_fct_cra['BGCPartnersInc-US-DE'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationServiceCompany]
+€fibo_fbc_fct_cra[BGCPartnersIncBusinessEntityIdentifier].€rdf[type].€owl[NamedIndividual]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+€fibo_fbc_fct_cra[BSDRBusinessEntityIdentifier].€rdf[type].€owl[NamedIndividual]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_usjrga[DelawareCorporationsRegulator]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+€fibo_fbc_fct_cra[BloombergBusinessEntityIdentifier].€rdf[type].€owl[NamedIndividual]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_usjrga[DelawareCorporationsRegulator]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+€fibo_fbc_fct_cra[BloombergFinanceBusinessEntityIdentifier].€rdf[type].€owl[NamedIndividual]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_usjrga[DelawareCorporationsRegulator]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+€fibo_fbc_fct_cra['BloombergFinanceLP-US-DE'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationServiceCompany]
+€fibo_fbc_fct_cra['BloombergLP-US-DE'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationServiceCompany]
+€fibo_fbc_fct_cra[ChicagoMercantileExchangeBusinessEntityIdentifier].€rdf[type].€owl[NamedIndividual]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_usjrga[DelawareCorporationsRegulator]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+€fibo_fbc_fct_cra[DTCCDataRepositoryBusinessEntityIdentifier].€rdf[type].€owl[NamedIndividual]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_usjrga[NewYorkCorporationsRegulator]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NewYorkBusinessEntitiesRegistry]
+€fibo_fbc_fct_cra[DepositoryTrustCompany].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fbc_fct_usjrga[hasPrimaryFederalRegulator].€fibo_fbc_fct_usjrga[FederalReserveRegulatoryAgencyAndCentralBank]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_usjrga[SecuritiesAndExchangeRegulator]
+€fibo_fbc_fct_cra[ICETradeVaultLLCBusinessEntityIdentifier].€rdf[type].€owl[NamedIndividual]
+-[-].€cmns_ra[isRegisteredBy].€fibo_fbc_fct_usjrga[DelawareCorporationsRegulator]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+€fibo_fbc_fct_cra[IntercontinentalExchangeBusinessEntityIdentifier].€rdf[type].€owl[NamedIndividual]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+€fibo_fbc_fct_cra[SPGlobalBusinessEntityIdentifier].€rdf[type].€owl[NamedIndividual]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NewYorkBusinessEntitiesRegistry]
+€fibo_fbc_fct_usfse[FinancialHoldingCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_usjrga[hasPrimaryFederalRegulator],
+	€owl[hasValue].€fibo_fbc_fct_usjrga[BoardOfGovernorsOfTheFederalReserveSystem]
+	})
+€fibo_fbc_fct_usfse[NationalBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usjrga[FederalReserveSystemMember]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fct_usjrga[hasPrimaryFederalRegulator],
+	€owl[hasValue].€fibo_fbc_fct_usjrga[NationalBankingRegulator]
+	})
+€fibo_fbc_fct_usjrga[ABABusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'ABA business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Delaware Department of Corporations business entity identifier for the American Bankers Association (ABA)'
+-[-].€fibo_fnd_rel_rel[hasTag].'3409652'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[AmericanBankersAssociation]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_fbc_fct_usjrga[ABAHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'ABA headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'registered address identified as the headquarters address for the American Bankers Association (ABA)'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'1120 Connecticut Avenue, N.W.'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'20036'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Washington]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[DistrictOfColumbia]
+€fibo_fbc_fct_usjrga[ABAIINRegistry].€rdf[type].{€owl[NamedIndividual], €cmns_ra[Registry]}
+-[-].€rdfs[label].'ABA IIN Registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'American Bankers Association (ABA) Issuer Identification Number (IIN) registry, a repository of institution characteristics for those that have assigned IINs, managed by the ABA'
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_usjrga[AmericanBankersAssociationRegistrationAuthority]
+€fibo_fbc_fct_usjrga[ABAIINRegistryEntry].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_ra[RegistryEntry]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[allValuesFrom].€fibo_fbc_fct_fse[FinancialInstitution]
+	})
+€fibo_fbc_fct_usjrga[ABAIINRegistryEntry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isIncludedIn],
+	€owl[hasValue].€fibo_fbc_fct_usjrga[ABAIINRegistry]
+	})
+€fibo_fbc_fct_usjrga[ABAIINRegistryEntry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_fbc_fct_usjrga[IssuerIdentificationNumber]
+	})
+€fibo_fbc_fct_usjrga[ABAIINRegistryEntry].€rdfs[label].'ABA IIN registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'an entry in the ABA IIN registry, a repository of financial institution characteristics collected by the ABA for those institutions to which they issue IINs'
+€fibo_fbc_fct_usjrga[ABARTNRegistry].€rdf[type].{€owl[NamedIndividual], €cmns_ra[Registry]}
+-[-].€rdfs[label].'ABA RTN Registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition]."American Bankers Association (ABA) Routing Transit Number (RTN) registry, a repository of institution characteristics for those that have assigned RTNs, managed by the ABA's designated registration authority (RA)"
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_usjrga[AmericanBankersAssociationRTNRegistrar]
+€fibo_fbc_fct_usjrga[ABARTNRegistryEntry].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_ra[RegistryEntry]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[allValuesFrom].€fibo_fbc_fct_fse[FinancialInstitution]
+	})
+€fibo_fbc_fct_usjrga[ABARTNRegistryEntry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isIncludedIn],
+	€owl[hasValue].€fibo_fbc_fct_usjrga[ABARTNRegistry]
+	})
+€fibo_fbc_fct_usjrga[ABARTNRegistryEntry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_fbc_fct_usjrga[RoutingTransitNumber]
+	})
+€fibo_fbc_fct_usjrga[ABARTNRegistryEntry].€rdfs[label].'ABA RTN registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'an entry in the ABA RTN registry, a repository of financial institution characteristics collected by the ABA Registrar on behalf of the ABA'
+€fibo_fbc_fct_usjrga['AccuityInc-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'Accuity Inc. US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Accuity Inc. legal entity that is a Delaware corporation and subsidiary of Wolters Kluwer'
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_usjrga[AccuityIncHeadquartersAddress]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationTrustCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Accuity Inc.'
+-[-].€cmns_org[hasWebsite].'https://accuity.com/'~V
+€fibo_fbc_fct_usjrga[AccuityIncBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'Accuity Inc. business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Delaware Department of Corporations business entity identifier for Accuity Inc.'
+-[-].€fibo_fnd_rel_rel[hasTag].'4069925'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga['AccuityInc-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_fbc_fct_usjrga[AccuityIncHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Accuity Inc. headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'registered address that is identified as the headquarters address for Accuity Inc.'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'1007 Church Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'60201'
+-[-].€cmns_loc[hasCityName].'Evanston'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Illinois]
+€fibo_fbc_fct_usjrga[AmericanBankersAssociation].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'American Bankers Association'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'American Bankers Association (ABA) legal entity, which is a trade association whose membership comprises financial institutions of all sizes'
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_usjrga[ABAHeadquartersAddress]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationServiceCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'American Bankers Association'
+-[-].€cmns_av[abbreviation].'ABA'
+-[-].€cmns_org[hasWebsite].'https://www.aba.com/Pages/default.aspx'~V
+€fibo_fbc_fct_usjrga[AmericanBankersAssociationRTNRegistrar].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[FinancialServiceProvider], €cmns_ra[Registrar]}
+-[-].€rdfs[label].'American Bankers Association RTN Registrar'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'American Bankers Association (ABA) Routing Transit Number (RTN) Registrar, which is a delegated capability currently provided by Accuity'
+-[-].€cmns_av[abbreviation].'ABA RTN Registrar'
+-[-].€cmns_org[manages].€fibo_fbc_fct_usjrga[ABARTNRegistry]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga['AccuityInc-US-DE'~T]
+€fibo_fbc_fct_usjrga[AmericanBankersAssociationRegistrationAuthority].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[FinancialServiceProvider], €cmns_ra[RegistrationAuthority]}
+-[-].€rdfs[label].'American Bankers Association Registration Authority'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'American Bankers Association (ABA) Registration Authority (RA), which is a function of the ABA for registration of issuer identification numbers in the US'
+-[-].€cmns_av[abbreviation].'ABA RA'
+-[-].€cmns_org[manages].€fibo_fbc_fct_usjrga[ABAIINRegistry]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[AmericanBankersAssociation]
+€fibo_fbc_fct_usjrga[BloombergLPRSSDIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier]}
+-[-].€rdfs[label].'RSSD identifier for Bloomberg L.P.'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Federal Reserve RSSD identifier for Bloomberg L.P. as a data processing servicer'
+-[-].€fibo_fnd_rel_rel[hasTag].'2217129'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra[BloombergLP]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[NationalInformationCenterRepository]
+€fibo_fbc_fct_usjrga[BoardOfGovernorsOfTheFederalReserveSystem].€rdf[type].{€owl[NamedIndividual], €cmns_ra[RegistrationAuthority], €cmns_rga[RegulatoryAgency]}
+-[-].€rdfs[label].'Board of Governors of the Federal Reserve System'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'regulatory agency and registration authority for the overall Federal Reserve System'
+-[-].€cmns_av[adaptedFrom].'http://www.federalreserve.gov/faqs/about_12591.htm'~V
+-[-].€cmns_col[isPartOf].€fibo_fbc_fct_usjrga[FederalReserveRegulatoryAgencyAndCentralBank]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[FederalReserveBoard]
+€fibo_fbc_fct_usjrga[CFTCIndustryFilingsRepository].€rdf[type].{€owl[NamedIndividual], €cmns_ra[Registry]}
+-[-].€rdfs[label].'CFTC Industry Filings Repository'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'CFTC Industry Filings repository, a repository of organizational characteristics and financial data for Designated Contract Markets (DCM), Swap Execution Facilities (SEF), Derivatives Clearing Organizations (DCO), Swap Data Repositories (SDR), and Lists of Foreign Boards of Trade (FBOT) Registered with the Commission'~X
+-[-].€cmns_av[adaptedFrom].'http://www.cftc.gov/IndustryOversight/IndustryFilings/index.htm'~V
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_usjrga[CommoditiesFuturesAndDerivativesRegulator]
+€fibo_fbc_fct_usjrga[CaliforniaBankingRegulator].€rdf[type].{€owl[NamedIndividual], €cmns_ra[RegistrationAuthority], €cmns_rga[RegulatoryAgency]}
+-[-].€rdfs[label].'California banking regulator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'http://dbo.ca.gov/'~V
+-[-].€skos[definition]."regulatory agency, registration authority, and oversight role of the State of California's Department of Business Oversight"
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[CaliforniaDepartmentOfBusinessOversight]
+€fibo_fbc_fct_usjrga[CaliforniaBusinessEntitiesRegistry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistry]}
+-[-].€rdfs[label].'California business entities registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'http://www.sos.ca.gov/business-programs/business-entities/'~V
+-[-].€skos[definition].'registry of business entities for businesses that have registered with the State of California Business Programs Division'
+-[-].€fibo_fbc_fct_breg[hasRegistryName].'California Business Entities (BE)'
+-[-].€cmns_org[hasWebsite].'https://businesssearch.sos.ca.gov/'~V
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_usjrga[CaliforniaBusinessRegistrar]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfCaliforniaJurisdiction]
+€fibo_fbc_fct_usjrga[CaliforniaBusinessProgramsDivision].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentDepartment], €fibo_fbc_fct_usjrga[StateGovernmentEntity]}
+-[-].€rdfs[label].'California Business Programs Division'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'State of California, Secretary of State, Business Programs Division'
+-[-].€cmns_col[isPartOf].€fibo_be_ge_usj[StateOfCaliforniaGovernment]
+-[-].€cmns_org[hasWebsite].'http://www.sos.ca.gov/business-programs/'~V
+€fibo_fbc_fct_usjrga[CaliforniaBusinessRegistrar].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistrationAuthority], €cmns_rga[RegulatoryAgency]}
+-[-].€rdfs[label].'California business registrar'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition]."regulatory agency and registration authority role of the State of California's Business Programs Division"
+-[-].€cmns_org[manages].€fibo_fbc_fct_usjrga[CaliforniaBusinessEntitiesRegistry]
+-[-].€cmns_org[provides].€fibo_fbc_fct_usjrga[CaliforniaBusinessRegistrationService]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[CaliforniaBusinessProgramsDivision]
+€fibo_fbc_fct_usjrga[CaliforniaBusinessRegistrationIdentifierScheme].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifierScheme]}
+-[-].€rdfs[label].'California business registration identifier scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'registration identifier scheme for business entity identifiers defined by the State of California, Secretary of State for the registration of business entities'
+€fibo_fbc_fct_usjrga[CaliforniaBusinessRegistrationService].€rdf[type].{€owl[NamedIndividual], €cmns_ra[RegistrationService]}
+-[-].€rdfs[label].'California business registration service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'http://www.sos.ca.gov/business-programs/business-entities/service-options'~V
+-[-].€skos[definition].'State of California, Secretary of State, service for the registration of business entities'
+-[-].€cmns_org[isProvidedBy].€fibo_fbc_fct_usjrga[CaliforniaBusinessRegistrar]
+€fibo_fbc_fct_usjrga[CaliforniaDepartmentOfBusinessOversight].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentDepartment], €fibo_fbc_fct_usjrga[StateGovernmentEntity]}
+-[-].€rdfs[label].'California Department of Business Oversight'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition]."State of California's Department of Business Oversight"
+-[-].€cmns_av[explanatoryNote].'The Department of Business Oversight (DBO) protects consumers and oversees financial service providers and products. The DBO supervises the operations of state-licensed financial institutions, including banks, credit unions and money transmitters. Additionally, the DBO licenses and regulates a variety of financial service providers, including securities brokers and dealers, investment advisers, payday lenders and other consumer finance lenders.'~X
+-[-].€cmns_col[isPartOf].€fibo_be_ge_usj[StateOfCaliforniaGovernment]
+-[-].€cmns_org[hasWebsite].'http://dbo.ca.gov/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[StateOfCaliforniaJurisdiction]
+€fibo_fbc_fct_usjrga[CaliforniaRegistrationAuthorityCode].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[RegistrationAuthorityCode]}
+-[-].€rdfs[label].'California registration authority code'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.gleif.org/en/about-lei/gleif-registration-authorities-list'~V
+-[-].€skos[definition].'GLEIF Registration Authority List identifier for the California Business Entities Registry'
+-[-].€fibo_fnd_rel_rel[hasTag].'RA000598'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[CaliforniaBusinessEntitiesRegistry]
+€fibo_fbc_fct_usjrga[CommoditiesFuturesAndDerivativesRegulator].€rdf[type].{€owl[NamedIndividual], €cmns_ra[RegistrationAuthority], €cmns_rga[RegulatoryAgency]}
+-[-].€rdfs[label].'commodities, futures and derivatives regulator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'regulatory agency and registration authority role of the Commodity Futures Trading Commission (CFTC)'
+-[-].€cmns_org[manages].€fibo_fbc_fct_usjrga[CFTCIndustryFilingsRepository]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[CommodityFuturesTradingCommission]
+€fibo_fbc_fct_usjrga[CommodityFuturesTradingCommission].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentAgency], €fibo_fbc_fct_usjrga[FederalGovernmentEntity]}
+-[-].€rdfs[label].'Commodity Futures Trading Commission'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Commodity Futures Trading Commission (CFTC), an independent Federal agency whose mission is to foster open, transparent, competitive, and financially sound markets, to avoid systemic risk, and to protect the market users and their funds, consumers, and the public from fraud, manipulation, and abusive practices related to derivatives and other products that are subject to the Commodity Exchange Act'~X
+-[-].€cmns_av[abbreviation].'CFTC'
+-[-].€cmns_col[isPartOf].€fibo_be_ge_usj[UnitedStatesGovernment]
+-[-].€cmns_org[hasWebsite].'http://www.cftc.gov/index.htm'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+€fibo_fbc_fct_usjrga[ConsumerFinanceRegulator].€rdf[type].{€owl[NamedIndividual], €cmns_rga[RegulatoryAgency]}
+-[-].€rdfs[label].'consumer finance regulator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'regulatory agency and registration authority role of the Consumer Financial Protection Bureau (CFPB)'
+-[-].€cmns_av[adaptedFrom].'http://www.consumerfinance.gov/the-bureau/'~V
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[ConsumerFinancialProtectionBureau]
+€fibo_fbc_fct_usjrga[ConsumerFinancialProtectionBureau].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentDepartment], €fibo_fbc_fct_usjrga[FederalGovernmentEntity]}
+-[-].€rdfs[label].'Consumer Financial Protection Bureau'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Consumer Financial Protection Bureau (CFPB), an independent Federal agency that helps consumer finance markets work by making rules more effective, by consistently and fairly enforcing those rules, and by empowering consumers to take more control over their economic lives'~X
+-[-].€cmns_av[abbreviation].'CFPB'
+-[-].€cmns_col[isPartOf].€fibo_fbc_fct_usjrga[USDepartmentOfTheTreasury]
+-[-].€cmns_org[hasWebsite].'https://www.consumerfinance.gov/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+€fibo_fbc_fct_usjrga[CorporationServiceCompany].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[AgentForServiceOfProcess], €fibo_fbc_pas_fpas[ThirdPartyAgent]}
+-[-].€rdfs[label].'Corporation Service Company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.cscglobal.com/cscglobal/home/'~V
+-[-].€skos[definition].'registration and legal agency role of the Corporation Service Company'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga['CorporationServiceCompany-US-DE'~T]
+€fibo_fbc_fct_usjrga['CorporationServiceCompany-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'Corporation Service Company US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Corporation Service Company (CSC) legal entity, which was founded in 1899, and provides registered agent, corporate governance, corporate compliance, and intellectual property management for businesses worldwide'
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_usjrga[CorporationServiceCompanyAddress]
+-[-].€fibo_fbc_pas_fpas[hasLegalAgent].€fibo_fbc_fct_usjrga[CorporationServiceCompany]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'Corporation Service Company'
+-[-].€cmns_av[abbreviation].'CSC'
+-[-].€cmns_org[hasWebsite].'https://www.cscglobal.com/cscglobal/home/'~V
+€fibo_fbc_fct_usjrga[CorporationServiceCompanyAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'Corporation Service Company legal address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'registration address that is identified as the headquarters address for the Corporation Service Company'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'251 Little Falls Drive'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'19808'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Wilmington]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Delaware]
+€fibo_fbc_fct_usjrga[CorporationServiceCompanyBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'Corporation Service Company business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Delaware Department of Corporations business entity identifier for the Corporation Service Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'101330'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga['CorporationServiceCompany-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_fbc_fct_usjrga[CorporationTrustCompany].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_pas_fpas[AgentForServiceOfProcess], €fibo_fbc_pas_fpas[ThirdPartyAgent]}
+-[-].€rdfs[label].'Corporation Trust Company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://ct.wolterskluwer.com/'~V
+-[-].€skos[definition].'registration and legal agency role of the The Corporation Trust Company, a wholly-owned subsidiary of Wolters Kluwer'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga['CorporationTrustCompany-US-DE'~T]
+€fibo_fbc_fct_usjrga['CorporationTrustCompany-US-DE'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[Corporation]}
+-[-].€rdfs[label].'Corporation Trust Company US-DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'The Corporation Trust Company (CT Corporation) legal entity, which provides registered agent and incorporation services'
+-[-].€fibo_be_le_cb[isIncorporatedIn].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_usjrga[CorporationTrustCompanyHeadquartersAddress]
+-[-].€fibo_fnd_rel_rel[hasLegalName].'CT Corporation'
+-[-].€cmns_av[abbreviation].'CT'
+-[-].€cmns_org[hasWebsite].'https://ct.wolterskluwer.com/'~V
+€fibo_fbc_fct_usjrga[CorporationTrustCompanyBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'Corporation Trust Company business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Delaware Department of Corporations business entity identifier for The Corporation Trust Company (CT Corporation)'
+-[-].€fibo_fnd_rel_rel[hasTag].'101330'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga['CorporationTrustCompany-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_fbc_fct_usjrga[CorporationTrustCompanyHeadquartersAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[PhysicalAddress]}
+-[-].€rdfs[label].'Corporation Trust Company headquarters address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'registration address that is identified as the headquarters address for the The Corporation Trust Company (CT Corporation)'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'1209 Orange Street'
+-[-].€fibo_fnd_plc_adr[hasAddressLine2].'Corporation Trust Center'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'19801'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[Wilmington]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[Delaware]
+€fibo_fbc_fct_usjrga[DTCCINCBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'The Depository Trust & Clearing Corporation business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Delaware Department of Corporations business entity identifier for The Depository Trust & Clearing Corporation'
+-[-].€fibo_fnd_rel_rel[hasTag].'628925'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra['DTCC-US-DE'~T]
+-[-].€cmns_ra[isRegisteredIn].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+€fibo_fbc_fct_usjrga[DTCFDICCertificateNumber].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FDICCertificateNumber]}
+-[-].€rdfs[label].'DTC FDIC certificate number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'FDIC certificate number for The Depository Trust Company'
+-[-].€fibo_fnd_rel_rel[hasTag].'90544'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra[DepositoryTrustCompany]
+€fibo_fbc_fct_usjrga[DTCRSSDIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier]}
+-[-].€rdfs[label].'RSSD identifier for The Depository Trust Company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Federal Reserve RSSD identifier for The Depository Trust Company (DTC)'
+-[-].€fibo_fnd_rel_rel[hasTag].'52719'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra[DepositoryTrustCompany]
+€fibo_fbc_fct_usjrga[DTCRTN].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[RoutingTransitNumber]}
+-[-].€rdfs[label].'The Depository Trust Company RTN'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Routing Transit Number (RTN) for the Depository Trust Company (DTC)'
+-[-].€fibo_fnd_rel_rel[hasTag].'026002066'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_cra[DepositoryTrustCompany]
+€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistry]}
+-[-].€rdfs[label].'Delaware business entities registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'State of Delaware, Division of Corporations, registry of business entities'
+-[-].€cmns_org[hasWebsite].'https://icis.corp.delaware.gov/Ecorp/EntitySearch/NameSearch.aspx'~V
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_usjrga[DelawareCorporationsRegulator]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationIdentifierScheme].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifierScheme]}
+-[-].€rdfs[label].'Delaware business registration identifier scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'registration identifier scheme for business entity identifiers defined by the State of Delaware, Division of Corporations for the registration of business entities'
+€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationService].€rdf[type].{€owl[NamedIndividual], €cmns_ra[RegistrationService]}
+-[-].€rdfs[label].'Delaware business registration service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'http://corp.delaware.gov/'~V
+-[-].€skos[definition].'State of Delaware, Division of Corporations, service for the registration of business entities'
+-[-].€cmns_org[isProvidedBy].€fibo_fbc_fct_usjrga[DelawareCorporationsRegulator]
+€fibo_fbc_fct_usjrga[DelawareCorporationsRegulator].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistrationAuthority], €cmns_rga[RegulatoryAgency]}
+-[-].€rdfs[label].'Delaware corporations regulator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'http://corp.delaware.gov/aboutagency.shtml'~V
+-[-].€skos[definition]."regulatory agency and registration authority role of the State of Delaware's Division of Corporations"
+-[-].€cmns_org[manages].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+-[-].€cmns_org[provides].€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationService]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[DelawareDivisionOfCorporations]
+€fibo_fbc_fct_usjrga[DelawareDivisionOfCorporations].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentDepartment], €fibo_fbc_fct_usjrga[StateGovernmentEntity]}
+-[-].€rdfs[label].'Delaware Division of Corporations'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition]."State of Delaware's Division of Corporations"
+-[-].€cmns_col[isPartOf].€fibo_be_ge_usj[StateOfDelawareGovernment]
+-[-].€cmns_org[hasWebsite].'http://corp.delaware.gov/'~V
+€fibo_fbc_fct_usjrga[DelawareRegistrationAuthorityCode].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[RegistrationAuthorityCode]}
+-[-].€rdfs[label].'Delaware registration authority code'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.gleif.org/en/about-lei/gleif-registration-authorities-list'~V
+-[-].€skos[definition].'GLEIF Registration Authority List identifier for the Delaware Business Entities Registry'
+-[-].€fibo_fnd_rel_rel[hasTag].'RA000602'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[DelawareBusinessEntitiesRegistry]
+€fibo_fbc_fct_usjrga[EDGARRepository].€rdf[type].{€owl[NamedIndividual], €cmns_ra[Registry]}
+-[-].€rdfs[label].'EDGAR Repository'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'EDGAR repository, a repository of financial information about securities and their issuers, including but not limited to corporate quarterly and annual filings, collected by the SEC'
+-[-].€cmns_av[adaptedFrom].'http://www.sec.gov/edgar/aboutedgar.htm'~V
+-[-].€cmns_av[explanatoryNote].'EDGAR, the Electronic Data Gathering, Analysis, and Retrieval system, performs automated collection, validation, indexing, acceptance, and forwarding of submissions by companies and others who are required by law to file forms with the U.S. Securities and Exchange Commission (SEC). Its primary purpose is to increase the efficiency and fairness of the securities market for the benefit of investors, corporations, and the economy by accelerating the receipt, acceptance, dissemination, and analysis of time-sensitive corporate information filed with the agency.'~X
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_usjrga[SecuritiesAndExchangeRegulator]
+€fibo_fbc_fct_usjrga[EmployerIdentificationNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_usjrga[TaxpayerIdentificationNumber], €cmns_org[OrganizationIdentifier]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isMemberOf],
+	€owl[onClass].€fibo_fbc_fct_usjrga[EmployerIdentificationNumberingScheme],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_usjrga[EmployerIdentificationNumber].€rdfs[label].'employer identification number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'unique nine-digit number assigned by the Internal Revenue Service (IRS) to business entities operating in the United States for the purposes of identification'
+-[-].€cmns_av[abbreviation].{'EIN', 'FEIN'}
+-[-].€cmns_av[adaptedFrom].'https://www.irs.gov/businesses/small-businesses-self-employed/employer-id-numbers'~V
+-[-].€cmns_av[explanatoryNote].'Note that despite the name, the business may not necessarily employ anyone.'
+-[-].€cmns_av[synonym].{'Federal Employer Identification Number', 'Federal Tax Identification Number'}
+€fibo_fbc_fct_usjrga[EmployerIdentificationNumberingScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usjrga[TaxpayerIdentificationNumberingScheme]
+-[-].€rdfs[label].'employer identification numbering scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'taxpayer identification numbering scheme used in the United States to identify business entities'
+-[-].€cmns_av[adaptedFrom].'https://www.irs.gov/businesses/small-businesses-self-employed/employer-id-numbers'~V
+€fibo_fbc_fct_usjrga[FDICBusinessEntityIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifier]}
+-[-].€rdfs[label].'FDIC business entity identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Delaware Department of Corporations business entity identifier for the FDIC'
+-[-].€fibo_fnd_rel_rel[hasTag].'1003818'
+-[-].€cmns_dsg[isDefinedIn].€fibo_fbc_fct_usjrga[DelawareBusinessRegistrationIdentifierScheme]
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[FederalDepositInsuranceCorporation]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfDelawareJurisdiction]
+€fibo_fbc_fct_usjrga[FDICCertificateNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[FinancialServiceProviderIdentifier], €cmns_ra[RegisteredIdentifier]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegisteredIn],
+	€owl[hasValue].€fibo_fbc_fct_usjrga[FDICInstitutionDirectory]
+	})
+€fibo_fbc_fct_usjrga[FDICCertificateNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegisteredBy],
+	€owl[hasValue].€fibo_fbc_fct_usjrga[FederalDepositInsurerAndRegulator]
+	})
+€fibo_fbc_fct_usjrga[FDICCertificateNumber].€rdfs[label].'FDIC Certificate Number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition]."identifier issued to a depository institution by the FDIC on approval of that institution's application for insurance"
+-[-].€cmns_av[adaptedFrom].'http://www.fdic.gov/'~V
+€fibo_fbc_fct_usjrga[FDICInstitutionDirectory].€rdf[type].{€owl[NamedIndividual], €cmns_ra[Registry]}
+-[-].€rdfs[label].'FDIC Institution Directory'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition]."Federal Deposit Insurance Corporation's (FDIC) institution directory, a repository of financial data and institution characteristics for covered institutions collected by the FDIC"
+-[-].€cmns_av[adaptedFrom].'https://www7.fdic.gov/idasp/index.asp'~V
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_usjrga[FederalDepositInsurerAndRegulator]
+€fibo_fbc_fct_usjrga[FDICRegistryEntry].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_ra[RegistryEntry]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[allValuesFrom].€fibo_fbc_fct_fse[DepositoryInstitution]
+	})
+€fibo_fbc_fct_usjrga[FDICRegistryEntry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isIncludedIn],
+	€owl[hasValue].€fibo_fbc_fct_usjrga[FDICInstitutionDirectory]
+	})
+€fibo_fbc_fct_usjrga[FDICRegistryEntry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_fbc_fct_usjrga[FDICCertificateNumber]
+	})
+€fibo_fbc_fct_usjrga[FDICRegistryEntry].€rdfs[label].'FDIC registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'an entry in the FDIC institution directory, a repository of financial institution characteristics collected by the FDIC related to the institutions they insure'
+-[-].€cmns_av[adaptedFrom].'https://www7.fdic.gov/idasp/index.asp'~V
+€fibo_fbc_fct_usjrga[FarmCreditAdministration].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentAgency], €fibo_fbc_fct_usjrga[FederalGovernmentEntity]}
+-[-].€rdfs[label].'Farm Credit Administration'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Farm Credit Administration (FCA), an independent Federal agency that regulates and examines the banks, associations, and related entities of the Farm Credit System (FCS), including the Federal Agricultural Mortgage Corporation (Farmer Mac)'
+-[-].€cmns_av[abbreviation].'FCA'
+-[-].€cmns_av[explanatoryNote].'The FCS is the largest agricultural lender in the United States. It is a nationwide network of lending institutions that are owned by their borrowers. It serves all 50 States and Puerto Rico.'
+-[-].€cmns_col[isPartOf].€fibo_be_ge_usj[UnitedStatesGovernment]
+-[-].€cmns_org[hasWebsite].'http://fca.gov/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+€fibo_fbc_fct_usjrga[FarmCreditRegulator].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[PrimaryFederalRegulator], €fibo_fbc_pas_fpas[FinancialServiceProvider]}
+-[-].€rdfs[label].'farm credit regulator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'http://fca.gov/'~V
+-[-].€skos[definition].'regulatory agency and registration authority role of the Farm Credit Administration (FCA)'
+-[-].€cmns_av[adaptedFrom].'http://fca.gov/about/fca_in_brief.html'~V
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[FarmCreditAdministration]
+€fibo_fbc_fct_usjrga[FederalDepositInsuranceCorporation].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[Instrumentality], €fibo_be_le_cb[Corporation], €fibo_fbc_fct_usjrga[FederalGovernmentEntity]}
+-[-].€rdfs[label].'Federal Deposit Insurance Corporation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Federal Deposit Insurance Corporation (FDIC), which preserves and promotes public confidence in the U.S. financial system by insuring deposits in banks and thrift institutions for at least $250,000; by identifying, monitoring and addressing risks to the deposit insurance funds; and by limiting the effect on the economy and the financial system when a bank or thrift institution fails.'~X
+-[-].€fibo_be_ge_ge[isInstrumentOf].€fibo_be_ge_usj[UnitedStatesGovernment]
+-[-].€cmns_av[abbreviation].'FDIC'
+-[-].€cmns_av[explanatoryNote].'An independent agency of the federal government, the FDIC was created in 1933 in response to the thousands of bank failures that occurred in the 1920s and early 1930s. Since the start of FDIC insurance on January 1, 1934, no depositor has lost a single cent of insured funds as a result of a failure.'~X
+-[-].€cmns_org[hasWebsite].'https://www.fdic.gov/'~V
+€fibo_fbc_fct_usjrga[FederalDepositInsurerAndRegulator].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[PrimaryFederalRegulator], €fibo_fbc_pas_fpas[FinancialServiceProvider], €cmns_ra[RegistrationAuthority]}
+-[-].€rdfs[label].'federal deposit insurer and regulator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.fdic.gov/'~V
+-[-].€skos[definition].'regulatory agency and registration authority role of the Federal Deposit Insurance Corporation (FDIC)'
+-[-].€cmns_org[manages].€fibo_fbc_fct_usjrga[FDICInstitutionDirectory]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[FederalDepositInsuranceCorporation]
+€fibo_fbc_fct_usjrga[FederalFinancialInstitutionsExaminationCouncil].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentAgency], €fibo_fbc_fct_usjrga[FederalGovernmentEntity]}
+-[-].€rdfs[label].'Federal Financial Institutions Examination Council'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'FFIEC, a formal interagency body empowered to prescribe uniform principles, standards, and report forms for the federal examination of financial institutions by the Board of Governors of the Federal Reserve System (FRB), the Federal Deposit Insurance Corporation (FDIC), the National Credit Union Administration (NCUA), the Office of the Comptroller of the Currency (OCC), and the Consumer Financial Protection Bureau (CFPB), and to make recommendations to promote uniformity in the supervision of financial institutions'~X
+-[-].€cmns_av[abbreviation].'FFIEC'
+-[-].€cmns_av[explanatoryNote].'The Federal Financial Institutions Examination Council (FFIEC) was established on March 10, 1979, pursuant to title X of the Financial Institutions Regulatory and Interest Rate Control Act of 1978 (FIRA), Public Law 95-630. In 1989, title XI of the Financial Institutions Reform, Recovery and Enforcement Act of 1989 (FIRREA) established The Appraisal Subcommittee (ASC) within the Examination Council.'~X
+-[-].€cmns_col[hasMember].{€fibo_fbc_fct_usjrga[ConsumerFinancialProtectionBureau], €fibo_fbc_fct_usjrga[FederalDepositInsuranceCorporation], €fibo_fbc_fct_usjrga[FederalReserveBoard], €fibo_fbc_fct_usjrga[NationalCreditUnionAdministration], €fibo_fbc_fct_usjrga[OfficeOfTheComptrollerOfTheCurrency]}
+-[-].€cmns_col[isPartOf].€fibo_be_ge_usj[UnitedStatesGovernment]
+-[-].€cmns_org[hasWebsite].'http://www.ffiec.gov/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+€fibo_fbc_fct_usjrga[FederalFinancialInstitutionsExaminationRegulator].€rdf[type].{€owl[NamedIndividual], €cmns_ra[RegistrationAuthority], €cmns_rga[RegulatoryAgency]}
+-[-].€rdfs[label].'federal financial institutions examination regulator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'regulatory agency and registration authority role of the Federal Financial Institutions Examination Council (FFIEC)'
+-[-].€cmns_av[adaptedFrom].'http://www.ffiec.gov/about.htm'~V
+-[-].€cmns_org[manages].€fibo_fbc_fct_usjrga[UniformBankPerformanceReportRepository]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[FederalFinancialInstitutionsExaminationCouncil]
+€fibo_fbc_fct_usjrga[FederalGovernmentEntity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[GovernmentBody]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_be_ge_ge[Instrumentality], €fibo_be_ge_ge[Polity], €fibo_be_ge_ge[GovernmentAgency], €fibo_be_ge_ge[GovernmentDepartment]}
+	})
+€fibo_fbc_fct_usjrga[FederalGovernmentEntity].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[hasJurisdiction],
+	€owl[hasValue].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+	})
+€fibo_fbc_fct_usjrga[FederalGovernmentEntity].€rdfs[label].'federal government entity'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'formal organization that is an independent agency, instrumentality or other permanent or semi-permanent organization in the machinery of government in the United States, authorized by the executive branch or by Congress, that operates at the national (federal) level'~X
+€fibo_fbc_fct_usjrga[FederalHousingFinanceAgency].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentAgency], €fibo_fbc_fct_usjrga[FederalGovernmentEntity]}
+-[-].€rdfs[label].'Federal Housing Finance Agency'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Federal Housing Finance Agency (FHFA), responsible for strengthening and securing the United States secondary mortgage markets by providing effective supervision, sound research, reliable data, and relevant policies'
+-[-].€cmns_av[abbreviation].'FHFA'
+-[-].€cmns_av[explanatoryNote].'The FHFA is an independent regulatory agency responsible for the oversight of vital components of the secondary mortgage markets - the housing government sponsored enterprises of Fannie Mae, Freddie Mac and the Federal Home Loan Bank System. Combined these entities provide more than $5.5 trillion in funding for the U.S. mortgage markets and financial institutions. Additionally, FHFA is the conservator of Fannie Mae and Freddie Mac.'~X
+-[-].€cmns_col[isPartOf].€fibo_be_ge_usj[UnitedStatesGovernment]
+-[-].€cmns_org[hasWebsite].'http://www.fhfa.gov/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+€fibo_fbc_fct_usjrga[FederalHousingFinanceRegulator].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[PrimaryFederalRegulator], €cmns_ra[RegistrationAuthority]}
+-[-].€rdfs[label].'federal housing finance regulator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'regulatory agency and registration authority role of the Federal Housing Finance Agency (FHFA)'
+-[-].€cmns_av[adaptedFrom].'http://www.fhfa.gov/AboutUs'~V
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[FederalHousingFinanceAgency]
+€fibo_fbc_fct_usjrga[FederalReserveBankOfAtlanta].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictBank]}
+-[-].€rdfs[label].'Federal Reserve Bank of Atlanta'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Federal Reserve Bank of Atlanta, whose jurisdiction is the Sixth District of the Federal Reserve'
+-[-].€cmns_org[hasWebsite].'https://www.frbatlanta.org/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_fbc_fct_usjrga[FederalReserveSixthDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveBankOfBoston].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictBank]}
+-[-].€rdfs[label].'Federal Reserve Bank of Boston'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Federal Reserve Bank of Boston, whose jurisdiction is the First District of the Federal Reserve'
+-[-].€cmns_org[hasWebsite].'http://www.bostonfed.org/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_fbc_fct_usjrga[FederalReserveFirstDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveBankOfChicago].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictBank]}
+-[-].€rdfs[label].'Federal Reserve Bank of Chicago'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Federal Reserve Bank of Chicago, whose jurisdiction is the Seventh District of the Federal Reserve'
+-[-].€cmns_org[hasWebsite].'https://www.chicagofed.org/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_fbc_fct_usjrga[FederalReserveSeventhDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveBankOfCleveland].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictBank]}
+-[-].€rdfs[label].'Federal Reserve Bank of Cleveland'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Federal Reserve Bank of Cleveland, whose jurisdiction is the Fourth District of the Federal Reserve'
+-[-].€cmns_org[hasWebsite].'https://www.clevelandfed.org/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_fbc_fct_usjrga[FederalReserveFourthDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveBankOfDallas].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictBank]}
+-[-].€rdfs[label].'Federal Reserve Bank of Dallas'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Federal Reserve Bank of Dallas, whose jurisdiction is the Eleventh District of the Federal Reserve'
+-[-].€cmns_org[hasWebsite].'http://www.dallasfed.org/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_fbc_fct_usjrga[FederalReserveEleventhDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveBankOfKansasCity].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictBank]}
+-[-].€rdfs[label].'Federal Reserve Bank of Kansas City'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Federal Reserve Bank of Kansas City, whose jurisdiction is the Tenth District of the Federal Reserve'
+-[-].€cmns_org[hasWebsite].'https://www.kansascityfed.org/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_fbc_fct_usjrga[FederalReserveTenthDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveBankOfMinneapolis].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictBank]}
+-[-].€rdfs[label].'Federal Reserve Bank of Minneapolis'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Federal Reserve Bank of Minneapolis, whose jurisdiction is the Ninth District of the Federal Reserve'
+-[-].€cmns_org[hasWebsite].'https://www.minneapolisfed.org/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_fbc_fct_usjrga[FederalReserveNinthDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveBankOfNewYork].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictBank]}
+-[-].€rdfs[label].'Federal Reserve Bank of New York'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Federal Reserve Bank of New York, whose jurisdiction is the Second District of the Federal Reserve'
+-[-].€cmns_org[hasWebsite].'http://www.newyorkfed.org/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_fbc_fct_usjrga[FederalReserveSecondDistrict]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga['FederalReserveBankOfNewYork-US-NY'~T]
+€fibo_fbc_fct_usjrga['FederalReserveBankOfNewYork-US-NY'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[Instrumentality], €fibo_fbc_fct_usjrga[FederalGovernmentEntity]}
+-[-].€rdfs[label].'Federal Reserve Bank of New York US-NY'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'legal entity and instrumentality that is Federal Reserve Bank of New York'
+-[-].€fibo_be_le_fbo[hasHeadquartersAddress].€fibo_fbc_fct_usjrga[FederalReserveBankOfNewYorkAddress]
+-[-].€cmns_org[hasWebsite].'http://www.newyorkfed.org/'~V
+€fibo_fbc_fct_usjrga[FederalReserveBankOfNewYorkAddress].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[ConventionalStreetAddress]}
+-[-].€rdfs[label].'Federal Reserve Bank of New York address'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'headquarters address for the Federal Reserve Bank of New York'
+-[-].€fibo_fnd_plc_adr[hasAddressLine1].'33 Liberty Street'
+-[-].€fibo_fnd_plc_adr[hasPostalCode].'10045'
+-[-].€cmns_loc[hasCountry].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_loc[hasMunicipality].€fibo_fbc_fct_bci[New_York]
+-[-].€cmns_loc[hasSubdivision].€lcc_3166_2_us[NewYork]
+€fibo_fbc_fct_usjrga[FederalReserveBankOfPhiladelphia].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictBank]}
+-[-].€rdfs[label].'Federal Reserve Bank of Philadelphia'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Federal Reserve Bank of Philadelphia, whose jurisdiction is the Third District of the Federal Reserve'
+-[-].€cmns_org[hasWebsite].'https://www.philadelphiafed.org/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_fbc_fct_usjrga[FederalReserveThirdDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveBankOfRichmond].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictBank]}
+-[-].€rdfs[label].'Federal Reserve Bank of Richmond'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Federal Reserve Bank of Richmond, whose jurisdiction is the Fifth District of the Federal Reserve'
+-[-].€cmns_org[hasWebsite].'https://www.richmondfed.org/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_fbc_fct_usjrga[FederalReserveFifthDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveBankOfSanFrancisco].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictBank]}
+-[-].€rdfs[label].'Federal Reserve Bank of San Francisco'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Federal Reserve Bank of San Francisco, whose jurisdiction is the Twelfth District of the Federal Reserve'
+-[-].€cmns_org[hasWebsite].'http://www.frbsf.org/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_fbc_fct_usjrga[FederalReserveTwelfthDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveBankOfStLouis].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictBank]}
+-[-].€rdfs[label].'Federal Reserve Bank of St. Louis'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Federal Reserve Bank of St. Louis, whose jurisdiction is the Eighth District of the Federal Reserve'
+-[-].€cmns_org[hasWebsite].'https://www.stlouisfed.org/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_fbc_fct_usjrga[FederalReserveEighthDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveBoard].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentDepartment], €fibo_fbc_fct_usjrga[FederalGovernmentEntity]}
+-[-].€rdfs[label].'Federal Reserve Board'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Federal Reserve Board (FRB)'
+-[-].€cmns_av[abbreviation].'FRB'
+-[-].€cmns_av[explanatoryNote]."The members of the Board of Governors are nominated by the President of the United States and confirmed by the U.S. Senate. By law, the appointments must yield a 'fair representation of the financial, agricultural, industrial, and commercial interests and geographical divisions of the country,' and no two Governors may come from the same Federal Reserve District.
+
+The full term of a Governor is 14 years; appointments are staggered so that one term expires on January 31 of each even-numbered year. A Governor who has served a full term may not be reappointed, but a Governor who was appointed to complete the balance of an unexpired term may be reappointed to a full 14-year term.
+
+Once appointed, Governors may not be removed from office for their policy views. The lengthy terms and staggered appointments are intended to contribute to the insulation of the Board--and the Federal Reserve System as a whole--from day-to-day political pressures to which it might otherwise be subject.
+
+In addition to serving as members of the Board, the Chairman and Vice Chairman of the Board serve terms of four years, and they may be reappointed to those roles and serve until their terms as Governors expire. The Chairman serves as public spokesperson and representative of the Board and manager of the Board's staff. The Chairman also presides at Board meetings. Affirming the apolitical nature of the Board, recent Presidents of both major political parties have selected the same person as Board Chairman."~X
+-[-].€cmns_av[synonym].'Federal Reserve Board of Governors'
+-[-].€cmns_col[isPartOf].€fibo_fbc_fct_usjrga[FederalReserveSystem]
+-[-].€cmns_org[hasWebsite].'https://www.federalreserve.gov/'~V
+€fibo_fbc_fct_usjrga[FederalReserveDistrict].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_rga[Jurisdiction]
+-[-].€rdfs[label].'Federal Reserve district'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'a region of the US identifying the jurisdiction of a Federal Reserve Bank, numbered and named for the city in which that reserve bank is located'
+-[-].€cmns_av[adaptedFrom].'http://federalreserve.gov/otherfrb.htm'~V
+-[-].€cmns_av[explanatoryNote].'The Federal Reserve officially identifies Districts by number and Reserve Bank city. In the 12th District, the Seattle Branch serves Alaska, and the San Francisco Bank serves Hawaii. The System serves commonwealths and territories as follows: the New York Bank serves the Commonwealth of Puerto Rico and the U.S. Virgin Islands; the San Francisco Bank serves American Samoa, Guam, and the Commonwealth of the Northern Mariana Islands. The Board of Governors revised the branch boundaries of the System in February 1996.'~X
+€fibo_fbc_fct_usjrga[FederalReserveDistrictBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[CentralBank], €fibo_fbc_fct_usjrga[FederalReserveSystemMember]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isPartOf],
+	€owl[hasValue].€fibo_fbc_fct_usjrga[FederalReserveRegulatoryAgencyAndCentralBank]
+	})
+€fibo_fbc_fct_usjrga[FederalReserveDistrictBank].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[hasJurisdiction],
+	€owl[onClass].€fibo_fbc_fct_usjrga[FederalReserveDistrict],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_usjrga[FederalReserveDistrictBank].€rdfs[label].'Federal Reserve district bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Federal Reserve district and member bank, with jurisdiction over a specific region of the US, named for the city in which the reserve bank is located'
+-[-].€cmns_av[adaptedFrom].'http://federalreserve.gov/'~V
+€fibo_fbc_fct_usjrga[FederalReserveDistrictIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_loc[GeographicRegionIdentifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fbc_fct_usjrga[FederalReserveDistrict],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_usjrga[FederalReserveDistrictIdentifier].€rdfs[label].'Federal Reserve district identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'identifier associated with a Federal Reserve district'
+€fibo_fbc_fct_usjrga[FederalReserveEighthDistrict].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrict]}
+-[-].€rdfs[label].'Federal Reserve Eighth District'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'jurisdiction of the Eighth District of the Federal Reserve, which covers all of Arkansas, eastern Missouri, western Kentucky, western Tennessee, southern Illinois, southern Indiana and northern Mississippi'
+-[-].€cmns_av[adaptedFrom].'https://www.stlouisfed.org/about-us/what-we-do'~V
+-[-].€cmns_rga[hasReach].{€lcc_3166_2_us[Arkansas], €lcc_3166_2_us[Illinois], €lcc_3166_2_us[Indiana], €lcc_3166_2_us[Kentucky], €lcc_3166_2_us[Mississippi], €lcc_3166_2_us[Missouri], €lcc_3166_2_us[Tennessee]}
+€fibo_fbc_fct_usjrga[FederalReserveEighthDistrictIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictIdentifier]}
+-[-].€rdfs[label].'Federal Reserve eighth district identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'identifier for the eighth district of the Federal Reserve, which represents the district governed by the Federal Reserve Bank of St. Louis'
+-[-].€fibo_fnd_rel_rel[hasTag].'8'
+-[-].€cmns_dsg[hasTextualName].'Eighth District of the Federal Reserve System'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[FederalReserveEighthDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveEleventhDistrict].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrict]}
+-[-].€rdfs[label].'Federal Reserve Eleventh District'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'jurisdiction of the Eleventh District of the Federal Reserve, which covers Texas, northern Louisiana and southern New Mexico'
+-[-].€cmns_av[adaptedFrom].'https://www.dallasfed.org/fed'~V
+-[-].€cmns_rga[hasReach].{€lcc_3166_2_us[Louisiana], €lcc_3166_2_us[NewMexico], €lcc_3166_2_us[Texas]}
+€fibo_fbc_fct_usjrga[FederalReserveEleventhDistrictIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictIdentifier]}
+-[-].€rdfs[label].'Federal Reserve eleventh district identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'identifier for the eleventh district of the Federal Reserve, which represents the district governed by the Federal Reserve Bank of Dallas'
+-[-].€fibo_fnd_rel_rel[hasTag].'11'
+-[-].€cmns_dsg[hasTextualName].'Eleventh District of the Federal Reserve System'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[FederalReserveEleventhDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveFifthDistrict].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrict]}
+-[-].€rdfs[label].'Federal Reserve Fifth District'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'jurisdiction of the Fifth District of the Federal Reserve, which covers Maryland, North Carolina, South Carolina, Washington, D.C., and most of West Virginia'
+-[-].€cmns_av[adaptedFrom].'https://www.richmondfed.org/about_us/who_we_are_what_we_do'~V
+-[-].€cmns_rga[hasReach].{€lcc_3166_2_us[DistrictOfColumbia], €lcc_3166_2_us[Maryland], €lcc_3166_2_us[NorthCarolina], €lcc_3166_2_us[SouthCarolina], €lcc_3166_2_us[WestVirginia]}
+€fibo_fbc_fct_usjrga[FederalReserveFifthDistrictIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictIdentifier]}
+-[-].€rdfs[label].'Federal Reserve fifth district identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'identifier for the fifth district of the Federal Reserve, which represents the district governed by the Federal Reserve Bank of Richmond'
+-[-].€fibo_fnd_rel_rel[hasTag].'5'
+-[-].€cmns_dsg[hasTextualName].'Fifth District of the Federal Reserve System'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[FederalReserveFifthDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveFirstDistrict].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrict]}
+-[-].€rdfs[label].'Federal Reserve First District'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'jurisdiction of the First District of the Federal Reserve, which covers the New England states of Maine, New Hampshire, Vermont, and Massachusetts'
+-[-].€cmns_av[adaptedFrom].'http://federalreserve.gov/aboutthefed/directors/map-of-districts.htm'~V
+-[-].€cmns_rga[hasReach].{€lcc_3166_2_us[Maine], €lcc_3166_2_us[Massachusetts], €lcc_3166_2_us[NewHampshire]}
+€fibo_fbc_fct_usjrga[FederalReserveFirstDistrictIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictIdentifier]}
+-[-].€rdfs[label].'Federal Reserve first district identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'identifier for the first district of the Federal Reserve, which represents the district governed by the Federal Reserve Bank of Boston'
+-[-].€fibo_fnd_rel_rel[hasTag].'1'
+-[-].€cmns_dsg[hasTextualName].'First District of the Federal Reserve System'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[FederalReserveFirstDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveFourthDistrict].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrict]}
+-[-].€rdfs[label].'Federal Reserve Fourth District'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'jurisdiction of the Fourth District of the Federal Reserve, which covers Ohio, western Pennsylvania, the northern panhandle of West Virginia, and eastern Kentucky'
+-[-].€cmns_av[adaptedFrom].'https://www.clevelandfed.org/en/about-us/the-cleveland-fed.aspx'~V
+-[-].€cmns_rga[hasReach].{€lcc_3166_2_us[Kentucky], €lcc_3166_2_us[Ohio], €lcc_3166_2_us[Pennsylvania], €lcc_3166_2_us[WestVirginia]}
+€fibo_fbc_fct_usjrga[FederalReserveFourthDistrictIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictIdentifier]}
+-[-].€rdfs[label].'Federal Reserve fourth district identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'identifier for the fourth district of the Federal Reserve, which represents the district governed by the Federal Reserve Bank of Cleveland'
+-[-].€fibo_fnd_rel_rel[hasTag].'4'
+-[-].€cmns_dsg[hasTextualName].'Fourth District of the Federal Reserve System'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[FederalReserveFourthDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveNinthDistrict].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrict]}
+-[-].€rdfs[label].'Federal Reserve Ninth District'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'jurisdiction of the Ninth District of the Federal Reserve, which covers Minnesota, Montana, North and South Dakota, 26 counties in northwestern Wisconsin and the Upper Peninsula of Michigan'
+-[-].€cmns_av[adaptedFrom].'https://www.minneapolisfed.org/'~V
+-[-].€cmns_rga[hasReach].{€lcc_3166_2_us[Michigan], €lcc_3166_2_us[Minnesota], €lcc_3166_2_us[Montana], €lcc_3166_2_us[NorthDakota], €lcc_3166_2_us[SouthDakota], €lcc_3166_2_us[Wisconsin]}
+€fibo_fbc_fct_usjrga[FederalReserveNinthDistrictIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictIdentifier]}
+-[-].€rdfs[label].'Federal Reserve ninth district identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'identifier for the ninth district of the Federal Reserve, which represents the district governed by the Federal Reserve Bank of Minneapolis'
+-[-].€fibo_fnd_rel_rel[hasTag].'9'
+-[-].€cmns_dsg[hasTextualName].'Ninth District of the Federal Reserve System'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[FederalReserveNinthDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveRegulatoryAgencyAndCentralBank].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[CentralBank], €fibo_fbc_fct_usjrga[PrimaryFederalRegulator], €cmns_ra[RegistrationAuthority]}
+-[-].€rdfs[label].'Federal Reserve regulatory agency and central bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'http://www.federalreserve.gov/'~V
+-[-].€skos[definition].'regulatory agency and registration authority role of the Federal Reserve System'
+-[-].€cmns_org[manages].€fibo_fbc_fct_usjrga[NationalInformationCenterRepository]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[FederalReserveSystem]
+€fibo_fbc_fct_usjrga[FederalReserveSecondDistrict].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrict]}
+-[-].€rdfs[label].'Federal Reserve Second District'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'jurisdiction of the Second District of the Federal Reserve, which covers New York state, the 12 northern counties of New Jersey, Fairfield County in Connecticut, Puerto Rico and the U.S. Virgin Islands'
+-[-].€cmns_av[adaptedFrom].'http://www.newyorkfed.org/aboutthefed/whatwedo.html'~V
+-[-].€cmns_rga[hasReach].{€lcc_3166_1[PuertoRico], €lcc_3166_1[VirginIslandsUS], €lcc_3166_2_us[Connecticut], €lcc_3166_2_us[NewJersey], €lcc_3166_2_us[NewYork]}
+€fibo_fbc_fct_usjrga[FederalReserveSecondDistrictIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictIdentifier]}
+-[-].€rdfs[label].'Federal Reserve second district identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'identifier for the second district of the Federal Reserve, which represents the district governed by the Federal Reserve Bank of New York'
+-[-].€fibo_fnd_rel_rel[hasTag].'2'
+-[-].€cmns_dsg[hasTextualName].'Second District of the Federal Reserve System'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[FederalReserveSecondDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveSeventhDistrict].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrict]}
+-[-].€rdfs[label].'Federal Reserve Seventh District'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'jurisdiction of the Seventh District of the Federal Reserve, which covers all of Iowa and most of Illinois, Indiana, Michigan and Wisconsin'
+-[-].€cmns_av[adaptedFrom].'https://www.chicagofed.org/utilities/about-us/index'~V
+-[-].€cmns_rga[hasReach].{€lcc_3166_2_us[Illinois], €lcc_3166_2_us[Indiana], €lcc_3166_2_us[Iowa], €lcc_3166_2_us[Michigan], €lcc_3166_2_us[Wisconsin]}
+€fibo_fbc_fct_usjrga[FederalReserveSeventhDistrictIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictIdentifier]}
+-[-].€rdfs[label].'Federal Reserve seventh district identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'identifier for the seventh district of the Federal Reserve, which represents the district governed by the Federal Reserve Bank of Chicago'
+-[-].€fibo_fnd_rel_rel[hasTag].'7'
+-[-].€cmns_dsg[hasTextualName].'Seventh District of the Federal Reserve System'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[FederalReserveSeventhDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveSixthDistrict].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrict]}
+-[-].€rdfs[label].'Federal Reserve Sixth District'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'jurisdiction of the Sixth District of the Federal Reserve, which covers Alabama, Florida, and Georgia, and portions of Louisiana, Mississippi, and Tennessee'
+-[-].€cmns_av[adaptedFrom].'https://www.frbatlanta.org/about/atlantafed.aspx'~V
+-[-].€cmns_rga[hasReach].{€lcc_3166_2_us[Alabama], €lcc_3166_2_us[Florida], €lcc_3166_2_us[Georgia], €lcc_3166_2_us[Louisiana], €lcc_3166_2_us[Mississippi], €lcc_3166_2_us[Tennessee]}
+€fibo_fbc_fct_usjrga[FederalReserveSixthDistrictIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictIdentifier]}
+-[-].€rdfs[label].'Federal Reserve sixth district identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'identifier for the sixth district of the Federal Reserve, which represents the district governed by the Federal Reserve Bank of Atlanta'
+-[-].€fibo_fnd_rel_rel[hasTag].'6'
+-[-].€cmns_dsg[hasTextualName].'Sixth District of the Federal Reserve System'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[FederalReserveSixthDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveSystem].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentAgency], €fibo_fbc_fct_usjrga[FederalGovernmentEntity]}
+-[-].€rdfs[label].'Federal Reserve System'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'central banking system of the U.S., comprised of the Federal Reserve Board, the 12 Federal Reserve Banks, the Federal Open Market Committee, and the national and state member banks'
+-[-].€cmns_av[abbreviation].'FRS'
+-[-].€cmns_av[explanatoryNote].'The Federal Reserve, the central bank of the United States, provides the nation with a safe, flexible, and stable monetary and financial system.'
+-[-].€cmns_av[synonym].{'Fed', 'Federal Reserve'}
+-[-].€cmns_col[isPartOf].€fibo_be_ge_usj[UnitedStatesGovernment]
+-[-].€cmns_org[hasWebsite].'https://www.federalreserve.gov/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+€fibo_fbc_fct_usjrga[FederalReserveSystemAsMemberBearingOrganization].€rdf[type].{€owl[NamedIndividual], €cmns_org[MemberBearingOrganization]}
+-[-].€rdfs[label].'Federal Reserve System as member bearing organization'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'central banking system as an organization that has members that are people or other organizations'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[FederalReserveSystem]
+€fibo_fbc_fct_usjrga[FederalReserveSystemMember].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[FinancialInstitution], €cmns_org[OrganizationMember]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_col[isMemberOf],
+		€owl[hasValue].€fibo_fbc_fct_usjrga[FederalReserveSystem]
+		})
+	})
+€fibo_fbc_fct_usjrga[FederalReserveSystemMember].€rdfs[label].'Federal Reserve System member'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'financial institution that is a member of the Federal Reserve System (FRS)'
+-[-].€cmns_av[adaptedFrom].'http://federalreserve.gov/'~V
+€fibo_fbc_fct_usjrga[FederalReserveSystemMembership].€rdf[type].{€owl[NamedIndividual], €cmns_org[Membership]}
+-[-].€rdfs[label].'Federal Reserve System membership'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'membership situation, in which the Federal Reserve System has at least one member for some period of time'
+-[-].€cmns_org[hasMembership].€fibo_fbc_fct_usjrga[FederalReserveSystemAsMemberBearingOrganization]
+€fibo_fbc_fct_usjrga[FederalReserveSystemNonMemberInstitution].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[DepositoryInstitution]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_fbc_fct_usfse[StateCharteredBank], €fibo_fbc_fct_usfse[IndustrialBank]}
+	})
+€fibo_fbc_fct_usjrga[FederalReserveSystemNonMemberInstitution].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[intersectionOf].(^;{
+			€rdf[type].€owl[Restriction],
+			€owl[onProperty].€cmns_org[isDomiciledIn],
+			€owl[hasValue].€lcc_3166_1[UnitedStatesOfAmerica]
+			}),
+		€owl[intersectionOf].(^;{
+			€rdf[type].€owl[Restriction],
+			€owl[onProperty].€fibo_be_le_cb[isIncorporatedIn],
+			€owl[hasValue].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+			})
+		})
+	})
+€fibo_fbc_fct_usjrga[FederalReserveSystemNonMemberInstitution].€rdfs[label].'Federal Reserve System non-member institution'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€owl[disjointWith].€fibo_fbc_fct_usjrga[FederalReserveSystemMember]
+-[-].€skos[definition].'depository institution that is not member of the Federal Reserve System (FRS)'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+-[-].€cmns_av[explanatoryNote].'A non-member bank is a commercial bank that is state-chartered and NOT a member of the Federal Reserve System. It includes all insured commercial banks and industrial banks.'
+-[-].€cmns_av[synonym].'non-member bank'
+€fibo_fbc_fct_usjrga[FederalReserveTenthDistrict].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrict]}
+-[-].€rdfs[label].'Federal Reserve Tenth District'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'jurisdiction of the Tenth District of the Federal Reserve, which covers western Missouri, Nebraska, Kansas, Oklahoma, Wyoming, Colorado and northern New Mexico'
+-[-].€cmns_av[adaptedFrom].'https://www.kansascityfed.org/aboutus/kcfedinformation'~V
+-[-].€cmns_rga[hasReach].{€lcc_3166_2_us[Colorado], €lcc_3166_2_us[Kansas], €lcc_3166_2_us[Missouri], €lcc_3166_2_us[Nebraska], €lcc_3166_2_us[NewMexico], €lcc_3166_2_us[Oklahoma], €lcc_3166_2_us[Wyoming]}
+€fibo_fbc_fct_usjrga[FederalReserveTenthDistrictIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictIdentifier]}
+-[-].€rdfs[label].'Federal Reserve tenth district identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'identifier for the tenth district of the Federal Reserve, which represents the district governed by the Federal Reserve Bank of Kansas City'
+-[-].€fibo_fnd_rel_rel[hasTag].'10'
+-[-].€cmns_dsg[hasTextualName].'Tenth District of the Federal Reserve System'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[FederalReserveTenthDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveThirdDistrict].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrict]}
+-[-].€rdfs[label].'Federal Reserve Third District'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'jurisdiction of the Third District of the Federal Reserve, which covers eastern Pennsylvania, southern New Jersey, and Delaware'
+-[-].€cmns_av[adaptedFrom].'https://www.philadelphiafed.org/about-the-fed/'~V
+-[-].€cmns_rga[hasReach].{€lcc_3166_2_us[Delaware], €lcc_3166_2_us[NewJersey], €lcc_3166_2_us[Pennsylvania]}
+€fibo_fbc_fct_usjrga[FederalReserveThirdDistrictIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictIdentifier]}
+-[-].€rdfs[label].'Federal Reserve third district identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'identifier for the third district of the Federal Reserve, which represents the district governed by the Federal Reserve Bank of Philadelphia'
+-[-].€fibo_fnd_rel_rel[hasTag].'3'
+-[-].€cmns_dsg[hasTextualName].'Third District of the Federal Reserve System'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[FederalReserveThirdDistrict]
+€fibo_fbc_fct_usjrga[FederalReserveTwelfthDistrict].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrict]}
+-[-].€rdfs[label].'Federal Reserve Twelfth District'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'jurisdiction of the Twelfth District of the Federal Reserve, which covers Arizona, California, Idaho, Nevada, Oregon, Utah, and Washington, as well as Alaska, Hawaii, American Samoa, Guam, and the Commonwealth of the Northern Mariana Islands'
+-[-].€cmns_av[adaptedFrom].'http://www.frbsf.org/our-district/about/our-history/'~V
+-[-].€cmns_rga[hasReach].{€lcc_3166_1[AmericanSamoa], €lcc_3166_1[Guam], €lcc_3166_1[NorthernMarianaIslands], €lcc_3166_2_us[Alaska], €lcc_3166_2_us[Arizona], €lcc_3166_2_us[California], €lcc_3166_2_us[Hawaii], €lcc_3166_2_us[Idaho], €lcc_3166_2_us[Nevada], €lcc_3166_2_us[Oregon], €lcc_3166_2_us[Utah], €lcc_3166_2_us[Washington]}
+€fibo_fbc_fct_usjrga[FederalReserveTwelfthDistrictIdentifier].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[FederalReserveDistrictIdentifier]}
+-[-].€rdfs[label].'Federal Reserve twelfth district identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'identifier for the twelfth district of the Federal Reserve, which represents the district governed by the Federal Reserve Bank of San Francisco'
+-[-].€fibo_fnd_rel_rel[hasTag].'12'
+-[-].€cmns_dsg[hasTextualName].'Twelfth District of the Federal Reserve System'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[FederalReserveTwelfthDistrict]
+€fibo_fbc_fct_usjrga[FederalStabilityMonitorAndRegulator].€rdf[type].{€owl[NamedIndividual], €cmns_rga[RegulatoryAgency]}
+-[-].€rdfs[label].'federal stability monitor and regulator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'regulatory agency role of the Federal Stability Oversight Council (FSOC)'
+-[-].€cmns_av[adaptedFrom].'http://www.treasury.gov/initiatives/fsoc/Pages/home.aspx'~V
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[FinancialStabilityOversightCouncil]
+€fibo_fbc_fct_usjrga[FinancialIndustryRegulator].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_fse[SelfRegulatingOrganization]}
+-[-].€rdfs[label].'financial industry regulator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'regulatory agency and self-regulatory organizational role of the Financial Industry Regulatory Authority (FINRA)'
+-[-].€cmns_av[adaptedFrom].'http://www.finra.org/about/what-we-do'~V
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[FinancialIndustryRegulatoryAuthority]
+€fibo_fbc_fct_usjrga[FinancialIndustryRegulatoryAuthority].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_fbo[NonGovernmentalOrganization]}
+-[-].€rdfs[label].'Financial Industry Regulatory Authority'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'largest non-governmental regulator of securities firms in the United States, namely, the Financial Industry Regulatory Authority (FINRA)'
+-[-].€cmns_av[abbreviation].'FINRA'
+-[-].€cmns_av[adaptedFrom].'http://www.finra.org/about/what-we-do'~V
+-[-].€cmns_org[hasWebsite].'http://www.finra.org/'~V
+€fibo_fbc_fct_usjrga[FinancialStabilityOversightCouncil].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentDepartment], €fibo_fbc_fct_usjrga[FederalGovernmentEntity]}
+-[-].€rdfs[label].'Financial Stability Oversight Council'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition]."Financial Stability Oversight Council (FSOC), which provides comprehensive monitoring of the stability of our nation's financial system, as established under the Dodd-Frank Wall Street Reform and Consumer Protection Act"
+-[-].€cmns_av[abbreviation].'FSOC'
+-[-].€cmns_av[explanatoryNote]."The Council is charged with identifying risks to the financial stability of the United States; promoting market discipline; and responding to emerging risks to the stability of the United States' financial system. The Council consists of 10 voting members and 5 nonvoting members and brings together the expertise of federal financial regulators, state regulators, and an independent insurance expert appointed by the President."~X
+-[-].€cmns_col[hasMember].{€fibo_fbc_fct_usjrga[CommodityFuturesTradingCommission], €fibo_fbc_fct_usjrga[ConsumerFinancialProtectionBureau], €fibo_fbc_fct_usjrga[FederalDepositInsuranceCorporation], €fibo_fbc_fct_usjrga[FederalHousingFinanceAgency], €fibo_fbc_fct_usjrga[FederalReserveBoard], €fibo_fbc_fct_usjrga[NationalCreditUnionAdministration], €fibo_fbc_fct_usjrga[OfficeOfTheComptrollerOfTheCurrency], €fibo_fbc_fct_usjrga[SecuritiesAndExchangeCommission]}
+-[-].€cmns_col[isPartOf].€fibo_fbc_fct_usjrga[USDepartmentOfTheTreasury]
+-[-].€cmns_org[hasWebsite].'https://www.treasury.gov/initiatives/fsoc/Pages/home.aspx'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+€fibo_fbc_fct_usjrga[IssuerIdentificationNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[FinancialServiceProviderIdentifier], €cmns_ra[RegisteredIdentifier]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegisteredIn],
+	€owl[hasValue].€fibo_fbc_fct_usjrga[ABAIINRegistry]
+	})
+€fibo_fbc_fct_usjrga[IssuerIdentificationNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[hasRegistrationAuthority],
+	€owl[hasValue].€fibo_fbc_fct_usjrga[AmericanBankersAssociationRegistrationAuthority]
+	})
+€fibo_fbc_fct_usjrga[IssuerIdentificationNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegisteredBy],
+	€owl[hasValue].€fibo_fbc_fct_usjrga[AmericanBankersAssociationRegistrationAuthority]
+	})
+€fibo_fbc_fct_usjrga[IssuerIdentificationNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fbc_fct_fse[FinancialInstitution],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_usjrga[IssuerIdentificationNumber].€rdfs[label].'issuer identification number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://en.wikipedia.org/wiki/ISO/IEC_7812'~V
+-[-].€skos[definition].'a numbering system that allows a credit, debit, or other card to be identified as having been issued by a particular financial institution'
+-[-].€cmns_av[abbreviation].'IIN'
+-[-].€cmns_av[explanatoryNote].{"IINs are issued directly by the American Banker's Association (ABA) in the US. The ABA is the Registration Authority (RA) for ISO/IEC 7812, which defines the IIN, in other words.", 'The issuer identification number (IIN) is a six digit number that is unique to a single card issuer. The number is only used to identify the card issuer, and is not used to identify a particular product, service, or region associated with the card issuer.'}
+€fibo_fbc_fct_usjrga[MassachusettsBusinessRegistrar].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistrationAuthority], €cmns_rga[RegulatoryAgency]}
+-[-].€rdfs[label].'Massachusetts business registrar'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'http://www.sec.state.ma.us/cor/coridx.htm'~V
+-[-].€skos[definition]."regulatory agency and registration authority role of the Commonwealth of Massachusetts's Corporations Division"
+-[-].€cmns_org[manages].€fibo_fbc_fct_usjrga[MassachusettsCorporationRegistry]
+-[-].€cmns_org[provides].€fibo_fbc_fct_usjrga[MassachusettsBusinessRegistrationService]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[MassachusettsCorporationsDivision]
+€fibo_fbc_fct_usjrga[MassachusettsBusinessRegistrationIdentifierScheme].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifierScheme]}
+-[-].€rdfs[label].'Massachusetts business registration identifier scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition]."registration identifier scheme for business entity identifiers defined by the Commonwealth of Massachusetts's Corporations Division for the registration of business entities"
+€fibo_fbc_fct_usjrga[MassachusettsBusinessRegistrationService].€rdf[type].{€owl[NamedIndividual], €cmns_ra[RegistrationService]}
+-[-].€rdfs[label].'Massachusetts business registration service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'http://www.sec.state.ma.us/cor/corservices.htm'~V
+-[-].€skos[definition].'Commonwealth of Massachusetts, Secretary of State, Corporations Division, service for the registration of business entities'
+-[-].€cmns_org[isProvidedBy].€fibo_fbc_fct_usjrga[MassachusettsBusinessRegistrar]
+€fibo_fbc_fct_usjrga[MassachusettsCorporationRegistry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistry]}
+-[-].€rdfs[label].'Massachusetts corporation registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'registry of business entities for businesses that have registered with the Commonwealth of Massachusetts Secretary of State'
+-[-].€fibo_fbc_fct_breg[hasRegistryName].'Massachusetts Corporation Registry'
+-[-].€cmns_org[hasWebsite].'http://corp.sec.state.ma.us/corpweb/CorpSearch/CorpSearch.aspx'~V
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_usjrga[MassachusettsBusinessRegistrar]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfMassachusettsJurisdiction]
+€fibo_fbc_fct_usjrga[MassachusettsCorporationsDivision].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentDepartment], €fibo_fbc_fct_usjrga[StateGovernmentEntity]}
+-[-].€rdfs[label].'Massachusetts Corporations Division'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Commonwealth of Massachusetts, Secretary of State, Corporations Division'
+-[-].€cmns_col[isPartOf].€fibo_be_ge_usj[StateOfMassachusettsGovernment]
+-[-].€cmns_org[hasWebsite].'http://www.sec.state.ma.us/cor/coridx.htm'~V
+€fibo_fbc_fct_usjrga[MassachusettsRegistrationAuthorityCode].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[RegistrationAuthorityCode]}
+-[-].€rdfs[label].'Massachusetts Registration Authority Code'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.gleif.org/en/about-lei/gleif-registration-authorities-list'~V
+-[-].€skos[definition].'GLEIF Registration Authority List identifier for the Massachusetts Corporation Registry'
+-[-].€fibo_fnd_rel_rel[hasTag].'RA000613'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[MassachusettsCorporationRegistry]
+€fibo_fbc_fct_usjrga[NICRegistryEntry].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_ra[RegistryEntry]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[allValuesFrom].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+	})
+€fibo_fbc_fct_usjrga[NICRegistryEntry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isIncludedIn],
+	€owl[hasValue].€fibo_fbc_fct_usjrga[NationalInformationCenterRepository]
+	})
+€fibo_fbc_fct_usjrga[NICRegistryEntry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier]
+	})
+€fibo_fbc_fct_usjrga[NICRegistryEntry].€rdfs[label].'National Information Center (NIC) registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'an entry in the the National Information Center (NIC) repository, a repository of financial data and institution characteristics collected by the Federal Reserve System'
+-[-].€cmns_av[adaptedFrom].'http://www.ffiec.gov/nicpubweb/nicweb/NicHome.aspx'~V
+€fibo_fbc_fct_usjrga[NationalBankingRegulator].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[PrimaryFederalRegulator], €cmns_ra[RegistrationAuthority]}
+-[-].€rdfs[label].'national banking regulator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'http://www.occ.gov/'~V
+-[-].€skos[definition].'regulatory agency and registration authority role of the Office of the Comptroller of the Currency (OCC)'
+-[-].€cmns_av[adaptedFrom].'http://www.occ.gov/about/what-we-do/mission/index-about.html'~V
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[OfficeOfTheComptrollerOfTheCurrency]
+€fibo_fbc_fct_usjrga[NationalCreditUnionAdministration].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentAgency], €fibo_fbc_fct_usjrga[FederalGovernmentEntity]}
+-[-].€rdfs[label].'National Credit Union Administration'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'National Credit Union Administration (NCUA), the independent federal agency that regulates, charters and supervises federal credit unions'
+-[-].€cmns_av[abbreviation].'NCUA'
+-[-].€cmns_av[explanatoryNote].'An independent agency of the federal government, the NCUA operates and manages the National Credit Union Share Insurance Fund (NCUSIF), insuring the deposits of more than 98 million account holders in all federal credit unions and the overwhelming majority of state-chartered credit unions.'~X
+-[-].€cmns_col[isPartOf].€fibo_be_ge_usj[UnitedStatesGovernment]
+-[-].€cmns_org[hasWebsite].'http://www.ncua.gov/Pages/default.aspx'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+€fibo_fbc_fct_usjrga[NationalCreditUnionInsurerAndRegulator].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[PrimaryFederalRegulator], €fibo_fbc_pas_fpas[FinancialServiceProvider], €cmns_ra[RegistrationAuthority]}
+-[-].€rdfs[label].'national credit union insurer and regulator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'http://www.ncua.gov/Pages/default.aspx'~V
+-[-].€skos[definition].'regulatory agency and registration authority role of the National Credit Union Administration (NCUA)'
+-[-].€cmns_av[adaptedFrom].'http://www.ncua.gov/about/Pages/default.aspx'~V
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[NationalCreditUnionAdministration]
+€fibo_fbc_fct_usjrga[NationalInformationCenterRepository].€rdf[type].{€owl[NamedIndividual], €cmns_ra[Registry]}
+-[-].€rdfs[label].'National Information Center (NIC) Repository'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.ffiec.gov/nicpubweb/content/DataDownload/NPW%20Data%20Dictionary.pdf/'~V
+-[-].€skos[definition].'National Information Center (NIC) repository, a repository of financial data and institution characteristics collected by the Federal Reserve System'
+-[-].€cmns_av[explanatoryNote].'The National Information Center (NIC)repository provides comprehensive information on banks and other institutions for which the Federal Reserve has a supervisory, regulatory, or research interest including both domestic and foreign banking organizations operating in the U.S.'~X
+-[-].€cmns_org[hasWebsite].'http://www.ffiec.gov/nicpubweb/nicweb/NicHome.aspx'~V
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_usjrga[FederalReserveRegulatoryAgencyAndCentralBank]
+€fibo_fbc_fct_usjrga[NewYorkBusinessEntitiesRegistry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistry]}
+-[-].€rdfs[label].'New York State (NYS) business entities registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'New York State (NYS) Department of State, Division of Corporations, State Records and Uniform Commercial Code (UCC) registry of business entities'
+-[-].€cmns_org[hasWebsite].'https://appext20.dos.ny.gov/corp_public/corpsearch.entity_search_entry'~V
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_usjrga[NewYorkCorporationsRegulator]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfNewYorkJurisdiction]
+€fibo_fbc_fct_usjrga[NewYorkBusinessRegistrationIdentifierScheme].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifierScheme]}
+-[-].€rdfs[label].'New York business registration identifier scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'registration identifier scheme for business entity identifiers defined by the New York State (NYS) Department of State, Division of Corporations for the registration of business entities'
+€fibo_fbc_fct_usjrga[NewYorkBusinessRegistrationService].€rdf[type].{€owl[NamedIndividual], €cmns_ra[RegistrationService]}
+-[-].€rdfs[label].'State of New York business registration service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.dos.ny.gov/about/corps-licensing.html'~V
+-[-].€skos[definition].'New York State (NYS) Department of State, Division of Corporations service for the registration of business entities'
+-[-].€cmns_org[isProvidedBy].€fibo_fbc_fct_usjrga[NewYorkCorporationsRegulator]
+€fibo_fbc_fct_usjrga[NewYorkCorporationsRegulator].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistrationAuthority], €cmns_rga[RegulatoryAgency]}
+-[-].€rdfs[label].'State of New York corporations regulator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.dos.ny.gov/corps/index.html'~V
+-[-].€skos[definition]."regulatory agency and registration authority role of the State of New York's Division of Corporations"
+-[-].€cmns_org[manages].€fibo_fbc_fct_usjrga[NewYorkBusinessEntitiesRegistry]
+-[-].€cmns_org[provides].€fibo_fbc_fct_usjrga[NewYorkBusinessRegistrationService]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[NewYorkDivisionOfCorporations]
+€fibo_fbc_fct_usjrga[NewYorkDivisionOfCorporations].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentDepartment], €fibo_fbc_fct_usjrga[StateGovernmentEntity]}
+-[-].€rdfs[label].'New York State (NYS) Department of State Division of Corporations'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition]."New York State (NYS) Department of State's Division of Corporations"
+-[-].€cmns_col[isPartOf].€fibo_be_ge_usj[StateOfNewYorkGovernment]
+-[-].€cmns_org[hasWebsite].'https://www.dos.ny.gov/corps/index.html'~V
+€fibo_fbc_fct_usjrga[NewYorkRegistrationAuthorityCode].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[RegistrationAuthorityCode]}
+-[-].€rdfs[label].'New York Registration Authority Code'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.gleif.org/en/about-lei/gleif-registration-authorities-list'~V
+-[-].€skos[definition].'GLEIF Registration Authority List identifier for the New York State (NYS) Department of State, Division of Corporations, State Records and Uniform Commercial Code (UCC) registry of business entities'
+-[-].€fibo_fnd_rel_rel[hasTag].'RA000628'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[NewYorkBusinessEntitiesRegistry]
+€fibo_fbc_fct_usjrga['NonDepositoryTrustCompany-MemberInstitution'~T].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_usfse[NonDepositoryTrustCompany], €fibo_fbc_fct_usjrga[FederalReserveSystemMember]}
+-[-].€rdfs[label].'non-depository trust company - member institution'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'non-depository trust company that is a member of the Federal Reserve system'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usjrga['NonDepositoryTrustCompany-NonMemberInstitution'~T].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_usfse[NonDepositoryTrustCompany]
+-[-].€rdfs[label].'non-depository trust company - non-member institution'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€owl[disjointWith].€fibo_fbc_fct_usjrga['NonDepositoryTrustCompany-MemberInstitution'~T]
+-[-].€skos[definition].'non-depository trust company that is not a member of the Federal Reserve system'
+-[-].€cmns_av[adaptedFrom].'https://www.ffiec.gov/npw/Help/InstitutionTypes'~V
+€fibo_fbc_fct_usjrga[OfficeOfTheComptrollerOfTheCurrency].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentDepartment]}
+-[-].€rdfs[label].'Office of the Comptroller of the Currency'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'OCC, which charters, regulates, and supervises all national banks and federal savings associations as well as federal branches and agencies of foreign banks. The OCC is an independent bureau of the U.S. Department of the Treasury.'
+-[-].€cmns_av[abbreviation].'OCC'
+-[-].€cmns_av[explanatoryNote].'The mission of the OCC is to ensure that national banks and federal savings associations operate in a safe and sound manner, provide fair access to financial services, treat customers fairly, and comply with applicable laws and regulations.'
+-[-].€cmns_col[isPartOf].€fibo_fbc_fct_usjrga[USDepartmentOfTheTreasury]
+-[-].€cmns_org[hasWebsite].'http://www.occ.gov/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+€fibo_fbc_fct_usjrga[OfficeOfThriftSupervision].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentDepartment], €fibo_fbc_fct_usjrga[FederalGovernmentEntity]}
+-[-].€rdfs[label].'Office of Thrift Supervision'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'OTS, which is a part of the OCC, responsible for chartering, regulating, and supervising all federal savings associations'
+-[-].€cmns_av[abbreviation].'OTS'
+-[-].€cmns_col[isPartOf].€fibo_fbc_fct_usjrga[OfficeOfTheComptrollerOfTheCurrency]
+-[-].€cmns_org[hasWebsite].'http://www.occ.gov/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+€fibo_fbc_fct_usjrga[OhioBusinessFilingPortal].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistry]}
+-[-].€rdfs[label].'Ohio Business Filing Portal'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'registry of business entities for businesses that have registered with the Ohio Secretary of State'
+-[-].€fibo_fbc_fct_breg[hasRegistryName].'Ohio Business Filing Portal'
+-[-].€cmns_org[hasWebsite].'https://www.sos.state.oh.us/businesses/'~V
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_usjrga[OhioBusinessRegistrar]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfOhioJurisdiction]
+€fibo_fbc_fct_usjrga[OhioBusinessRegistrar].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistrationAuthority], €cmns_rga[RegulatoryAgency]}
+-[-].€rdfs[label].'Ohio business registrar'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.sos.state.oh.us/businesses/'~V
+-[-].€skos[definition].'regulatory agency and registration authority role of the Ohio Secretary of State, Business Services Division'
+-[-].€cmns_org[manages].€fibo_fbc_fct_usjrga[OhioBusinessFilingPortal]
+-[-].€cmns_org[provides].€fibo_fbc_fct_usjrga[OhioBusinessRegistrationService]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[OhioBusinessServicesDivision]
+€fibo_fbc_fct_usjrga[OhioBusinessRegistrationIdentifierScheme].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifierScheme]}
+-[-].€rdfs[label].'Ohio business registration identifier scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'registration identifier scheme for business entity identifiers defined by the Ohio Secretary of State, Business Services Division for the registration of business entities'
+€fibo_fbc_fct_usjrga[OhioBusinessRegistrationService].€rdf[type].{€owl[NamedIndividual], €cmns_ra[RegistrationService]}
+-[-].€rdfs[label].'Ohio business registration service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.sos.state.oh.us/businesses/'~V
+-[-].€skos[definition].'Ohio Secretary of State, Business Services Division service for the registration of business entities'
+-[-].€cmns_org[isProvidedBy].€fibo_fbc_fct_usjrga[OhioBusinessRegistrar]
+€fibo_fbc_fct_usjrga[OhioBusinessServicesDivision].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentDepartment], €fibo_fbc_fct_usjrga[StateGovernmentEntity]}
+-[-].€rdfs[label].'Ohio Business Services Division'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'Ohio Secretary of State, Business Services Division'
+-[-].€cmns_col[isPartOf].€fibo_be_ge_usj[StateOfOhioGovernment]
+-[-].€cmns_org[hasWebsite].'https://www.sos.state.oh.us/businesses/'~V
+€fibo_fbc_fct_usjrga[OhioRegistrationAuthorityCode].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[RegistrationAuthorityCode]}
+-[-].€rdfs[label].'Ohio Registration Authority Code'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.gleif.org/en/about-lei/gleif-registration-authorities-list'~V
+-[-].€skos[definition].'GLEIF Registration Authority List identifier for the Ohio Business Filing Portal'
+-[-].€fibo_fnd_rel_rel[hasTag].'RA000629'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[OhioBusinessFilingPortal]
+€fibo_fbc_fct_usjrga[PrimaryFederalRegulator].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_rga[RegulatoryAgency]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].€fibo_be_ge_ge[GovernmentBody],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_usjrga[PrimaryFederalRegulator].€rdfs[label].'primary federal regulator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[oneOf].{€fibo_fbc_fct_usjrga[FarmCreditAdministration], €fibo_fbc_fct_usjrga[FederalDepositInsuranceCorporation], €fibo_fbc_fct_usjrga[FederalHousingFinanceAgency], €fibo_fbc_fct_usjrga[FederalReserveSystem], €fibo_fbc_fct_usjrga[NationalCreditUnionAdministration], €fibo_fbc_fct_usjrga[OfficeOfTheComptrollerOfTheCurrency], €fibo_fbc_fct_usjrga[OfficeOfThriftSupervision]}
+		})
+	})
+€fibo_fbc_fct_usjrga[PrimaryFederalRegulator].€skos[definition].'federal regulatory agency that is designated as the main agency responsible for oversight of a given institution for an institution'
+-[-].€cmns_av[adaptedFrom].'http://www.ffiec.gov/nicpubweb/nicweb/NicHome.aspx'~V
+€fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[FinancialServiceProviderIdentifier], €cmns_ra[RegisteredIdentifier]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegisteredBy],
+	€owl[hasValue].€fibo_fbc_fct_usjrga[FederalReserveRegulatoryAgencyAndCentralBank]
+	})
+€fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegisteredIn],
+	€owl[hasValue].€fibo_fbc_fct_usjrga[NationalInformationCenterRepository]
+	})
+€fibo_fbc_fct_usjrga[ResearchStatisticsSupervisionDiscountIdentifier].€rdfs[label].'Research, Statistics, Supervision and Regulation, and Discount and Credit identifier'
+-[-].€rdfs[isDefinedBy].{'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V, 'https://www.federalreserve.gov/reportforms/mdrm/pdf/RSSD.PDF'~V}
+-[-].€skos[definition].'unique identifier assigned by the Federal Reserve to financial institutions for regulatory and oversight purposes'
+-[-].€cmns_av[abbreviation].'RSSD ID'
+-[-].€cmns_av[adaptedFrom].'https://cdr.ffiec.gov/CDR/Public/CDRHelp/FAQs1205.htm#FAQ16'~V
+-[-].€cmns_av[synonym].'ID_RSSD'
+€fibo_fbc_fct_usjrga[RoutingTransitNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_fse[FinancialServiceProviderIdentifier], €cmns_ra[RegisteredIdentifier]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegisteredIn],
+	€owl[hasValue].€fibo_fbc_fct_usjrga[ABARTNRegistry]
+	})
+€fibo_fbc_fct_usjrga[RoutingTransitNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegisteredBy],
+	€owl[hasValue].€fibo_fbc_fct_usjrga[AmericanBankersAssociationRTNRegistrar]
+	})
+€fibo_fbc_fct_usjrga[RoutingTransitNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[hasRegistrationAuthority],
+	€owl[hasValue].€fibo_fbc_fct_usjrga[AmericanBankersAssociationRegistrationAuthority]
+	})
+€fibo_fbc_fct_usjrga[RoutingTransitNumber].€rdfs[label].'routing transit number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'http://www.accuity.com/aba-registrar/'~V
+-[-].€skos[definition].'unique nine digit identifier, used primarily in the United States, to identify a banking or other financial institution for clearing funds, and, as it appears on a check, denotes the banking institution that holds the account from which funds are to be drawn'~X
+-[-].€cmns_av[abbreviation].'RTN'
+-[-].€cmns_av[explanatoryNote].{'Routing transit numbers are issued by Accuity on behalf of the American Bankers Association (ABA).', "The ABA RTN was originally designed to facilitate the sorting, bundling, and shipment of paper checks back to the drawer's (check writer's) account. As new payment methods were developed (ACH and Wire), the system was expanded to accommodate these payment methods.
+
+The ABA RTN is necessary for the Federal Reserve Banks to process Fedwire funds transfers, and by the Automated Clearing House to process direct deposits, bill payments, and other such automated transfers."~X}
+€fibo_fbc_fct_usjrga[SecuritiesAndExchangeCommission].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentAgency], €fibo_fbc_fct_usjrga[FederalGovernmentEntity]}
+-[-].€rdfs[label].'Securities and Exchange Commission'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'independent commission established by the Securities Act of 1933 and Securities Exchange Act of 1934 whose mission is to protect investors, maintain fair, orderly, and efficient markets, and facilitate capital formation'
+-[-].€cmns_av[abbreviation].'SEC'
+-[-].€cmns_av[explanatoryNote]."The SEC oversees the key participants in the securities world, including securities exchanges, securities brokers and dealers, investment advisors, and mutual funds. Here the SEC is concerned primarily with promoting the disclosure of important market-related information, maintaining fair dealing, and protecting against fraud.
+ Crucial to the SEC's effectiveness in each of these areas is its enforcement authority. Each year the SEC brings hundreds of civil enforcement actions against individuals and companies for violation of the securities laws. Typical infractions include insider trading, accounting fraud, and providing false or misleading information about securities and the companies that issue them.
+ One of the major sources of information on which the SEC relies to bring enforcement action is investors themselves - another reason that educated and careful investors are so critical to the functioning of efficient markets. To help support investor education, the SEC offers the public a wealth of educational information on this Internet website, which also includes the EDGAR database of disclosure documents that public companies are required to file with the Commission.
+ Though it is the primary overseer and regulator of the U.S. securities markets, the SEC works closely with many other institutions, including Congress, other federal departments and agencies, the self-regulatory organizations (e.g. the stock exchanges), state securities regulators, and various private sector organizations. In particular, the Chairman of the SEC, together with the Chairman of the Federal Reserve, the Secretary of the Treasury, and the Chairman of the Commodity Futures Trading Commission, serves as a member of the President's Working Group on Financial Markets."~X
+-[-].€cmns_col[isPartOf].€fibo_be_ge_usj[UnitedStatesGovernment]
+-[-].€cmns_org[hasWebsite].'http://www.sec.gov/'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+€fibo_fbc_fct_usjrga[SecuritiesAndExchangeRegulator].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[PrimaryFederalRegulator], €cmns_ra[RegistrationAuthority]}
+-[-].€rdfs[label].'securities and exchange regulator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'regulatory agency and registration authority role of the Securities and Exchange Commission (SEC)'
+-[-].€cmns_av[adaptedFrom].'http://www.sec.gov/about/whatwedo.shtml'~V
+-[-].€cmns_org[manages].€fibo_fbc_fct_usjrga[EDGARRepository]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[SecuritiesAndExchangeCommission]
+€fibo_fbc_fct_usjrga[SouthDakotaBusinessInformationRegistry].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistry]}
+-[-].€rdfs[label].'South Dakota business entities registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'State of South Dakota registry of business information'
+-[-].€cmns_org[hasWebsite].'https://sosenterprise.sd.gov/businessservices/'~V
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_usjrga[SouthDakotaCorporationsRegulator]
+-[-].€cmns_rga[isGovernedBy].€fibo_be_ge_usj[StateOfSouthDakotaJurisdiction]
+€fibo_fbc_fct_usjrga[SouthDakotaBusinessRegistrationIdentifierScheme].€rdf[type].{€owl[NamedIndividual], €fibo_be_le_cb[RegistrationIdentifierScheme]}
+-[-].€rdfs[label].'South Dakota business registration identifier scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'registration identifier scheme for business entity identifiers defined by the State of South Dakota, Secretary of State, Corporations Division for the registration of business entities'
+€fibo_fbc_fct_usjrga[SouthDakotaBusinessRegistrationService].€rdf[type].{€owl[NamedIndividual], €cmns_ra[RegistrationService]}
+-[-].€rdfs[label].'South Dakota business registration service'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://sosenterprise.sd.gov/businessservices/'~V
+-[-].€skos[definition].'State of South Dakota, Secretary of State, Corporations Division service for the registration of business entities'
+-[-].€cmns_org[isProvidedBy].€fibo_fbc_fct_usjrga[SouthDakotaCorporationsRegulator]
+€fibo_fbc_fct_usjrga[SouthDakotaCorporationsDivision].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentDepartment], €fibo_fbc_fct_usjrga[StateGovernmentEntity]}
+-[-].€rdfs[label].'South Dakota, Secretary of State Corporations Division'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition]."State of South Dakota's Corporations Division"
+-[-].€cmns_col[isPartOf].€fibo_be_ge_usj[StateOfSouthDakotaGovernment]
+-[-].€cmns_org[hasWebsite].'https://sosenterprise.sd.gov/businessservices/'~V
+€fibo_fbc_fct_usjrga[SouthDakotaCorporationsRegulator].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[BusinessRegistrationAuthority], €cmns_rga[RegulatoryAgency]}
+-[-].€rdfs[label].'South Dakota corporations regulator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://sosenterprise.sd.gov/businessservices/'~V
+-[-].€skos[definition]."regulatory agency and registration authority role of the State of South Dakota's Secretary of State, Corporations Division"
+-[-].€cmns_org[manages].€fibo_fbc_fct_usjrga[SouthDakotaBusinessInformationRegistry]
+-[-].€cmns_org[provides].€fibo_fbc_fct_usjrga[SouthDakotaBusinessRegistrationService]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[SouthDakotaCorporationsDivision]
+€fibo_fbc_fct_usjrga[SouthDakotaRegistrationAuthorityCode].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_breg[RegistrationAuthorityCode]}
+-[-].€rdfs[label].'South Dakota Registration Authority Code'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[seeAlso].'https://www.gleif.org/en/about-lei/gleif-registration-authorities-list'~V
+-[-].€skos[definition].'GLEIF Registration Authority List identifier for the South Dakota Business Information Registry'
+-[-].€fibo_fnd_rel_rel[hasTag].'RA000635'
+-[-].€cmns_id[identifies].€fibo_fbc_fct_usjrga[SouthDakotaBusinessInformationRegistry]
+€fibo_fbc_fct_usjrga[StateGovernmentEntity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_ge_ge[GovernmentBody]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_be_ge_ge[Instrumentality], €fibo_be_ge_ge[RegionalSovereignty], €fibo_be_ge_ge[GovernmentAgency], €fibo_be_ge_ge[GovernmentDepartment]}
+	})
+€fibo_fbc_fct_usjrga[StateGovernmentEntity].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[hasJurisdiction],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rga[hasReach],
+		€owl[someValuesFrom].(^;{
+			€rdf[type].€owl[Class],
+			€owl[intersectionOf].€cmns_loc[CountrySubdivision],
+			€owl[intersectionOf].(^;{
+				€rdf[type].€owl[Restriction],
+				€owl[onProperty].€cmns_loc[isSubregionOf],
+				€owl[hasValue].€lcc_3166_1[UnitedStatesOfAmerica]
+				})
+			})
+		})
+	})
+€fibo_fbc_fct_usjrga[StateGovernmentEntity].€rdfs[label].'state government entity or agency'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'formal organization that is an independent agency, instrumentality or other permanent or semi-permanent organization in the machinery of government of any one of the states or territories of the United States'
+€fibo_fbc_fct_usjrga[StateMemberBank].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_usfse[StateCharteredBank], €fibo_fbc_fct_usjrga[FederalReserveSystemMember]}
+-[-].€rdfs[label].'state member bank'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'state-chartered bank that is a member of the Federal Reserve System (FRS)'
+-[-].€cmns_av[adaptedFrom].'http://www.ffiec.gov/nicpubweb/Content/HELP/Institution%20Type%20Description.htm'~V
+€fibo_fbc_fct_usjrga[TaxpayerIdentificationNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pty_pty[TaxIdentifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[hasValue].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+	})
+€fibo_fbc_fct_usjrga[TaxpayerIdentificationNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isMemberOf],
+	€owl[onClass].€fibo_fbc_fct_usjrga[TaxpayerIdentificationNumberingScheme],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fct_usjrga[TaxpayerIdentificationNumber].€rdfs[label].'taxpayer identification number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'identification number used by the Internal Revenue Service (IRS) in the administration of tax laws in the United States'
+-[-].€cmns_av[abbreviation].'TIN'
+-[-].€cmns_av[adaptedFrom].'https://www.irs.gov/individuals/international-taxpayers/taxpayer-identification-numbers-tin'~V
+-[-].€cmns_av[explanatoryNote].'A TIN must be furnished on returns, statements, and other tax related documents. For example a number must be furnished:
+- When filing tax returns.
+- When claiming treaty benefits.
+
+A TIN must be on a withholding certificate if the beneficial owner is claiming any of the following:
+- Tax treaty benefits (other than for income from marketable securities)
+- Exemption for effectively connected income
+- Exemption for certain annuities.'~X
+€fibo_fbc_fct_usjrga[TaxpayerIdentificationNumberingScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_pty_pty[TaxIdentificationScheme]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[hasValue].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+	})
+€fibo_fbc_fct_usjrga[TaxpayerIdentificationNumberingScheme].€rdfs[label].'taxpayer identification numbering scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'tax identification scheme used in the United States'
+-[-].€cmns_av[adaptedFrom].'https://www.irs.gov/individuals/international-taxpayers/taxpayer-identification-numbers-tin'~V
+€fibo_fbc_fct_usjrga[ThriftRegulator].€rdf[type].{€owl[NamedIndividual], €fibo_fbc_fct_usjrga[PrimaryFederalRegulator]}
+-[-].€rdfs[label].'thrift regulator'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'regulatory agency and registration authority role of the Office of Thrift Supervision (OTS)'
+-[-].€cmns_av[adaptedFrom].'http://www.occ.gov/about/what-we-do/mission/index-about.html'~V
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_fbc_fct_usjrga[OfficeOfThriftSupervision]
+€fibo_fbc_fct_usjrga[USDepartmentOfTheTreasury].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[GovernmentAgency], €fibo_fbc_fct_usjrga[FederalGovernmentEntity]}
+-[-].€rdfs[label].'U.S. Department of the Treasury'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition].'U.S. Department of the Treasury, the executive agency responsible for promoting economic prosperity and ensuring the financial security of the United States'
+-[-].€cmns_av[explanatoryNote]."The Department is responsible for a wide range of activities such as advising the President on economic and financial issues, encouraging sustainable economic growth, and fostering improved governance in financial institutions. The Department of the Treasury operates and maintains systems that are critical to the nation's financial infrastructure, such as the production of coin and currency, the disbursement of payments to the American public, revenue collection, and the borrowing of funds necessary to run the federal government. The Department works with other federal agencies, foreign governments, and international financial institutions to encourage global economic growth, raise standards of living, and to the extent possible, predict and prevent economic and financial crises. The Treasury Department also performs a critical and far-reaching role in enhancing national security by implementing economic sanctions against foreign threats to the U.S., identifying and targeting the financial support networks of national security threats, and improving the safeguards of our financial systems."~X
+-[-].€cmns_av[synonym].'Treasury Department'
+-[-].€cmns_col[isPartOf].€fibo_be_ge_usj[UnitedStatesGovernment]
+-[-].€cmns_org[hasWebsite].'http://www.treasury.gov/Pages/default.aspx'~V
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_usj[UnitedStatesJurisdiction]
+€fibo_fbc_fct_usjrga[UniformBankPerformanceReportRepository].€rdf[type].{€owl[NamedIndividual], €cmns_ra[Registry]}
+-[-].€rdfs[label].'Uniform Bank Performance Report (UBPR) Repository'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€skos[definition]."Federal Financial Institutions Examination Council (FFIEC)'s Uniform Bank Performance Report (UBPR) Repository, a repository of institution characteristics and analytical tool created for bank supervisory, examination, and management purposes"
+-[-].€cmns_av[explanatoryNote]."In a concise format, it shows the impact of management decisions and economic conditions on a bank's performance and balance-sheet composition. The performance and composition data contained in the report can be used as an aid in evaluating the adequacy of earnings, liquidity, capital, asset and liability management, and growth management. Bankers and examiners alike can use this report to further their understanding of a bank's financial condition, and through such understanding, perform their duties more effectively."~X
+-[-].€cmns_org[isManagedBy].€fibo_fbc_fct_usjrga[FederalFinancialInstitutionsExaminationRegulator]
+€fibo_fbc_fct_usjrga[hasPrimaryFederalRegulator].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rga[isRegulatedBy]
+-[-].€rdfs[label].'has primary federal regulator'
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[range].€fibo_fbc_fct_usjrga[PrimaryFederalRegulator]
+-[-].€skos[definition].'identifies the primary federal regulator for an institution'
+€fibo_fbc_fct_usjrga[hasSecondaryFederalRegulator].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rga[isRegulatedBy]
+-[-].€rdfs[label].'has secondary federal regulator'
+-[-].€rdfs[domain].€fibo_fbc_pas_fpas[FinancialServiceProvider]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/'~V
+-[-].€rdfs[range].€cmns_rga[RegulatoryAgency]
+-[-].€skos[definition].'identifies an additional federal regulator, over and above the primary federal regulator, for an institution'

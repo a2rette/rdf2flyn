@@ -1,0 +1,48 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/MetadataSECSecurities/
+
+$fibo_sec_sec_mod[€_Lie]=Site.Ontology.'fibo-sec-sec-mod'~T
+$fibo_sec_sec_mod[€_Lie]='fibo-sec-sec-mod'~T.Individual.{SecuritiesModule}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-sec-sec-mod'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Metadata about the EDMC-FIBO Securities (SEC), Securities Module'
+-.€dcterms[abstract].'The SEC Securities Module covers basic information that are common to many securities, including classification schemes, parametric schedules, and common identification, issuance, listing, and restriction-specific concepts. This ontology provides metadata about the Securities module and its contents.'~X
+-.€dcterms[issued].'2018-03-31T18:00:00'~S
+-.€dcterms[license].'https://opensource.org/licenses/MIT'~V
+-.€dcterms[modified].'2024-07-12T18:00:00'~S
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/MetadataSECSecurities/'~V
+-.€cmns_av[copyright].{'Copyright (c) 2018-2024 EDM Council, Inc.', 'Copyright (c) 2018-2024 Object Management Group, Inc.'}
+€fibo_sec_sec_mod[SecuritiesModule].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_utl_av[Module]}
+-[-].€rdfs[label].'securities module'
+-[-].€dcterms[abstract].'This module defines concepts common to all securities contracts or referenced in multiple classes of security.'
+-[-].€dcterms[contributor].{'Adaptive, Inc.', 'BIAN', 'Bloomberg LP', 'Citigroup', 'Credit Suisse', 'Dassault Systemes / No Magic', 'Deutsche Bank', 'Exprentis', 'Federated Knowledge LLC', 'Goldman Sachs', 'HP Enterprise / Mphasis', 'John F. Gemski', 'John F. Tierney', 'Mizuho', 'Nordea Bank AB', 'Office of Financial Research (US Dept of the Treasury)', 'Quarule', 'State Street Bank and Trust', 'Statistics Canada', 'Tahoe Blue Ltd', 'Thematix Partners LLC', 'Wells Fargo Bank, N.A.', 'agnos.ai U.K. Ltd'}
+-[-].€dcterms[hasPart].{'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets/'~V, 'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/EuropeanSecurities/EUSecuritiesRestrictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/NorthAmericanSecurities/USSecuritiesRestrictions/'~V, 'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/'~V, 'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Pools/'~V, 'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesClassification/'~V, 'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/'~V, 'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentificationIndividuals/'~V, 'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/'~V, 'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesListings/'~V, 'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesRestrictions/'~V}
+-[-].€dcterms[license].'https://opensource.org/licenses/MIT'~V
+-[-].€dcterms[title].{'FIBO SEC Securities Module', 'Financial Industry Business Ontology (FIBO) Securities and Equities (SEC) Securities Module'}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/MetadataSECSecurities/'~V
+-[-].€rdfs[seeAlso].'https://www.edmcouncil.org/fibo/'~V
+-[-].€cmns_av[copyright].{'Copyright (c) 2018-2024 EDM Council, Inc.', 'Copyright (c) 2018-2024 Object Management Group, Inc.'}

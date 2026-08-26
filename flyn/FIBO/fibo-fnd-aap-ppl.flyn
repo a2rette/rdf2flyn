@@ -1,0 +1,649 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/
+
+$fibo_fnd_aap_ppl[€_Lie]=Site.Ontology.'fibo-fnd-aap-ppl'~T
+$fibo_fnd_aap_ppl[€_Lie]='fibo-fnd-aap-ppl'~T.Class.{Adult, AgeOfMajority, BirthCertificate, BirthCertificateIdentificationScheme, BirthCertificateIdentifier, Contact, ContactRecord, DateOfBirth, DateOfDeath, DeathCertificate, DeathCertificateIdentificationScheme, DeathCertificateIdentifier, DriversLicense, DriversLicenseIdentificationScheme, DriversLicenseIdentifier, EmancipatedMinor, IdentityDocument, IncapacitatedAdult, LegalAge, LegalWorkingAge, LegalWorkingAgePerson, LegallyCapableAdult, Minor, NationalIdentificationNumber, NationalIdentificationNumberScheme, Passport, PassportNumber, PassportNumberIdentificationScheme, Person, PersonName, PlaceOfBirth}
+$fibo_fnd_aap_ppl[€_Lie]='fibo-fnd-aap-ppl'~T.Property.{hasAgeOfMajority, hasCitizenship, hasDateOfBirth, hasDateOfDeath, hasFamilyName, hasFirstName, hasFullLegalName, hasGender, hasGivenName, hasLastName, hasMaidenName, hasMiddleNameOrInitial, hasMinimumLegalWorkingAge, hasNamePrefix, hasNameSuffix, hasPersonName, hasPlaceOfBirth, hasPointOfContact, hasPrimaryResidence, hasResidence, hasSurname, isPointOfContactFor}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='fibo-fnd-pty-pty'~T.$type~T.$nom~T, $fibo_fnd_pty_pty[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-fnd-arr-doc'~T.$type~T.$nom~T, $fibo_fnd_arr_doc[€nom]=€id}
+{$id='fibo-fnd-dt-fd'~T.$type~T.$nom~T, $fibo_fnd_dt_fd[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='fibo-fnd-plc-adr'~T.$type~T.$nom~T, $fibo_fnd_plc_adr[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='cmns-txt'~T.$type~T.$nom~T, $cmns_txt[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-aap-ppl'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'People Ontology'
+-.€dcterms[abstract].'This ontology defines concepts for people and human related terms, for use in other FIBO ontology elements. People as defined here are human persons only. This ontology sets out a number of basic properties which are held by people or are definitive of a small number of specific types of people such as minors or adults. Primary use cases for determining the set of personal information definitions included are the common elements required to (1) open a bank account, (2) identify a sophisticated investor, and (3) establish foreign account ownership for money laundering purposes.'~X
+-.€dcterms[license]."Copyright (c) 2013-2025 EDM Council, Inc.
+Copyright (c) 2013-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Documents/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/IdentifiersAndIndices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Parties/Parties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/Addresses/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/Commons/TextDatatype/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/AgentsAndPeople/People/'~V
+-.€skos[changeNote].{'The http://spec.edmcouncil.org/fibo/ontology/FND/20130801/AgentsAndPeople/People.rdf version of the ontology was was modified per the issue resolutions identified in the FIBO FND 1.0 FTF report and in https://spec.edmcouncil.org/fibo/ontology/FND/1.0/AboutFND-1.0/. It was further revised in the FTF in advance of the Long Beach meeting, resulting in https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/.'~X, 'The http://spec.edmcouncil.org/fibo/ontology/FND/20141101/AgentsAndPeople/People.rdf version of the ontology was was modified per the issue resolutions identified in the FIBO FND 1.1 RTF report, primarily to use the hasAddress property in addresses, and change PostalAddress to PhysicalAddress in a restriction on Person. Also revised the identifiesAddress property in favor of verifiesAddress, and revised hasDateofBirth with respect to an identity document to be verifiesDateOfBirth, which was determined to be more appropriate by the RTF.'~X, 'The http://www.omg.org/spec/FIBO/Foundations/20130601/AgentsAndPeople/People.owl version of the ontology was revised in advance of the September 2013 New Brunswick, NJ meeting, as follows:
+		(1) to use slash style URI/IRIss (also called 303 URIs, vs. hash style) as required to support server side processing 
+		(2) to use version-independent IRIs for all definitions internally as opposed to version-specific IRIs
+		(3) to change the file suffix from .owl to .rdf to increase usability in RDF tools
+		(4) to use 4-level abbreviations and corresponding namespace prefixes for all FIBO ontologies, reflecting a family/specification/module/ontology structure
+		(5) to incorporate changes to the specification metadata to support documentation at the family, specification, module, and ontology level, similar to the abbreviations.
+		(6) to revise and extend the set of properties about people required to fulfill the set of use cases listed above.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of the ontology was modified per the FIBO 2.0 RFC, including integration of LCC.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of the ontology was modified to add concepts specific to legal age, age of majority, legal working age and legal working age person.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of the ontology was modified to add explicit DateOfBirth and DateOfDeath, added DeathCertificate and related concepts, streamlined related properties and restrictions.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of the ontology was modified to add hasResidence, hasMailingAddress, and hasPrimaryResidence properties and a restriction on person with respect to residence accordingly, then to move hasMailingAddress to Parties.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of the ontology was modified to add the concept of a contact, as a role someone can play, and of contact record, as the representation of the details that store the relevant information (FND-397).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of the ontology was modified to address hygiene issues with respect to text formatting.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of the ontology was modified to allow the People ontology to import Parties, rather than the other way around, to simplify the class hierarchy for ease of use in data mapping and alignment, and to add person name as a first class concept, revising property definitions to allow for structured names by loosening constraints.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of the ontology was modified to deprecate legally capable person in favor of natural person (defined in Business Entities).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of the ontology was modified to eliminate deprecated elements.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of the ontology was modified to eliminate duplication with concepts in LCC and correct a bug in a restriction on identity document.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of the ontology was modified to replace an additional property with its equivalent from the OMG Commons Ontology Library (Commons) v1.1 (FBC-322).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of the ontology was modified to replace concepts from several FIBO FND ontologies with their counterparts added to the Commons Ontology Library (Commons) v1.1.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of the ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of the ontology was modified to replace hasDefinition with isDefinedIn to clarify intent.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of the ontology was modified to revise the definition of passport number as a national identification number and eliminate restrictions that would cause people to be inferred to be passports.'~X, "The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of the ontology was was modified to revise a restriction on IdentityDocument to reference the appropriate identifier rather than use a tag. The impetus behind this change is to support privacy legislation, such as GDPR, which requires protection of both identifiers, such as a passport number, drivers' license number, etc. as well as the documents themselves. Thus, properties and individuals related to those identifiers are urgently needed."~X, "The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", "The https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2013-2025 EDM Council, Inc.', 'Copyright (c) 2013-2025 Object Management Group, Inc.'}
+€fibo_fnd_aap_ppl[Adult].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_aap_ppl[Person]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_aap_ppl[hasAgeOfMajority],
+	€owl[onClass].€fibo_fnd_aap_ppl[AgeOfMajority],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_aap_ppl[Adult].€rdfs[label].'adult'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'person who has attained the age of majority as defined in some jurisdiction'
+-[-].€cmns_av[adaptedFrom].'https://en.wikipedia.org/wiki/Adult'~V
+€fibo_fnd_aap_ppl[AgeOfMajority].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_aap_ppl[LegalAge]
+-[-].€rdfs[label].'age of majority'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'age at which someone acquires the rights and responsibilities of an adult in some jurisdiction'
+€fibo_fnd_aap_ppl[BirthCertificate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_aap_ppl[IdentityDocument], €cmns_doc[Certificate]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[isIdentifiedBy],
+	€owl[onClass].€fibo_fnd_aap_ppl[BirthCertificateIdentifier],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[BirthCertificate].€rdfs[label].'birth certificate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'an original document certifying the circumstances of the birth, or a certified copy of or representation of the ensuing registration of that birth'
+-[-].€cmns_av[adaptedFrom].'http://en.wikipedia.org/wiki/Birth_certificate'~V
+-[-].€cmns_av[explanatoryNote].'A birth certificate is a vital record that documents the birth of a child. Depending on the jurisdiction, a record of birth might or might not contain verification of the event by such as a midwife or doctor.'
+-[-].€cmns_av[synonym].'certificate of live birth'
+€fibo_fnd_aap_ppl[BirthCertificateIdentificationScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[IdentificationScheme]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[someValuesFrom].€fibo_fnd_aap_ppl[BirthCertificateIdentifier]
+	})
+€fibo_fnd_aap_ppl[BirthCertificateIdentificationScheme].€rdfs[label].'birth certificate identification scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'system for allocating identifiers to birth certificates'
+-[-].€cmns_av[explanatoryNote].'Schemes for birth certificate identification are typically regionally defined, and there may be jurisdiction-specific scope required as an additional restriction on a specific scheme.'
+€fibo_fnd_aap_ppl[BirthCertificateIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[Identifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fnd_aap_ppl[BirthCertificate],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[BirthCertificateIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[onClass].€fibo_fnd_aap_ppl[BirthCertificateIdentificationScheme],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[BirthCertificateIdentifier].€rdfs[label].'birth certificate identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'identifier associated with a vital record documenting the birth of a child'
+-[-].€cmns_av[synonym].'birth certificate number'
+€fibo_fnd_aap_ppl[Contact].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isSignifiedBy],
+	€owl[someValuesFrom].€fibo_fnd_aap_ppl[ContactRecord]
+	})
+€fibo_fnd_aap_ppl[Contact].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[isIdentifiedBy],
+	€owl[someValuesFrom].€fibo_fnd_pty_pty[PartyRoleIdentifier]
+	})
+€fibo_fnd_aap_ppl[Contact].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].€cmns_pts[Party]
+	})
+€fibo_fnd_aap_ppl[Contact].€rdfs[label].'contact'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'role or associated with a party serving as a designated point of communication, typically within a system or process'
+€fibo_fnd_aap_ppl[ContactRecord].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_doc[Record]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[denotes],
+	€owl[onClass].€fibo_fnd_aap_ppl[Contact],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[ContactRecord].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_fnd_pty_pty[PartyRoleIdentifier],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[ContactRecord].€rdfs[label].'contact record'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'record about a party in a specific communicative or liaison role'
+-[-].€cmns_av[explanatoryNote].'Contact records may include attributes such as name, role, communication channel, and affiliation, They may be found in registries, schemas, systems such as those designed for customer relationship management (CRM), enterprise resource planning (ERP), health information, legal and regulatory compliance and others, as well as personal address books, to support communications, coordination, support, or compliance.'~X
+€fibo_fnd_aap_ppl[DateOfBirth].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_dt[ExplicitDate]
+-[-].€rdfs[label].'date of birth'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'explicit date, i.e., the day, month and year, on which an individual was born'
+-[-].€cmns_av[synonym].{'birth date', 'birthday'}
+€fibo_fnd_aap_ppl[DateOfDeath].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_dt[ExplicitDate]
+-[-].€rdfs[label].'date of death'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'explicit date, i.e., the day, month and year, on which an individual died'
+-[-].€cmns_av[synonym].'death date'
+€fibo_fnd_aap_ppl[DeathCertificate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fnd_aap_ppl[IdentityDocument], €cmns_doc[Certificate]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[isIdentifiedBy],
+	€owl[onClass].€fibo_fnd_aap_ppl[DeathCertificateIdentifier],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[DeathCertificate].€rdfs[label].'death certificate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'original document certifying the circumstances of the death (such as how and when it occurred), or a certified copy of or representation of the ensuing registration of that death'
+-[-].€cmns_av[explanatoryNote]."A death certificate is a vital record documenting information (including age, occupation, place of birth, place of residence, and often identifying the parents and possibly spouse of the deceased) relating to a dead person and including a doctor's certification of the cause of death."~X
+€fibo_fnd_aap_ppl[DeathCertificateIdentificationScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[IdentificationScheme]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[someValuesFrom].€fibo_fnd_aap_ppl[DeathCertificateIdentifier]
+	})
+€fibo_fnd_aap_ppl[DeathCertificateIdentificationScheme].€rdfs[label].'death certificate identification scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'system for allocating identifiers to death certificates'
+-[-].€cmns_av[explanatoryNote].'Schemes for death certificate identification are typically regionally defined, and there may be jurisdiction-specific scope required as an additional restriction on a specific scheme.'
+€fibo_fnd_aap_ppl[DeathCertificateIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[Identifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fnd_aap_ppl[DeathCertificate],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[DeathCertificateIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[onClass].€fibo_fnd_aap_ppl[DeathCertificateIdentificationScheme],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[DeathCertificateIdentifier].€rdfs[label].'death certificate identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'identifier associated with a vital record documenting the death of an individual'
+-[-].€cmns_av[synonym].'death certificate number'
+€fibo_fnd_aap_ppl[DriversLicense].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_aap_ppl[IdentityDocument]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[isIdentifiedBy],
+	€owl[onClass].€fibo_fnd_aap_ppl[DriversLicenseIdentifier],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[DriversLicense].€rdfs[label]."driver's license"
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'an official document which states that a person may operate a motorized vehicle, such as a motorcycle, car, truck or a bus, on a public roadway or provides official identifying information for a non-driver'
+-[-].€cmns_av[adaptedFrom].'https://en.wikipedia.org/wiki/Non-driver_identification_card#Non-driver_identification_cards'~V
+-[-].€cmns_av[synonym].'driving licence'
+€fibo_fnd_aap_ppl[DriversLicenseIdentificationScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[IdentificationScheme]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[someValuesFrom].€fibo_fnd_aap_ppl[DriversLicenseIdentifier]
+	})
+€fibo_fnd_aap_ppl[DriversLicenseIdentificationScheme].€rdfs[label]."driver's license identification scheme"
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition]."system for allocating identifiers to driver's, operating, or non-driver identification documents"
+-[-].€cmns_av[explanatoryNote]."Schemes for driver's license identification are typically regionally defined, and there may be jurisdiction-specific scope required as an additional restriction on a specific scheme."
+€fibo_fnd_aap_ppl[DriversLicenseIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[Identifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fnd_aap_ppl[DriversLicense],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[DriversLicenseIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[onClass].€fibo_fnd_aap_ppl[DriversLicenseIdentificationScheme],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[DriversLicenseIdentifier].€rdfs[label]."driver's license identifier"
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition]."identifier associated with a drivers' or operating license for operating a motor vehicle or non-driver identification card"
+-[-].€cmns_av[synonym]."driver's license number"
+€fibo_fnd_aap_ppl[EmancipatedMinor].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_aap_ppl[Minor]
+-[-].€rdfs[label].'emancipated minor'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'a minor who is allowed to conduct a business or any other occupation on his or her own behalf or for their own account outside the control of a parent or guardian'
+-[-].€cmns_av[adaptedFrom].'https://en.wikipedia.org/wiki/Emancipated_minor'~V
+-[-].€cmns_av[explanatoryNote].'The minor will then have full contractual capacity to conclude contracts with regard to the business. Whether parental consent is needed to achieve emancipated status varies from case to case. In some cases, court permission is necessary. Protocols vary by jurisdiction.'~X
+€fibo_fnd_aap_ppl[IdentityDocument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_doc[LegalDocument]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_doc[hasExpirationDate],
+	€owl[onClass].€cmns_dt[Date],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[IdentityDocument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[hasDateOfIssuance],
+	€owl[onClass].€cmns_dt[Date],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[IdentityDocument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[isIdentifiedBy],
+	€owl[onClass].€cmns_id[Identifier],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[IdentityDocument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[someValuesFrom].€fibo_fnd_aap_ppl[Person]
+	})
+€fibo_fnd_aap_ppl[IdentityDocument].€rdfs[label].'identity document'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition]."any legal document which may be used to verify aspects of a person's identity"
+-[-].€cmns_av[adaptedFrom].'https://en.wikipedia.org/wiki/Identification_card'~V
+-[-].€cmns_av[explanatoryNote]."If issued in the form of a small, mostly standard-sized card, it is usually called an identity card (IC). Countries which do not have formal identity documents may require informal documents. In the absence of a formal identity document, driving licenses can be used in many countries as a method of proof of identity, although some countries do not accept driving licenses for identification, often because in those countries they don't expire as documents and can be old and easily forged. Most countries accept passports as a form of identification. Most countries have the rule that foreign citizens need to have their passport or occasionally a national identity card from their country available at any time if they do not have residence permit in the country."~X
+-[-].€cmns_av[synonym].'identity card'
+€fibo_fnd_aap_ppl[IncapacitatedAdult].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_aap_ppl[Adult]
+-[-].€rdfs[label].'incapacitated adult'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€owl[disjointWith].€fibo_fnd_aap_ppl[LegallyCapableAdult]
+-[-].€skos[definition].'an adult who is legally identified as not having legal capacity, typically as a result of some inherent physical or mental incapacity or as a result of having contracted some illness which temporarily deprives them of such capacity'
+-[-].€cmns_av[adaptedFrom].'https://en.wikipedia.org/wiki/Capacity_(law)'~V
+-[-].€cmns_av[explanatoryNote].'Individuals may have an inherent physical condition which prevents them from achieving the normal levels of performance expected from persons of comparable age, or their inability to match current levels of performance may be caused by contracting an illness. Whatever the cause, if the resulting condition is such that individuals cannot care for themselves, or may act in ways that are against their interests, those persons are vulnerable through dependency and require the protection of the state against the risks of abuse or exploitation. Hence, any agreements that were made are voidable, and a court may declare that person a ward of the state and grant power of attorney to an appointed legal guardian.'~X
+€fibo_fnd_aap_ppl[LegalAge].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_fd[Age]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[someValuesFrom].€cmns_rga[Jurisdiction]
+	})
+€fibo_fnd_aap_ppl[LegalAge].€rdfs[label].'legal age'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'age at which someone acquires the capacity to do something that they were prohibited from doing before under the law in some jurisdiction'
+€fibo_fnd_aap_ppl[LegalWorkingAge].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_aap_ppl[LegalAge]
+-[-].€rdfs[label].'legal working age'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'age at which someone acquires the capacity to work legally in some jurisdiction'
+€fibo_fnd_aap_ppl[LegalWorkingAgePerson].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_aap_ppl[Person]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_aap_ppl[hasMinimumLegalWorkingAge],
+	€owl[onClass].€fibo_fnd_aap_ppl[LegalWorkingAge],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_aap_ppl[LegalWorkingAgePerson].€rdfs[label].'legal working age person'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'person whose age is greater than the minimum legal working age specified in a jurisdiction in which they work'
+€fibo_fnd_aap_ppl[LegallyCapableAdult].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_aap_ppl[Adult]
+-[-].€rdfs[label].'legally capable adult'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'person who has attained the age of majority as defined in some jurisdiction and who is allowed to conduct a business or any other occupation on his or her own behalf or for their own account'
+€fibo_fnd_aap_ppl[Minor].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_aap_ppl[Person]
+-[-].€rdfs[label].'minor'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'a person under a certain age, usually the age of majority in a given jurisdiction, which legally demarcates childhood from adulthood'
+-[-].€cmns_av[adaptedFrom].'https://en.wikipedia.org/wiki/Minor_(law)'~V
+-[-].€cmns_av[explanatoryNote].'The age depends upon jurisdiction and application, but is generally 18.'
+€fibo_fnd_aap_ppl[NationalIdentificationNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[Identifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[onClass].€fibo_fnd_aap_ppl[NationalIdentificationNumberScheme],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[NationalIdentificationNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fnd_aap_ppl[Person],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[NationalIdentificationNumber].€rdfs[label].'national identification number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'number or text which appears on an identity document issued by a country or jurisdiction'
+-[-].€cmns_av[adaptedFrom].'http://en.wikipedia.org/wiki/National_identification_number'~V
+-[-].€cmns_av[explanatoryNote].'A national identification number, national identity number, or national insurance number is used by the governments of many countries as a means of tracking their citizens, permanent residents, and temporary residents for the purposes of work, taxation, government benefits, health care, and other governmentally-related functions. The number will appear on an identity document issued by a country.
+
+The ways in which such a system is implemented are dependent on the country, but in most cases, a citizen is issued an identification number at birth or when they reach a legal age (typically the age of 18). Non-citizens may be issued such numbers when they enter the country, or when granted a temporary or permanent residence permit.
+
+Many countries issued such numbers ostensibly for a singular purpose, but over time, they become a de facto national identification number. For example, the United States originally developed its Social Security number system as a means of disbursing Social Security benefits. However, due to function creep, the number has become utilized for other purposes to the point where it is almost essential to have one to, among other things, open a bank account, obtain a credit card, or drive a car.'~X
+-[-].€cmns_av[synonym].'national identity number'
+€fibo_fnd_aap_ppl[NationalIdentificationNumberScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[IdentificationScheme]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_fnd_aap_ppl[NationalIdentificationNumber]
+	})
+€fibo_fnd_aap_ppl[NationalIdentificationNumberScheme].€rdfs[label].'national identification number scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'system for allocating identifiers to national identification numbers'
+-[-].€cmns_av[explanatoryNote].'Schemes for national identification numbers are jurisdiction-specific by country.'
+€fibo_fnd_aap_ppl[Passport].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_aap_ppl[IdentityDocument]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_fnd_aap_ppl[PassportNumber],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[Passport].€rdfs[label].'passport'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'formal identity document, issued by a national government, which certifies the identity and nationality of its holder for the purpose of international travel'
+-[-].€fibo_fnd_utl_av[definitionOrigin].'https://en.wikipedia.org/wiki/Passport'~V
+-[-].€cmns_av[explanatoryNote].'The elements of identity contained in all standardized passports include information about the holder, including name, date of birth, gender and place of birth.'
+€fibo_fnd_aap_ppl[PassportNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_aap_ppl[NationalIdentificationNumber]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[onClass].€fibo_fnd_aap_ppl[PassportNumberIdentificationScheme],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[PassportNumber].€rdfs[label].'passport number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'national identification number associated with a passport'
+€fibo_fnd_aap_ppl[PassportNumberIdentificationScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[IdentificationScheme]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_fnd_aap_ppl[PassportNumber]
+	})
+€fibo_fnd_aap_ppl[PassportNumberIdentificationScheme].€rdfs[label].'passport number identification scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'system for allocating identifiers to passports'
+-[-].€cmns_av[explanatoryNote].'Schemes for passport identification are jurisdiction-specific by country.'
+€fibo_fnd_aap_ppl[Person].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[Party]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_aap_ppl[hasDateOfDeath],
+	€owl[onClass].€fibo_fnd_aap_ppl[DateOfDeath],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_aap_ppl[Person].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[hasName],
+	€owl[onClass].€fibo_fnd_aap_ppl[PersonName],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_aap_ppl[Person].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_fd[hasAge],
+	€owl[onClass].€fibo_fnd_dt_fd[Age],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_aap_ppl[Person].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_aap_ppl[hasResidence],
+	€owl[onClass].€fibo_fnd_plc_adr[ConventionalStreetAddress],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_aap_ppl[Person].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_aap_ppl[hasCitizenship],
+	€owl[onClass].€cmns_loc[Country],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_aap_ppl[Person].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_aap_ppl[hasDateOfBirth],
+	€owl[onClass].€fibo_fnd_aap_ppl[DateOfBirth],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[Person].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_aap_ppl[hasPlaceOfBirth],
+	€owl[onClass].€fibo_fnd_aap_ppl[PlaceOfBirth],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[Person].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_aap_ppl[hasGender],
+	€owl[onDataRange].€xsd[string],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_aap_ppl[Person].€rdfs[label].('person'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'individual human being, with consciousness of self'
+-[-].€cmns_av[synonym].'natural person'
+€fibo_fnd_aap_ppl[PersonName].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cxtdsg[ContextualName]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isNameOf],
+	€owl[onClass].€fibo_fnd_aap_ppl[Person],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fnd_aap_ppl[PersonName].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_aap_ppl[hasFullLegalName],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€cmns_txt[Text]
+	})
+€fibo_fnd_aap_ppl[PersonName].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_aap_ppl[hasNamePrefix],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€cmns_txt[Text]
+	})
+€fibo_fnd_aap_ppl[PersonName].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_aap_ppl[hasNameSuffix],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€cmns_txt[Text]
+	})
+€fibo_fnd_aap_ppl[PersonName].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_aap_ppl[hasSurname],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€cmns_txt[Text]
+	})
+€fibo_fnd_aap_ppl[PersonName].€rdfs[label].'person name'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'designation by which someone is known in some context'
+€fibo_fnd_aap_ppl[PlaceOfBirth].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_loc[PhysicalLocation]
+-[-].€rdfs[label].'place of birth'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'physical location, including country, region, and municipality where an individual was born'
+-[-].€cmns_av[synonym].'birth place'
+€fibo_fnd_aap_ppl[hasAgeOfMajority].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_dt_fd[hasAge]
+-[-].€rdfs[label].'has age of majority'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€rdfs[range].€fibo_fnd_aap_ppl[AgeOfMajority]
+-[-].€skos[definition].'relates someone to the age required to attain the capacity to engage in certain transactions or be treated legally as an adult in some jurisdiction'
+€fibo_fnd_aap_ppl[hasCitizenship].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cls[isClassifiedBy]
+-[-].€rdfs[label].'has citizenship'
+-[-].€rdfs[domain].€fibo_fnd_aap_ppl[Person]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€rdfs[range].€cmns_loc[Country]
+-[-].€skos[definition].'links a person to their country of citizenship'
+€fibo_fnd_aap_ppl[hasDateOfBirth].€rdf[type].{€owl[ObjectProperty], €owl[FunctionalProperty]}
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasExplicitDate]
+-[-].€rdfs[label].'has date of birth'
+-[-].€rdfs[domain].€fibo_fnd_aap_ppl[Person]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€rdfs[range].€fibo_fnd_aap_ppl[DateOfBirth]
+-[-].€skos[definition].'identifies the date on which an individual was born'
+€fibo_fnd_aap_ppl[hasDateOfDeath].€rdf[type].{€owl[ObjectProperty], €owl[FunctionalProperty]}
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasExplicitDate]
+-[-].€rdfs[label].'has date of death'
+-[-].€rdfs[domain].€fibo_fnd_aap_ppl[Person]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€rdfs[range].€fibo_fnd_aap_ppl[DateOfDeath]
+-[-].€skos[definition].'identifies the date on which an individual died'
+€fibo_fnd_aap_ppl[hasFamilyName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_aap_ppl[hasPersonName]
+-[-].€rdfs[label].'has family name'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€owl[equivalentProperty].{€fibo_fnd_aap_ppl[hasLastName], €fibo_fnd_aap_ppl[hasSurname]}
+-[-].€skos[definition]."indicates the name shared in common to identify the members of a family, as distinguished from each member's given name"
+-[-].€cmns_av[explanatoryNote]."'Family name' is more commonly used in the United Kingdom than in the United States to refer to someone's surname."
+€fibo_fnd_aap_ppl[hasFirstName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_aap_ppl[hasPersonName]
+-[-].€rdfs[label].'has first name'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€owl[equivalentProperty].€fibo_fnd_aap_ppl[hasGivenName]
+-[-].€skos[definition].'indicates the given name or first name of a person, that is, the name chosen for them at birth or changed by them subsequently from the name given at birth'
+€fibo_fnd_aap_ppl[hasFullLegalName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].{€fibo_fnd_aap_ppl[hasPersonName], €fibo_fnd_rel_rel[hasLegalName]}
+-[-].€rdfs[label].'has full legal name'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'indicates the complete name of a person, typically used in formal situations including those of a legal or contractual nature'
+€fibo_fnd_aap_ppl[hasGender].€rdf[type].{€owl[DatatypeProperty], €owl[FunctionalProperty]}
+-[-].€rdfs[label].'has gender'
+-[-].€rdfs[domain].€fibo_fnd_aap_ppl[Person]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€rdfs[range].€xsd[string]
+-[-].€skos[definition].'links a particular gender value with a person'
+€fibo_fnd_aap_ppl[hasGivenName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_aap_ppl[hasPersonName]
+-[-].€rdfs[label].'has given name'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'indicates the given name or first name of a person, that is, the name chosen for them at birth or changed by them subsequently from the name given at birth'
+€fibo_fnd_aap_ppl[hasLastName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_aap_ppl[hasPersonName]
+-[-].€rdfs[label].'has last name'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€owl[equivalentProperty].€fibo_fnd_aap_ppl[hasSurname]
+-[-].€skos[definition]."indicates the name shared in common to identify the members of a family, as distinguished from each member's given name"
+€fibo_fnd_aap_ppl[hasMaidenName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_aap_ppl[hasPersonName]
+-[-].€rdfs[label].'has maiden name'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'indicates the name shared in common to identify the members of a family, that predates any changes of name due to marriage'
+€fibo_fnd_aap_ppl[hasMiddleNameOrInitial].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_aap_ppl[hasPersonName]
+-[-].€rdfs[label].'has middle name or initial'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition]."one or more additional names or initial letters for names that occur between a person's first and last name"
+€fibo_fnd_aap_ppl[hasMinimumLegalWorkingAge].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_dt_fd[hasAge]
+-[-].€rdfs[label].'has minimum legal working age'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€rdfs[range].€fibo_fnd_aap_ppl[LegalWorkingAge]
+-[-].€skos[definition].'relates someone to the minimum legal working age for the jurisdiction in which they reside'
+€fibo_fnd_aap_ppl[hasNamePrefix].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_txt[hasTextValue]
+-[-].€rdfs[label].'has name prefix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition]."indicates a character or sequence of characters, preceding a person's name, that provides additional information about the person, such as a form of address representing a title, honorific, or military rank"
+€fibo_fnd_aap_ppl[hasNameSuffix].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_txt[hasTextValue]
+-[-].€rdfs[label].'has name suffix'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition]."indicates a character or sequence of characters, following a person's name, that provides additional information about the person, such as their position, educational degree, accreditation, office, or honor"
+€fibo_fnd_aap_ppl[hasPersonName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dsg[hasTextualName]
+-[-].€rdfs[label].'has person name'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition].'links a name to an individual'
+-[-].€cmns_av[explanatoryNote].'Note that the concept of a person name may include symbology as long as the symbols are properly encoded. Because person name is a class, other iconography or symbology that cannot be encoded in UTF-8 can, alternatively, be linked or attached as a separate image or in another form.'~X
+€fibo_fnd_aap_ppl[hasPlaceOfBirth].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cls[isCharacterizedBy]
+-[-].€rdfs[label].'has place of birth'
+-[-].€rdfs[domain].€fibo_fnd_aap_ppl[Person]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€rdfs[range].€fibo_fnd_aap_ppl[PlaceOfBirth]
+-[-].€skos[definition].'identifies the location where an individual was born'
+€fibo_fnd_aap_ppl[hasPointOfContact].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€fibo_fnd_rel_rel[hasDesignation], €cmns_rlcmp[hasRole]}
+-[-].€rdfs[label].'has point of contact'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€rdfs[range].€fibo_fnd_aap_ppl[Contact]
+-[-].€skos[definition].'identifies a party designated as the point of contact for'
+€fibo_fnd_aap_ppl[hasPrimaryResidence].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_aap_ppl[hasResidence]
+-[-].€rdfs[label].'has primary residence'
+-[-].€rdfs[domain].€fibo_fnd_aap_ppl[Person]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€rdfs[range].€fibo_fnd_plc_adr[ConventionalStreetAddress]
+-[-].€skos[definition].'identifies a dwelling where an individual resides the majority of the year'
+-[-].€cmns_av[explanatoryNote]."For tax purposes, in cases when an individual owns more than one home, their primary residence is the home in which they reside most of the time, and for which they can provide evidence to that effect. Having said this, there are cases, such as for individuals that have dual citizenship, where they may have multiple primary residences, one in each country in which they maintain a home. There may also be subtle issues related to 'rent control' that may impact the statements an individual makes about their primary residence. In other words, one cannot necessarily infer a person's identity from their primary place of residence."~X
+€fibo_fnd_aap_ppl[hasResidence].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_plc_adr[hasAddress]
+-[-].€rdfs[label].'has residence'
+-[-].€rdfs[domain].€fibo_fnd_aap_ppl[Person]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€rdfs[range].€fibo_fnd_plc_adr[ConventionalStreetAddress]
+-[-].€skos[definition].'identifies a dwelling where an individual lives'
+€fibo_fnd_aap_ppl[hasSurname].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_aap_ppl[hasPersonName]
+-[-].€rdfs[label].'has surname'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€skos[definition]."indicates the name shared in common to identify the members of a family, as distinguished from each member's given name"
+€fibo_fnd_aap_ppl[isPointOfContactFor].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_rlcmp[hasRole]
+-[-].€rdfs[label].'is point of contact for'
+-[-].€rdfs[domain].€fibo_fnd_aap_ppl[Contact]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/'~V
+-[-].€owl[inverseOf].€fibo_fnd_aap_ppl[hasPointOfContact]
+-[-].€skos[definition].'is the entity or purpose for which the party is the point of contact'

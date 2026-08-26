@@ -1,0 +1,105 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/Commons/ContextualDesignators/
+
+$cmns_cxtdsg[€_Lie]=Site.Ontology.'cmns-cxtdsg'~T
+$cmns_cxtdsg[€_Lie]='cmns-cxtdsg'~T.Class.{Context, ContextualDesignation, ContextualName}
+$cmns_cxtdsg[€_Lie]='cmns-cxtdsg'~T.Property.{appliesTo, hasApplicablePeriod, isApplicableIn, isUsedBy, uses}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'cmns-cxtdsg'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Commons Contextual Designators Ontology'
+-.€dcterms[abstract].'The contextual designators ontology extends the designators ontology to incorporate applicable dates and times and facilitate the inclusion of other context that is commonly needed, derived in part from the patterns defined in ISO 11179-3, Metadata Registries.'~X
+-.€dcterms[contributor].{'Dean Allemang, Working Ontologist', 'Elisa Kendall, Thematix Partners LLC', 'Pete Rivett, Federated Knowledge, LLC'}
+-.€dcterms[license]."Copyright (c) 2020-2025 Thematix Partners LLC
+		Copyright (c) 2020-2025 Working Ontologist LLC
+		Copyright (c) 2022-2025 Object Management Group, Inc.
+		Copyright (c) 2022-2025 agnos.ai U.K. Ltd
+		Copyright (c) 2023-2025 Federated Knowledge, LLC
+		
+		Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V}
+-.€owl[versionIRI].'https://www.omg.org/spec/Commons/20250801/ContextualDesignators/'~V
+-.€skos[changeNote].{'The https://www.omg.org/spec/Commons/20220501/ContextualDesignators.rdf version of this ontology was modified to eliminate a double space in a note on ContextualName (COMMONS-6) and to require a ContextualName to have context (COMMONS-26).', 'The https://www.omg.org/spec/Commons/20221101/ContextualDesignators.rdf version of this ontology was revised to clarify the definition of isUsedBy (COMMONS13-34).'}
+-.€skos[note].'The contextual designators ontology conforms with the OWL 2 DL semantics, and is outside of OWL 2 RL due to (1) imported axioms from the designations and dates and times ontologies, and (2) the inclusion of local some values and min 0 cardinality constraints. The latter could be removed as needed to support OWL RL rule-based applications that cannot be extended to support it.'~X
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 Thematix Partners LLC', 'Copyright (c) 2020-2025 Working Ontologist LLC', 'Copyright (c) 2022-2025 Object Management Group, Inc.', 'Copyright (c) 2022-2025 agnos.ai U.K. Ltd', 'Copyright (c) 2023-2025 Federated Knowledge, LLC'}
+€cmns_cxtdsg[Context].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'context'
+-[-].€dcterms[source].{'ISO 1087 Terminology work and terminology science - Vocabulary, Second edition, 2019-09, clause 3.6.5', 'ISO/IEC 11179-3 Information technology - Metadata registries (MDR) - Part 3: Registry metamodel and basic attributes, Third edition, 2013-02-15'}
+-[-].€skos[definition].'situation or frame of reference in which something applies, exists, happens, or is used and that helps to illustrate or explain it'
+-[-].€skos[note].'From a terminology perspective, context provides information, including but not limited to text, that illustrates a concept or the use of a designation for a given situation.'
+€cmns_cxtdsg[ContextualDesignation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_dsg[Designation]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[hasApplicablePeriod],
+	€owl[allValuesFrom].€cmns_dt[DatePeriod]
+	})
+€cmns_cxtdsg[ContextualDesignation].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[onClass].€cmns_cxtdsg[Context],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_cxtdsg[ContextualDesignation].€rdfs[label].'contextual designation'
+-[-].€skos[definition].'designation that applies to something in some context'
+-[-].€skos[note].{'Contextual designators may be structured such that they include other designators, for example, composite identifiers that include a country code to distinguish national identifiers from one another, for example, in the case of some manufacturing, agricultural, or financial instrument identifiers.'~X, 'Note that the use of the min 0 cardinality restriction in the definition of this class is provided as a reminder that contextual designators are expected, in most cases, to have some sort of context associated with them. There may be cases where the context is limited to a time period, though, and thus additional context may not be required, or where more direct relationships to provenance, governance, or other contextual information is available.'~X}
+€cmns_cxtdsg[ContextualName].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_cxtdsg[ContextualDesignation], €cmns_dsg[Name]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[someValuesFrom].€cmns_cxtdsg[Context]
+	})
+€cmns_cxtdsg[ContextualName].€rdfs[label].'contextual name'
+-[-].€skos[definition].'designation by which someone, some place, or something is known in some context'
+-[-].€skos[note].{'Names for people may be considered to be personally identifying information (PII), especially when other details are also available. Specifying names as string values attached directly to an individual makes name reconciliation and management, including from a privacy perspective, more challenging.'~X, 'Names of people, places, and organizations often change over time, and may be used in a particular context, such as a DBA name for a business or legal name for a person.'}
+-[-].€skos[scopeNote].'This class is designed to be extended to include provenance details regarding the source for a particular name as well as links to the various contexts in which it is used.'
+€cmns_cxtdsg[appliesTo].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'applies to'
+-[-].€skos[definition].'indicates something for which a context is material, germane, or relevant in some way'
+€cmns_cxtdsg[hasApplicablePeriod].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€cmns_cxtdsg[isApplicableIn], €cmns_dt[hasDatePeriod]}
+-[-].€rdfs[label].'has applicable period'
+-[-].€rdfs[range].€cmns_dt[DatePeriod]
+-[-].€skos[definition].'indicates a date period during which something may be used, applies, is valid or is accurate or relevant'
+€cmns_cxtdsg[isApplicableIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is applicable in'
+-[-].€owl[inverseOf].€cmns_cxtdsg[appliesTo]
+-[-].€skos[definition].'indicates a context in which something is relevant'
+€cmns_cxtdsg[isUsedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is used by'
+-[-].€owl[inverseOf].€cmns_cxtdsg[uses]
+-[-].€skos[definition].'serves a function or purpose for'
+€cmns_cxtdsg[uses].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'uses'
+-[-].€skos[definition].'employs to accomplish some task or achieve some result'

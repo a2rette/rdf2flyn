@@ -1,0 +1,61 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/Commons/TextDatatype/
+
+$cmns_txt[€_Lie]=Site.Ontology.'cmns-txt'~T
+$cmns_txt[€_Lie]='cmns-txt'~T.Datatype.{Text}
+$cmns_txt[€_Lie]='cmns-txt'~T.Property.{hasTextValue}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'cmns-txt'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Commons Text Datatype Ontology'
+-.€dcterms[abstract].'The text datatype ontology defines a custom datatype that combines language tagged and plain string values. This text datatype is useful in cases where it is not clear whether string values will be tagged or not, but where it is anticipated that multilingual strings might be appropriate.'~X
+-.€dcterms[contributor].{'Elisa Kendall, Thematix Partners LLC', 'Evren Sirin, Stardog Union'}
+-.€dcterms[license].'http://opensource.org/licenses/MIT'~V
+-.€owl[imports].'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V
+-.€owl[versionIRI].'https://www.omg.org/spec/Commons/20221101/TextDatatype/'~V
+-.€skos[changeNote].'The https://www.omg.org/spec/Commons/20220501/TextDatatype.rdf version of this ontology was modified to add a note to the Text datatype that makes a stronger statement about potential adverse reasoning consequences if used (COMMONS-18).'
+-.€skos[note].'Note that custom datatypes are outside the OWL 2 RL profile and so its usage in applications may need to be commented out.'
+-.€cmns_av[copyright].{'Copyright (c) 2020-2022 Stardog Union', 'Copyright (c) 2020-2022 Thematix Partners LLC', 'Copyright (c) 2022 Object Management Group, Inc.'}
+€rdf[langString].€rdf[type].€rdfs[Datatype]
+-[-].€rdfs[label].'langString'
+-[-].€dcterms[source].{'BCP 47: Tags for Identifying Languages, available at https://tools.ietf.org/search/bcp47', 'https://www.w3.org/TR/rdf11-concepts/#section-Datatypes'~V}
+-[-].€skos[definition].'literal with a non-empty language tag'
+-[-].€skos[note].'This datatype declaration is included to support language-tagged strings, as defined in RDF 1.1. The rdf:langString datatype has not been incorporated directly in OWL 2 to date, and so it must be declared in order to enable its inclusion in the declaration of the Text datatype. Language-tagged strings must be well-formed according to section 2.2.9 of [BCP47].'~X
+€cmns_txt[Text].€rdf[type].€rdfs[Datatype]
+-[-].€rdfs[label].'text'
+-[-].€dcterms[source].'ISO/IEC 11179-3 Information technology - Metadata registries (MDR) - Registry metamodel and basic attributes, Third edition, 2013-02-15'
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€rdfs[Datatype],
+	€owl[unionOf].{€xsd[string], €rdf[langString]}
+	})
+€cmns_txt[Text].€skos[definition].'datatype that maps to xsd:string and rdf:langString base types for string-valued data properties and annotations'
+-[-].€skos[note].{"Text is data in the form of characters, symbols, words, phrases, paragraphs, sentences, tables, or other character arrangements, intended to convey a meaning, and whose interpretation is essentially based upon the reader's knowledge of some natural language or artificial language."~X, 'There are cases where the representation of certain features of something, such as a name, which might be multilingual or might not, defaults to rdfs:Literal when left unspecified, although it should be limited to plain strings or language-typed strings (i.e., exclude numbers, binary types, and so forth). There is no combined datatype available in RDF or OWL, however, which is the role that this datatype is intended to fulfill.'~X}
+-[-].€skos[scopeNote].'This composite datatype should be used in cases where a standard representation using one of the options in the union for string values does not work. Note that certain tools may not support rdf:langString, including, but not limited to some versions of Protege, and that custom datatypes are not supported in OWL 2 RL so it may need to be ignored or commented out in OWL 2 RL applications.'~X
+-[-].€cmns_av[usageNote].'Commons users that depend on tools that lack support for rdf:langString may not want to use this datatype in their applications. Testing with specific reasoners, for example, is advised.'
+€cmns_txt[hasTextValue].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has text value'
+-[-].€skos[definition].'provides a string value for something, with or without a language tag'
+-[-].€skos[note].'Note that although the intended range for this property is Text, we have left the range undefined so that it can be used with tools that do not support rdf:langString.'

@@ -1,0 +1,97 @@
+// genaitrix V0.73 Copyright Arnaud De Rette 2019-2026. Tous droits réservés
+
+// Module Flynn
+// conversion de fichiers RDF en flyn
+// source dans /prive/commun/Flynn/WebSem = lien symbolique vers le dossier contenant les fichiers RDF (...\github\rdf2flyn\WebSem)
+// cible générée dans /prive/<site>/<€CheminFichierCible>
+
+$CheminFichierSource~P='Flynn\WebSem\RDF\bfo.owl'
+$Prefixe~P=		'bfo, span, snap'
+$CheminFichierCible~P='Flynn\RDF\bfo.flyn'
+
+(Convertisseur.Srv.lit)%lit{CheminFichier, Donnee}						// Donnee = contenu du fichier, envoyé par Srv.lit et reçu par le Convertisseur
+(Convertisseur.Srv.obtient)%obtient{Url, Donnee}						// Donnee = contenu de la page pointée par l'Url
+(Convertisseur.Maj.execute)%convertit{Code, Parametre[], Genere, Titre}	// Paramètres : Prefixe, NomFichier. Genere et Titre en sortie
+(Convertisseur.Srv.ecrit)%ecrit{CheminFichier, Genere, Titre} 			// Genere et Titre en entrée
+(Convertisseur.Srv.telecharge)%telecharge{NomFichier, Genere, Titre}	// Idem
+(Convertisseur.Aff.journal)%journal{}									// récupère Genere et Titre de la tâche précédente
+
+	^lit{€CheminFichierSource, $Donnee}									// si le fichier est présent en local
+	//^obtient{€Url, $Donnee}											// ou si le fichier est à récupérer sur internet												
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}						
+	//^telecharge{'dcterms.flyn', €Genere, €Titre}
+	//^journal{}															// affiche Titre et Genere de la tâche précédente
+
+// --------------------------------------------------- fin ------------------------------------------------
+// Autres fichiers
+
+// $CheminFichierSource~P='Flynn\WebSem\RDF\owl.rdf'
+// $Url~P = "https://www.w3.org/2002/07/owl.rdf"
+// $Prefixe~P=		'owl'
+// $CheminFichierCible~P='Flynn\RDF\owl.flyn'
+
+// $CheminFichierSource~P='Flynn\WebSem\RDF\rdf.rdf'
+// $Url~P = "https://www.w3.org/1999/02/22-rdf-syntax-ns.rdf"
+// $Prefixe~P=		'rdf'
+// $CheminFichierCible~P='Flynn\RDF\rdf.flyn'
+
+// $CheminFichierSource~P='Flynn\WebSem\RDF\rdfs.rdf'
+// $Url~P = "https://www.w3.org/2000/01/rdf-schema.rdf"
+// $Prefixe~P=		'rdfs'
+// $CheminFichierCible~P='Flynn\RDF\rdfs.flyn'
+
+// $CheminFichierSource~P='Flynn\WebSem\RDF\dcterms.rdf'
+// $Url~P = "https://www.dublincore.org/2012/06/14/dcterms.rdf"
+// $Prefixe~P=		'dcterms'
+// $CheminFichierCible~P='Flynn\RDF\dcterms.flyn'
+
+// $CheminFichierSource~P='Flynn\WebSem\RDF\dc.rdf'
+// $Url~P = "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_elements.rdf"
+// $Prefixe~P=		'dc'
+// $CheminFichierCible~P='Flynn\RDF\dc.flyn'
+
+// $CheminFichierSource~P='Flynn\WebSem\RDF\dcam.rdf'
+// $Url~P = "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_abstract_model.rdf"
+// $Prefixe~P=		'dcam'
+// $CheminFichierCible~P='Flynn\RDF\dcam.flyn'
+
+// $CheminFichierSource~P='Flynn\WebSem\RDF\foaf.rdf'
+// $Url~P = "http://xmlns.com/foaf/spec/20140114.rdf"
+// $Prefixe~P=		'foaf'
+// $CheminFichierCible~P='Flynn\RDF\foaf.flyn'
+
+// $CheminFichierSource~P='Flynn\WebSem\RDF\geo.rdf'
+// $Url~P = "https://www.w3.org/2003/01/geo/wgs84_pos"
+// $Prefixe~P=		'geo'
+// $CheminFichierCible~P='Flynn\RDF\geo.flyn'
+
+// $CheminFichierSource~P='Flynn\WebSem\RDF\skos.rdf'
+// $Url~P = "https://www.w3.org/2009/08/skos-reference/skos.rdf"
+// $Prefixe~P=		'skos'
+// $CheminFichierCible~P='Flynn\RDF\skos.flyn'
+
+// $CheminFichierSource~P='Flynn\WebSem\RDF\schema.rdf'
+// $Url~P = "https://schema.org/version/latest/schemaorg-all-http.rdf"			// la version officielle rdf
+// $Prefixe~P=		'schema'
+// $CheminFichierCible~P='Flynn\RDF\schema.flyn'
+
+// $CheminFichierSource~P='Flynn\WebSem\RDF\schema.owl'
+// $Url~P = "https://schema.org/docs/schemaorg.owl"								// la version expérimentale owl
+// $Prefixe~P=		'schema'
+// $CheminFichierCible~P='Flynn\RDF\schema-owl.flyn'
+
+// $CheminFichierSource~P='Flynn\WebSem\RDF\xsd.rdf'										// fichier xsd.rdf créé manuellement
+// $Prefixe~P=		'xsd'
+// $CheminFichierCible~P='Flynn\RDF\xsd.flyn'
+
+// $CheminFichierSource~P='Flynn\WebSem\RDF\geonames.rdf'
+// $Url~P = "https://www.geonames.org/ontology/ontology_v3.3.rdf"
+// $Prefixe~P=		'gn'
+// $CheminFichierCible~P='Flynn\RDF\geonames.flyn'
+
+//$CheminFichierSource~P='Flynn\WebSem\RDF\bfo.owl'
+//$Url~P = "https://raw.githubusercontent.com/BFO-ontology/BFO/master/bfo.owl"	
+//$Prefixe~P=		'bfo, span, snap'
+// $CheminFichierCible~P='Flynn\RDF\bfo.flyn'
+

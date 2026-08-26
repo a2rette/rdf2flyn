@@ -1,0 +1,282 @@
+// genaitrix 0.72 Copyright Arnaud De Rette 2019-2026. Tous droits réservés
+
+// Module Flynn
+// Conversion en flyn de tous les fichiers RDF de OMG: LCC (Languages, Countries and Codes), Commons et autres
+// source dans /prive/commun/Flynn/WebSem = lien symbolique vers le dossier contenant les fichiers RDF (...\github\rdf2flyn\WebSem)
+// cible générée dans /prive/<site>/<€CheminFichierCible>
+
+// Préfixes issus de prive/commun/Flynn/FIBO/peuple Prefixes FIBO.flyn ; fichiers lus via le lien symbolique prive/gntrx-dev/Flynn/WebSem.
+// (Interpreteur.Maj.soumet)%{Ontologie, CheminFichier, Commit}
+//		^{Genaitrix, 'Batch/convertitTout OMG.flyn', 1}
+
+(Convertisseur.Srv.lit)%lit{CheminFichier, Donnee}						// Donnee = contenu du fichier, envoyé par Srv.lit et reçu par le Convertisseur
+(Convertisseur.Srv.obtient)%obtient{Url, Donnee}						// Donnee = contenu de la page pointée par l'Url
+(Convertisseur.Maj.execute)%convertit{Code, Parametre[], Genere, Titre}	// Paramètres : Prefixe, NomFichier. Genere et Titre en sortie
+(Convertisseur.Srv.ecrit)%ecrit{CheminFichier, Genere, Titre} 			// Genere et Titre en entrée
+(Convertisseur.Srv.telecharge)%telecharge{NomFichier, Genere, Titre}	// Idem
+(Convertisseur.Aff.journal)%journal{}									// récupère Genere et Titre de la tâche précédente
+
+
+// ---------------------------------------------- LCC -------------------------------------------------------
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\LCC\CountryRepresentation.rdf'
+$Prefixe~P=		'lcc-cr'
+$CheminFichierCible~P='Flynn\OMG\CountryRepresentation.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\LCC\LanguageRepresentation.rdf'
+$Prefixe~P=		'lcc-lr'
+$CheminFichierCible~P='Flynn\OMG\LanguageRepresentation.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\LCC\ISO3166-1-CountryCodes.rdf'
+$Prefixe~P=		'lcc-3166-1'
+$CheminFichierCible~P='Flynn\OMG\lcc-3166-1.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\LCC\ISO3166-2-SubdivisionCodes-CA.rdf'
+$Prefixe~P=		'lcc-3166-2-ca'
+$CheminFichierCible~P='Flynn\OMG\lcc-3166-2-ca.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\LCC\ISO3166-2-SubdivisionCodes-GB.rdf'
+$Prefixe~P=		'lcc-3166-2-gb'
+$CheminFichierCible~P='Flynn\OMG\lcc-3166-2-gb.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\LCC\ISO3166-2-SubdivisionCodes-MX.rdf'
+$Prefixe~P=		'lcc-3166-2-mx'
+$CheminFichierCible~P='Flynn\OMG\lcc-3166-2-mx.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\LCC\ISO3166-2-SubdivisionCodes-US.rdf'
+$Prefixe~P=		'lcc-3166-2-us'
+$CheminFichierCible~P='Flynn\OMG\lcc-3166-2-us.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+// -------------------------------------------- Commons ------------------------------------------------------
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\AboutCommons.rdf'
+$Prefixe~P=		'cmns-abt'
+$CheminFichierCible~P='Flynn\OMG\cmns-abt.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\AnnotationVocabulary.rdf'
+$Prefixe~P=		'cmns-av'
+$CheminFichierCible~P='Flynn\OMG\cmns-av.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\BusinessAuthorizations.rdf'
+$Prefixe~P=		'cmns-bauth'
+$CheminFichierCible~P='Flynn\OMG\cmns-bauth.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\CodesAndCodeSets.rdf'
+$Prefixe~P=		'cmns-cds'
+$CheminFichierCible~P='Flynn\OMG\cmns-cds.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\Classifiers.rdf'
+$Prefixe~P=		'cmns-cls'
+$CheminFichierCible~P='Flynn\OMG\cmns-cls.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\Collections.rdf'
+$Prefixe~P=		'cmns-col'
+$CheminFichierCible~P='Flynn\OMG\cmns-col.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\ContextualDesignators.rdf'
+$Prefixe~P=		'cmns-cxtdsg'
+$CheminFichierCible~P='Flynn\OMG\cmns-cxtdsg.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\ContextualIdentifiers.rdf'
+$Prefixe~P=		'cmns-cxtid'
+$CheminFichierCible~P='Flynn\OMG\cmns-cxtid.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\Documents.rdf'
+$Prefixe~P=		'cmns-doc'
+$CheminFichierCible~P='Flynn\OMG\cmns-doc.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\Designators.rdf'
+$Prefixe~P=		'cmns-dsg'
+$CheminFichierCible~P='Flynn\OMG\cmns-dsg.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\DatesAndTimes.rdf'
+$Prefixe~P=		'cmns-dt'
+$CheminFichierCible~P='Flynn\OMG\cmns-dt.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\Identifiers.rdf'
+$Prefixe~P=		'cmns-id'
+$CheminFichierCible~P='Flynn\OMG\cmns-id.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\Languages.rdf'
+$Prefixe~P=		'cmns-lang'
+$CheminFichierCible~P='Flynn\OMG\cmns-lang.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\Locations.rdf'
+$Prefixe~P=		'cmns-loc'
+$CheminFichierCible~P='Flynn\OMG\cmns-loc.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\MappingDatesAndTimesToOWLTime.rdf'
+$Prefixe~P=		'cmns-mdt'
+$CheminFichierCible~P='Flynn\OMG\cmns-mdt.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\Organizations.rdf'
+$Prefixe~P=		'cmns-org'
+$CheminFichierCible~P='Flynn\OMG\cmns-org.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\PartiesAndSituations.rdf'
+$Prefixe~P=		'cmns-pts'
+$CheminFichierCible~P='Flynn\OMG\cmns-pts.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\QuantitiesAndUnits.rdf'
+$Prefixe~P=		'cmns-qtu'
+$CheminFichierCible~P='Flynn\OMG\cmns-qtu.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\RegistrationAuthorities.rdf'
+$Prefixe~P=		'cmns-ra'
+$CheminFichierCible~P='Flynn\OMG\cmns-ra.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\RegulatoryAgencies.rdf'
+$Prefixe~P=		'cmns-rga'
+$CheminFichierCible~P='Flynn\OMG\cmns-rga.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\RolesAndCompositions.rdf'
+$Prefixe~P=		'cmns-rlcmp'
+$CheminFichierCible~P='Flynn\OMG\cmns-rlcmp.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\SitesAndFacilities.rdf'
+$Prefixe~P=		'cmns-sfc'
+$CheminFichierCible~P='Flynn\OMG\cmns-sfc.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\StructuredCollections.rdf'
+$Prefixe~P=		'cmns-strcol'
+$CheminFichierCible~P='Flynn\OMG\cmns-strcol.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\Commons\TextDatatype.rdf'
+$Prefixe~P=		'cmns-txt'
+$CheminFichierCible~P='Flynn\OMG\cmns-txt.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+
+
+// ---------------------------------------------- divers -------------------------------------------------------
+
+$CheminFichierSource~P='Flynn\WebSem\OMG\SpecificationMetadata.rdf'
+$Prefixe~P=		'sm'
+$CheminFichierCible~P='Flynn\OMG\SpecificationMetadata.flyn'
+
+	^lit{€CheminFichierSource, $Donnee}
+	^convertit{'Ontologie-Rdf2flyn', {€Prefixe, €Donnee}, $Genere, $Titre}
+	^ecrit{€CheminFichierCible, €Genere, €Titre}
+

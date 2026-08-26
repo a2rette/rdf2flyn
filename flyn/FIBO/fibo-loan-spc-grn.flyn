@@ -1,0 +1,479 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/
+
+$fibo_loan_spc_grn[€_Lie]=Site.Ontology.'fibo-loan-spc-grn'~T
+$fibo_loan_spc_grn[€_Lie]='fibo-loan-spc-grn'~T.Class.{AssessmentBoundary, EnvironmentalProgram, EnvironmentalProject, GreenLoan, GreenProject, GreenProjectUseOfProceedsProvision, ObservedIndicatorValue, ObservedIndicatorValueStructure, SustainabilityBusinessObjective, SustainabilityBusinessStrategy, SustainabilityKeyPerformanceIndicator, SustainabilityKeyPerformanceIndicatorIdentifier, SustainabilityLinkedLoan, SustainabilityPerformanceTarget, SustainabilityPerformanceTargetIdentifier, SustainabilityStructuringAgent, TargetIndicatorValue, TransitionLoan, TransitionProject, TransitionStrategy, TransitionUseOfProceedsProvision}
+$fibo_loan_spc_grn[€_Lie]='fibo-loan-spc-grn'~T.Property.{hasAssessmentBoundary, hasSpatialBoundary}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='cmns-sfc'~T.$type~T.$nom~T, $cmns_sfc[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='fibo-fnd-gao-obj'~T.$type~T.$nom~T, $fibo_fnd_gao_obj[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='fibo-fnd-dt-fd'~T.$type~T.$nom~T, $fibo_fnd_dt_fd[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-fnd-utl-alx'~T.$type~T.$nom~T, $fibo_fnd_utl_alx[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-cxtid'~T.$type~T.$nom~T, $cmns_cxtid[€nom]=€id}
+{$id='fibo-loan-spc-com'~T.$type~T.$nom~T, $fibo_loan_spc_com[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='fibo-be-fct-fct'~T.$type~T.$nom~T, $fibo_be_fct_fct[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-loan-spc-grn'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].('Green Loans Ontology'.Langue.en)
+-.€dcterms[abstract]."The green loans ontology defines concepts specific to loans made available exclusively to finance or refinance, in whole or in part, new and/or existing eligible 'green projects'. Examples include loans whose purpose involves renewable energy, energy efficiency, climate change adaptation and green buildings that meet regional, national or internationally recognized standards or certifications."~X
+-.€dcterms[license]."Copyright (c) 2024-2025 EDM Council, Inc.
+Copyright (c) 2024-2025 FIUTUR
+Copyright (c) 2024-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/FunctionalEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/GoalsAndObjectives/Objectives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/ProductsAndServices/ProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/Analytics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/LOAN/LoansGeneral/Loans/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/LOAN/LoansSpecific/CommercialLoans/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/ContextualIdentifiers/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/Commons/SitesAndFacilities/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/LOAN/LoansSpecific/GreenLoans/'~V
+-.€skos[changeNote].'The https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans.rdf version of the ontology was modified to reuse concepts from the Commons 1.3 sites and facilities ontology (FND-401).'
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2024-2025 EDM Council, Inc.', 'Copyright (c) 2024-2025 FIUTUR', 'Copyright (c) 2024-2025 Object Management Group, Inc.'}
+€fibo_loan_spc_grn[AssessmentBoundary].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_cxtdsg[Context], €cmns_doc[Specification]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[onClass].€cmns_rga[Jurisdiction],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_grn[AssessmentBoundary].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[onClass].€cmns_sfc[Facility],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_grn[AssessmentBoundary].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[involves],
+	€owl[onClass].€cmns_sfc[Site],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_grn[AssessmentBoundary].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_spc_grn[hasSpatialBoundary],
+	€owl[someValuesFrom].€cmns_loc[GeographicRegion]
+	})
+€fibo_loan_spc_grn[AssessmentBoundary].€rdfs[label].'assessment boundary'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].'defined scope, limits, and criteria used to determine what is included or excluded in an evaluation, analysis, or measurement of environmental impacts, sustainability performance, or related objectives'
+-[-].€cmns_av[explanatoryNote].'The assessment boundary ensures consistency, transparency, and focus by specifying the parameters for the evaluation. It includes: (1) the scope of assessment, (2) the relevant spacial boundaries, (3) the time period(s) over which the assessment is to be conducted, (4) organizational boundaries - which parts of an organization or project are included in the evaluation, (5) impact categories - which environmental or sustainability impacts are included, (6) lifecycle boundaries - which stages of the lifecycle are included, (7) exclusions - specific elements, processes, or impacts that are excluded from the assessment and justification for these exclusions, and (8) stakeholder boundaries - the extent to which external stakeholders or externalities (e.g., indirect social impacts) are considered.
+		
+		- The scope statement specifies which aspects, activities, processes, or entities are included in the evaluation. For example, in a greenhouse gas (GHG) emissions assessment, the boundary might cover Scope 1 (direct emissions), Scope 2 (indirect emissions from energy use), and Scope 3 (upstream and downstream emissions in the value chain).
+		
+		- The spatial boundaries cover the geographic region(s) relevant for the assessment, including but not limited to a specific site, facility, region, or global operations of a company or project.
+		
+		- The relevant timeframe may be a single year, the entire lifecycle of a product, or a specific project phase.
+		
+		- Organizational boundaries may include a parent company, subsidiaries, joint ventures, or specific divisions based on control, ownership, or influence.
+		
+		- Impact may include carbon emissions, energy use, water consumption, biodiversity impact, and waste generation.
+		
+		- Lifecycle boundaries may cover product or process evaluations (e.g., Life Cycle Assessment or LCA). If so, the boundary defines which stages of the lifecycle are included: Cradle-to-Grave: Includes all stages, from raw material extraction to disposal, Cradle-to-Gate: Covers stages up to the point where the product leaves the manufacturing facility. or Gate-to-Gate: Focuses on a specific segment of the lifecycle, such as manufacturing processes, for example.
+		
+		- Small, immaterial emissions sources might be excluded if their impact is negligible.
+		
+		- Stakeholder boundaries with respect to a given sustainability evaluation might include impacts on local communities or supply chain partners.'~X
+€fibo_loan_spc_grn[EnvironmentalProgram].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_gao_obj[Program]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[onClass].€fibo_loan_spc_grn[EnvironmentalProject],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_grn[EnvironmentalProgram].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isCharacterizedBy],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[SustainabilityKeyPerformanceIndicator]
+	})
+€fibo_loan_spc_grn[EnvironmentalProgram].€rdfs[label].'environmental program'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].'broad scale initiative, activity, or investment aimed at improving environmental sustainability, reducing ecological harm, or addressing environmental challenges'
+-[-].€cmns_av[explanatoryNote].'Key characteristics of an environmental or sustainability program include achieving measurable positive environmental outcomes, and aligning with broader sustainability goals, such as those outlined in international frameworks (e.g., the United Nations Sustainable Development Goals (SDGs), Paris Agreement). Large scale environmental programs may consist of a number of projects aimed at addressing specific requirements that support the broader challenges outlined under the program.'~X
+€fibo_loan_spc_grn[EnvironmentalProject].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_gao_obj[Project]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_loan_spc_grn[hasAssessmentBoundary],
+	€owl[onClass].€fibo_loan_spc_grn[AssessmentBoundary],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_grn[EnvironmentalProject].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isMemberOf],
+	€owl[onClass].€fibo_loan_spc_grn[EnvironmentalProgram],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_grn[EnvironmentalProject].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_fd[hasSchedule],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[MilestoneSchedule]
+	})
+€fibo_loan_spc_grn[EnvironmentalProject].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isCharacterizedBy],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[SustainabilityKeyPerformanceIndicator]
+	})
+€fibo_loan_spc_grn[EnvironmentalProject].€rdfs[label].'environmental project'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].'specific initiative, activity, or investment aimed at improving environmental sustainability, reducing ecological harm, or addressing environmental challenges'
+-[-].€cmns_av[explanatoryNote].{'Key characteristics of an environmental or sustainability project include achieving measurable positive environmental outcomes, and aligning with broader sustainability goals, such as those outlined in international frameworks (e.g., the United Nations Sustainable Development Goals (SDGs), Paris Agreement).'~X, 'Such projects are designed to align with environmental goals, such as mitigating climate change, conserving natural resources, protecting biodiversity, and promoting a circular economy.'}
+€fibo_loan_spc_grn[GreenLoan].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_dae_dbt[CreditAgreementRepaidPeriodically]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasMilestoneProvision],
+	€owl[onClass].€fibo_fnd_agr_ctr[ContractMilestone],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_grn[GreenLoan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_fd[hasSchedule],
+	€owl[onClass].€fibo_fnd_agr_ctr[MilestoneSchedule],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_grn[GreenLoan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractualElement],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[DisclosureProvision]
+	})
+€fibo_loan_spc_grn[GreenLoan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractualElement],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[GreenProjectUseOfProceedsProvision]
+	})
+€fibo_loan_spc_grn[GreenLoan].€rdfs[label].('green loan'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].('credit agreement and/or contingent facility (such as a bonding line, guarantee line or letter of credit) made available exclusively to finance, re-finance or guarantee, in whole or in part, new and/or existing eligible green projects that are aligned to the four core components of the Green Loan Principles (GLP)'~X.Langue.en)
+-[-].€skos[example].("Example categories of eligibility contained in the LMA's Green Loan Principles (GLP) include loans designed to facilitate renewable energy, energy efficiency, climate change adaptation and green buildings that meet regional, national or internationally recognised standards or certifications."~X.Langue.en)
+-[-].€cmns_av[adaptedFrom].{('https://www.addleshawgoddard.com/en/insights/insights-briefings/2020/financial-services/green-loans-and-sustainability-linked-loans-what-is-the-difference/'~V.Langue.en), ('https://www.lsta.org/content/sustainable-lending-glossary-of-terms/'~V.Langue.en)}
+€fibo_loan_spc_grn[GreenProject].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_grn[EnvironmentalProject]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[isGovernedBy],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[GreenProjectUseOfProceedsProvision]
+	})
+€fibo_loan_spc_grn[GreenProject].€rdfs[label].'green project'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].'project that contributes to environmental sustainability by addressing climate change, conserving natural resources, reducing pollution, or promoting ecological balance'
+-[-].€skos[example].('Examples include: renewable energy projects (e.g., solar, wind, hydroelectric power), green buildings certified by recognized standards (e.g., LEED, BREEAM), sustainable water and wastewater management systems, pollution reduction technologies and systems, sustainable forestry and agriculture initiatives, circular economy projects, such as recycling or waste-to-energy facilities, low-carbon transportation infrastructure (e.g., electric vehicle charging stations, public transit projects), and the like.'~X.Langue.en)
+-[-].€cmns_av[adaptedFrom].{'Loan Market Association (LMA) Green Loan Principles, available at https://www.icmagroup.org/assets/documents/Regulatory/Green-Bonds/LMA_Green_Loan_Principles_Booklet-220318.pdf.', ('https://www.lma.eu.com/application/files/8916/9755/2443/Green_Loan_Principles_23_February_2023.pdf'~V.Langue.en), 'https://www.prince2.com/usa/blog/project-vs-programme'~V}
+-[-].€cmns_av[explanatoryNote].{('Green projects must align with established green finance principles, such as the Green Loan Principles (GLP) issued by the Loan Market Association (LMA), or other recognized sustainability frameworks.'.Langue.en), ('The borrower must demonstrate that the project meets predefined eligibility criteria for green financing. These criteria are usually aligned with the taxonomy or standards set forth by the Green Loan Principles, the EU Taxonomy for Sustainable Activities, or other regional or international guidelines.'~X.Langue.en), ('To qualify as a green project within a green loan: (a) the project must meet use-of-proceeds requirements, meaning that funds must be exclusively allocated to activities that qualify as green, (b) the borrower must establish clear processes for evaluating and selecting eligible projects, (c) there must be transparency in how funds are managed and allocated, often verified through audits or certifications, and (d) the borrower must report regularly on the environmental impact of the project, typically through measurable metrics (e.g., tons of CO₂ avoided, energy saved).'~X.Langue.en)}
+€fibo_loan_spc_grn[GreenProjectUseOfProceedsProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[UseOfProceedsProvision]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[governs],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[GreenProject]
+	})
+€fibo_loan_spc_grn[GreenProjectUseOfProceedsProvision].€rdfs[label].'green project use of proceeds provision'
+-[-].€dcterms[source].'Loan Market Association (LMA) Green Loan Principles, available at https://www.icmagroup.org/assets/documents/Regulatory/Green-Bonds/LMA_Green_Loan_Principles_Booklet-220318.pdf.'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].'use of proceeds provision specifying that funds obtained through financing, such as through a credit agreement, offering, warrant, or other instrument are intended to be used for Green Projects (including other related and supporting expenditures, including research and development)'~X
+-[-].€cmns_av[explanatoryNote].'All designated Green Projects should provide clear environmental benefits, which will be assessed, and where feasible, quantified, measured and reported by the borrower, per requirements outlined in the LMA Green Loan Principles (GLP). Where funds are to be used, in whole or part, for refinancing, it is recommended that borrowers provide an estimate of the share of financing versus refinancing. Where appropriate, they should also clarify which investments or project portfolios may be refinanced, and, to the extent relevant, the expected look-back period for refinanced Green Projects. A green loan may take the form of one or more tranches of a loan facility. In such cases, the green tranche(s) must be clearly designated, with proceeds of the green tranche(s) credited to a separate account or tracked by the borrower in an appropriate manner. 
+		
+		The GLP explicitly recognise several broad categories of eligibility for Green Projects with the objective of addressing key areas of environmental concern such as climate change, natural resources depletion, loss of biodiversity, and air, water and soil pollution. This non-exhaustive list, set out in Appendix 1, is intended to capture the most usual types of projects supported, and expected to be supported, by the green loan market. However, it is recognised that definitions of green and green projects may vary depending on sector and geography'~X
+€fibo_loan_spc_grn[ObservedIndicatorValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_fd[DatedCollectionConstituent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasQuantityValue],
+	€owl[someValuesFrom].€cmns_qtu[ScalarQuantityValue]
+	})
+€fibo_loan_spc_grn[ObservedIndicatorValue].€rdfs[label].('observed indicator value'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].('observation (measurement) of a key performance indicator measured at specific date and time'.Langue.en)
+€fibo_loan_spc_grn[ObservedIndicatorValueStructure].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_fd[DatedStructuredCollection]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[ObservedIndicatorValue]
+	})
+€fibo_loan_spc_grn[ObservedIndicatorValueStructure].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[hasDatePeriod],
+	€owl[someValuesFrom].€fibo_fnd_dt_fd[CalculationPeriod]
+	})
+€fibo_loan_spc_grn[ObservedIndicatorValueStructure].€rdfs[label].('observed indicator value structure'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].('collection of observations for some key performance indicator measured over a specified window of time'.Langue.en)
+€fibo_loan_spc_grn[SustainabilityBusinessObjective].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_gao_obj[BusinessObjective]
+-[-].€rdfs[label].('sustainability business objective'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].('objective related to improving the sustainability profile of the business'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('https://www.lsta.org/content/sustainability-linked-loan-principles-sllp/'~V.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The borrower of an SLL should clearly communicate to its lenders its sustainability objective(s) and how such objectives align with its proposed sustainability performance targets (SPTs).'.Langue.en)
+€fibo_loan_spc_grn[SustainabilityBusinessStrategy].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_gao_obj[BusinessStrategy]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isEvidencedBy],
+	€owl[onClass].€fibo_loan_spc_grn[SustainabilityPerformanceTarget],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_grn[SustainabilityBusinessStrategy].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_gao_obj[hasObjective],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[SustainabilityBusinessObjective]
+	})
+€fibo_loan_spc_grn[SustainabilityBusinessStrategy].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isCharacterizedBy],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[SustainabilityKeyPerformanceIndicator]
+	})
+€fibo_loan_spc_grn[SustainabilityBusinessStrategy].€rdfs[label].('sustainability business strategy'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].('strategy for achieving specific business objectives related to sustainability (from an environmental and/or social and/or governance (ESG) perspective)'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('https://www.lsta.org/content/sustainability-linked-loan-principles-sllp/'~V.Langue.en)
+-[-].€cmns_av[explanatoryNote].{("An SLL borrower should clearly communicate to its lender(s) its rationale for the selection of its KPI(s) (i.e. relevance, materiality, whether it is core to the borrower's overall business) and the motivation for the SPT(s) (i.e. ambition level, benchmarking approach and how the borrower intends to reach such SPTs). Borrowers are encouraged to position this information within the context of their overarching objectives, sustainability strategy, policy, sustainability commitments and/or processes relating to sustainability."~X.Langue.en), ("SLLs aim to support a borrower's efforts in improving its sustainability profile over the term of the loan. They do so by aligning loan terms to the borrower's performance, which is measured using one or more sustainability KPIs that can be internal and/or external. The KPIs must be material to the borrower's core sustainability and business strategy, and address relevant ESG challenges of its industry sector."~X.Langue.en)}
+€fibo_loan_spc_grn[SustainabilityKeyPerformanceIndicator].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_utl_alx[KeyPerformanceIndicator]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_utl_alx[hasObservedValue],
+	€owl[onClass].€fibo_loan_spc_grn[ObservedIndicatorValueStructure],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_grn[SustainabilityKeyPerformanceIndicator].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[isIdentifiedBy],
+	€owl[onClass].€fibo_loan_spc_grn[SustainabilityKeyPerformanceIndicatorIdentifier],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_grn[SustainabilityKeyPerformanceIndicator].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_utl_alx[hasTargetValue],
+	€owl[onClass].€fibo_loan_spc_grn[SustainabilityPerformanceTarget],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_grn[SustainabilityKeyPerformanceIndicator].€rdfs[label].('sustainability key performance indicator'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].('measurable performance indicator that is sustainability specific'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('https://www.lsta.org/content/sustainability-linked-loan-principles-sllp/'~V.Langue.en)
+-[-].€cmns_av[explanatoryNote].("A sustainability KPI must be: (a) relevant, core and material to the borrower's overall business, and of high strategic significance to the borrower's current and/or future operations; (b) measurable or quantifiable on a consistent methodological basis; and (c) able to be benchmarked (i.e. as much as possible using an external reference or definitions to facilitate the assessment of the SPT's level of ambition). A clear definition of the KPI(s) should be provided by the borrower and should include the applicable scope or parameters, as well as the calculation methodology, a definition of a baseline and be benchmarked against an industry standard and/or industry peers where feasible."~X.Langue.en)
+€fibo_loan_spc_grn[SustainabilityKeyPerformanceIndicatorIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cxtid[ContextualIdentifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[SustainabilityKeyPerformanceIndicator]
+	})
+€fibo_loan_spc_grn[SustainabilityKeyPerformanceIndicatorIdentifier].€rdfs[label].('sustainability key performance indicator identifier'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].'sequence of characters uniquely identifying a specific sustainability-related key performance indicator'
+€fibo_loan_spc_grn[SustainabilityLinkedLoan].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_dae_dbt[CreditAgreementRepaidPeriodically], €fibo_loan_spc_com[CommercialLoan]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasMilestoneProvision],
+	€owl[onClass].€fibo_fnd_agr_ctr[ContractMilestone],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_grn[SustainabilityLinkedLoan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_fd[hasSchedule],
+	€owl[onClass].€fibo_fnd_agr_ctr[MilestoneSchedule],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_grn[SustainabilityLinkedLoan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractualElement],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[DisclosureProvision]
+	})
+€fibo_loan_spc_grn[SustainabilityLinkedLoan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_gao_obj[hasStrategy],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[SustainabilityBusinessStrategy]
+	})
+€fibo_loan_spc_grn[SustainabilityLinkedLoan].€rdfs[label].('sustainability-linked loan'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].('credit agreement and/or contingent facility (such as a bonding line, guarantee line or letter of credit) for which the economic characteristics can vary depending on whether the borrower achieves ambitious, material and quantifiable predetermined sustainability performance objectives aligned with Sustainability-Linked Loan Principles (SSLP)'~X.Langue.en)
+-[-].€skos[example].('The use of proceeds in relation to a SLL is not a determinant in its categorisation and, in most instances, SLLs will be used for general corporate purposes. Instead, SLLs look to support a borrower in improving its sustainability performance.'.Langue.en)
+-[-].€cmns_av[abbreviation].('SLL'.Langue.en)
+-[-].€cmns_av[adaptedFrom].{('https://www.addleshawgoddard.com/en/insights/insights-briefings/2020/financial-services/green-loans-and-sustainability-linked-loans-what-is-the-difference/'~V.Langue.en), ('https://www.lsta.org/content/sustainable-lending-glossary-of-terms/'~V.Langue.en)}
+-[-].€cmns_av[explanatoryNote].("A borrower's sustainability performance is measured using sustainability performance targets (SPTs), which include key performance indicators, external ratings and/or equivalent metrics that measure improvements in the borrower's sustainability profile.".Langue.en)
+€fibo_loan_spc_grn[SustainabilityPerformanceTarget].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_fd[DatedStructuredCollection]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[isIdentifiedBy],
+	€owl[onClass].€fibo_loan_spc_grn[SustainabilityPerformanceTargetIdentifier],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_grn[SustainabilityPerformanceTarget].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_utl_alx[isCalculatedViaMethodology],
+	€owl[someValuesFrom].€xsd[string]
+	})
+€fibo_loan_spc_grn[SustainabilityPerformanceTarget].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[TargetIndicatorValue]
+	})
+€fibo_loan_spc_grn[SustainabilityPerformanceTarget].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dt[hasDatePeriod],
+	€owl[someValuesFrom].€fibo_fnd_dt_fd[CalculationPeriod]
+	})
+€fibo_loan_spc_grn[SustainabilityPerformanceTarget].€rdfs[label].('sustainability performance target'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].('collection of quantitative target values used to calibrate the level of achievement a borrower makes with respect to a key performance indicator, by date, including, but not limited to, the methodology used to calculate its value at any point over the lifetime of a loan'~X.Langue.en)
+-[-].€cmns_av[abbreviation].('SPT'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('https://www.lsta.org/content/sustainability-linked-loan-principles-sllp/'~V.Langue.en)
+-[-].€cmns_av[explanatoryNote].{('An SLL borrower should clearly communicate to its lenders its rationale for the selection of its KPI(s) (i.e. relevance, materiality, whether it is core to the borrower’s overall business) and the motivation for the SPT(s) (i.e. ambition level, benchmarking approach and how the borrower intends to reach such SPTs). Borrowers are encouraged to position this information within the context of their overarching objectives, sustainability strategy, policy, sustainability commitments and/or processes relating to sustainability.'~X.Langue.en), ('The process for calibration of the SPT(s) per KPI is key to the structuring of SLLs, since it will be the expression of the level of ambition the borrower is ready to commit to. The SPTs must be set in good faith and remain relevant (so long as they apply) and ambitious throughout the life of the loan.'~X.Langue.en)}
+€fibo_loan_spc_grn[SustainabilityPerformanceTargetIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cxtid[ContextualIdentifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[SustainabilityPerformanceTarget]
+	})
+€fibo_loan_spc_grn[SustainabilityPerformanceTargetIdentifier].€rdfs[label].('sustainability performance target identifier'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].'sequence of characters uniquely identifying a specific sustainability-related performance target'
+€fibo_loan_spc_grn[SustainabilityStructuringAgent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_fct_fct[SyndicateMember]
+-[-].€rdfs[label].('sustainability structuring agent'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].('financial institution appointed to help design, implement, and monitor the sustainability aspects of a syndicated green loan'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("This role is typically present in sustainability-linked loans (SLLs) or green loans, which tie the loan's terms to the borrower's environmental, social, and governance (ESG) performance. The sustainability structuring agent's role is crucial in ensuring that the loan's sustainability metrics align with both the borrower's goals and the expectations of the participating lenders."~X.Langue.en)
+€fibo_loan_spc_grn[TargetIndicatorValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_fd[DatedCollectionConstituent]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasQuantityValue],
+	€owl[someValuesFrom].€cmns_qtu[ScalarQuantityValue]
+	})
+€fibo_loan_spc_grn[TargetIndicatorValue].€rdfs[label].('target indicator value'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].('target value for a key performance indicator as of a specific date and time'.Langue.en)
+€fibo_loan_spc_grn[TransitionLoan].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_dae_dbt[CreditAgreementRepaidPeriodically], €fibo_loan_spc_com[CommercialLoan]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasMilestoneProvision],
+	€owl[onClass].€fibo_fnd_agr_ctr[ContractMilestone],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_grn[TransitionLoan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_fd[hasSchedule],
+	€owl[onClass].€fibo_fnd_agr_ctr[MilestoneSchedule],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_loan_spc_grn[TransitionLoan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractualElement],
+	€owl[someValuesFrom].€fibo_fnd_agr_ctr[DisclosureProvision]
+	})
+€fibo_loan_spc_grn[TransitionLoan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[hasContractualElement],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[TransitionUseOfProceedsProvision]
+	})
+€fibo_loan_spc_grn[TransitionLoan].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_gao_obj[hasStrategy],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[TransitionStrategy]
+	})
+€fibo_loan_spc_grn[TransitionLoan].€rdfs[label].('transition loan'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].('credit agreement and/or contingent facility (such as a bonding line, guarantee line or letter of credit) designed to help a business or organization shift from carbon-intensive or environmentally harmful practices to more sustainable and environmentally friendly operations'~X.Langue.en)
+-[-].€cmns_av[explanatoryNote].{('Transition loans are part of the broader sustainable finance market and are specifically tailored for companies in industries that are not inherently green but are committed to adopting practices that align with a low-carbon or sustainable economy.'.Langue.en), ('Transition loans are structured to assist companies in reducing greenhouse gas (GHG) emissions, improving energy efficiency, adopting renewable energy sources, or meeting other sustainability targets aligned with climate transition goals. They support initiatives such as retrofitting fossil fuel-based systems, decarbonizing supply chains, or adopting cleaner production methods. Transition loans align with emerging Climate Transition Finance principles (developed by groups such as the International Capital Market Association, ICMA). Borrowers are expected to demonstrate that the loan aligns with long-term, science-based climate goals, such as those outlined in the Paris Agreement (e.g., limiting global warming to well below 2°C).'~X.Langue.en)}
+€fibo_loan_spc_grn[TransitionProject].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_spc_grn[EnvironmentalProject]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[isGovernedBy],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[TransitionUseOfProceedsProvision]
+	})
+€fibo_loan_spc_grn[TransitionProject].€rdfs[label].'transition project'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].'project that supports broad, sector-specific efforts to reduce environmental impact'
+-[-].€cmns_av[explanatoryNote].{('Borrowers must demonstrate a credible transition plan, which include: (a) clear sustainability performance targets (SPTs), (b) alignment with recognized climate goals and frameworks (e.g., the Science Based Targets initiative, SBTi), and (c) transparency in reporting progress and outcomes. Third-party verification or certification of the transition plan and its alignment with best practices is often required.'~X.Langue.en), ('Green loans focus on funding projects with direct and measurable environmental benefits (e.g., solar farms, green buildings). Transition loans are for broader initiatives aimed at improving sustainability in traditionally carbon-intensive sectors.'.Langue.en), ('Sustainability-Linked Loans (SLLs): Transition loans share similarities with SLLs, as both tie terms (such as interest rates) to achieving predefined sustainability goals. However, transition loans are specifically framed within the context of long-term decarbonization or sustainability transitions.'~X.Langue.en)}
+€fibo_loan_spc_grn[TransitionStrategy].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_gao_obj[BusinessStrategy]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_agr_ctr[isEvidencedBy],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[SustainabilityPerformanceTarget]
+	})
+€fibo_loan_spc_grn[TransitionStrategy].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_gao_obj[hasObjective],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[SustainabilityBusinessObjective]
+	})
+€fibo_loan_spc_grn[TransitionStrategy].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isCharacterizedBy],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[SustainabilityKeyPerformanceIndicator]
+	})
+€fibo_loan_spc_grn[TransitionStrategy].€rdfs[label].('transition strategy'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition].('strategy for achieving specific business objectives related to sustainability in the context of long-term decarbonization or sustainability transitions'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Note that although there are similarities with sustainability business strategies, they are not the same. KPIs and SPTs may, however, be defined similarly for a given project.'.Langue.en)
+€fibo_loan_spc_grn[TransitionUseOfProceedsProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[UseOfProceedsProvision]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rga[governs],
+	€owl[someValuesFrom].€fibo_loan_spc_grn[TransitionProject]
+	})
+€fibo_loan_spc_grn[TransitionUseOfProceedsProvision].€rdfs[label].'transition use of proceeds provision'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€skos[definition]."use of proceeds provision specifying that funds obtained through financing, such as through a credit agreement, offering, warrant, or other instrument are intended to be used to fund specific projects, investments, or operational changes that support a company's transition toward sustainability"~X
+€fibo_loan_spc_grn[hasAssessmentBoundary].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cxtdsg[isApplicableIn]
+-[-].€rdfs[label].'has assessment boundary'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€rdfs[range].€fibo_loan_spc_grn[AssessmentBoundary]
+-[-].€skos[definition].'indicates the scope, limits, and context for an environmental or sustainability project'
+€fibo_loan_spc_grn[hasSpatialBoundary].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_loc[hasRegion]
+-[-].€rdfs[label].'has spatial boundary'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/'~V
+-[-].€rdfs[range].€cmns_loc[GeographicRegion]
+-[-].€skos[definition].'specifies a geographic region included in an environmental or sustainability assessment, which may cover a specific site, facility, region, or the global operations of a company or project'

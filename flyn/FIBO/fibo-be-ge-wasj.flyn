@@ -1,0 +1,377 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/
+
+$fibo_be_ge_wasj[€_Lie]=Site.Ontology.'fibo-be-ge-wasj'~T
+$fibo_be_ge_wasj[€_Lie]='fibo-be-ge-wasj'~T.Individual.{GovernmentOfGeorgia, GovernmentOfTheHashemiteKingdomOfJordan, GovernmentOfTheKingdomOfBahrain, GovernmentOfTheKingdomOfSaudiArabia, GovernmentOfTheLebaneseRepublic, GovernmentOfTheRepublicOfArmenia, GovernmentOfTheRepublicOfAzerbaijan, GovernmentOfTheRepublicOfCyprus, GovernmentOfTheRepublicOfIraq, GovernmentOfTheRepublicOfTurkey, GovernmentOfTheRepublicOfYemen, GovernmentOfTheStateOfIsrael, GovernmentOfTheStateOfKuwait, GovernmentOfTheStateOfPalestine, GovernmentOfTheStateOfQatar, GovernmentOfTheSultanateOfOman, GovernmentOfTheSyrianArabRepublic, GovernmentOfTheUnitedArabEmirates, JurisdictionOfGeorgia, JurisdictionOfTheHashemiteKingdomOfJordan, JurisdictionOfTheKingdomOfBahrain, JurisdictionOfTheKingdomOfSaudiArabia, JurisdictionOfTheLebaneseRepublic, JurisdictionOfTheRepublicOfArmenia, JurisdictionOfTheRepublicOfAzerbaijan, JurisdictionOfTheRepublicOfCyprus, JurisdictionOfTheRepublicOfIraq, JurisdictionOfTheRepublicOfTurkey, JurisdictionOfTheRepublicOfYemen, JurisdictionOfTheStateOfIsrael, JurisdictionOfTheStateOfKuwait, JurisdictionOfTheStateOfPalestine, JurisdictionOfTheStateOfQatar, JurisdictionOfTheSultanateOfOman, JurisdictionOfTheSyrianArabRepublic, JurisdictionOfTheUnitedArabEmirates, SovereignStateOfGeorgia, StateOfArmenia, StateOfAzerbaijan, StateOfBahrain, StateOfCyprus, StateOfIraq, StateOfIsrael, StateOfJordan, StateOfKuwait, StateOfLebanon, StateOfOman, StateOfPalestine, StateOfQatar, StateOfSaudiArabia, StateOfSyria, StateOfTurkey, StateOfUnitedArabEmirates, StateOfYemen}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-ge-wasj'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Western Asia Government Entities and Jurisdictions Ontology'
+-.€dcterms[abstract].'This ontology provides government entities and jurisdictions for countries that are defined as being part of Western Asia in the U.N. M49 codes, primarily those that are considered independent countries in ISO 3166, or are important from a banking perspective.'~X
+-.€dcterms[license]."Copyright (c) 2020-2025 EDM Council, Inc.
+Copyright (c) 2020-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to correct spelling errors.'}
+-.€skos[scopeNote].'The initial version of this ontology reflects the national level only.'
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 EDM Council, Inc.', 'Copyright (c) 2020-2025 Object Management Group, Inc.'}
+€fibo_be_ge_wasj[GovernmentOfGeorgia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of Georgia'.Langue.en), ('საქართველო'.Langue.ka)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary parliamentary constitutional republic in Western Asia, bounded to the west by the Black Sea, to the north and east by Russia, to the south by Turkey and Armenia, and to the southeast by Azerbaijan'
+-[-].€cmns_rga[governs].€lcc_3166_1[Georgia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_wasj[JurisdictionOfGeorgia]
+€fibo_be_ge_wasj[GovernmentOfTheHashemiteKingdomOfJordan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Hashemite Kingdom of Jordan'.Langue.en), ('المملكة الأردنية الهاشمية'.Langue.ar)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary parliamentary constitutional monarchy in Western Asia, located on the East Bank of the Jordan River, bordered by Saudi Arabia, Iraq, Syria, Israel and Palestine (West Bank)'
+-[-].€cmns_rga[governs].€lcc_3166_1[Jordan]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_wasj[JurisdictionOfTheHashemiteKingdomOfJordan]
+€fibo_be_ge_wasj[GovernmentOfTheKingdomOfBahrain].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Kingdom of Bahrain'.Langue.en), ('مملكة البحرين'.Langue.ar)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary constitutional monarchy in Western Asia, comprising a small archipelago made up of 70 natural islands and an additional 33 artificial islands, centered around Bahrain Island, between the Qatari peninsula and the north eastern coast of Saudi Arabia'
+-[-].€cmns_rga[governs].€lcc_3166_1[Bahrain]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_wasj[JurisdictionOfTheKingdomOfBahrain]
+€fibo_be_ge_wasj[GovernmentOfTheKingdomOfSaudiArabia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Kingdom of Saudi Arabia'.Langue.en), ('ٱلْمَمْلَكَة ٱلْعَرَبِيَّة ٱلسَّعُوْدِيَّة'.Langue.ar)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary Islamic absolute monarchy in Western Asia, located on the Arabian Peninsula and bordered by Jordan and Iraq to the north, Kuwait to the northeast, Qatar, Bahrain, and the United Arab Emirates to the east, Oman to the southeast and Yemen to the south'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[SaudiArabia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_wasj[JurisdictionOfTheKingdomOfSaudiArabia]
+€fibo_be_ge_wasj[GovernmentOfTheLebaneseRepublic].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Lebanese Republic'.Langue.en), ('ٱلْجُمْهُورِيَّةُ ٱللُّبْنَانِيَّةُ'.Langue.ar)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary parliamentary confessionalist constitutional republic in Western Asia, bordered by Syria to the north and east and Israel to the south'
+-[-].€cmns_rga[governs].€lcc_3166_1[Lebanon]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_wasj[JurisdictionOfTheLebaneseRepublic]
+€fibo_be_ge_wasj[GovernmentOfTheRepublicOfArmenia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Armenia'.Langue.en), ('Հայաստանի Հանրապետություն'.Langue.hy)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary parliamentary democratic republic in Western Asia, bordered by Turkey to the west, Georgia to the north, the Lachin corridor under a Russian peacekeeping force, and Azerbaijan to the east, and Iran and the Azerbaijani exclave of Nakhchivan to the south'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Armenia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_wasj[JurisdictionOfTheRepublicOfArmenia]
+€fibo_be_ge_wasj[GovernmentOfTheRepublicOfAzerbaijan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Azərbaycan Respublikası'.Langue.az), ('Government of the Republic of Azerbaijan'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary semi-presidential republic in Western Asia, bounded by the Caspian Sea to the east, the Russian republic of Dagestan to the north, Georgia to the northwest, Armenia and Turkey to the west, and Iran to the south'
+-[-].€cmns_rga[governs].€lcc_3166_1[Azerbaijan]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_wasj[JurisdictionOfTheRepublicOfAzerbaijan]
+€fibo_be_ge_wasj[GovernmentOfTheRepublicOfCyprus].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Cyprus'.Langue.en), ('Kıbrıs Cumhuriyeti'.Langue.tr), ('Κυπριακή Δημοκρατία'.Langue.el)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary presidential constitutional republic in Western Asia, an island nation in the eastern Mediterranean Sea located south of Turkey, west of Syria, northwest of Lebanon, Israel and Palestine, north of Egypt, and southeast of Greece'
+-[-].€cmns_rga[governs].€lcc_3166_1[Cyprus]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_wasj[JurisdictionOfTheRepublicOfCyprus]
+€fibo_be_ge_wasj[GovernmentOfTheRepublicOfIraq].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Iraq'.Langue.en), ('جمهورية العراق'.Langue.ar), ('کۆماری عێراق'.Langue.ku)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'federal parliamentary constitutional republic in Western Asia, bordered by Turkey to the north, Iran to the east, Kuwait to the southeast, Saudi Arabia to the south, Jordan to the southwest and Syria to the west'
+-[-].€cmns_rga[governs].€lcc_3166_1[Iraq]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_wasj[JurisdictionOfTheRepublicOfIraq]
+€fibo_be_ge_wasj[GovernmentOfTheRepublicOfTurkey].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Turkey'.Langue.en), ('Türkiye Cumhuriyeti'.Langue.tr)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary presidential constitutional republic in Western Asia, bordered by Greece and Bulgaria to the northwest, the Black Sea to the north, Georgia to the northeast, Armenia, Azerbaijan, and Iran to the east, Iraq to the southeast, Syria and the Mediterranean Sea to the south, and the Aegean Sea to the west'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Turkey]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_wasj[JurisdictionOfTheRepublicOfTurkey]
+€fibo_be_ge_wasj[GovernmentOfTheRepublicOfYemen].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Yemen'.Langue.en), ('ٱلْجُمْهُورِيَّةُ ٱلْيَمَنِيَّةُ'.Langue.ar)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary presidential constitutional republic (de jure) and unitary provisional government (de facto) in Western Asia located at the southern end of the Arabian Peninsula'
+-[-].€cmns_rga[governs].€lcc_3166_1[Yemen]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_wasj[JurisdictionOfTheRepublicOfYemen]
+€fibo_be_ge_wasj[GovernmentOfTheStateOfIsrael].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the State of Israel'.Langue.en), ('יִשְׂרָאֵל'.Langue.he), ('إسرائيل'.Langue.ar)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary parliamentary constitutional republic in Western Asia, bordering Lebanon to the north, Syria to the northeast, Jordan on the east, the Palestinian territories of the West Bank and the Gaza Strip to the east and west, respectively, and Egypt to the southwest'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Israel]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_wasj[JurisdictionOfTheStateOfIsrael]
+€fibo_be_ge_wasj[GovernmentOfTheStateOfKuwait].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the State of Kuwait'.Langue.en), ('دولة الكويت'.Langue.ar)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary constitutional monarchy in Western Asia, located at the tip of the Persian Gulf, bordering Iraq to the north and Saudi Arabia to the south'
+-[-].€cmns_rga[governs].€lcc_3166_1[Kuwait]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_wasj[JurisdictionOfTheStateOfKuwait]
+€fibo_be_ge_wasj[GovernmentOfTheStateOfPalestine].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the State of Palestine'.Langue.en), ('دولة فلسطين'.Langue.ar)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary semi-presidential republic that is a de jure sovereign state in Western Asia claiming the West Bank (bordering Israel and Jordan) and Gaza Strip (bordering Israel and Egypt)'
+-[-].€cmns_rga[governs].€lcc_3166_1[Palestine]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_wasj[JurisdictionOfTheStateOfPalestine]
+€fibo_be_ge_wasj[GovernmentOfTheStateOfQatar].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the State of Qatar'.Langue.en), ('دولة قطر'.Langue.ar)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary semi-constitutional monarchy in Western Asia, occupying the small Qatar Peninsula on the northeastern coast of the Arabian Peninsula and bordered by Saudi Arabia to the south'
+-[-].€cmns_rga[governs].€lcc_3166_1[Qatar]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_wasj[JurisdictionOfTheStateOfQatar]
+€fibo_be_ge_wasj[GovernmentOfTheSultanateOfOman].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Sultanate of Oman'.Langue.en), ('سلطنة عُمان'.Langue.ar)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary absolute monarchy located on the southeastern coast of the Arabian Peninsula in Western Asia, bordered by the United Arab Emirates to the northwest, Saudi Arabia to the west, and Yemen to the southwest, and sharing marine borders with Iran and Pakistan'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Oman]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_wasj[JurisdictionOfTheSultanateOfOman]
+€fibo_be_ge_wasj[GovernmentOfTheSyrianArabRepublic].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Syrian Arab Republic'.Langue.en), ('ٱلْجُمْهُورِيَّةُ ٱلْعَرَبِيَّةُ ٱلسُّورِيَّةُ'.Langue.ar)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition]."unitary dominant-party semi-presidential Ba'athist republic bordering Lebanon to the southwest, the Mediterranean Sea to the west, Turkey to the north, Iraq to the east, Jordan to the south, and Israel to the southwest"
+-[-].€cmns_rga[governs].€lcc_3166_1[SyrianArabRepublic]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_wasj[JurisdictionOfTheSyrianArabRepublic]
+€fibo_be_ge_wasj[GovernmentOfTheUnitedArabEmirates].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederalGovernment]}
+-[-].€rdfs[label].{('Government of the United Arab Emirates'.Langue.en), ('الإمارات العربية المتحدة'.Langue.ar)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'federal constitutional elective monarchy located at the eastern end of the Arabian Peninsula, bordering Oman and Saudi Arabia, with maritime borders in the Persian Gulf with Qatar and Iran'
+-[-].€cmns_rga[governs].€lcc_3166_1[UnitedArabEmirates]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_wasj[JurisdictionOfTheUnitedArabEmirates]
+€fibo_be_ge_wasj[JurisdictionOfGeorgia].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Georgia'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Georgia, which is the system of courts that interprets and applies the law in Georgia'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Georgia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_wasj[GovernmentOfGeorgia]
+€fibo_be_ge_wasj[JurisdictionOfTheHashemiteKingdomOfJordan].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Hashemite Kingdom of Jordan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Jordan, which is the system of courts that interprets and applies the law in Jordan'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Jordan]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_wasj[GovernmentOfTheHashemiteKingdomOfJordan]
+€fibo_be_ge_wasj[JurisdictionOfTheKingdomOfBahrain].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Kingdom of Bahrain'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Bahrain, which is the system of courts that interprets and applies the law in Bahrain'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Bahrain]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_wasj[GovernmentOfTheKingdomOfBahrain]
+€fibo_be_ge_wasj[JurisdictionOfTheKingdomOfSaudiArabia].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Kingdom of Saudi Arabia'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Saudi Arabia, which is the system of courts that interprets and applies the law in Saudi Arabia'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[SaudiArabia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_wasj[GovernmentOfTheKingdomOfSaudiArabia]
+€fibo_be_ge_wasj[JurisdictionOfTheLebaneseRepublic].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Lebanese Republic'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Lebanon, which is the system of courts that interprets and applies the law in Lebanon'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Lebanon]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_wasj[GovernmentOfTheLebaneseRepublic]
+€fibo_be_ge_wasj[JurisdictionOfTheRepublicOfArmenia].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Republic of Armenia'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Armenia, which is the system of courts that interprets and applies the law in Armenia'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Armenia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_wasj[GovernmentOfTheRepublicOfArmenia]
+€fibo_be_ge_wasj[JurisdictionOfTheRepublicOfAzerbaijan].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Republic of Azerbaijan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Azerbaijan, which is the system of courts that interprets and applies the law in Azerbaijan'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Azerbaijan]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_wasj[GovernmentOfTheRepublicOfAzerbaijan]
+€fibo_be_ge_wasj[JurisdictionOfTheRepublicOfCyprus].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Republic of Cyprus'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Cyprus, which is the system of courts that interprets and applies the law in Cyprus'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Cyprus]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_wasj[GovernmentOfTheRepublicOfCyprus]
+€fibo_be_ge_wasj[JurisdictionOfTheRepublicOfIraq].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Republic of Iraq'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Iraq, which is the system of courts that interprets and applies the law in Iraq'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Iraq]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_wasj[GovernmentOfTheRepublicOfIraq]
+€fibo_be_ge_wasj[JurisdictionOfTheRepublicOfTurkey].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Republic of Turkey'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Turkey, which is the system of courts, including the Constitutional Court, Council of State, High Court of Appeals, and lower courts, that interprets and applies the law in Turkey'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Turkey]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_wasj[GovernmentOfTheRepublicOfTurkey]
+€fibo_be_ge_wasj[JurisdictionOfTheRepublicOfYemen].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Republic of Yemen'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Yemen, which is the system of courts that interprets and applies the law in Yemen'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Yemen]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_wasj[GovernmentOfTheRepublicOfYemen]
+€fibo_be_ge_wasj[JurisdictionOfTheStateOfIsrael].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the State of Israel'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Israel, which is the three-tiered system of courts, including the Supreme Court of Israel, that interprets and applies the law in Israel'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Israel]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_wasj[GovernmentOfTheStateOfIsrael]
+€fibo_be_ge_wasj[JurisdictionOfTheStateOfKuwait].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the State of Kuwait'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Kuwait, which is the system of courts that interprets and applies the law in Kuwait'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Kuwait]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_wasj[GovernmentOfTheStateOfKuwait]
+€fibo_be_ge_wasj[JurisdictionOfTheStateOfPalestine].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the State of Palestine'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Palestine, which is the system of courts that interprets and applies the law in Palestine'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Palestine]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_wasj[GovernmentOfTheStateOfPalestine]
+€fibo_be_ge_wasj[JurisdictionOfTheStateOfQatar].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the State of Qatar'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Qatar, which is the system of courts that interprets and applies the law in Qatar'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Qatar]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_wasj[GovernmentOfTheStateOfQatar]
+€fibo_be_ge_wasj[JurisdictionOfTheSultanateOfOman].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Sultanate of Oman'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Oman, which is the system of courts that interprets and applies the law in Oman'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Oman]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_wasj[GovernmentOfTheSultanateOfOman]
+€fibo_be_ge_wasj[JurisdictionOfTheSyrianArabRepublic].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Syrian Arab Republic'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Syria, which is the system of courts that interprets and applies the law in Syria'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[SyrianArabRepublic]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_wasj[GovernmentOfTheSyrianArabRepublic]
+€fibo_be_ge_wasj[JurisdictionOfTheUnitedArabEmirates].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the United Arab Emirates'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://ejustice.gov.ae/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of United Arab Emirates, which is the system of courts, including the Federal Supreme Court of the United Arab Emirates and other lower courts, that interprets and applies the law in United Arab Emirates'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[UnitedArabEmirates]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_wasj[GovernmentOfTheUnitedArabEmirates]
+€fibo_be_ge_wasj[SovereignStateOfGeorgia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'sovereign state of Georgia'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Georgia'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Georgia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_wasj[GovernmentOfGeorgia]
+€fibo_be_ge_wasj[StateOfArmenia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Armenia'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Armenia'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Armenia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_wasj[GovernmentOfTheRepublicOfArmenia]
+€fibo_be_ge_wasj[StateOfAzerbaijan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Azerbaijan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Azerbaijan'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Azerbaijan]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_wasj[GovernmentOfTheRepublicOfAzerbaijan]
+€fibo_be_ge_wasj[StateOfBahrain].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Bahrain'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Bahrain'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Bahrain]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_wasj[GovernmentOfTheKingdomOfBahrain]
+€fibo_be_ge_wasj[StateOfCyprus].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Cyprus'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Cyprus'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Cyprus]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_wasj[GovernmentOfTheRepublicOfCyprus]
+€fibo_be_ge_wasj[StateOfIraq].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederatedSovereignty]}
+-[-].€rdfs[label].'state of Iraq'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'federated sovereignty and polity that is Iraq'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Iraq]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_wasj[GovernmentOfTheRepublicOfIraq]
+€fibo_be_ge_wasj[StateOfIsrael].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'State of Israel'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Israel'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Israel]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_wasj[GovernmentOfTheStateOfIsrael]
+€fibo_be_ge_wasj[StateOfJordan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Jordan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Jordan'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Jordan]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_wasj[GovernmentOfTheHashemiteKingdomOfJordan]
+€fibo_be_ge_wasj[StateOfKuwait].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'State of Kuwait'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Kuwait'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Kuwait]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_wasj[GovernmentOfTheStateOfKuwait]
+€fibo_be_ge_wasj[StateOfLebanon].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'State of Lebanon'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Lebanon'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Lebanon]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_wasj[GovernmentOfTheLebaneseRepublic]
+€fibo_be_ge_wasj[StateOfOman].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'State of Oman'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Oman'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Oman]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_wasj[GovernmentOfTheSultanateOfOman]
+€fibo_be_ge_wasj[StateOfPalestine].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'State of Palestine'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Palestine'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Palestine]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_wasj[GovernmentOfTheStateOfPalestine]
+€fibo_be_ge_wasj[StateOfQatar].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'State of Qatar'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Qatar'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Qatar]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_wasj[GovernmentOfTheStateOfQatar]
+€fibo_be_ge_wasj[StateOfSaudiArabia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'State of Saudi Arabia'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Saudi Arabia'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[SaudiArabia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_wasj[GovernmentOfTheKingdomOfSaudiArabia]
+€fibo_be_ge_wasj[StateOfSyria].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'State of Syria'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Syria'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[SyrianArabRepublic]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_wasj[GovernmentOfTheSyrianArabRepublic]
+€fibo_be_ge_wasj[StateOfTurkey].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'State of Turkey'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Turkey'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Turkey]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_wasj[GovernmentOfTheRepublicOfTurkey]
+€fibo_be_ge_wasj[StateOfUnitedArabEmirates].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederatedSovereignty]}
+-[-].€rdfs[label].'State of United Arab Emirates'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'federated sovereignty and polity that is the United Arab Emirates'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[UnitedArabEmirates]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_wasj[GovernmentOfTheUnitedArabEmirates]
+€fibo_be_ge_wasj[StateOfYemen].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'State of Yemen'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Yemen'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Yemen]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_wasj[GovernmentOfTheRepublicOfYemen]

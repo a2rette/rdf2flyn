@@ -1,0 +1,505 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/
+
+$fibo_der_rtd_irswp[€_Lie]=Site.Ontology.'fibo-der-rtd-irswp'~T
+$fibo_der_rtd_irswp[€_Lie]='fibo-der-rtd-irswp'~T.Class.{CrossCurrencyInterestRateSwap, FixedFixedInterestRateSwap, FixedFloatCrossCurrencyInterestRateSwap, FixedFloatInterestRateSwap, FixedFloatSingleCurrencyInterestRateSwap, FixedInterestRateLeg, FloatFloatCrossCurrencyInterestRateSwap, FloatFloatInterestRateSwap, FloatFloatSingleCurrencyInterestRateSwap, FloatingInterestRateLeg, InflationLeg, InflationSwap, InterestRateSwap, InterestRateSwapLeg, NotionalStepAmount, NotionalStepChangeEvent, NotionalStepPeriodLength, NotionalStepSchedule, OvernightIndexSwap, OvernightRateIndexLeg, PlainVanillaInterestRateSwap, SingleCurrencyInterestRateSwap, ZeroCouponInterestRateSwap}
+$fibo_der_rtd_irswp[€_Lie]='fibo-der-rtd-irswp'~T.Property.{hasFirstNotionalStepDate, hasFloatingRateCap, hasFloatingRateFloor, hasFloatingRateSpread, hasLastNotionalStepDate, hasRateMultiplier}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='fibo-der-drc-swp'~T.$type~T.$nom~T, $fibo_der_drc_swp[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='fibo-fnd-dt-fd'~T.$type~T.$nom~T, $fibo_fnd_dt_fd[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-ind-ei-ei'~T.$type~T.$nom~T, $fibo_ind_ei_ei[€nom]=€id}
+{$id='fibo-der-drc-bsc'~T.$type~T.$nom~T, $fibo_der_drc_bsc[€nom]=€id}
+{$id='fibo-sec-dbt-bnd'~T.$type~T.$nom~T, $fibo_sec_dbt_bnd[€nom]=€id}
+{$id='fibo-fnd-dt-bd'~T.$type~T.$nom~T, $fibo_fnd_dt_bd[€nom]=€id}
+{$id='fibo-fnd-pas-psch'~T.$type~T.$nom~T, $fibo_fnd_pas_psch[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-sec-dbt-dbti'~T.$type~T.$nom~T, $fibo_sec_dbt_dbti[€nom]=€id}
+{$id='fibo-fnd-dt-oc'~T.$type~T.$nom~T, $fibo_fnd_dt_oc[€nom]=€id}
+{$id='fibo-ind-ir-ir'~T.$type~T.$nom~T, $fibo_ind_ir_ir[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-der-rtd-irswp'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Interest Rate Swaps Ontology'
+-.€dcterms[abstract].'This ontology defines concepts specific to interest rate swap contracts, including but not limited to fixed and floating rate combinations, single and cross-currency contracts, etc.'
+-.€dcterms[license]."Copyright (c) 2016-2025 EDM Council, Inc.
+Copyright (c) 2016-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/DerivativesBasics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/DerivativesContracts/Swaps/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/BusinessDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/FinancialDates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/Occurrences/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/ProductsAndServices/PaymentsAndSchedules/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/Analytics/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/EconomicIndicators/EconomicIndicators/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/IND/InterestRates/InterestRates/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Debt/Bonds/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Debt/DebtInstruments/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/RateDerivatives/IRSwaps/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/IRSwaps.rdf version of this ontology was modified to further simplify and clarify definitions related to rate derivatives (DER-90).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps.rdf version of this ontology was modified to clarify restrictions on a plain vanilla IR swap.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps.rdf version of this ontology was modified to eliminate deprecated elements that have been deprecated for more than 6 months (FND-386).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps.rdf version of this ontology was modified to simplify and refine definitions related to underliers (DER-112).', 'The https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps.rdf version of this ontology was modified to simplify the class hierarchy, add a definition for fixed-fixed interest rate swap (DER-126), and to revise definitions related to swap leg-specific events (FBC-317).'~X, "The https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary, and to move the definition of an underlier and the related property, has underlier, to financial instruments so that these concepts are also available for use in relation to pool-backed securities."~X, "The https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps.rdf version of this ontology was modified to use the generic statistical measures and measurements now in FND.', 'The https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/ version of this ontology was modified take advantage of basic fixed and floating legs as higher level concepts common to many swaps, and to refine definitions to eliminate ambiguity and conform with ISO 704.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/ version of this ontology was modified to eliminate deprecated swap elements.', "The https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/ version of this ontology was modified to eliminate the property 'hasPaymentSchedule' from the Swaps ontology in favor of the equivalent property with the same name from FND.", 'The https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/ version of this ontology was modified to enable representation of plain vanilla interest rate swaps as a separate concept, to integrate the concept of an inflation swap and correct spelling.'~X, "The https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/ version of this ontology was modified to move the property 'exchanges' to FND given that it could be applied more generally than with respect to swaps only.", 'The https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/ version of this ontology was modified to reflect the addition of the concept of a rates swap and the corresponding rate-based leg to the Swaps ontology and augment this ontology to include both OIS and zero coupon swaps to facilitate mapping to the CFI standard as well as eliminate a redundant notional step percentage amount, which is not used anywhere.'~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2016-2025 EDM Council, Inc.', 'Copyright (c) 2016-2025 Object Management Group, Inc.'}
+€fibo_der_rtd_irswp[CrossCurrencyInterestRateSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_rtd_irswp[InterestRateSwap]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[specifies],
+	€owl[onClass].€fibo_fnd_acc_cur[Currency],
+	€owl[qualifiedCardinality].'2'~E
+	})
+€fibo_der_rtd_irswp[CrossCurrencyInterestRateSwap].€rdfs[label].'cross-currency interest rate swap'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€skos[definition].'interest rate swap in which the two streams of interest payments are in different currencies'
+€fibo_der_rtd_irswp[FixedFixedInterestRateSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_rtd_irswp[InterestRateSwap]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exchanges],
+	€owl[onClass].€fibo_der_rtd_irswp[FixedInterestRateLeg],
+	€owl[qualifiedCardinality].'2'~E
+	})
+€fibo_der_rtd_irswp[FixedFixedInterestRateSwap].€rdfs[label].'fixed fixed interest rate swap'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€skos[definition].'interest rate swap in which both parties pay a fixed interest rate that they could not otherwise obtain outside of a swap arrangement'
+-[-].€skos[example]."For example, each counterparty uses a different native currency, but wants to borrow money in the other counterparty's native currency."
+-[-].€skos[note].'Fixed-fixed swaps generally take the form of either a zero coupon swap or a cross-currency swap.'
+-[-].€cmns_av[adaptedFrom].'ISO 10962, Securities and related financial instruments - Classification of Financial Instruments (CFI code), Fourth edition, 2019-10.'
+-[-].€cmns_av[synonym].'fixed-fixed interest rate swap'
+€fibo_der_rtd_irswp[FixedFloatCrossCurrencyInterestRateSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_rtd_irswp[CrossCurrencyInterestRateSwap], €fibo_der_rtd_irswp[FixedFloatInterestRateSwap]}
+-[-].€rdfs[label].'fixed float cross-currency interest rate swap'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€owl[Class],
+	€owl[intersectionOf].{€fibo_der_rtd_irswp[CrossCurrencyInterestRateSwap], €fibo_der_rtd_irswp[FixedFloatInterestRateSwap]}
+	})
+€fibo_der_rtd_irswp[FixedFloatCrossCurrencyInterestRateSwap].€skos[definition].'interest rate swap in which fixed interest payments on the notional are exchanged for floating interest payments and the two streams of interest payments are in different currencies'
+-[-].€cmns_av[synonym].{'fixed float cross currency interest rate swap', 'fixed-float cross-currency interest rate swap'}
+€fibo_der_rtd_irswp[FixedFloatInterestRateSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_rtd_irswp[InterestRateSwap]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[intersectionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_fnd_rel_rel[exchanges],
+		€owl[someValuesFrom].€fibo_der_rtd_irswp[FixedInterestRateLeg]
+		}),
+	€owl[intersectionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_fnd_rel_rel[exchanges],
+		€owl[someValuesFrom].€fibo_der_rtd_irswp[FloatingInterestRateLeg]
+		})
+	})
+€fibo_der_rtd_irswp[FixedFloatInterestRateSwap].€rdfs[label].'fixed float interest rate swap'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€owl[Class],
+	€owl[intersectionOf].€fibo_der_rtd_irswp[InterestRateSwap],
+	€owl[intersectionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_der_drc_swp[hasLeg],
+		€owl[someValuesFrom].€fibo_der_rtd_irswp[FixedInterestRateLeg]
+		}),
+	€owl[intersectionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_der_drc_swp[hasLeg],
+		€owl[someValuesFrom].€fibo_der_rtd_irswp[FloatingInterestRateLeg]
+		})
+	})
+€fibo_der_rtd_irswp[FixedFloatInterestRateSwap].€skos[definition].'interest rate swap in which fixed interest payments on the notional are exchanged for floating interest payments'
+-[-].€cmns_av[synonym].'fixed-float interest rate swap'
+€fibo_der_rtd_irswp[FixedFloatSingleCurrencyInterestRateSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_rtd_irswp[FixedFloatInterestRateSwap]
+-[-].€rdfs[label].'fixed float single currency interest rate swap'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€owl[Class],
+	€owl[intersectionOf].{€fibo_der_rtd_irswp[FixedFloatInterestRateSwap], €fibo_der_rtd_irswp[SingleCurrencyInterestRateSwap]}
+	})
+€fibo_der_rtd_irswp[FixedFloatSingleCurrencyInterestRateSwap].€skos[definition].'interest rate swap in which fixed interest payments on the notional are exchanged for floating interest payments and where both payment streams are expressed in terms of the same currency'
+-[-].€cmns_av[synonym].'fixed-float single-currency interest rate swap'
+€fibo_der_rtd_irswp[FixedInterestRateLeg].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_swp[FixedLeg], €fibo_der_rtd_irswp[InterestRateSwapLeg]}
+-[-].€rdfs[label].'fixed interest rate leg'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€owl[disjointWith].€fibo_der_rtd_irswp[FloatingInterestRateLeg]
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€owl[Class],
+	€owl[intersectionOf].€fibo_der_rtd_irswp[InterestRateSwapLeg],
+	€owl[intersectionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_fbc_dae_dbt[hasInterestRate],
+		€owl[someValuesFrom].€fibo_fbc_dae_dbt[FixedInterestRate]
+		})
+	})
+€fibo_der_rtd_irswp[FixedInterestRateLeg].€skos[definition].'fixed leg that specifies fixed interest amounts and terms for the payment of that interest'
+-[-].€cmns_av[explanatoryNote].'This may be the funding leg of some swaps (i.e. one party agrees to pay fixed interest amounts in exchange for whatever is the other leg) or it may be one or both sides of an interest rate swap, where the two parties exchange different interest payment streams.'~X
+-[-].€cmns_av[synonym].'fixed interest rate payment stream'
+€fibo_der_rtd_irswp[FloatFloatCrossCurrencyInterestRateSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_rtd_irswp[FloatFloatInterestRateSwap]
+-[-].€rdfs[label].'float float cross-currency interest rate swap'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€owl[Class],
+	€owl[intersectionOf].{€fibo_der_rtd_irswp[CrossCurrencyInterestRateSwap], €fibo_der_rtd_irswp[FloatFloatInterestRateSwap]}
+	})
+€fibo_der_rtd_irswp[FloatFloatCrossCurrencyInterestRateSwap].€skos[definition].'interest rate swap that exchanges cashflows based on two different interest rates in different currencies'
+-[-].€cmns_av[synonym].'float-float cross-currency interest rate swap'
+€fibo_der_rtd_irswp[FloatFloatInterestRateSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_swp[BasisSwap], €fibo_der_rtd_irswp[InterestRateSwap]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exchanges],
+	€owl[onClass].€fibo_der_rtd_irswp[FloatingInterestRateLeg],
+	€owl[qualifiedCardinality].'2'~E
+	})
+€fibo_der_rtd_irswp[FloatFloatInterestRateSwap].€rdfs[label].'float float interest rate swap'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€owl[Class],
+	€owl[intersectionOf].€fibo_der_rtd_irswp[InterestRateSwap],
+	€owl[intersectionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_der_drc_swp[hasLeg],
+		€owl[onClass].€fibo_der_rtd_irswp[FloatingInterestRateLeg],
+		€owl[qualifiedCardinality].'2'~E
+		})
+	})
+€fibo_der_rtd_irswp[FloatFloatInterestRateSwap].€skos[definition].'interest rate swap that exchanges cashflows based on two different floating interest rates'
+-[-].€cmns_av[adaptedFrom].'http://www.investopedia.com/terms/b/basisrateswap.asp'~V
+-[-].€cmns_av[explanatoryNote].'This is a swap in which two parties swap variable interest rates based on different money markets, and this is usually done to limit interest-rate risk that a company faces as a result of having differing lending and borrowing rates.'
+-[-].€cmns_av[synonym].{'basis rate swap', 'float-float interest rate swap'}
+€fibo_der_rtd_irswp[FloatFloatSingleCurrencyInterestRateSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_rtd_irswp[FloatFloatInterestRateSwap]
+-[-].€rdfs[label].'float float single currency interest rate swap'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€owl[Class],
+	€owl[intersectionOf].{€fibo_der_rtd_irswp[FloatFloatInterestRateSwap], €fibo_der_rtd_irswp[SingleCurrencyInterestRateSwap]}
+	})
+€fibo_der_rtd_irswp[FloatFloatSingleCurrencyInterestRateSwap].€skos[definition].'interest rate swap that exchanges cashflows based on two different floating interest rates in the same currency'
+-[-].€cmns_av[synonym].'float-float single-currency interest rate swap'
+€fibo_der_rtd_irswp[FloatingInterestRateLeg].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_swp[FloatingLeg], €fibo_der_rtd_irswp[InterestRateSwapLeg]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_fd[hasSchedule],
+	€owl[onClass].€fibo_fbc_dae_dbt[InterestCalculationSchedule],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_rtd_irswp[FloatingInterestRateLeg].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[specifies],
+	€owl[onClass].€fibo_fbc_dae_dbt[InterestRateReset],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_rtd_irswp[FloatingInterestRateLeg].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_fd[hasSchedule],
+	€owl[onClass].€fibo_fbc_dae_dbt[InterestRateResetSchedule],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_rtd_irswp[FloatingInterestRateLeg].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[specifies],
+	€owl[onClass].€fibo_fbc_dae_dbt[InterestRateSettingEvent],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_rtd_irswp[FloatingInterestRateLeg].€rdfs[label].'floating interest rate leg'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€owl[Class],
+	€owl[intersectionOf].€fibo_der_rtd_irswp[InterestRateSwapLeg],
+	€owl[intersectionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_fbc_dae_dbt[hasInterestRate],
+		€owl[someValuesFrom].€fibo_fbc_dae_dbt[FloatingInterestRate]
+		})
+	})
+€fibo_der_rtd_irswp[FloatingInterestRateLeg].€skos[definition].'floating leg in which variable interest is paid on some notional amount, linked to some underlying interest reference rate'
+-[-].€cmns_av[explanatoryNote].'Instead of an absolute rate you have either a variable reference rate or fixed reference rate and an offset that varies in some way, called a spread (same as margin in floating rate notes).'
+-[-].€cmns_av[synonym].'floating interest rate swap stream'
+€fibo_der_rtd_irswp[InflationLeg].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_swp[FloatingLeg]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasUnderlier],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_ind_ei_ei[EconomicIndicator]
+		})
+	})
+€fibo_der_rtd_irswp[InflationLeg].€rdfs[label].('inflation leg'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€skos[definition].('floating rate leg of an inflation swap linked to an inflation index, such as the Consumer Price Index (CPI)'.Langue.en)
+€fibo_der_rtd_irswp[InflationSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_bsc[RateBasedDerivative], €fibo_der_drc_swp[RatesSwap]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_sec_dbt_bnd[isLinkedToFallback],
+	€owl[onClass].€fibo_sec_dbt_bnd[GovernmentBond],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€fibo_der_rtd_irswp[InflationSwap].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_swp[hasLeg],
+	€owl[someValuesFrom].€fibo_der_rtd_irswp[InflationLeg]
+	})
+€fibo_der_rtd_irswp[InflationSwap].€rdfs[label].('inflation swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€skos[definition].('rate swap in which one party pays an amount calculated using an inflation rate index, and the other party pays an amount calculated using another inflation rate index, or a fixed or floating interest rate'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fifth edition, 2021-06-15'.Langue.en)
+€fibo_der_rtd_irswp[InterestRateSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_der_drc_bsc[InterestRateDerivative], €fibo_der_drc_swp[RatesSwap]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exchanges],
+	€owl[onClass].€fibo_der_rtd_irswp[InterestRateSwapLeg],
+	€owl[qualifiedCardinality].'2'~E
+	})
+€fibo_der_rtd_irswp[InterestRateSwap].€rdfs[label].'interest rate swap'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€owl[Class],
+	€owl[intersectionOf].€fibo_der_drc_swp[Swap],
+	€owl[intersectionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_der_drc_swp[hasLeg],
+		€owl[onClass].€fibo_der_rtd_irswp[InterestRateSwapLeg],
+		€owl[qualifiedCardinality].'2'~E
+		})
+	})
+€fibo_der_rtd_irswp[InterestRateSwap].€skos[definition].'swap in which the reference (underlier) for at least one leg is an interest rate'
+€fibo_der_rtd_irswp[InterestRateSwapLeg].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_drc_swp[RateBasedLeg]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_fd[hasSchedule],
+	€owl[onClass].€fibo_der_rtd_irswp[NotionalStepSchedule],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_rtd_irswp[InterestRateSwapLeg].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_bd[hasBusinessRecurrenceIntervalConvention],
+	€owl[onClass].€fibo_fbc_dae_dbt[DayCountConvention],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_rtd_irswp[InterestRateSwapLeg].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[specifies],
+	€owl[onClass].€fibo_fbc_dae_dbt[InterestCalculationSchedule],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_rtd_irswp[InterestRateSwapLeg].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_pas_psch[hasPaymentSchedule],
+	€owl[onClass].€fibo_fbc_dae_dbt[InterestPaymentSchedule],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_der_rtd_irswp[InterestRateSwapLeg].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[specifies],
+	€owl[onClass].€fibo_fnd_acc_cur[Currency],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_der_rtd_irswp[InterestRateSwapLeg].€rdfs[label].'interest rate swap leg'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€owl[Class],
+	€owl[intersectionOf].€fibo_der_drc_swp[RateBasedLeg],
+	€owl[intersectionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_fbc_dae_dbt[hasInterestRate],
+		€owl[someValuesFrom].€fibo_fnd_acc_cur[InterestRate]
+		})
+	})
+€fibo_der_rtd_irswp[InterestRateSwapLeg].€skos[definition].'swap leg that has an interest rate payment stream, including both a parametric and cashflow representation for the stream of payments'
+-[-].€cmns_av[synonym].'interest rate swap stream'
+€fibo_der_rtd_irswp[NotionalStepAmount].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[ScalarQuantityValue]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_acc_cur[hasNotionalAmount],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fnd_acc_cur[MonetaryAmount], €fibo_fnd_acc_cur[PercentageMonetaryAmount]}
+		})
+	})
+€fibo_der_rtd_irswp[NotionalStepAmount].€rdfs[label].'notional step amount'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€skos[definition].'the amount of money that is subtracted from the notional on each step date'
+-[-].€cmns_av[explanatoryNote].'Note that this is an actual concrete sum of money, which may be specified either as a monetary amount (e.g. dollars and cents) or as a percentage of either the original notional amount or the previous notional amount.'
+€fibo_der_rtd_irswp[NotionalStepChangeEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[ContractLifecycleEventOccurrence], €fibo_sec_dbt_dbti[StepEvent]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[specifies],
+	€owl[someValuesFrom].€fibo_der_rtd_irswp[NotionalStepAmount]
+	})
+€fibo_der_rtd_irswp[NotionalStepChangeEvent].€rdfs[label].'notional step change event'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€skos[definition].'event in which a step change in the notional amount for a given swap leg occurs'
+-[-].€cmns_av[explanatoryNote].'The frequency / period length of the steps in the step schedule is a multiple of the calculation period or frequency. For example, if the notional is recalculated on every calculation date, applying a new interest rate to the new notional amount, then the two frequencies are the same. If notional is updated every second calculation period, then the step schedule specifies periods that are twice as long, and so on.'~X
+€fibo_der_rtd_irswp[NotionalStepPeriodLength].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_fd[RecurrenceInterval]
+-[-].€rdfs[label].'notional step period length'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€skos[definition].'recurrence interval indicating the frequency with which step changes occur, which is a multiple of the calculation period in the calculation schedule'
+€fibo_der_rtd_irswp[NotionalStepSchedule].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_dae_dbt[ProjectedContractEventSchedule], €fibo_sec_dbt_dbti[StepSchedule]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_fd[hasRecurrenceInterval],
+	€owl[someValuesFrom].€fibo_der_rtd_irswp[NotionalStepPeriodLength]
+	})
+€fibo_der_rtd_irswp[NotionalStepSchedule].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_dt_oc[hasOccurrence],
+	€owl[someValuesFrom].€fibo_der_rtd_irswp[NotionalStepChangeEvent]
+	})
+€fibo_der_rtd_irswp[NotionalStepSchedule].€rdfs[label].'notional step schedule'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€skos[definition].'schedule of changes in the notional amount on which interest is paid, comprising the regular sequence of step events'
+€fibo_der_rtd_irswp[OvernightIndexSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_rtd_irswp[InterestRateSwap]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_swp[hasLeg],
+	€owl[someValuesFrom].€fibo_der_rtd_irswp[OvernightRateIndexLeg]
+	})
+€fibo_der_rtd_irswp[OvernightIndexSwap].€rdfs[label].('overnight index swap'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€skos[definition].('swap in which the periodic payments for one leg are based on an overnight interest rate index multiplied by the same notional amount upon which payments for the other leg of the swap are based'.Langue.en)
+-[-].€cmns_av[abbreviation].('OIS swap'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fifth edition, 2021-06-15'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('The interest of the overnight rate portion of the swap is compounded and paid at reset dates. The present value for the leg is determined by either compounding of the overnight rate or by taking the geometric average of the rate over a given period.'.Langue.en)
+€fibo_der_rtd_irswp[OvernightRateIndexLeg].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_rtd_irswp[FloatingInterestRateLeg]
+-[-].€rdfs[label].'overnight rate index leg'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasInterestRate],
+	€owl[someValuesFrom].€fibo_ind_ir_ir[OvernightRate]
+	})
+€fibo_der_rtd_irswp[OvernightRateIndexLeg].€skos[definition].'floating leg in which periodic payments are based on an overnight interest rate index multiplied by the same notional amount on which the payments for the other leg of the swap are based'
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fifth edition, 2021-06-15'.Langue.en)
+€fibo_der_rtd_irswp[PlainVanillaInterestRateSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_rtd_irswp[FixedFloatSingleCurrencyInterestRateSwap]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_acc_cur[hasNotionalAmount],
+	€owl[onClass].€fibo_fnd_acc_cur[MonetaryAmount],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_der_rtd_irswp[PlainVanillaInterestRateSwap].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_swp[hasLeg],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_doc[specifies],
+		€owl[onClass].€fibo_der_rtd_irswp[NotionalStepChangeEvent],
+		€owl[maxQualifiedCardinality].'0'~E
+		})
+	})
+€fibo_der_rtd_irswp[PlainVanillaInterestRateSwap].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_der_drc_swp[hasLeg],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_fnd_dt_fd[hasSchedule],
+		€owl[onClass].€fibo_der_rtd_irswp[NotionalStepSchedule],
+		€owl[maxQualifiedCardinality].'0'~E
+		})
+	})
+€fibo_der_rtd_irswp[PlainVanillaInterestRateSwap].€rdfs[label].'plain vanilla interest rate swap'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€skos[definition].'fixed-float single currency interest rate swap in which interest payments are netted, the notional principal does not change, and there are no embedded options'
+€fibo_der_rtd_irswp[SingleCurrencyInterestRateSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_rtd_irswp[InterestRateSwap]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[specifies],
+	€owl[onClass].€fibo_fnd_acc_cur[Currency],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_der_rtd_irswp[SingleCurrencyInterestRateSwap].€rdfs[label].'single currency interest rate swap'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€skos[definition].'interest rate swap in which the two streams of interest payments are in the same currency'
+€fibo_der_rtd_irswp[ZeroCouponInterestRateSwap].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_der_rtd_irswp[InterestRateSwap]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_acc_cur[hasNotionalAmount],
+	€owl[onClass].€fibo_fnd_acc_cur[MonetaryAmount],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_der_rtd_irswp[ZeroCouponInterestRateSwap].€rdfs[label].'zero coupon interest rate swap'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€skos[definition].'interest rate swap in which the fixed rate cash flows are compounded and paid once on the expiration date, rather than periodically; the payments on the other side (which can be based on a floating interest rate or a fixed rate) follow typical swap payment schedules'~X
+-[-].€cmns_av[adaptedFrom].('ISO 10962, Securities and related financial instruments - Classification of financial instruments (CFI) code, Fifth edition, 2021-06-15'.Langue.en)
+€fibo_der_rtd_irswp[hasFirstNotionalStepDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasStartDate]
+-[-].€rdfs[label].'has first notional step date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].'indicates the initial date in a notional step schedule'
+€fibo_der_rtd_irswp[hasFloatingRateCap].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fbc_dae_dbt[hasInterestRate]
+-[-].€rdfs[label].'has floating rate cap'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€rdfs[range].€fibo_fbc_dae_dbt[FloatingInterestRate]
+-[-].€skos[definition].'indicates an optional ceiling (cap) on interest rates on floating rate debts'
+-[-].€cmns_av[explanatoryNote].'Rate caps can be viewed as insurance, ensuring that the maximum borrowing rate never exceeds the specified cap level.'
+€fibo_der_rtd_irswp[hasFloatingRateFloor].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fbc_dae_dbt[hasInterestRate]
+-[-].€rdfs[label].'has floating rate floor'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€rdfs[range].€fibo_fbc_dae_dbt[FloatingInterestRate]
+-[-].€skos[definition].'indicates an optional lower bound on interest rates on floating rate debts'
+€fibo_der_rtd_irswp[hasFloatingRateSpread].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has floating rate spread'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€skos[definition].'defines the spread rate that can optionally be used to adjust the floating rate'
+-[-].€cmns_av[explanatoryNote].'Such adjustments may be added to or subtracted from the floating rate.'
+€fibo_der_rtd_irswp[hasLastNotionalStepDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dt[hasEndDate]
+-[-].€rdfs[label].'has last notional step date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€rdfs[range].€cmns_dt[ExplicitDate]
+-[-].€skos[definition].'indicates the final date in a notional step schedule'
+€fibo_der_rtd_irswp[hasRateMultiplier].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has rate multiplier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/'~V
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€skos[definition].'indicates a multiplier applied to the coupon before adding the floating rate spread'

@@ -1,0 +1,117 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EUFinancialServicesEntities/
+
+$fibo_fbc_fct_eufse[€_Lie]=Site.Ontology.'fibo-fbc-fct-eufse'~T
+$fibo_fbc_fct_eufse[€_Lie]='fibo-fbc-fct-eufse'~T.Class.{CRDCreditInstitution, CreditInstitution, CreditInstitutionInvestmentFirm, EuropeanEconomicAreaBranch, InvestmentFirm, LocalFirm, NonEuropeanEconomicAreaBranch, PaymentInstitution}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fbc-fct-fse'~T.$type~T.$nom~T, $fibo_fbc_fct_fse[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fbc-fct-eufse'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'European Financial Services Entities Ontology'
+-.€dcterms[abstract].'This ontology extends the primary financial services entities ontology in FBC with additional kinds of entities that that provide services in Europe, across national boundaries, such as European market data providers, organizations that provide exchanges in multiple countries, organizations that support the European Union, and so forth.'~X
+-.€dcterms[license]."Copyright (c) 2017-2025 EDM Council, Inc.
+Copyright (c) 2017-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/FinancialServicesEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/EuropeanEntities/EUFinancialServicesEntities/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EUFinancialServicesEntities.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EUFinancialServicesEntities.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EUFinancialServicesEntities.rdf version of this ontology was added via the FIBO 2.0 RFC.', "The https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EUFinancialServicesEntities.rdf version of this ontology was revised to adjust the name of the CreditInstitutionOrInvestmentFirm classification to eliminate the 'or' in the name to address hygiene issues."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2017-2025 EDM Council, Inc.', 'Copyright (c) 2017-2025 Object Management Group, Inc.'}
+€fibo_fbc_fct_eufse[CRDCreditInstitution].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_eufse[CreditInstitution]
+-[-].€rdfs[label].'CRD credit institution'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EUFinancialServicesEntities/'~V
+-[-].€owl[disjointWith].{€fibo_fbc_fct_eufse[EuropeanEconomicAreaBranch], €fibo_fbc_fct_eufse[NonEuropeanEconomicAreaBranch]}
+-[-].€skos[definition].'an undertaking whose business is to receive deposits or other repayable funds from the public and to grant credits for its own account as defined by the European Banking Authority (EBA)'
+-[-].€fibo_fnd_utl_av[definitionOrigin].'http://www.eba.europa.eu/risk-analysis-and-data/credit-institutions-register'~V
+€fibo_fbc_fct_eufse[CreditInstitution].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_eufse[CreditInstitutionInvestmentFirm]
+-[-].€rdfs[label].'credit institution'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EUFinancialServicesEntities/'~V
+-[-].€skos[definition].'an undertaking the business of which is to take deposits or other repayable funds from the public and to grant credits for its own account, and to which authorisation has been granted to operate within the European Union and European Economic Area countries (EEA)'~X
+-[-].€cmns_av[adaptedFrom].{'http://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32013R0575&from=EN#page=18'~V, 'http://www.eba.europa.eu/risk-analysis-and-data/credit-institutions-register'~V}
+€fibo_fbc_fct_eufse[CreditInstitutionInvestmentFirm].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_fse[FinancialInstitution]
+-[-].€rdfs[label].'credit institution / investment firm'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EUFinancialServicesEntities/'~V
+-[-].€skos[definition].'classification specific to European financial institutions that designates them as credit institutions / investment firms as defined by the European Banking Authority (EBA)'
+-[-].€cmns_av[adaptedFrom].'http://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32013R0575&from=EN#page=18'~V
+€fibo_fbc_fct_eufse[EuropeanEconomicAreaBranch].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_eufse[CreditInstitution]
+-[-].€rdfs[label].'European Economic Area branch'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EUFinancialServicesEntities/'~V
+-[-].€owl[disjointWith].€fibo_fbc_fct_eufse[NonEuropeanEconomicAreaBranch]
+-[-].€skos[definition].'a branch of a credit institution authorised in another European Economic Area (EEA) country that has the right to passport its activities'
+-[-].€fibo_fnd_utl_av[definitionOrigin].'http://www.eba.europa.eu/risk-analysis-and-data/credit-institutions-register'~V
+-[-].€cmns_av[synonym].'EEA branch'
+€fibo_fbc_fct_eufse[InvestmentFirm].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_eufse[CreditInstitutionInvestmentFirm]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_fbc_fct_fse[BrokerageFirm], €fibo_fbc_fct_fse[InvestmentCompany]},
+	€owl[unionOf].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_org[provides],
+		€owl[someValuesFrom].€fibo_fbc_fct_fse[InvestmentService]
+		})
+	})
+€fibo_fbc_fct_eufse[InvestmentFirm].€rdfs[label].'investment firm'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EUFinancialServicesEntities/'~V
+-[-].€owl[disjointWith].{€fibo_fbc_fct_eufse[CreditInstitution], €fibo_fbc_fct_eufse[LocalFirm]}
+-[-].€skos[definition].'any legal person whose regular occupation or business is the provision of one or more investment services to third parties and/or the performance of one or more investment activities on a professional basis'
+-[-].€cmns_av[adaptedFrom].'http://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32004L0039&from=en#page=9'~V
+€fibo_fbc_fct_eufse[LocalFirm].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fct_eufse[CreditInstitutionInvestmentFirm], €fibo_fbc_fct_fse[BrokerageFirm]}
+-[-].€rdfs[label].'local firm'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EUFinancialServicesEntities/'~V
+-[-].€skos[definition].'a firm dealing for its own account on markets in financial futures or options or other derivatives and on cash markets for the sole purpose of hedging positions on derivatives markets, or dealing for the accounts of other members of those markets and being guaranteed by clearing members of the same markets, where responsibility for ensuring the performance of contracts entered into by such a firm is assumed by clearing members of the same markets'~X
+-[-].€cmns_av[adaptedFrom].'http://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32013R0575&from=EN#page=18'~V
+€fibo_fbc_fct_eufse[NonEuropeanEconomicAreaBranch].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_eufse[CreditInstitution]
+-[-].€rdfs[label].'non European Economic Area branch'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EUFinancialServicesEntities/'~V
+-[-].€skos[definition].'a branch of a credit institution whose Head Office is in a third country'
+-[-].€fibo_fnd_utl_av[definitionOrigin].'http://www.eba.europa.eu/risk-analysis-and-data/credit-institutions-register'~V
+-[-].€cmns_av[synonym].'non-EEA branch'
+€fibo_fbc_fct_eufse[PaymentInstitution].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fct_eufse[CreditInstitutionInvestmentFirm]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[provides],
+	€owl[someValuesFrom].€fibo_fbc_fct_fse[PaymentService]
+	})
+€fibo_fbc_fct_eufse[PaymentInstitution].€rdfs[label].'payment institution'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EUFinancialServicesEntities/'~V
+-[-].€skos[definition].'a legal person that has been granted authorisation in accordance with Article 10 to provide and execute payment services throughout the European community'
+-[-].€cmns_av[adaptedFrom].'http://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32007L0064&from=EN#page=18'~V

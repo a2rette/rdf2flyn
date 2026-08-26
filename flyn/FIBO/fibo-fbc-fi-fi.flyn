@@ -1,0 +1,477 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/
+
+$fibo_fbc_fi_fi[€_Lie]=Site.Ontology.'fibo-fbc-fi-fi'~T
+$fibo_fbc_fi_fi[€_Lie]='fibo-fbc-fi-fi'~T.Class.{CalculationAgent, CashInstrument, CommodityInstrument, CurrencyInstrument, DebtInstrument, DerivativeInstrument, Entitlement, EquityInstrument, ExemptSecurity, FinancialInstrument, FinancialInstrumentIdentifier, Future, Issuer, NegotiableSecurity, NonNegotiableSecurity, Option, PackagedFinancialProduct, PromissoryNote, RedemptionProvision, SecuritiesTransaction, Security, SpotContract, StandardizedTerms, Underlier}
+$fibo_fbc_fi_fi[€_Lie]='fibo-fbc-fi-fi'~T.Property.{hasBuyingCurrency, hasCalculationAgent, hasCommodityValueAsOfExecutionDate, hasNominalValue, hasPrincipalExecutiveOfficeAddress, hasRedemptionProvision, hasSellingCurrency, hasShareholder, hasUnderlier, hasValueExpressedIn, holdsSharesIn, isDenominatedIn, isLegallyRecordedIn, isNegotiable}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-fbc-pas-fpas'~T.$type~T.$nom~T, $fibo_fbc_pas_fpas[€nom]=€id}
+{$id='fibo-fnd-acc-cur'~T.$type~T.$nom~T, $fibo_fnd_acc_cur[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='fibo-fnd-pas-pas'~T.$type~T.$nom~T, $fibo_fnd_pas_pas[€nom]=€id}
+{$id='cmns-qtu'~T.$type~T.$nom~T, $cmns_qtu[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+{$id='fibo-fnd-agr-ctr'~T.$type~T.$nom~T, $fibo_fnd_agr_ctr[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-be-le-fbo'~T.$type~T.$nom~T, $fibo_be_le_fbo[€nom]=€id}
+{$id='fibo-fnd-plc-adr'~T.$type~T.$nom~T, $fibo_fnd_plc_adr[€nom]=€id}
+{$id='fibo-be-oac-cown'~T.$type~T.$nom~T, $fibo_be_oac_cown[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fbc-fi-fi'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Financial Instruments Ontology'
+-.€dcterms[abstract].'This ontology defines the fundamental concepts for financial instruments in general, providing the high-level hooks for build-out in more detail in the relevant domain areas. These include, but are not limited to, equities, options, debt instruments, and so forth, some of which may be negotiable.'~X
+-.€dcterms[license]."Copyright (c) 2015-2025 EDM Council, Inc.
+Copyright (c) 2015-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/FormalBusinessOrganizations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/CorporateOwnership/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Accounting/CurrencyAmount/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Agreements/Contracts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/IdentifiersAndIndices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/Addresses/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/ProductsAndServices/ProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/QuantitiesAndUnits/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments.rdf version of the ontology was modified to add calculation agent, which may appear at a higher level than derivatives (DER-55).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments.rdf version of the ontology was modified to eliminate deprecations that are more than 6 months old.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments.rdf version of the ontology was modified to eliminate long-time deprecated elements (FND-399).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments.rdf version of the ontology was modified to replace hasConstituent with hasMember for better semantic consistency (FND-396) and to reclassify entitlement under financial instrument, since not all entitlements are securities.'~X, "The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary and to add a new property, has underlier, which is needed in both securities and derivatives."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments.rdf version of this ontology was modified to add a restriction related to initial exchange date.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments.rdf version of this ontology was modified to augment the definition of a commodity contract with a quantity and price as of contract execution.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments.rdf version of this ontology was modified to augment the definition of currency instrument with the notions of buying and selling currencies as well as the source(s) for anticipated rates (DER-143).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments.rdf version of this ontology was modified to loosen the constraint on financial instrument with respect to having exactly 1 currency (DER-113), and to move the definition of promissory note from debt to financial instruments (LOAN-168).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments.rdf version of this ontology was modified to refine the definition of issuer (FBC-284).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments.rdf version of this ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments.rdf version of this ontology was modified to tease out the distinction between the nominal and notional amount, which were confused (DER-127)and to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments.rdf version of this ontology was modified to unify and simplify the notion of an underlier across FIBO (DER-112).', "The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/ version of this ontology was modified as a part of organizational hierarchy simplification, to add maturity-related properties, and to add exempt security.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/ version of this ontology was modified for the FIBO 2.0 RFC, including minor bug fixes.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/ version of this ontology was modified to add a property indicating the currency that an instrument is issued in, simplify the contract party hierarchy and add properties relating financial instruments to shareholders.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/ version of this ontology was modified to add the concept of a spot contract and clarify the definition of time to maturity, as well as add a property for days to maturity.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/ version of this ontology was modified to address dead links and text formatting issues uncovered by hygiene testing.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/ version of this ontology was modified to change the restriction on financial instrument identifier from some values to min 0, to allow for cases when an instrument identifier identifies a listing, eliminate duplication of concepts in LCC, and simplify addresses.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/ version of this ontology was modified to correct the label on packaged financial product.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/ version of this ontology was modified to eliminate deprecated content, i.e., properties related to maturity that are now in the Debt ontology and revise the definition of a securities transaction identifier to align with ISO 23897.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/ version of this ontology was modified to eliminate deprecated elements.', "The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/ version of this ontology was modified to incorporate a hasMaturityDate property given that it can apply to debt instruments and preferred shares, as well as to other financial instruments, eliminated the redundant hasScheduledMaturityDate property, cleaned up circular definitions, eliminated the property 'mayBeTradedIn', which was only used in one place and was redundant with the concept of a ListedSecurity / Listing in SEC, added a synonym and additional explanatory note to packaged financial product, added hasNominalValue, which was a gap, and added back restrictions on debt instrument for hasMaturityDate (min 0 to account for rare instruments (e.g., consul) that have no maturity date), hasDurationToMaturity and hasTimeToMaturity."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/ version of this ontology was modified to make Entitlement a subclass of Security and fix spelling.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/ version of this ontology was modified to move properties and restrictions related to maturity to the Debt ontology, on credit agreement, and deprecate them here as well as to restructure the relationship between the two ontologies.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/ version of this ontology was modified to move redemption provision from debt to financial instruments, given that it is a broader concept needed for equities.', 'The https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/ version of this ontology was modified to reflect issue resolutions detailed in the FIBO FBC 1.0 FTF report.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2015-2025 EDM Council, Inc.', 'Copyright (c) 2015-2025 Object Management Group, Inc.'}
+€fibo_fbc_dae_dbt[CreditFacility].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[PromissoryNote]
+	})
+€fibo_fbc_fi_fi[CalculationAgent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[ThirdPartyAgent]
+-[-].€rdfs[label].('calculation agent'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].('party that is responsible for determining the value of an instrument and in some cases, determines how much the parties owe one another'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('A calculation agent is an entity responsible for performing calculations and determinations outlined in financial agreements, often related to derivatives or structured products. They ensure accuracy and timeliness in calculating payments, interest rates, or other terms based on predefined formulas and market conditions. The agent can establish the price for a given instrument and may act as its guarantor and issuer. If the counterparty in a derivative transaction is a broker-dealer, then the broker-dealer will often act as the calculation agent.'~X.Langue.en)
+€fibo_fbc_fi_fi[CashInstrument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[FinancialInstrument]
+-[-].€rdfs[label].'cash instrument'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'financial instrument whose value is determined by the market and that is readily transferable (highly liquid)'
+-[-].€skos[scopeNote].'Cash instruments can be classified into two subgroups, as securities and other cash instruments such as loans and deposits.'
+€fibo_fbc_fi_fi[CommodityInstrument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[FinancialInstrument]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasCommodityValueAsOfExecutionDate],
+	€owl[onClass].€fibo_fnd_acc_cur[MonetaryAmount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[CommodityInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[involves],
+	€owl[onClass].€fibo_fnd_pas_pas[Commodity],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[CommodityInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasQuantityValue],
+	€owl[onClass].€cmns_qtu[ScalarQuantityValue],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[CommodityInstrument].€rdfs[label].'commodity instrument'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'financial instrument representing an ownership interest in bulk goods, such as raw materials and primary agricultural products'
+-[-].€cmns_av[adaptedFrom].'ISO 10962, Securities and related financial instruments - Classification of Financial Instruments (CFI code), Fourth edition, 2019-10.'
+-[-].€cmns_av[explanatoryNote].'The value of the contract is derived from the market value of an underlying commodity or commodity index. Commodity derivatives can be physically or cash settled. Primary underliers include metals, agricultural goods and energy.'
+€fibo_fbc_fi_fi[CurrencyInstrument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[FinancialInstrument]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasBuyingCurrency],
+	€owl[onClass].€fibo_fnd_acc_cur[Currency],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[CurrencyInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasSellingCurrency],
+	€owl[onClass].€fibo_fnd_acc_cur[Currency],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[CurrencyInstrument].€rdfs[label].'currency instrument'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'financial instrument used for the purposes of currency trading'
+-[-].€skos[example].'Example currencies include UK pounds, US dollars, Euro. An example currency instrument is spot currency instrument.'
+-[-].€skos[scopeNote].'Each instance of a currency instrument has a one to one relationship with its associated currency.'
+-[-].€cmns_av[adaptedFrom].'Parameswaran, Sunil. Fundamentals of Financial Instruments: An Introduction to Stocks, Bonds, Foreign Exchange, and Derivatives. John Wiley and Sons (Asia) Pte. Lte., Singapore, 2011.'
+€fibo_fbc_fi_fi[DebtInstrument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_dae_dbt[CreditAgreement], €fibo_fbc_fi_fi[FinancialInstrument]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasBorrower],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[Borrower]
+	})
+€fibo_fbc_fi_fi[DebtInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasLender],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[Lender]
+	})
+€fibo_fbc_fi_fi[DebtInstrument].€rdfs[label].'debt instrument'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'financial instrument and credit agreement evidencing monies owed by the issuer to the holder on terms as specified'
+-[-].€cmns_av[adaptedFrom].'ISO 10962, Securities and related financial instruments - Classification of Financial Instruments (CFI code), Fourth edition, 2019-10.'
+€fibo_fbc_fi_fi[DerivativeInstrument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[FinancialInstrument]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasInitialExchangeDate],
+	€owl[onClass].€cmns_dt[ExplicitDate],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[DerivativeInstrument].€rdfs[label].'derivative instrument'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€owl[disjointWith].€fibo_fbc_fi_fi[CashInstrument]
+-[-].€skos[definition].'financial instrument that confers on its holders certain rights or obligations, whose value is derived from one or more underlying assets'
+-[-].€skos[example].'The three major categories of derivatives are (1) forward and future contracts, (2) options contracts, and (3) swaps. The most common underlying assets include stocks, bonds, commodities, currencies, interest rates and market indexes.'
+-[-].€skos[scopeNote].'Derivatives can be characterized by whether they are exchange-traded or traded over-the-counter (OTC).'
+-[-].€cmns_av[adaptedFrom].'Parameswaran, Sunil. Fundamentals of Financial Instruments: An Introduction to Stocks, Bonds, Foreign Exchange, and Derivatives. John Wiley and Sons (Asia) Pte. Lte., Singapore, 2011.'
+-[-].€cmns_av[explanatoryNote].'Derivative contracts owe their availability to the existence of markets for an underlying asset or a portfolio of assets on which such agreements are written. The derivative itself is merely a contract between two or more parties. Its value is determined by fluctuations in the underlying asset. Most derivatives are characterized by high leverage.'~X
+-[-].€cmns_av[synonym].'derivative contract'
+€fibo_fbc_fi_fi[Entitlement].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[FinancialInstrument]
+-[-].€rdfs[label].'entitlement'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'financial instrument that provides the holder an interest in, or the privilege to subscribe to, or to receive specific assets under terms specified'
+-[-].€cmns_av[adaptedFrom].'ISO 10962, Securities and related financial instruments - Classification of Financial Instruments (CFI code), Fourth edition, 2019-10.'
+-[-].€cmns_av[explanatoryNote].'Note that certain fund units, including but not limited to units in pension funds and other non-public investment structures may be considered entitlements but not securities. They may or may not be identified using traditional financial instrument identifiers. Some entitlements, such as warrants, whose value changes based on the value of some underlier, are considered derivative instruments.'~X
+-[-].€cmns_av[synonym].'right'
+€fibo_fbc_fi_fi[EquityInstrument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[Security]
+-[-].€rdfs[label].'equity instrument'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'financial instrument representing an ownership interest in an entity or pool of assets'
+-[-].€cmns_av[adaptedFrom].'ISO 10962, Securities and related financial instruments - Classification of Financial Instruments (CFI code), Fourth edition, 2019-10.'
+€fibo_fbc_fi_fi[ExemptSecurity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[Security]
+-[-].€rdfs[label].'exempt security'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'security that is exempt from certain regulatory rules'
+-[-].€skos[example].'Some exemptions from the registration requirement include: private offerings to a limited number of persons or institutions; offerings of limited size; intrastate offerings; and securities of municipal, state, and federal governments.'
+-[-].€cmns_av[adaptedFrom].'Securities Act of 1933'
+-[-].€cmns_av[explanatoryNote].'Generally, securities must be filed with the appropriate regulatory agencies in the jurisdiction in which they are sold. The registration forms companies file provide essential facts while minimizing the burden and expense of complying with the law. Not all securities must be registered, however. By exempting many small offerings from the registration process, regulators seek to foster capital formation by lowering the cost of offering securities to the public.'~X
+€fibo_fbc_fi_fi[FinancialInstrument].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[WrittenContract]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[isIdentifiedBy],
+	€owl[onClass].€fibo_fbc_fi_fi[FinancialInstrumentIdentifier],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[FinancialInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[hasNominalValue],
+	€owl[onClass].€fibo_fnd_acc_cur[MonetaryAmount],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[FinancialInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[isLegallyRecordedIn],
+	€owl[onClass].€cmns_rga[Jurisdiction],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[FinancialInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[isNegotiable],
+	€owl[onDataRange].€xsd[boolean],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fi_fi[FinancialInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[isDenominatedIn],
+	€owl[someValuesFrom].€fibo_fnd_acc_cur[Currency]
+	})
+€fibo_fbc_fi_fi[FinancialInstrument].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[isIssuedBy],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[Issuer]
+	})
+€fibo_fbc_fi_fi[FinancialInstrument].€rdfs[label].'financial instrument'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'written contract that gives rise to both a financial asset of one entity and a financial liability of another entity'
+-[-].€skos[example].'Examples of financial instruments include: cash, evidence of an ownership interest in an entity, or a contractual right to receive (or deliver) cash, or another financial instrument.'
+-[-].€cmns_av[adaptedFrom].'https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2021/issued/part-a/ias-32-financial-instruments-presentation.pdf'~V
+-[-].€cmns_av[explanatoryNote].'A financial instrument can be thought of as a template that defines an arrangement structure that remains to be fleshed out with terms and parameters in order to establish a specific instance of the contract.'
+€fibo_fbc_fi_fi[FinancialInstrumentIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[Identifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fbc_fi_fi[FinancialInstrument],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[FinancialInstrumentIdentifier].€rdfs[label].'financial instrument identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'sequence of characters uniquely identifying a financial instrument for some purpose and within a specified context'
+-[-].€skos[scopeNote].'Identifiers for financial instruments may include an ISIN, Sedol, CUSIP, BBGID, FIGI, or other identifier issued approximately when the instrument itself is issued, and based on the kind of instrument and jurisdiction in which it is issued.'
+€fibo_fbc_fi_fi[Future].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[DerivativeInstrument]
+-[-].€rdfs[label].'future'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'derivative instrument that obligates the buyer to receive and the seller to deliver the assets specified at an agreed price, at some later point in time'
+-[-].€cmns_av[adaptedFrom].'ISO 10962, Securities and related financial instruments - Classification of Financial Instruments (CFI code), Fourth edition, 2019-10.'
+€fibo_fbc_fi_fi[Issuer].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractPrincipal]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[issues],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fbc_fi_fi[FinancialInstrument], €fibo_fbc_dae_dbt[CreditAgreement]}
+		})
+	})
+€fibo_fbc_fi_fi[Issuer].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_pts[isAPartyTo],
+		€owl[someValuesFrom].€fibo_fbc_fi_fi[FinancialInstrument]
+		})
+	})
+€fibo_fbc_fi_fi[Issuer].€rdfs[label].'issuer'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'role of a party that issues (or proposes to issue in a formal filing) one or more financial instruments'
+-[-].€cmns_av[adaptedFrom].'Securities Exchange Act of 1934, as amended 12 August 2012'
+-[-].€cmns_av[explanatoryNote].{'An issuer can be any legal person, including a legally competent natural person, company, government, or political subdivision, agency, or instrumentality of a government, depending on the nature of the instrument. A person might provide a loan directly to another party, but most instruments are issued by legal entities.'~X, 'With respect to certificates of deposit for securities, voting-trust certificates, or collateral- trust certificates, or with respect to certificates of interest or shares in an unincorporated investment trust not having a board of directors or of the fixed, restricted management, or unit type, the term issuer means the person or persons performing the acts and assuming the duties of depositor or manager pursuant to the provisions of the trust or other agreement or instrument under which such securities are issued; and except that with respect to equipment-trust certificates or like securities, the term issuer means the person by whom the equipment or property is, or is to be, used.'~X}
+€fibo_fbc_fi_fi[NegotiableSecurity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_fi_fi[Security], €fibo_fnd_agr_ctr[TransferableContract]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[isNegotiable],
+	€owl[hasValue].'true'~B
+	})
+€fibo_fbc_fi_fi[NegotiableSecurity].€rdfs[label].'negotiable security'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'security that can be transferred to another party'
+€fibo_fbc_fi_fi[NonNegotiableSecurity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[Security]
+-[-].€rdfs[label].'non-negotiable security'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€owl[disjointWith].€fibo_fbc_fi_fi[NegotiableSecurity]
+-[-].€skos[definition].'security that is not transferable to another party'
+-[-].€cmns_av[explanatoryNote]."Certain securities that can be redeemed by the issuer may not be 'negotiable', such as savings bonds and certificates of deposit."
+€fibo_fbc_fi_fi[Option].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[DerivativeInstrument]
+-[-].€rdfs[label].'option'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'derivative instrument that grants to the holder either the privilege to purchase or the privilege to sell the assets specified at a predetermined price or formula at or within a time period in the future'
+-[-].€cmns_av[adaptedFrom].'ISO 10962, Securities and related financial instruments - Classification of Financial Instruments (CFI code), Fourth edition, 2019-10.'
+€fibo_fbc_fi_fi[PackagedFinancialProduct].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_pas_fpas[FinancialProduct], €fibo_fnd_pas_pas[ContractualProduct]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[isIncludedIn],
+	€owl[onClass].€fibo_fbc_pas_fpas[FinancialProductCatalog],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_fbc_fi_fi[PackagedFinancialProduct].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_fbc_pas_fpas[FinancialProduct], €fibo_fbc_fi_fi[FinancialInstrument]}
+		})
+	})
+€fibo_fbc_fi_fi[PackagedFinancialProduct].€rdfs[label].'packaged financial product'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€rdfs[seeAlso].'https://www.sec.gov/Archives/edgar/data/36995/000121465907002234/c101872fwp.htm'~V
+-[-].€skos[definition].'financial product that acts as a container for at least one financial instrument, including other financial products, and whose value is derived from, or based on a reference asset, market measure, or investment strategy'
+-[-].€skos[scopeNote]."Packaged products are typically included in an institution's approved product catalog, i.e., pre-approved by compliance organizations for sale to clients. Not all institutions maintain such a catalog, with internal identifiers for such products, but many do. Such core products may have as attributes: Type (product and possibly asset class), product identifier, status and approval date, product family approval (as appropriate), and so forth."~X
+-[-].€cmns_av[explanatoryNote].{"Certain properties of the instruments, such as their term, interest rate, eligibility of the client, etc., may be set as a part of the product specification. Some of these are intrinsic but variable properties of the instrument, for example the exact interest rate, whereas others are extrinsic, such as client eligibility. Product offerings have prices, which may build in various fees, that are components of the cost of carry on a trader's books."~X, 'Reference assets and market measures may include single equity or debt securities, indexes, commodities, interest rates and/or foreign currencies, as well as baskets of these reference assets or market measures. Like other well-known market instruments such as convertible bonds, many structured products are hybrid securities. Structured products typically have two components - a debt instrument and a derivative, which is often an option. The debt instrument, in some instances, may pay interest at a specified rate and interval. The derivative component establishes payment at maturity, which may give the issuer the right to buy from you, or sell you, the referenced security or securities at a predetermined price. For example, structured products may combine characteristics of debt and equity or of debt and commodities.'~X, "SEC Rule 434 defines structured securities as 'securities whose cash flow characteristics depend upon one or more indices or that have embedded forwards or options or securities where an investor's investment return and the issuer's payment obligations are contingent on, or highly sensitive to, changes in the value of underlying assets, indices, interest rates or cash flows'."~X}
+-[-].€cmns_av[synonym].{'market-linked investment', 'structured product'}
+€fibo_fbc_fi_fi[PromissoryNote].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[DebtInstrument]
+-[-].€rdfs[label].'promissory note'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'debt instrument that is a written promise by one party to another that commits that party to pay a specified sum on demand or within a specified time frame under specified terms'
+-[-].€cmns_av[explanatoryNote].'Promissory notes are generally fully fungible. They may or may not be negotiable.'
+€fibo_fbc_fi_fi[RedemptionProvision].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractualCommitment]
+-[-].€rdfs[label].'redemption provision'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'contract provision enabling the issuer (writer) to regain possession through repayment of some stipulated price'
+-[-].€cmns_av[explanatoryNote]."In general, redemption is synonymous with 'buy back' or 'cash in', depending on the kind of instrument. Redemption provisions are commonly applicable to the process of annulling a defeasible title, such as for a mortgage or tax sale, by paying the debt or fulfilling an obligation."~X
+€fibo_fbc_fi_fi[SecuritiesTransaction].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_pas_fpas[Trade]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[FinancialInstrument]
+	})
+€fibo_fbc_fi_fi[SecuritiesTransaction].€rdfs[label].'securities transaction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'transaction between two or more parties involving the exchange of commonly defined financial products'
+-[-].€cmns_av[adaptedFrom].'ISO 23897:2020, Financial services - Unique transaction identifier (UTI), clause 3.3'
+-[-].€cmns_av[synonym].'financial transaction'
+€fibo_fbc_fi_fi[Security].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[FinancialInstrument]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_fi_fi[isLegallyRecordedIn],
+	€owl[onClass].€cmns_rga[Jurisdiction],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fbc_fi_fi[Security].€rdfs[label].'security'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'financial instrument that can be bought or sold'
+-[-].€cmns_av[adaptedFrom].'Securities Exchange Act of 1934, as amended 12 August 2012'
+-[-].€cmns_av[explanatoryNote].{"A security can be any note, stock, treasury stock, security future, security-based swap, bond, debenture,certificate of interest or participation in any profit-sharing agreement or in any oil, gas, or other mineral royalty or lease, any collateral-trust certificate, preorganization certificate or subscription, transferable share, investment contract, voting-trust certificate, certificate of deposit for a security, any put, call, straddle, option, or privilege on any security, certificate of deposit, or group or index of securities (including any interest therein or based on the value thereof), or any put, call, straddle, option, or privilege entered into on a national securities exchange relating to foreign currency, or in general, any instrument commonly known as a security, or any certificate of interest or participation in, temporary or interim certificate for, receipt for, or warrant or right to subscribe to or purchase, any of the foregoing; but shall not include currency or any note, draft, bill of exchange, or bankers' acceptance which has a maturity at the time of issuance of not exceeding nine months, exclusive of days of grace, or any renewal thereof the maturity of which is likewise limited."~X, "In the U.S., the Supreme Court has adopted a flexible and liberal approach in determining what constitutes a security. In its famous decision of SEC v. W.J. Howey Co., 328 U.S. 293, 90 L.Ed. 1244, 66 S.Ct. 1100 (1946), the Court held that land sales contracts for citrus groves in Florida, coupled with warranty deeds for the land and a contract to service the land, were 'investment contracts' and thus securities. The Court stated that [a]n investment contract for purposes of the Securities Act means a contract, transaction or scheme whereby a person invests his money in a common enterprise and is led to expect profits solely from the efforts of the promoter or a third party. 66 S.Ct. at 1103. According to the Court, it is immaterial whether the shares in the enterprise are evidenced by formal certificates or by nominal interests in the physical assets employed in the enterprise. 66 S.Ct. at 1104."~X, 'Some securities may be traded over the counter, or through an exchange, or via some other trading venue such as an electronic trading platform.', 'Whether a contract or other economic right is a security essentially depends on whether the holder of the contract is acting as an investor who seeks financial benefits based on the work of a promoter or a third party.'}
+€fibo_fbc_fi_fi[SpotContract].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[FinancialInstrument]
+-[-].€rdfs[label].('spot contract'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].('financial instrument that settles for immediate delivery on a specified date'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('A spot transaction is a transaction in which some goods or instrument(s) are exchanged for some other goods or instruments, including currency, with no future delivery provision, i.e., within the minimum number of days possible. Examples include currency spots and commodity spot transactions, whose settlement convention is determined by the relevant market.'~X.Langue.en)
+€fibo_fbc_fi_fi[StandardizedTerms].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_agr_ctr[ContractualCommitment]
+-[-].€rdfs[label].'standardized terms'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'contract terms that, grouped together, that are generally and consistently reused across many contracts, published by some organization, and capable of being incorporated into a contract by reference'
+-[-].€skos[example].'Each exchange has a set of terms they apply to membership agreements and with respect to the instruments that may be traded on that exchange. For example, there is a set expiration date that exchanges will publish for exchange-traded options - in the US it is the Saturday following the third Friday of every month. Similarly, there are set incremental dates for strike for exchange traded options. Contract sizes are also stipulated, for example in the US these are standardized by the OPRA Convention (Options Pricing Reporting Authority).'~X
+€fibo_fbc_fi_fi[Underlier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[Undergoer]
+-[-].€rdfs[label].'underlier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€skos[definition].'something that can be assigned a value in the marketplace that forms the basis for a derivative or pool-backed instrument'
+-[-].€cmns_av[explanatoryNote].'Underlier means any rate (including interest and foreign exchange rates), currency, commodity, security, instrument of indebtedness, index, quantitative measure, occurrence or non-occurrence of an event, or other financial or economic interest, or property of any kind, or any interest therein or based on the value thereof, in or by reference to which any payment or delivery under a transaction is to be made or determined.'~X
+€fibo_fbc_fi_fi[hasBuyingCurrency].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasDealtCurrency]
+-[-].€rdfs[label].('has buying currency'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[Currency]
+-[-].€skos[definition].('indicates the currency purchased with respect to a currency or related instrument'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Note that the buying and selling currencies could be the same under certain circumstances.'.Langue.en)
+€fibo_fbc_fi_fi[hasCalculationAgent].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_org[isProvidedBy]
+-[-].€rdfs[label].('has calculation agent'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€rdfs[range].€fibo_fbc_fi_fi[CalculationAgent]
+-[-].€skos[definition].'indicates a party (role) responsible for determining the value of an instrument'
+€fibo_fbc_fi_fi[hasCommodityValueAsOfExecutionDate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].'has commodity value as of execution date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].'indicates the per unit value of a given commodity as of the date that the contract is executed'
+€fibo_fbc_fi_fi[hasNominalValue].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasMonetaryAmount]
+-[-].€rdfs[label].'has nominal value'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[MonetaryAmount]
+-[-].€skos[definition].'indicates the face value of a contract'
+-[-].€cmns_av[explanatoryNote].{"Nominal value of a security is its redemption price and will vary from its market value. A preferred stock's nominal (par) value is important in that it is used to calculate its dividend while the nominal value of common stock is an arbitrary value assigned for balance sheet purposes."~X, 'The nominal amount of a financial instrument is the face amount used to calculate payments made on that instrument. This amount generally does not change.
+		
+		For securities the nominal value is often referred to as the face or par value. This is the redemption price of the security and is normally stated on the front of that security. With respect to bonds and stocks, it is the stated value of an issued security, as opposed to its market value.'~X}
+-[-].€cmns_av[synonym].'has face value'
+€fibo_fbc_fi_fi[hasPrincipalExecutiveOfficeAddress].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_be_le_fbo[hasRegisteredAddress]
+-[-].€rdfs[label].'has principal executive office address'
+-[-].€rdfs[domain].€cmns_org[LegalPerson]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€rdfs[range].€fibo_fnd_plc_adr[ConventionalStreetAddress]
+-[-].€skos[definition].'relates an organization, specifically the issuer of a financial instrument, to its principal executive address, as required for issuance of that instrument'
+-[-].€cmns_av[explanatoryNote].'Note that in most cases, the principal executive office address is also the headquarters address for a company.'
+€fibo_fbc_fi_fi[hasRedemptionProvision].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_agr_ctr[hasContractualElement]
+-[-].€rdfs[label].'has redemption terms'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€rdfs[range].€fibo_fbc_fi_fi[RedemptionProvision]
+-[-].€skos[definition].'indicates the specific terms related to redemption as specified in the instrument or a related contract document'
+€fibo_fbc_fi_fi[hasSellingCurrency].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasBaseCurrency]
+-[-].€rdfs[label].('has selling currency'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[Currency]
+-[-].€skos[definition].('indicates the currency sold with respect to a currency or related instrument'.Langue.en)
+-[-].€cmns_av[explanatoryNote].('Note that the buying and selling currencies could be the same under certain circumstances.'.Langue.en)
+€fibo_fbc_fi_fi[hasShareholder].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[isAffectedBy]
+-[-].€rdfs[label].'has shareholder'
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[Issuer]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€rdfs[range].€fibo_be_oac_cown[Shareholder]
+-[-].€skos[definition].'indicates a party that holds shares in the issuer'
+€fibo_fbc_fi_fi[hasUnderlier].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[hasUndergoer]
+-[-].€rdfs[label].'has underlier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€rdfs[range].€fibo_fbc_fi_fi[Underlier]
+-[-].€skos[definition].'relates a derivative to something on which the contract is based'
+-[-].€cmns_av[usageNote].'The domain of this property can be either a derivative instrument or, in the case of a swap contract, one leg of the swap.'
+€fibo_fbc_fi_fi[hasValueExpressedIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasCurrency]
+-[-].€rdfs[label].'has value expressed in'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[Currency]
+-[-].€skos[definition].'relates something, such as an instrument or index, to the currency its value is typically expressed in'
+-[-].€cmns_av[explanatoryNote].'This should be the same currency that was declared at the time of issuance.'
+€fibo_fbc_fi_fi[holdsSharesIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_pts[actsOn]
+-[-].€rdfs[label].'holds shares in'
+-[-].€rdfs[domain].€fibo_be_oac_cown[Shareholder]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€rdfs[range].€fibo_fbc_fi_fi[Issuer]
+-[-].€owl[inverseOf].€fibo_fbc_fi_fi[hasShareholder]
+-[-].€skos[definition].'specifies the issuer in which a shareholder holds an equity position'
+€fibo_fbc_fi_fi[isDenominatedIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_acc_cur[hasCurrency]
+-[-].€rdfs[label].'is denominated in'
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[FinancialInstrument]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€rdfs[range].€fibo_fnd_acc_cur[Currency]
+-[-].€skos[definition].'indicates the currency in which the financial instrument was issued'
+€fibo_fbc_fi_fi[isLegallyRecordedIn].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_agr_ctr[hasGoverningJurisdiction]
+-[-].€rdfs[label].'is legally recorded in'
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[FinancialInstrument]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€rdfs[range].€cmns_rga[Jurisdiction]
+-[-].€skos[definition].'jurisdiction (country, county, state, province, city) in which the financial instrument is legally recorded for regulatory and/or tax purposes'
+€fibo_fbc_fi_fi[isNegotiable].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'is negotiable'
+-[-].€rdfs[domain].€fibo_fbc_fi_fi[FinancialInstrument]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/'~V
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'specifies whether a particular financial instrument is or is not transferable'
+€fibo_fbc_pas_fpas[UniqueTransactionIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[onClass].€fibo_fbc_fi_fi[SecuritiesTransaction],
+	€owl[qualifiedCardinality].'1'~E
+	})

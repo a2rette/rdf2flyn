@@ -1,0 +1,57 @@
+// genaitrix V0.73 Copyright Arnaud De Rette 2019-2026. Tous droits réservés
+
+// Module Flynn
+// crée et charge l'ontologie BFO en batch (trop de log pour un lancement par la console d'Installation, et la création des tables entraine un commit DB)
+// /gntrx/prive/commun/Flynn/ontology est un lien symbolique vers ...\github\rdf2flyn\flyn
+
+// lancement en Batch par la commande 	soumet_flyn.bat "Batch/rdf2flyn/peuple Ontologie BFO.flyn" "commit" "5"	(ou soumet_flyn.sh sous Unix)
+// ou dans l'interpréteur par :
+// (Interpreteur.Maj.soumet)%{Ontologie, CheminFichier, Commit}
+//		^{Genaitrix, 'Batch/rdf2flyn/peuple Ontologie BFO.flyn', 1}
+// exécuté à l'installation par \Site\commun\Inst\Site.Inst.peuple_demo.flyn
+
+// déclarations des formats des actions pour la création
+(Ontologie.Maj.ajoute)%Ontologie{IdBocal, Titre, Description, EtatDefautEntite, Terminal_Racine}
+(PTableLigne.Srv.recherche)	%Domaine{Code_PTable, MotCle[]}
+(Partage.Maj.ajoute)%Partage{IdBocal, Domaine}
+
+
+	(Ontologie.Srv.recherche)%recherche{MotCle}				// recherche de l'ontologie FIBO
+$OntologieBFO=^recherche{'BFO'}:$trouve
+
+€trouve!:{														// si ontologie non trouvée, on la crée
+	// ATTENTION : l'action ci-dessous crée les tables de l'ontologie en base, ce qui déclenche un commit.
+	$OntologieBFO=		  ^Ontologie{admin, 'BFO', "Basic Formal Ontology en v1.1, accompagnée de toutes les ressources nécessaires.
+A l'installation, les fichiers suivants (convertis de RDF en flyn) :
+[list*][*]Flynn/ontology/RDF/rdf-rdfs.flyn[/*]
+[*]Flynn/ontology/RDF/dc.flyn[/*]
+[*]Flynn/ontology/RDF/xsd.flyn[/*]
+[*]Flynn/ontology/RDF/dcterms.flyn[/*]
+[*]Flynn/ontology/RDF/dcam.flyn[/*]
+[*]Flynn/ontology/RDF/owl.flyn[/*]
+[*]Flynn/ontology/RDF/skos.flyn[/*]
+[*]Flynn/ontology/RDF/geo.flyn[/*]
+[*]Flynn/ontology/RDF/foaf.flyn[/*]
+[*]Flynn/ontology/RDF/bfo.flyn[/*][/list*]
+", 'V', 'Site, rdf, rdfs, dc, xsd, dcterms, dcam, owl, skos, geo, foaf, bfo, span, snap'},
+
+	$DomaineCompagnie=^Domaine{'Domaine', "Compagnie"},		// partage avec les domaines Compagnie et Public
+	$DomainePublic=^Domaine{'Domaine', "Public"},
+
+	^Partage{€OntologieBFO, €DomaineCompagnie},
+	^Partage{-, €DomainePublic}
+}
+
+// ATTENTION : rejouer les fichiers .flyn qui contiennent des blank nodes ^;{ entrainent la re-création à tord de ces noeuds
+// les fichiers doivent se trouver dans /prive/commun/Flynn/ontology/RDF 	ou dans /prive/<nomDuSite>/Flynn/ontology/RDF
+(Interpreteur.Maj.execute)%{Ontologie, CheminFichier, Commit}					// CheminFichier nécessite Flynn.Groupe.Administrateur
+						  ^{€OntologieBFO, 'Flynn/ontology/RDF/rdf-rdfs.flyn', 1}
+						  ^{-, 'Flynn/ontology/RDF/dc.flyn', 1}
+						  ^{-, 'Flynn/ontology/RDF/xsd.flyn', 1}
+						  ^{-, 'Flynn/ontology/RDF/dcterms.flyn', 1}
+						  ^{-, 'Flynn/ontology/RDF/dcam.flyn', 1}
+						  ^{-, 'Flynn/ontology/RDF/owl.flyn', 1}
+						  ^{-, 'Flynn/ontology/RDF/skos.flyn', 1}
+						  ^{-, 'Flynn/ontology/RDF/geo.flyn', 1}
+						  ^{-, 'Flynn/ontology/RDF/foaf.flyn', 1}
+						  ^{-, 'Flynn/ontology/RDF/bfo.flyn', 1}

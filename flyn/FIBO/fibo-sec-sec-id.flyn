@@ -1,0 +1,321 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/
+
+$fibo_sec_sec_id[€_Lie]=Site.Ontology.'fibo-sec-sec-id'~T
+$fibo_sec_sec_id[€_Lie]='fibo-sec-sec-id'~T.Class.{FinancialInstrumentIdentificationScheme, InternationalSecuritiesIdentificationNumber, InternationalSecuritiesIdentificationNumberingScheme, ListedSecurityIdentifier, NationalNumberingAgency, NationalSecuritiesIdentifyingNumber, NationalSecuritiesIdentifyingNumberRegistry, NationalSecuritiesIdentifyingNumberRegistryEntry, NationalSecurityIdentificationScheme, ProprietarySecurityIdentificationScheme, ProprietarySecurityIdentifier, SecurityIdentificationScheme, SecurityIdentifier, SecurityRegistry, SecurityRegistryEntry, TickerSymbol}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-fbc-fi-fi'~T.$type~T.$nom~T, $fibo_fbc_fi_fi[€nom]=€id}
+{$id='cmns-cxtid'~T.$type~T.$nom~T, $cmns_cxtid[€nom]=€id}
+{$id='lcc-cr'~T.$type~T.$nom~T, $lcc_cr[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='fibo-sec-sec-lst'~T.$type~T.$nom~T, $fibo_sec_sec_lst[€nom]=€id}
+{$id='cmns-ra'~T.$type~T.$nom~T, $cmns_ra[€nom]=€id}
+{$id='fibo-fbc-fct-mkt'~T.$type~T.$nom~T, $fibo_fbc_fct_mkt[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='fibo-fnd-arr-id'~T.$type~T.$nom~T, $fibo_fnd_arr_id[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-sec-sec-id'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Securities Identification Ontology'
+-.€dcterms[abstract].'This ontology defines concepts required to identify securities, including a number of well-known securities identifiers and related schemes, registries, and registration authorities.'
+-.€dcterms[license]."Copyright (c) 2016-2025 EDM Council, Inc.
+Copyright (c) 2018-2025 Object Management Group, Inc.
+		
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/FunctionalEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FinancialInstruments/FinancialInstruments/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/FunctionalEntities/Markets/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/ProductsAndServices/FinancialProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/IdentifiersAndIndices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/SecuritiesListings/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/ContextualIdentifiers/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/RegistrationAuthorities/'~V, 'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/SEC/Securities/SecuritiesIdentification/'~V
+-.€skos[changeNote].{'The http://www.omg.org/spec/EDMC-FIBO/FND/20180801/Securities/SecuritiesIdentification.rdf version of this ontology was modified to use the hasCoverageArea property rather than hasJurisdiction for coverage of national numbering agencies, and eliminate redundant subclass relationships for two of the schemes defined herein.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', "The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification.rdf version of this ontology was modified to clarify the definition of ticker symbol (SEC-196).', "The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification.rdf version of this ontology was revised to eliminate confusion between listed security and listing (which caused reasoning issues).', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification.rdf version of this ontology was revised to leverage the notion of a composite identifier and address text formatting hygiene issues.', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/ version of this ontology was modified to add the concept of a ticker symbol and rename (migrate) the hasDefinition property to isDefinedIn to clarify intent.', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/ version of this ontology was modified to correct several logic issues.', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/ version of this ontology was modified to correct the target of a ticker symbol, which identifies a listing not a listed security, refine the restriction on financial instrument identifier to say that it identifies an instrument or listing, normalize definitions to be ISO 704 compliant, eliminate duplication of concepts in LCC, and merge countries with locations in FND.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/ version of this ontology was modified to make a ticker symbol reassignable and address circular or ambiguous definitions.', 'The https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/ version of this ontology was modified to restructure the concept of a listing and augment it with a number of relevant characteristics.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2016-2025 EDM Council, Inc.', 'Copyright (c) 2018-2025 Object Management Group, Inc.'}
+€fibo_sec_sec_id[FinancialInstrumentIdentificationScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[IdentificationScheme]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[hasMember],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[FinancialInstrumentIdentifier]
+	})
+€fibo_sec_sec_id[FinancialInstrumentIdentificationScheme].€rdfs[label].'financial instrument identification scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/'~V
+-[-].€skos[definition].'formal definition of the structure and application of a particular set of financial instrument identifiers'
+€fibo_sec_sec_id[InternationalSecuritiesIdentificationNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_sec_sec_id[SecurityIdentifier], €cmns_cxtid[StructuredIdentifier]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€fibo_sec_sec_id[NationalSecuritiesIdentifyingNumber],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_sec_sec_id[InternationalSecuritiesIdentificationNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€lcc_cr[Alpha2Code],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_sec_sec_id[InternationalSecuritiesIdentificationNumber].€rdfs[label].'international securities identification number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/'~V
+-[-].€rdfs[seeAlso].'http://www.iso.org/iso/catalogue_detail?csnumber=44811'~V
+-[-].€skos[definition].'security identifier that is defined as specified in ISO 6166, Securities and related financial instruments -- International securities identification numbering system (ISIN)'
+-[-].€cmns_av[abbreviation].'ISIN'
+-[-].€cmns_av[explanatoryNote].'ISINs consist of two alphabetic characters, which are the ISO 3166-1 alpha-2 code for the issuing country, nine alpha-numeric characters (the National Securities Identifying Number, or NSIN, which identifies the security, padded as necessary with leading zeros), and one numerical check digit. The ISIN is specified as a class of identifiers because although there is a scheme associated with the structure of an ISIN, there are many country-specific variations issued by national numbering agencies.'~X
+€fibo_sec_sec_id[InternationalSecuritiesIdentificationNumberingScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_id[SecurityIdentificationScheme]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[someValuesFrom].€fibo_sec_sec_id[InternationalSecuritiesIdentificationNumber]
+	})
+€fibo_sec_sec_id[InternationalSecuritiesIdentificationNumberingScheme].€rdfs[label].'international securities identification numbering scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/'~V
+-[-].€rdfs[seeAlso].'http://www.iso.org/iso/catalogue_detail?csnumber=44811'~V
+-[-].€skos[definition].'formal definition of the structure and application of a ISINs as defined in ISO 6166'
+-[-].€cmns_av[abbreviation].'ISIN scheme'
+€fibo_sec_sec_id[ListedSecurityIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_id[SecurityIdentifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[someValuesFrom].€fibo_sec_sec_id[SecurityIdentificationScheme]
+	})
+€fibo_sec_sec_id[ListedSecurityIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[someValuesFrom].€fibo_sec_sec_lst[ListedSecurity]
+	})
+€fibo_sec_sec_id[ListedSecurityIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegisteredBy],
+	€owl[someValuesFrom].€fibo_fbc_fct_mkt[Exchange]
+	})
+€fibo_sec_sec_id[ListedSecurityIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegisteredIn],
+	€owl[someValuesFrom].€fibo_sec_sec_id[SecurityRegistry]
+	})
+€fibo_sec_sec_id[ListedSecurityIdentifier].€rdfs[label].'listed security identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/'~V
+-[-].€skos[definition].'security identifier issued in the public domain and referred to in listings and other relevant publications'
+€fibo_sec_sec_id[NationalNumberingAgency].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_ra[RegistrationAuthority]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[issues],
+	€owl[someValuesFrom].€fibo_sec_sec_id[NationalSecuritiesIdentifyingNumber]
+	})
+€fibo_sec_sec_id[NationalNumberingAgency].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_loc[hasCoverageArea],
+	€owl[someValuesFrom].€cmns_loc[GeopoliticalEntity]
+	})
+€fibo_sec_sec_id[NationalNumberingAgency].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[manages],
+	€owl[someValuesFrom].€fibo_sec_sec_id[NationalSecuritiesIdentifyingNumberRegistry]
+	})
+€fibo_sec_sec_id[NationalNumberingAgency].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[registers],
+	€owl[someValuesFrom].€fibo_sec_sec_id[NationalSecuritiesIdentifyingNumber]
+	})
+€fibo_sec_sec_id[NationalNumberingAgency].€rdfs[label].'national numbering agency'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/'~V
+-[-].€skos[definition].'registration authority responsible for issuing and managing National Securities Identifying Numbers for securities in accordance with the ISO 6166 standard in some jurisdiction (typically that of a country)'
+-[-].€cmns_av[abbreviation].'NNA'
+€fibo_sec_sec_id[NationalSecuritiesIdentifyingNumber].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_id[SecurityIdentifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[someValuesFrom].€fibo_sec_sec_id[NationalSecurityIdentificationScheme]
+	})
+€fibo_sec_sec_id[NationalSecuritiesIdentifyingNumber].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_ra[isRegisteredBy],
+	€owl[someValuesFrom].€fibo_sec_sec_id[NationalNumberingAgency]
+	})
+€fibo_sec_sec_id[NationalSecuritiesIdentifyingNumber].€rdfs[label].'National Securities Identifying Number'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/'~V
+-[-].€skos[definition].'generic, nine-digit alpha numeric code which identifies a fungible security, assigned by a national numbering agency under the ISO 6166 standard'
+-[-].€cmns_av[abbreviation].'NSIN'
+€fibo_sec_sec_id[NationalSecuritiesIdentifyingNumberRegistry].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_id[SecurityRegistry]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isCharacterizedBy],
+	€owl[onClass].€fibo_sec_sec_id[NationalSecurityIdentificationScheme],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_sec_sec_id[NationalSecuritiesIdentifyingNumberRegistry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_sec_sec_id[NationalSecuritiesIdentifyingNumberRegistryEntry]
+	})
+€fibo_sec_sec_id[NationalSecuritiesIdentifyingNumberRegistry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isManagedBy],
+	€owl[someValuesFrom].€fibo_sec_sec_id[NationalNumberingAgency]
+	})
+€fibo_sec_sec_id[NationalSecuritiesIdentifyingNumberRegistry].€rdfs[label].'National Securities Identifying Number registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/'~V
+-[-].€skos[definition].'registry used by a national numbering agency to manage the financial instrument identifiers and related information that it registers'
+-[-].€cmns_av[abbreviation].'NSIN registry'
+€fibo_sec_sec_id[NationalSecuritiesIdentifyingNumberRegistryEntry].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_id[SecurityRegistryEntry]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_sec_sec_id[NationalSecuritiesIdentifyingNumber]
+	})
+€fibo_sec_sec_id[NationalSecuritiesIdentifyingNumberRegistryEntry].€rdfs[label].'national numbering agency registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/'~V
+-[-].€skos[definition].'entry in a National Securities Identifying Number registry'
+€fibo_sec_sec_id[NationalSecurityIdentificationScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_id[SecurityIdentificationScheme]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€cmns_loc[GeopoliticalEntity]
+	})
+€fibo_sec_sec_id[NationalSecurityIdentificationScheme].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[someValuesFrom].€fibo_sec_sec_id[NationalSecuritiesIdentifyingNumber]
+	})
+€fibo_sec_sec_id[NationalSecurityIdentificationScheme].€rdfs[label].'national security identification scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/'~V
+-[-].€skos[definition].'security identification scheme, defining the format and structure of a National Securities Identifying Number (NSIN), published nationally on behalf of a country'
+-[-].€cmns_av[explanatoryNote].'generally incorporated into the ISIN scheme as well'
+€fibo_sec_sec_id[ProprietarySecurityIdentificationScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_id[SecurityIdentificationScheme]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[someValuesFrom].€fibo_sec_sec_id[ProprietarySecurityIdentifier]
+	})
+€fibo_sec_sec_id[ProprietarySecurityIdentificationScheme].€rdfs[label].'proprietary security identification scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/'~V
+-[-].€skos[definition].'security identification scheme published by a commercial entity'
+-[-].€cmns_av[explanatoryNote].'Proprietary schemes may be unique to an exchange or data provider, for example.'
+€fibo_sec_sec_id[ProprietarySecurityIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_id[SecurityIdentifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[someValuesFrom].€fibo_sec_sec_id[ProprietarySecurityIdentificationScheme]
+	})
+€fibo_sec_sec_id[ProprietarySecurityIdentifier].€rdfs[label].'proprietary security identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/'~V
+-[-].€skos[definition].'identifier supplied by a commercial entity'
+€fibo_sec_sec_id[SecurityIdentificationScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_sec_sec_id[FinancialInstrumentIdentificationScheme], €cmns_ra[RegistrationScheme]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[someValuesFrom].€fibo_sec_sec_id[SecurityIdentifier]
+	})
+€fibo_sec_sec_id[SecurityIdentificationScheme].€rdfs[label].'security identification scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/'~V
+-[-].€skos[definition].'formal definition of the structure and application of a particular set of securities identifiers'
+€fibo_sec_sec_id[SecurityIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fbc_fi_fi[FinancialInstrumentIdentifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[someValuesFrom].€fibo_sec_sec_id[SecurityIdentificationScheme]
+	})
+€fibo_sec_sec_id[SecurityIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[someValuesFrom].€fibo_fbc_fi_fi[Security]
+	})
+€fibo_sec_sec_id[SecurityIdentifier].€rdfs[label].'security identifier'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/'~V
+-[-].€skos[definition].'any publicly available identifier that is used to identify a security'
+€fibo_sec_sec_id[SecurityRegistry].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_ra[Registry]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[isCharacterizedBy],
+	€owl[onClass].€fibo_sec_sec_id[SecurityIdentificationScheme],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_sec_sec_id[SecurityRegistry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_sec_sec_id[SecurityRegistryEntry]
+	})
+€fibo_sec_sec_id[SecurityRegistry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_org[isManagedBy],
+	€owl[someValuesFrom].€cmns_ra[RegistrationAuthority]
+	})
+€fibo_sec_sec_id[SecurityRegistry].€rdfs[label].'security registry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/'~V
+-[-].€skos[definition].'registry used to manage security identifiers and related information'
+-[-].€cmns_av[explanatoryNote].'Securities registries may be managed by an exchange, clearing house, custodian, bank, or other financial services provider.'
+€fibo_sec_sec_id[SecurityRegistryEntry].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_ra[RegistryEntry]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_sec_sec_id[SecurityIdentifier]
+	})
+€fibo_sec_sec_id[SecurityRegistryEntry].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_sec_sec_lst[RegisteredSecurity]
+	})
+€fibo_sec_sec_id[SecurityRegistryEntry].€rdfs[label].'security registry entry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/'~V
+-[-].€skos[definition].'record for a security in a securities registry'
+€fibo_sec_sec_id[TickerSymbol].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_id[ReassignableIdentifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].{€fibo_sec_sec_lst[ListedSecurity], €fibo_sec_sec_lst[Listing]}
+		})
+	})
+€fibo_sec_sec_id[TickerSymbol].€rdfs[label].'ticker symbol'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/'~V
+-[-].€rdfs[seeAlso].{'https://www.investopedia.com/terms/t/tickersymbol.asp'~V, 'https://www.omg.org/spec/FIGI'~V}
+-[-].€skos[definition].'reassignable identifier of relatively short character string length that is unique within an exchange for a particular financial instrument or listing for that instrument'
+-[-].€cmns_av[explanatoryNote]."Every listed security has at least one unique ticker symbol, facilitating the vast array of trade orders that flow through the financial markets every day. However, in some countries this relationship may be indirect, through the listing, rather than direct, as is the case in the United States. In the US, the relationship between a ticker symbol and the listed security is one-to-one. This is not, however, the case in Singapore, where there may be unique ticker symbols for the same security based on the lot size. Some well-known ticker symbols are commonly used by multiple exchanges for the same instrument, such as 'IBM', though exchanges attempt to coordinate to limit duplication."~X
+-[-].€cmns_av[usageNote].'Ticker symbols are reusable, assigned to a given instrument by an exchange for some period of time.'
+€fibo_sec_sec_lst[Listing].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_sec_sec_id[SecurityRegistryEntry]

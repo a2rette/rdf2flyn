@@ -1,0 +1,733 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/Commons/QuantitiesAndUnits/
+
+$cmns_qtu[€_Lie]=Site.Ontology.'cmns-qtu'~T
+$cmns_qtu[€_Lie]='cmns-qtu'~T.Class.{ArbitraryUnit, BaseQuantityKind, BaseUnit, CoherentDerivedUnit, Constant, ConversionBasedUnit, ConversionFactorBetweenUnits, CyclicRatioScale, DerivedQuantityKind, DerivedUnit, DimensionlessQuantity, Expression, Factor, IntervalScale, LogarithmicScale, MaterialMeasure, Measure, MeasurementProcedure, MeasurementReference, MeasurementScale, MeasurementUnit, NominalScale, OrdinalScale, Percentage, PhysicalUnit, Prefix, PrefixedUnit, QuantityDimension, QuantityKind, QuantityKindPowerFactor, QuantityName, Ratio, RatioScale, RatioScaleWithAdditionalLimitValues, ReferenceMaterial, ScalarQuantity, ScalarQuantityValue, ScalarQuantityValueRange, SystemOfQuantities, SystemOfUnits, Total, UnitPowerFactor, Variable}
+$cmns_qtu[€_Lie]='cmns-qtu'~T.Individual.{InternationalSystemOfQuantities, InternationalSystemOfUnits}
+$cmns_qtu[€_Lie]='cmns-qtu'~T.Property.{describesActualExpression, expressesTheMagnitudeOf, hasArgument, hasDenominator, hasDimension, hasExponent, hasExpression, hasFactor, hasFactorValue, hasLowerBound, hasMaximumPermissiveValue, hasMeasurementReference, hasMeasurementUnit, hasMinimumPermissiveValue, hasNumerator, hasNumericValue, hasQuantityKind, hasQuantityValue, hasQuantityValueRange, hasUpperBound, isDerivedFrom, isDimensionOf, isMaximumInclusive, isMinimumInclusive, isValueOf, specializes}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-doc'~T.$type~T.$nom~T, $cmns_doc[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'cmns-qtu'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Commons Quantities and Units Ontology'
+-.€dcterms[abstract]."This ontology provides a core set of concepts for quantities, units, systems of quantities, and systems of units. The most widely accepted, scrutinized, and globally used system of quantities and system of units are the International System of Quantities (ISQ) and the International System of Units (SI). They are formally standardized through [ISO 31] and [IEC 60027]. The harmonization of these two sets of standards into one new set [ISO/IEC 80000] has been published by ISO in 2009 and 2010. This ontology is based on the Object Management Group (OMG)'s SysML standard and on ISO/IEC 80000-1:2009, which refers normatively to the ISO/IEC Guide 99:2007. It is compatible with and can be mapped directly to the OMG Date Time Vocabulary (DTV) Quantities Ontology, the de-facto QUDT ontology representing Units of Measure, Quantity Kinds, Dimensions and Data Types (see http://www.qudt.org/), the Units of Measurement Ontology (UO) ontology available from the BioPortal (https://bioportal.bioontology.org/ontologies/UO) and others, as well as the quantities and units library in the SysML specification."~X
+-.€dcterms[contributor].{'Davide Sottara, Mayo Clinic', 'Elisa Kendall, Thematix Partners LLC', 'Evan Wallace, U.S. National Institute of Standards and Technology (NIST)', 'Hans Peter de Koning, DEKonsult', 'Jim Logan, Ontogenesis Solutions, LLC', 'Michel Sauvage, Airbus Group', 'Roger Burkhart, Thematix Partners LLC', 'Steve Jenkins, Jet Propulsion Laboratory (JPL), California Institute of Technology, National Aeronautics and Space Administration (NASA)', 'Stuart Chalk, University of North Florida', 'Thomas Barre, Airbus Group'}
+-.€dcterms[license]."Copyright (c) 2011-2024 Thematix Partners LLC
+Copyright (c) 2015-2024 EDM Council, Inc.
+Copyright (c) 2015-2024 Object Management Group, Inc.
+Copyright (c) 2023-2024 DEKonsult
+Copyright (c) 2023-2024 Mayo Clinic
+Copyright (c) 2023-2024 University of North Florida
+Copyright (c) 2024 Airbus Group
+Copyright (c) 2024 Ontogenesis Solutions, LLC
+		
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V}
+-.€owl[versionIRI].'https://www.omg.org/spec/Commons/20240801/QuantitiesAndUnits/'~V
+-.€skos[changeNote].'The https://www.omg.org/spec/Commons/20230801/QuantitiesAndUnits.rdf version of this ontology was modified to loosen functional constraints on a number of properties, which caused reasoning errors when these generic properties were reused with multiple subproperties on the same concept and eliminate potentially circular restrictions (Commons-1.2-5) and to add the concept of a measurement reference to enable better alignment of such references with quantity values whose reference is something other than a unit of measure (Commons-1.2-3).'~X
+-.€cmns_av[copyright].{'Copyright (c) 2011-2024 Thematix Partners LLC', 'Copyright (c) 2015-2024 EDM Council, Inc.', 'Copyright (c) 2015-2024 Object Management Group, Inc.', 'Copyright (c) 2023-2024 DEKonsult', 'Copyright (c) 2023-2024 Mayo Clinic', 'Copyright (c) 2023-2024 University of North Florida', 'Copyright (c) 2024 Airbus Group', 'Copyright (c) 2024 Ontogenesis Solutions, LLC'}
+€cmns_qtu[ArbitraryUnit].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[MeasurementUnit]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[onClass].€cmns_qtu[MaterialMeasure],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[ArbitraryUnit].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[onClass].€cmns_qtu[MeasurementProcedure],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[ArbitraryUnit].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_doc[refersTo],
+	€owl[onClass].€cmns_qtu[ReferenceMaterial],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[ArbitraryUnit].€rdfs[label].'arbitrary unit'
+-[-].€dcterms[source].'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.1'
+-[-].€owl[disjointWith].€cmns_qtu[PhysicalUnit]
+-[-].€skos[definition].'arbitrarily defined unit of measurement, where a relation of the unit to a physical unit of the SI does not exist or is unknown'
+-[-].€skos[note].'Arbitrary units represent references to materials or procedures that are defined outside of the SI system. A quantity value is arbitrarily assigned to the reference preparation or the result of a measurement procedure, usually specific for a particular substance. This generally precludes comparability of quantity values across different systems and components for this type of units.'~X
+€cmns_qtu[BaseQuantityKind].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[QuantityKind]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[onClass].€cmns_qtu[SystemOfQuantities],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€cmns_qtu[BaseQuantityKind].€rdfs[label].'base quantity kind'
+-[-].€dcterms[source].{'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.2', 'ISO 80000-1:2009 Quantities and units - Part 1: General, clause 3.4', 'https://www.omg.org/spec/SysML/'~V}
+-[-].€skos[definition].'quantity in a conventionally chosen subset of a given system of quantities, where no quantity in the subset can be expressed in terms of the other quantities within that subset'
+-[-].€skos[example].'The International System of Quantities (ISQ) comprises these base quantities (with their SI base measurement units): length (meter), mass (kilogram), duration (second), electric current (ampere), thermodynamic temperature (kelvin), amount of substance (mole), and luminous intensity (candela). These base quantities are not mutually comparable. All quantities of any one of these kinds are, however, mutually comparable.'~X
+-[-].€skos[note]."The subset mentioned in the definition is termed the 'set of base quantities'. Base quantities are referred to as being mutually independent since a base quantity cannot be expressed as a product of powers of the other base quantities."
+-[-].€cmns_av[synonym].{'base quantity', 'simple quantity kind'}
+€cmns_qtu[BaseUnit].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[PhysicalUnit]
+-[-].€rdfs[label].'base unit'
+-[-].€dcterms[source].{'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.3', 'ISO 80000-1:2009 Quantities and units - Part 1: General, clause 3.10', 'https://www.omg.org/spec/SysML/'~V}
+-[-].€skos[definition].'measurement unit that is defined by a system of units to be the reference measurement unit for a base quantity'
+-[-].€skos[example].'In the SI, the meter is the base unit of length. In the CGS systems, the centimeter is the base unit of length.'
+-[-].€skos[note].'In each coherent system of units, there is only one base unit for each base quantity. A base unit may also serve for a derived quantity of the same quantity dimension.'
+-[-].€cmns_av[synonym].'simple unit'
+€cmns_qtu[CoherentDerivedUnit].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[DerivedUnit]
+-[-].€rdfs[label].'coherent derived unit'
+-[-].€dcterms[source].{'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.4', 'ISO 80000-1:2009 Quantities and units - Part 1: General, clause 3.12'}
+-[-].€skos[definition].'derived unit that, for a given system of quantities and for a chosen set of base units, is a product of powers of base units with no other proportionality factor than one'
+-[-].€skos[example].'If the meter, the second, and the mole are base units, the mole per cubic meter is the coherent derived unit of amount-of-substance concentration when amount-of-substance concentration is defined by the quantity equation c = n/V. The kilometer per hour and the knot, given as examples of derived units, are not coherent derived units in such a system of quantities.'~X
+-[-].€skos[note].'A power of a base unit is the base unit raised to an exponent. Coherence can be determined only with respect to a particular system of quantities and a given set of base units.'
+€cmns_qtu[Constant].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[ScalarQuantityValue]
+-[-].€rdfs[label].'constant'
+-[-].€skos[definition].'symbol that represents a value that does not change (i.e., is fixed) with respect to a formula or expression'
+€cmns_qtu[ConversionBasedUnit].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[DerivedUnit]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasExpression],
+	€owl[onClass].€cmns_qtu[Expression],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[ConversionBasedUnit].€rdfs[label].'conversion-based unit'
+-[-].€dcterms[source].'https://www.omg.org/spec/SysML/'~V
+-[-].€skos[definition].'derived unit that is defined with respect to another reference unit through an explicit conversion relationship'
+€cmns_qtu[ConversionFactorBetweenUnits].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_qtu[Factor], €cmns_qtu[Ratio]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasQuantityKind],
+	€owl[onClass].€cmns_qtu[QuantityKind],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€cmns_qtu[ConversionFactorBetweenUnits].€rdfs[label].'conversion factor between units'
+-[-].€dcterms[source].{'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.6', 'ISO 80000-1:2009 Quantities and units - Part 1: General, clause 3.24'}
+-[-].€skos[definition].'ratio of two measurement units for quantities of the same kind'
+€cmns_qtu[CyclicRatioScale].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[RatioScale]
+-[-].€rdfs[label].'cyclic ratio scale'
+-[-].€dcterms[source].'https://www.omg.org/spec/SysML/'~V
+-[-].€skos[definition].'measurement scale that represents a ratio scale with a periodic cycle'
+-[-].€skos[example].{"'cyclic degree' (to express planar angular measures) with modulus = 360 and unit 'degree'", "'hour of day' with modulus = 24 and unit 'hour'"}
+€cmns_qtu[DerivedQuantityKind].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[QuantityKind]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasFactor],
+	€owl[onClass].€cmns_qtu[QuantityKindPowerFactor],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[DerivedQuantityKind].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[isDerivedFrom],
+	€owl[someValuesFrom].€cmns_qtu[QuantityKind]
+	})
+€cmns_qtu[DerivedQuantityKind].€rdfs[label].'derived quantity kind'
+-[-].€dcterms[source].{'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.7', 'ISO 80000-1:2009 Quantities and units - Part 1: General, clause 3.5', 'https://www.omg.org/spec/SysML/'~V}
+-[-].€owl[disjointWith].€cmns_qtu[BaseQuantityKind]
+-[-].€skos[definition].'quantity, in a system of quantities, defined in terms of the base quantities of that system'
+-[-].€skos[example].'In a system of quantities having the base quantities length and mass, mass density is a derived quantity defined as the quotient of mass and volume (length to the power three).'
+€cmns_qtu[DerivedUnit].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[PhysicalUnit]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasFactor],
+	€owl[onClass].€cmns_qtu[UnitPowerFactor],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[DerivedUnit].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[isDerivedFrom],
+	€owl[someValuesFrom].€cmns_qtu[BaseUnit]
+	})
+€cmns_qtu[DerivedUnit].€rdfs[label].'derived unit'
+-[-].€dcterms[source].{'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.8', 'ISO 80000-1:2009 Quantities and units - Part 1: General, clause 3.11', 'https://www.omg.org/spec/SysML/'~V}
+-[-].€skos[definition].'measurement unit for a derived quantity, i.e., one that is defined with respect to one or more base units, such as as a product of powers of one or more other measurement units'
+-[-].€skos[example].'The meter per second, symbol m/s, and the centimeter per second, symbol cm/s, are derived units of speed in the SI. The kilometer per hour, symbol km/h, is a measurement unit of speed outside the SI but accepted for use with the SI. The knot, equal to one nautical mile per hour, is a measurement unit of speed outside the SI.'~X
+€cmns_qtu[DimensionlessQuantity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[QuantityKind]
+-[-].€rdfs[label].'dimensionless quantity'
+-[-].€dcterms[source].{'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.10', 'ISO 80000-1:2009 Quantities and units - Part 1: General, clause 3.8', 'https://www.omg.org/spec/SysML/'~V}
+-[-].€skos[definition].'quantity for which all the exponents of the factors corresponding to the base quantities in its quantity dimension are zero'
+-[-].€skos[example].'Plane angle, solid angle, refractive index, relative permeability, mass fraction, friction factor, Mach number'
+-[-].€skos[note].{'Some quantities of dimension one are defined as the ratios of two quantities of the same kind. The coherent derived unit is the number one, symbol 1.', 'The measurement units and values of quantities of dimension one are numbers, but such quantities convey more information than a number.', "The term 'dimensionless quantity' is commonly used and is included for historical reasons. It stems from the fact that all exponents are zero in the symbolic representation of the dimension for such quantities. The term 'quantity of dimension one' reflects the convention in which the symbolic representation of the dimension for such quantities is the symbol 1. This dimension is not a number, but the neutral element for multiplication of dimensions."~X}
+-[-].€cmns_av[synonym].'quantity of dimension one'
+€cmns_qtu[Expression].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasArgument],
+	€owl[onClass].€cmns_qtu[Constant],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[Expression].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasArgument],
+	€owl[onClass].€cmns_qtu[Variable],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[Expression].€rdfs[label].'expression'
+-[-].€skos[definition].'finite combination of symbols that are well-formed according to applicable rules'
+€cmns_qtu[Factor].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Aspect]
+-[-].€rdfs[label].'factor'
+-[-].€skos[definition].'number or quantity that when multiplied with another produces a given number or expression'
+€cmns_qtu[InternationalSystemOfQuantities].€rdf[type].{€owl[NamedIndividual], €cmns_qtu[SystemOfQuantities]}
+-[-].€rdfs[label].'International System of Quantities'
+-[-].€dcterms[source].'ISO 80000-1:2009 Quantities and units - Part 1: General, clause 3.6'
+-[-].€skos[definition].'system of quantities based on the seven base quantities: length, mass, time, electric current, thermodynamic temperature, amount of substance, and luminous intensity'
+-[-].€skos[note].{'The International System of Units (SI) is based on the ISQ.', 'This system of quantities is published in the ISO 80000 and IEC 80000 series Quantities and units, Parts 3 to 14.'}
+-[-].€cmns_av[abbreviation].'ISQ'
+€cmns_qtu[InternationalSystemOfUnits].€rdf[type].{€owl[NamedIndividual], €cmns_qtu[SystemOfUnits]}
+-[-].€rdfs[label].'International System of Units'
+-[-].€dcterms[source].'ISO 80000-1:2009 Quantities and units - Part 1: General, clause 3.16'
+-[-].€skos[definition].'system of units, based on the International System of Quantities, their names and symbols, including a series of prefixes and their names and symbols, together with rules for their use, adopted by the General Conference on Weights and Measures (CGPM)'
+-[-].€skos[note]."The SI is founded on the seven base quantities of the ISQ and the names and symbols of the corresponding base units. The base units and the coherent derived units of the SI form a coherent set, designated the 'set of coherent SI units'."
+-[-].€cmns_av[abbreviation].'SI'
+-[-].€cmns_col[compliesWith].€cmns_qtu[InternationalSystemOfQuantities]
+€cmns_qtu[IntervalScale].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[MeasurementScale]
+-[-].€rdfs[label].'interval scale'
+-[-].€dcterms[source].{'https://plato.stanford.edu/entries/measurement-science/'~V, 'https://www.omg.org/spec/SysML/'~V, 'https://www.statista.com/statistics-glossary/definition/320/interval_scale/'~V}
+-[-].€skos[definition].'measurement scale that represents quantitative values and for which mode, median and mean can be calculated'
+-[-].€skos[example].'Celsius and Fahrenheit are examples of interval scales: they represent equality or inequality among intervals of temperature, but not ratios of temperature, because their zero points are arbitrary. Rating scales, where it is assumed that the distances between the single expressions of evaluation (score) are equal, are also interval scales with no natural zero point.'~X
+-[-].€skos[note].'Linear interval scales allow both multiplication by a positive number and a constant shift, e.g., the conversion from Celsius to Fahrenheit.'
+€cmns_qtu[LogarithmicScale].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[MeasurementScale]
+-[-].€rdfs[label].'logarithmic scale'
+-[-].€dcterms[source].{'https://en.wikipedia.org/wiki/Logarithmic_scale/'~V, 'https://plato.stanford.edu/entries/measurement-science/'~V, 'https://www.omg.org/spec/SysML/'~V}
+-[-].€skos[definition]."measurement scale on which the actual distance of a point from the scale's zero is proportional to the logarithm of the corresponding scale number rather than to the number itself"
+-[-].€skos[example].'A logarithmic scale (or log scale) is a way of displaying numerical data over a very wide range of values in a compact way - typically the largest numbers in the data are hundreds or even thousands of times larger than the smallest numbers. Such a scale is nonlinear: the numbers 10 and 20, and 60 and 70, are not the same distance apart on a log scale. Rather, the numbers 10 and 100, and 60 and 600 are equally spaced. Thus moving a unit of distance along the scale means the number has been multiplied by 10 (or some other fixed factor).'~X
+€cmns_qtu[MaterialMeasure].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[Measure]
+-[-].€rdfs[label].'material measure'
+-[-].€dcterms[source].'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.14'
+-[-].€skos[definition].'something that reproduces or supplies one or more quantities, each with an assigned quantity value'
+-[-].€skos[example].'Ruler, standard weight, volume measure'
+€cmns_qtu[Measure].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'measure'
+-[-].€dcterms[source].'https://stats.oecd.org/glossary/detail.asp?ID=7062'~V
+-[-].€skos[definition].'amount or degree of something; the dimensions, capacity, or amount of something ascertained by measuring'
+-[-].€skos[note].'Measure refers to the phenomenon or phenomena to be measured in a data set. In a data set, the instance of a measure is often called an observation.'
+€cmns_qtu[MeasurementProcedure].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[MeasurementReference]
+-[-].€rdfs[label].'measurement procedure'
+-[-].€skos[definition].'procedure of a measurement according to one or more measurement principles (i.e. phenomena, observables) and a given measurement method, based on a measurement model and including any calculation to obtain a measurement result'
+-[-].€skos[example].'Lowering of the concentration of glucose in blood in a fasting rabbit is an observable that can be applied to the measurement of insulin concentration in a preparation. Together with a description of the measurement method this can be used to define a measurement procedure.'~X
+-[-].€skos[note].{'A measurement procedure can include a statement concerning a target measurement uncertainty.', 'A measurement procedure is usually documented in sufficient detail to enable an operator to perform a measurement.'}
+-[-].€cmns_av[abbreviation].'SOP'
+-[-].€cmns_av[adaptedFrom].'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.16'
+-[-].€cmns_av[synonym].'standard operating procedure'
+€cmns_qtu[MeasurementReference].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_doc[Reference]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€cmns_qtu[MeasurementProcedure], €cmns_qtu[MeasurementUnit], €cmns_qtu[ReferenceMaterial], €cmns_qtu[MeasurementScale]}
+	})
+€cmns_qtu[MeasurementReference].€rdfs[label].'measurement reference'
+-[-].€skos[definition].'measurement unit, measurement procedure, reference material, or a combination of such'
+-[-].€skos[note].'Note that the concept of a measurement reference is currently not defined in terms and definitions in the VIM standard, but rather in Note 2 on quantity.'
+-[-].€cmns_av[adaptedFrom].'International Vocabulary of Metrology - Basic and General Concepts and Associated Terms (VIM), Third Edition, JCGM 200:2012, available at https://www.bipm.org/documents/20126/2071204/JCGM_200_2012.pdf'
+€cmns_qtu[MeasurementScale].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_cls[ClassificationScheme], €cmns_qtu[MeasurementReference]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasMaximumPermissiveValue],
+	€owl[onClass].€cmns_qtu[ScalarQuantityValue],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[MeasurementScale].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasMinimumPermissiveValue],
+	€owl[onClass].€cmns_qtu[ScalarQuantityValue],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[MeasurementScale].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[isMaximumInclusive],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€xsd[boolean]
+	})
+€cmns_qtu[MeasurementScale].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[isMinimumInclusive],
+	€owl[minQualifiedCardinality].'0'~E,
+	€owl[onDataRange].€xsd[boolean]
+	})
+€cmns_qtu[MeasurementScale].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cls[classifies],
+	€owl[someValuesFrom].€cmns_qtu[MeasurementUnit]
+	})
+€cmns_qtu[MeasurementScale].€rdfs[label].'measurement scale'
+-[-].€dcterms[source].{'ISO 80000-1:2009 Quantities and units - Part 1: General, clause 3.27', 'https://plato.stanford.edu/entries/measurement-science/'~V, 'https://www.omg.org/spec/SysML/'~V}
+-[-].€skos[definition].'ordered set of quantity values of quantities of a given kind of quantity used in ranking, according to magnitude, quantities of that kind'
+-[-].€skos[note].'Note that the majority of scalar quantities can be expressed by just using a MeasurementUnit directly as its measurement reference. This implies expression of a scalar quantity value on a ratio scale. However, for full coverage of all quantity value expressions, additional explicit measurement scales with additional semantics are needed, such as ordinal scale, interval scale, ratio scale with additional limit values, cyclic ratio scale and logarithmic scale.'~X
+-[-].€cmns_av[synonym].'quantity-value scale'
+€cmns_qtu[MeasurementUnit].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_qtu[MeasurementReference], €cmns_qtu[ScalarQuantity]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[specializes],
+	€owl[onClass].€cmns_qtu[MeasurementUnit],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[MeasurementUnit].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[onClass].€cmns_qtu[SystemOfUnits],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[MeasurementUnit].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasFactor],
+	€owl[onClass].€cmns_qtu[UnitPowerFactor],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[MeasurementUnit].€rdfs[label].'measurement unit'
+-[-].€dcterms[source].{'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.33', 'ISO 80000-1:2009 Quantities and units - Part 1: General, clause 3.9', 'https://www.omg.org/spec/SysML/'~V}
+-[-].€skos[definition].'real scalar quantity, defined and adopted by convention, with which any other quantity of the same kind can be compared to express the ratio of the second quantity to the first one as a number'
+-[-].€skos[example].'week, day, hour, minute, second, kilogram, joule, meter'
+-[-].€skos[note].{'A Unit is a quantity in terms of which the magnitudes of other quantities that have the same quantity kind can be stated. A unit often relies on precise and reproducible ways to measure the unit. For example, a unit of length such as meter may be specified as a multiple of a particular wavelength of light. A unit may also specify less stable or precise ways to express some value, such as a cost expressed in some currency, or a severity rating measured by a numerical scale.'~X, 'Depending on the nature of the reference scale, the unit of measurement expression may stand either for a physical unit of measurement that is related to a system of quantities (e.g. SI units) or for an arbitrarily defined unit of measurement, which may refer to a certain reference material, a standard measurement procedure, a material measure or even to a combination of those.'~X, "For a given quantity, the short term 'unit' is often combined with the quantity name, such as 'mass unit' or 'unit of mass'.", 'Measurement units are designated by conventionally assigned names and symbols.', 'Measurement units of quantities of dimension one are numbers. In some cases, these measurement units are given special names, e.g. radian, steradian, and decibel, or are expressed by quotients such as millimole per mole equal to 10 to the power minus 3 and microgram per kilogram equal to 10 to the power minus 9.'~X, "Measurement units of quantities of the same quantity dimension may be designated by the same name and symbol even when the quantities are not of the same kind. For example, joule per kelvin and J/K are respectively the name and symbol of both a measurement unit of heat capacity and a measurement unit of entropy, which are generally not considered to be quantities of the same kind. However, in some cases special measurement unit names are restricted to be used with quantities of specific kind only. For example, the measurement unit 'second to the power minus one' (1/s) is called hertz (Hz) when used for frequencies and becquerel (Bq) when used for activities of radionuclides. As another example, the joule (J) is used as a unit of energy, but never as a unit of moment of force, i.e. the newton meter (N m)."~X}
+-[-].€cmns_av[synonym].'unit of measurement'
+€cmns_qtu[NominalScale].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[MeasurementScale]
+-[-].€rdfs[label].'nominal scale'
+-[-].€dcterms[source].{'https://plato.stanford.edu/entries/measurement-science/'~V, 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4589638/'~V}
+-[-].€skos[definition].'measurement scale that represents objects as belonging to classes that have no particular order'
+-[-].€skos[example]."Many nominal scales are qualitative in nature. A common example of a nominal scale is that of gender identity, which is a way of describing one's persistent inner concept of their gender. While the terminology from a psychological and medical perspective continues to evolve, the scale covers individuals who self identify as male or female as well as those that have a less determinant perspective, such as transsexual or non-binary."~X
+€cmns_qtu[OrdinalScale].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[MeasurementScale]
+-[-].€rdfs[label].'ordinal scale'
+-[-].€dcterms[source].{'ISO 80000-1:2009 Quantities and units - Part 1: General, clause 3.28', 'https://plato.stanford.edu/entries/measurement-science/'~V, 'https://www.omg.org/spec/SysML/'~V}
+-[-].€skos[definition].'quantity-value scale for ordinal quantities, i.e., one that represents order but no further algebraic structure'
+-[-].€skos[example].'For example, the Mohs scale of mineral hardness represents minerals with numbers ranging from 1 (softest) to 10 (hardest), but there is no empirical significance to equality among intervals or ratios of those numbers.'
+-[-].€skos[note].{'An ordinal quantity-value scale may be established by measurements according to a measurement procedure.', 'Ordinal scales allow any transformation function as long as it is monotonic and increasing.'}
+-[-].€cmns_av[synonym].{'ordinal quantity-value scale', 'ordinal value scale'}
+€cmns_qtu[Percentage].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[Ratio]
+-[-].€rdfs[label].'percentage'
+-[-].€skos[definition].'ratio value expressed as a fraction of 100, i.e., in which the denominator is fixed rather than variable and equal to 100'
+-[-].€skos[note].{'The percent value is computed by multiplying the numeric value of the ratio by 100.', 'While many percentage values are between 0 and 100, there is no mathematical restriction and percentages may take on other values (positive or negative), particularly in the case of comparisons (percent change).'}
+€cmns_qtu[PhysicalUnit].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[MeasurementUnit]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[someValuesFrom].€cmns_qtu[SystemOfUnits]
+	})
+€cmns_qtu[PhysicalUnit].€rdfs[label].'physical unit'
+-[-].€dcterms[source].'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.21'
+-[-].€skos[definition].'unit of measurement that is defined using a physical quantity'
+-[-].€skos[note].{'Its definition relates measured quantities to the base quantities through a set of well-defined equations.', 'Physical units and their related scales are defined independently of the measurement procedure and the measured components. They relate to an internationally standardized system of units and equations governing the mathematical relations between those units.'~X}
+-[-].€cmns_av[synonym].'physical unit of measurement'
+€cmns_qtu[Prefix].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[Factor]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasFactorValue],
+	€owl[onDataRange].€owl[rational],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€cmns_qtu[Prefix].€rdfs[label].'prefix'
+-[-].€dcterms[source].'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.22'
+-[-].€skos[definition].'named multiple or sub-multiple multiplication factor used in the specification of a derived unit'
+-[-].€skos[note].{'A prefix is a word or symbol for attachment to the name or symbol of a unit in order to form units that are multiples or sub-multiples of that unit.', 'A system of units may specify a set of prefixes.'}
+€cmns_qtu[PrefixedUnit].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[ConversionBasedUnit]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasFactor],
+	€owl[someValuesFrom].€cmns_qtu[Prefix]
+	})
+€cmns_qtu[PrefixedUnit].€rdfs[label].'prefixed unit'
+-[-].€dcterms[source].'https://www.omg.org/spec/SysML/'~V
+-[-].€skos[definition].'conversion-based unit that is defined with respect to another measurement reference unit through a linear conversion relationship with a named prefix that represents a multiple or submultiple of a unit'
+€cmns_qtu[QuantityDimension].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasFactor],
+	€owl[onClass].€cmns_qtu[QuantityKindPowerFactor],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[QuantityDimension].€rdfs[label].'quantity dimension'
+-[-].€dcterms[source].{'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.9', 'ISO 80000-1:2009 Quantities and units - Part 1: General, clause 3.7', 'https://www.omg.org/spec/SysML/'~V}
+-[-].€skos[definition].'expression of the dependence of a quantity on the base quantities of a system of quantities as a product of powers of factors corresponding to the base quantities, omitting any numerical factor'
+-[-].€skos[note].{'A power of a factor is the factor raised to an exponent. Each factor is the dimension of a base quantity.', 'In a given system of quantities,
+- quantities of the same kind have the same quantity dimension,
+- quantities of different quantity dimensions are always of different kinds, and
+- quantities having the same quantity dimension are not necessarily of the same kind.'~X, 'In deriving the dimension of a quantity, no account is taken of its scalar, vector, or tensor character.', 'The conventional symbolic representation of the dimension of a base quantity is a single upper case letter in roman (upright) type. The conventional symbolic representation of the dimension of a derived quantity is the product of powers of the dimensions of the base quantities according to the definition of the derived quantity. The dimension of a quantity Q is denoted by dim Q.'~X}
+-[-].€cmns_av[synonym].{'dimension', 'dimension of a quantity'}
+€cmns_qtu[QuantityKind].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasMeasurementUnit],
+	€owl[onClass].€cmns_qtu[MeasurementUnit],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[QuantityKind].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[specializes],
+	€owl[onClass].€cmns_qtu[QuantityKind],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[QuantityKind].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[onClass].€cmns_qtu[SystemOfQuantities],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[QuantityKind].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasDimension],
+	€owl[onClass].€cmns_qtu[QuantityDimension],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€cmns_qtu[QuantityKind].€rdfs[label].'quantity kind'
+-[-].€dcterms[source].{'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.12', 'ISO 80000-1:2009 Quantities and units - Part 1: General, clause 3.2', 'https://www.omg.org/spec/SysML/'~V}
+-[-].€skos[definition].'aspect common to mutually comparable quantities'
+-[-].€skos[example].{'The quantities diameter, circumference, and wavelength are generally considered to be quantities of the same kind, namely, of the kind of quantity called length.', 'The quantities heat, kinetic energy, and potential energy are generally considered to be quantities of the same kind, namely, of the kind of quantity called energy.', 'The quantities moment of force and energy are, by convention, not regarded as being of the same kind, although they have the same dimension. Similarly for heat capacity and entropy, as well as for number of entities, relative permeability, and mass fraction.'~X}
+-[-].€skos[note].'Quantities of the same kind within a given system of quantities have the same quantity dimension. However, quantities of the same dimension are not necessarily of the same kind.'
+-[-].€cmns_av[synonym].'kind of quantity'
+€cmns_qtu[QuantityKindPowerFactor].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[Factor]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasExponent],
+	€owl[onDataRange].€owl[rational],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€cmns_qtu[QuantityKindPowerFactor].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasQuantityKind],
+	€owl[someValuesFrom].€cmns_qtu[QuantityKind]
+	})
+€cmns_qtu[QuantityKindPowerFactor].€rdfs[label].'quantity kind power factor'
+-[-].€dcterms[source].'https://www.omg.org/spec/SysML/'~V
+-[-].€skos[definition].'factor in a product of powers that defines a derived quantity'
+€cmns_qtu[QuantityName].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cxtdsg[ContextualName]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[onClass].€cmns_qtu[SystemOfQuantities],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[QuantityName].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[onClass].€cmns_qtu[SystemOfUnits],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[QuantityName].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isNameOf],
+	€owl[someValuesFrom].€cmns_qtu[ScalarQuantity]
+	})
+€cmns_qtu[QuantityName].€rdfs[label].'quantity name'
+-[-].€skos[definition].'human-readable textual representation of the quantity'
+-[-].€skos[note].'A number of systems of quantities and units encode a quantity, such as a unit of measure, via a generally accepted abbreviation. URIs representing such quantities are very useful in applications that require globally unique, machine readable names, but are less accessible to people. This concept is intended to provide the corresponding name for a given quantity in the context of a specific system of quantities and units for human consumption.'~X
+€cmns_qtu[Ratio].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[Expression]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasDenominator],
+	€owl[onClass].€cmns_qtu[ScalarQuantityValue],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€cmns_qtu[Ratio].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasNumerator],
+	€owl[onClass].€cmns_qtu[ScalarQuantityValue],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€cmns_qtu[Ratio].€rdfs[label].'ratio'
+-[-].€dcterms[source].{'https://stats.oecd.org/glossary/detail.asp?ID=6688'~V, 'https://www150.statcan.gc.ca/n1/edu/power-pouvoir/glossary-glossaire/5214842-eng.htm#r'~V}
+-[-].€skos[definition].'proportional relationship between two different quantity values that gives rise to a datum of a specific quantity kind'
+-[-].€skos[note].'A ratio is a quantity measured with respect to some other quantity, or in mathematics a quotient of two numbers or expressions, arrived at by dividing one by the other.'
+-[-].€cmns_av[synonym].'rate'
+€cmns_qtu[RatioScale].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[MeasurementScale]
+-[-].€rdfs[label].'ratio scale'
+-[-].€dcterms[source].{'https://plato.stanford.edu/entries/measurement-science/'~V, 'https://www.omg.org/spec/SysML/'~V}
+-[-].€skos[definition].'measurement scale that represents quantitative values, allows comparison of differences in values, has a fixed zero value and is invariant under multiplication by a positive number'
+-[-].€skos[example].'The Kelvin scale is a ratio scale, as are the familiar scales representing mass in kilograms, length in meters and duration in seconds.'
+€cmns_qtu[RatioScaleWithAdditionalLimitValues].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[RatioScale]
+-[-].€rdfs[label].'ratio scale with additional limit values'
+-[-].€dcterms[source].'https://www.omg.org/spec/SysML/'~V
+-[-].€skos[definition].'measurement scale that that represents a ratio scale that has additional limit values'
+€cmns_qtu[ReferenceMaterial].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[MeasurementReference]
+-[-].€rdfs[label].'reference material'
+-[-].€dcterms[source].'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.26'
+-[-].€skos[definition].'material, sufficiently homogeneous and stable with reference to specified properties, which has been established to be fit for its intended use in measurement or in examination of nominal properties'
+-[-].€skos[note].'Some reference materials have assigned quantity values that are metrologically traceable to a measurement unit outside a system of units. Such materials include vaccines to which International Units (IU) have been assigned by the World Health Organization (WHO).'~X
+€cmns_qtu[ScalarQuantity].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[hasName],
+	€owl[onClass].€cmns_qtu[QuantityName],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[ScalarQuantity].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasQuantityKind],
+	€owl[someValuesFrom].€cmns_qtu[QuantityKind]
+	})
+€cmns_qtu[ScalarQuantity].€rdfs[label].'scalar quantity'
+-[-].€dcterms[source].{'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.24', 'ISO 80000-1:2009 Quantities and units - Part 1: General, clause 3.1', 'https://www.omg.org/spec/SysML/'~V}
+-[-].€skos[definition].'property of a phenomenon, body, or substance, where the property has a magnitude that can be expressed by means of a number and a reference'
+-[-].€skos[example].'second, kilogram, joule, meter'
+-[-].€skos[note].{'A quantity as defined in ISO 80000 is a scalar. However, a vector or a tensor, the components of which are quantities, is also considered to be a quantity.', 'A reference can be a measurement unit, a measurement procedure, a reference material, or a combination of such.'}
+€cmns_qtu[ScalarQuantityValue].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[expressesTheMagnitudeOf],
+	€owl[onClass].€cmns_qtu[ScalarQuantity],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_qtu[ScalarQuantityValue].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasNumericValue],
+	€owl[onDataRange].€xsd[decimal],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€cmns_qtu[ScalarQuantityValue].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasMeasurementReference],
+	€owl[someValuesFrom].€cmns_qtu[MeasurementReference]
+	})
+€cmns_qtu[ScalarQuantityValue].€rdfs[label].'scalar quantity value'
+-[-].€dcterms[source].{'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clauses 3.1.19, 3.1.25', 'ISO 80000-1:2009 Quantities and units - Part 1: General, clause 3.19', 'https://www.omg.org/spec/SysML/'~V}
+-[-].€skos[definition].'number and reference together expressing the magnitude of a quantity'
+-[-].€skos[note].'According to the type of reference, a quantity value is either
+- a product of a number and a measurement unit; the measurement unit one is generally not indicated for quantities of dimension one, or
+- a number and a reference to a measurement procedure, or
+- a number and a reference material.'~X
+-[-].€cmns_av[synonym].{'measurement', 'value of a quantity'}
+€cmns_qtu[ScalarQuantityValueRange].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[Expression]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasLowerBound],
+	€owl[onClass].€cmns_qtu[ScalarQuantityValue],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€cmns_qtu[ScalarQuantityValueRange].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasUpperBound],
+	€owl[onClass].€cmns_qtu[ScalarQuantityValue],
+	€owl[maxQualifiedCardinality].'1'~E
+	})
+€cmns_qtu[ScalarQuantityValueRange].€rdfs[label].'scalar quantity value range'
+-[-].€skos[definition].'expression of the lowest possible value and/or highest possible value for some scalar quantity'
+€cmns_qtu[SystemOfQuantities].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[ClassificationScheme]
+-[-].€rdfs[label].('system of quantities'.Langue.en)
+-[-].€dcterms[source].{'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.29', 'ISO 80000-1:2009 Quantities and units - Part 1: General, clause 3.3', 'https://www.omg.org/spec/SysML/'~V}
+-[-].€skos[definition].'set of quantities together with a set of non-contradictory equations relating those quantities'
+-[-].€skos[example].'The International System of Quantities (ISQ) is an example of a SystemOfQuantities, defined in ISO 31 and ISO/IEC 80000.'
+-[-].€skos[note].'Ordinal quantities, such as Rockwell C hardness, and nominal properties, such as color of light, are usually not considered to be part of a system of quantities because they are related to other quantities through empirical relations only.'
+€cmns_qtu[SystemOfUnits].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[ClassificationScheme]
+-[-].€rdfs[label].'system of units'
+-[-].€dcterms[source].{'ISO 11240 Health informatics - Identification of medicinal products - Data elements and structures for the unique identification and exchange of units of measurement, clause 3.1.30', 'ISO 80000-1:2009 Quantities and units - Part 1: General, clause 3.13', 'https://www.omg.org/spec/SysML/'~V}
+-[-].€skos[definition].'set of base units and derived units, together with their multiples and submultiples, defined in accordance with given rules, for a given system of quantities'
+€cmns_qtu[Total].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[Expression]
+-[-].€rdfs[label].'total'
+-[-].€skos[definition].'sum of the values for some characteristic of all units'
+€cmns_qtu[UnitPowerFactor].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[Factor]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasMeasurementUnit],
+	€owl[onClass].€cmns_qtu[MeasurementUnit],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€cmns_qtu[UnitPowerFactor].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_qtu[hasExponent],
+	€owl[onDataRange].€owl[rational],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€cmns_qtu[UnitPowerFactor].€rdfs[label].'unit power factor'
+-[-].€dcterms[source].'https://www.omg.org/spec/SysML/'~V
+-[-].€skos[definition].'factor in a product of powers that defines a derived unit'
+€cmns_qtu[Variable].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_qtu[ScalarQuantityValue]
+-[-].€rdfs[label].'variable'
+-[-].€skos[definition].'symbol that represents a parameter in a formula or expression'
+€cmns_qtu[describesActualExpression].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dsg[hasDescription]
+-[-].€rdfs[label].'describes actual expression'
+-[-].€skos[definition].'specifies the calculation or expression used to determine the value of something'
+-[-].€skos[note].'In cases where some expression can only be calculated in SPARQL or via rules, this property is useful for stating what that calculation should be using the input arguments to the expression.'
+€cmns_qtu[expressesTheMagnitudeOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'expresses the magnitude of'
+-[-].€rdfs[range].€cmns_qtu[ScalarQuantity]
+-[-].€skos[definition].'specifies the quantity that some quantity value reflects'
+€cmns_qtu[hasArgument].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has argument'
+-[-].€rdfs[range].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€cmns_qtu[ScalarQuantityValue], €cmns_qtu[ScalarQuantityValueRange]}
+	})
+€cmns_qtu[hasArgument].€skos[definition].'indicates a specific input to a function, formula or expression, also known as an independent variable'
+-[-].€skos[scopeNote].'Note that this property and its subproperties apply in the context of quantities and units as well as statistical measures. They are not intended to support more general mathematics.'
+€cmns_qtu[hasDenominator].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[hasArgument]
+-[-].€rdfs[label].'has denominator'
+-[-].€rdfs[range].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€cmns_qtu[ScalarQuantityValue], €cmns_qtu[ScalarQuantityValueRange]}
+	})
+€cmns_qtu[hasDenominator].€skos[definition]."specifies the quantity value that is the part of a fraction 'below the line' and signifies the value by which the numerator should be divided"
+-[-].€skos[note].'If a fraction is considered as an ordered pair, the denominator is the second argument of the fraction.'
+€cmns_qtu[hasDimension].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cls[isClassifiedBy]
+-[-].€rdfs[label].'has dimension'
+-[-].€rdfs[domain].€cmns_qtu[QuantityKind]
+-[-].€rdfs[range].€cmns_qtu[QuantityDimension]
+-[-].€skos[definition].'indicates a measurable extent associated with a given quantity kind in some system of quantities, which may be derived, depending on the choice of base quantity'
+€cmns_qtu[hasExponent].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has exponent'
+-[-].€rdfs[range].€owl[rational]
+-[-].€skos[definition].'indicates the number of times a number should be multiplied by itself'
+€cmns_qtu[hasExpression].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has expression'
+-[-].€rdfs[range].€cmns_qtu[Expression]
+-[-].€skos[definition].'specifies a finite combination of symbols, including constants, variables that may be ordered via one or more operators, that is well-formed according to rules that depend on the language and context'
+€cmns_qtu[hasFactor].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[hasArgument]
+-[-].€rdfs[label].'has factor'
+-[-].€skos[definition].'indicates a number or quantity that when multiplied with another produces a given number or expression'
+€cmns_qtu[hasFactorValue].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has factor value'
+-[-].€rdfs[range].€owl[rational]
+-[-].€skos[definition].'indicates the numeric multiple or submultiple multiplication factor'
+€cmns_qtu[hasLowerBound].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€cmns_qtu[hasArgument], €cmns_qtu[hasQuantityValue]}
+-[-].€rdfs[label].'has lower bound'
+-[-].€rdfs[range].€cmns_qtu[ScalarQuantityValue]
+-[-].€skos[definition].'specifies the quantity value that is the lower value of a pair of values representing a range'
+€cmns_qtu[hasMaximumPermissiveValue].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[hasQuantityValue]
+-[-].€rdfs[label].'has maximum permissive value'
+-[-].€rdfs[domain].€cmns_qtu[MeasurementScale]
+-[-].€rdfs[range].€cmns_qtu[ScalarQuantityValue]
+-[-].€skos[definition].'indicates the maximum allowed value for a measurement on the given scale'
+€cmns_qtu[hasMeasurementReference].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has measurement reference'
+-[-].€rdfs[range].€cmns_qtu[MeasurementReference]
+-[-].€skos[definition].'indicates the reference against which a quantity can be expressed with respect to a number'
+€cmns_qtu[hasMeasurementUnit].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[hasMeasurementReference]
+-[-].€rdfs[label].'has measurement unit'
+-[-].€rdfs[range].€cmns_qtu[MeasurementUnit]
+-[-].€skos[definition].'indicates the unit against which a quantity can be expressed in a quantity value'
+€cmns_qtu[hasMinimumPermissiveValue].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[hasQuantityValue]
+-[-].€rdfs[label].'has minimum permissive value'
+-[-].€rdfs[domain].€cmns_qtu[MeasurementScale]
+-[-].€rdfs[range].€cmns_qtu[ScalarQuantityValue]
+-[-].€skos[definition].'indicates the minimum allowed value for a measurement on the given scale'
+€cmns_qtu[hasNumerator].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[hasArgument]
+-[-].€rdfs[label].'has numerator'
+-[-].€rdfs[range].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€cmns_qtu[ScalarQuantityValue], €cmns_qtu[ScalarQuantityValueRange]}
+	})
+€cmns_qtu[hasNumerator].€skos[definition]."specifies the quantity value that is the part of a fraction 'above the line' and signifies the value to be divided by the denominator"
+-[-].€skos[note].'If a fraction is considered as an ordered pair, the numerator is the first argument of the fraction.'
+€cmns_qtu[hasNumericValue].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'has numeric value'
+-[-].€dcterms[source].'https://www.omg.org/spec/SysML/'~V
+-[-].€rdfs[range].€xsd[decimal]
+-[-].€skos[definition].'indicates a particular magnitude or designation for a given observable characteristic that is a number'
+€cmns_qtu[hasQuantityKind].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cls[isClassifiedBy]
+-[-].€rdfs[label].'has quantity kind'
+-[-].€rdfs[range].€cmns_qtu[QuantityKind]
+-[-].€skos[definition].'indicates the class of mutually comparable quantities involved in the definition of an individual quantity or factor'
+€cmns_qtu[hasQuantityValue].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has quantity value'
+-[-].€rdfs[range].€cmns_qtu[ScalarQuantityValue]
+-[-].€skos[definition].'relates something (an expression, formula, etc.) to its magnitude expressed as a number together with its unit of measure (if applicable)'
+€cmns_qtu[hasQuantityValueRange].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_qtu[hasExpression]
+-[-].€rdfs[label].'has quantity value range'
+-[-].€rdfs[range].€cmns_qtu[ScalarQuantityValueRange]
+-[-].€skos[definition].'relates something (an expression, formula, etc.) to its magnitude expressed as range of numbers together with their unit(s) of measure (if applicable)'
+€cmns_qtu[hasUpperBound].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€cmns_qtu[hasArgument], €cmns_qtu[hasQuantityValue]}
+-[-].€rdfs[label].'has upper bound'
+-[-].€rdfs[range].€cmns_qtu[ScalarQuantityValue]
+-[-].€skos[definition].'specifies the quantity value that is the higher value of a pair of values representing a range'
+€cmns_qtu[isDerivedFrom].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is derived from'
+-[-].€skos[definition].'indicates something from which the subject is obtained or determined'
+-[-].€skos[example].'a derived quantity is derived from a base quantity; a derived unit is derived from a base unit'
+€cmns_qtu[isDimensionOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cls[classifies]
+-[-].€rdfs[label].'is dimension of'
+-[-].€rdfs[domain].€cmns_qtu[QuantityDimension]
+-[-].€rdfs[range].€cmns_qtu[QuantityKind]
+-[-].€owl[inverseOf].€cmns_qtu[hasDimension]
+-[-].€skos[definition].'indicates a measurable extent associated with a given quantity kind in some system of quantities, which may be derived, depending on the choice of base quantity'
+€cmns_qtu[isMaximumInclusive].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'is maximum inclusive'
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates whether something, such as a measurement scale, includes the absolute maximum permissive value or not'
+€cmns_qtu[isMinimumInclusive].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[label].'is minimum inclusive'
+-[-].€rdfs[range].€xsd[boolean]
+-[-].€skos[definition].'indicates whether something, such as a measurement scale, includes the absolute minimum permissive value or not'
+€cmns_qtu[isValueOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cxtdsg[appliesTo]
+-[-].€rdfs[label].'is value of'
+-[-].€rdfs[domain].€cmns_qtu[ScalarQuantityValue]
+-[-].€owl[inverseOf].€cmns_qtu[hasQuantityValue]
+-[-].€skos[definition].'is the measure that the value represents'
+€cmns_qtu[specializes].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'specializes'
+-[-].€skos[definition].'indicates something whose nature is more general (broader than) the subject'

@@ -1,0 +1,254 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/
+
+$fibo_fnd_rel_rel[€_Lie]=Site.Ontology.'fibo-fnd-rel-rel'~T
+$fibo_fnd_rel_rel[€_Lie]='fibo-fnd-rel-rel'~T.Class.{Referent}
+$fibo_fnd_rel_rel[€_Lie]='fibo-fnd-rel-rel'~T.Property.{causes, confers, controls, designates, embodies, evaluates, exchanges, exemplifies, generates, governs, hasAlias, hasCommonName, hasDesignation, hasFormalName, hasLegalName, hasTag, hasTextualName, holds, involves, isCausedBy, isConferredBy, isControlledBy, isDesignatedBy, isEvaluatedBy, isExemplifiedBy, isGeneratedBy, isGovernedBy, isHeldBy, isIssuedBy, isManagedBy, isMandatedBy, isProducedBy, isProvidedBy, issues, manages, mandates, produces, provides, wasFormerlyKnownAs}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='cmns-txt'~T.$type~T.$nom~T, $cmns_txt[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-rel-rel'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Relations Ontology'
+-.€dcterms[abstract].'This ontology defines a set of general purpose relations for use in other FIBO ontology elements. These include a number of properties required for reuse across the foundations and business entities models.'
+-.€dcterms[license]."Copyright (c) 2013-2025 EDM Council, Inc.
+Copyright (c) 2013-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/Commons/TextDatatype/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Relations/Relations/'~V
+-.€skos[changeNote].{'The http://www.omg.org/spec/EDMC-FIBO/FND/20170201/Relations/Relations.rdf version of this ontology was modified per the FIBO 2.0 RFC to include additional properties and the linkage to LCC.', 'The http://www.omg.org/spec/FIBO/Foundations/20130601/Relations/Relations.owl version of the ontology submitted with the FIBO FND RFC, was revised in advance of the September 2013 New Brunswick, NJ meeting, as follows:
+	(1) to use slash style URI/IRIss (also called 303 URIs, vs. hash style) as required to support server side processing 
+	(2) to use version-independent IRIs for all definitions internally as opposed to version-specific IRIs
+	(3) to change the file suffix from .owl to .rdf to increase usability in RDF tools
+	(4) to use 4-level abbreviations and corresponding namespace prefixes for all FIBO ontologies, reflecting a family/specification/module/ontology structure
+	(5) to incorporate changes to the specification metadata to support documentation at the family, specification, module, and ontology level, similar to the abbreviations
+	(6) to move the ontology from the Utilities module to an independent Relations module
+	(7) to revise a number of definitions, per discussion with various stakeholders.
+	(8) to augment the definitions to include entity names from Business Entities.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of the ontology was modified to eliminate deprecations that are more than 6 months old and to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of the ontology was modified to eliminate elements that have been deprecated for several quarters (FND-386).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', "The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of this ontology was modified per the issue resolutions identified in the FIBO FND 1.0 FTF report and in https://spec.edmcouncil.org/fibo/ontology/FND/1.0/AboutFND-1.0/. It was further revised in FTF 2 resulting in https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of this ontology was modified per the issue resolutions identified in the FIBO FND 1.2 RTF report.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of this ontology was modified to add Reference as a superclass of Name and use the hasTextValue property as the superproperty of certain data properties.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of this ontology was modified to address hygiene issues with respect to text formatting.', "The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of this ontology was modified to clean up references to external dictionaries that don't meet FIBO policies, eliminate ambiguity where possible, eliminate the superproperties of produces and is produced by, whose semantics are different from their parent properties, and improve ISO 704 compliance of definitions."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of this ontology was modified to eliminate deprecated elements.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of this ontology was modified to eliminate duplication with concepts in LCC and remove the unused hasDispositionDate property, whose semantics were unclear at best.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of this ontology was modified to incorporate evaluates and isEvaluatedBy, and to loosen constraints on hasName properties to allow multi-lingual names.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of this ontology was modified to loosen constraints on properties using xsd:dateTime in their range to allow for more flexible representation, and to add properties including produces, isProducedBy.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of this ontology was modified to move hasAcquisitionDate to Financial Dates to improve usability and simplify reasoning, to eliminate circular definitions, to deprecate fibo-fnd-rel-rel;hasTag in favor of the simpler LCC property of the same name, to loosen domain restrictions on some properties which were too narrowly specified, and to add two new properties, describes and isDescribedBy, which are more appropriate for certain cases where we were using characterizes and isCharacterizedBy.'~X, "The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of this ontology was modified to move the property 'exchanges' to FND given that it could be applied more generally than with respect to swaps only.", "The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of this ontology was modified to move the property, 'is conferred on' to the Legal Capacity ontology and to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of this ontology was modified to remove the deprecated hasTag property.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of this ontology was modified to rename (migrate) the hasDefinition property to isDefinedIn.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations.rdf version of this ontology was revised to add the appliesTo object property in support of the IND RFC.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2013-2025 EDM Council, Inc.', 'Copyright (c) 2013-2025 Object Management Group, Inc.'}
+€fibo_fnd_rel_rel[Referent].€rdf[type].€owl[Class]
+-[-].€rdfs[label].'referent'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'something that another concept stands for, exemplifies, symbolizes, or otherwise mentions'
+€fibo_fnd_rel_rel[causes].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'causes'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'relationship between an event or set of events or factors (the cause) and a second event, phenomenon, situation, or result (the effect), where the second event or outcome is understood as a consequence of the first'
+€fibo_fnd_rel_rel[confers].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'confers'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'grants or bestows by virtue of some authority'
+-[-].€cmns_av[explanatoryNote].'This property should be read as describing the conferral of some legal power or duty, some commitment or some social construct, and is a property of some social construct such as an agreement or some legal authority. These concepts, which would describe the kind of thing of which this is a property, and the kinds of thing in terms of which this property is framed, are outside the scope of this mode land so are not shown.'~X
+-[-].€cmns_av[synonym].'invests with'
+€fibo_fnd_rel_rel[controls].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'controls'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'exercises authority or influence over'
+€fibo_fnd_rel_rel[designates].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[deprecated].'true'~B
+-[-].€owl[equivalentProperty].€cmns_org[designates]
+€fibo_fnd_rel_rel[embodies].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'embodies'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'is an expression of, gives a tangible or visible form to (an idea, quality, or feeling), makes concrete and perceptible'
+€fibo_fnd_rel_rel[evaluates].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cxtdsg[appliesTo]
+-[-].€rdfs[label].'evaluates'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'assesses the nature, quality, or ability of someone or something'
+€fibo_fnd_rel_rel[exchanges].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'exchanges'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'gives something in return something else'
+€fibo_fnd_rel_rel[exemplifies].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'exemplifies'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'is a concrete realization or example of'
+-[-].€cmns_av[adaptedFrom].'http://www.merriam-webster.com/dictionary/exemplify'~V
+€fibo_fnd_rel_rel[generates].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'generates'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'produces through the application of one or more mathematical or logical steps or rules'
+€fibo_fnd_rel_rel[governs].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[deprecated].'true'~B
+-[-].€owl[equivalentProperty].€cmns_rga[governs]
+€fibo_fnd_rel_rel[hasAlias].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dsg[hasTextualName]
+-[-].€rdfs[label].'has alias'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'indicates an alternate name of by which something is known'
+€fibo_fnd_rel_rel[hasCommonName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dsg[hasTextualName]
+-[-].€rdfs[label].'has common name'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'indicates a name by which something is frequently referred, without reference to any formal usage or structure'
+€fibo_fnd_rel_rel[hasDesignation].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has designation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'relates an individual or organization to a position, role, or other designation'
+€fibo_fnd_rel_rel[hasFormalName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dsg[hasTextualName]
+-[-].€rdfs[label].'has formal name'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'indicates a name by which something is known for some official purpose or context, or which is structured in some way such as to always follow the same format regardless of usage'
+€fibo_fnd_rel_rel[hasLegalName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_rel_rel[hasFormalName]
+-[-].€rdfs[label].'has legal name'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'specifies the name used to refer to a party in legal communications'
+€fibo_fnd_rel_rel[hasTag].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_txt[hasTextValue]
+-[-].€rdfs[label].'has tag'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€rdfs[range].€xsd[string]
+-[-].€skos[definition].'combination of alphanumeric characters corresponding to a label for something'
+-[-].€skos[note].'Text-valued tags may be useful for automated transformation or encoding systems, such as those used to produce IETF compliant language tags in XML. Such tags are required to be string-valued in FIBO, but not language-tagged strings.'
+€fibo_fnd_rel_rel[hasTextualName].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[deprecated].'true'~B
+-[-].€owl[equivalentProperty].€cmns_dsg[hasTextualName]
+€fibo_fnd_rel_rel[holds].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'holds'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'is the relationship between a party and something it possesses, or over which it exercises some ownership or control or has at its discretion the ability to dispose of it as it sees fit'
+€fibo_fnd_rel_rel[involves].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'involves'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'(of a situation or event) includes (something) as a necessary part or result'
+€fibo_fnd_rel_rel[isCausedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is caused by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[inverseOf].€fibo_fnd_rel_rel[causes]
+-[-].€skos[definition].'is the relationship between an event (the effect) and a second event (the cause), where the first event is understood as a consequence of the second; also, the relationship between a set of factors (causes) and a phenomenon (the effect)'
+€fibo_fnd_rel_rel[isConferredBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is conferred by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[inverseOf].€fibo_fnd_rel_rel[confers]
+-[-].€skos[definition].'a relationship between a right or obligation and the vehicle, such as an agreement or contract, that vests (or confers) said right or obligation'
+-[-].€cmns_av[explanatoryNote].'This property should be read as describing some legal power or duty, some commitment or some social construct being conferred as a result of some social construct such as an agreement or some legal authority. These concepts, which would describe the kind of thing of which this is a property, and the kinds of thing in terms of which this property is framed, are outside the scope of this model and so are not shown.'~X
+€fibo_fnd_rel_rel[isControlledBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is controlled by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[inverseOf].€fibo_fnd_rel_rel[controls]
+-[-].€skos[definition].'is influenced, managed, or directed by'
+€fibo_fnd_rel_rel[isDesignatedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[deprecated].'true'~B
+-[-].€owl[equivalentProperty].€cmns_org[isDesignatedBy]
+€fibo_fnd_rel_rel[isEvaluatedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is evaluated by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[inverseOf].€fibo_fnd_rel_rel[evaluates]
+-[-].€skos[definition].'is ascertained or determined by'
+€fibo_fnd_rel_rel[isExemplifiedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is exemplified by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[inverseOf].€fibo_fnd_rel_rel[exemplifies]
+-[-].€skos[definition].'is made concrete or is realized by'
+€fibo_fnd_rel_rel[isGeneratedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is generated by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[inverseOf].€fibo_fnd_rel_rel[generates]
+-[-].€skos[definition].'identifies some party or something that produces something via some equation, logic, or rules'
+€fibo_fnd_rel_rel[isGovernedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[deprecated].'true'~B
+-[-].€owl[equivalentProperty].€cmns_rga[isGovernedBy]
+€fibo_fnd_rel_rel[isHeldBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is held by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[inverseOf].€fibo_fnd_rel_rel[holds]
+-[-].€skos[definition].'indicates the party that possesses and has at least partial control of something, regardless of ownership'
+€fibo_fnd_rel_rel[isIssuedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_org[isProvidedBy]
+-[-].€rdfs[label].'is issued by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'indicates a functional entity or party responsible for circulating, distributing, or publishing something'
+€fibo_fnd_rel_rel[isManagedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[deprecated].'true'~B
+-[-].€owl[equivalentProperty].€cmns_org[isManagedBy]
+€fibo_fnd_rel_rel[isMandatedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_rel_rel[isConferredBy]
+-[-].€rdfs[label].'is mandated by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'relates a responsibility, capacity, or action to that which requires it'
+€fibo_fnd_rel_rel[isProducedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is produced by'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[inverseOf].€fibo_fnd_rel_rel[produces]
+-[-].€skos[definition].'identifies the producer that fabricates, manufactures or otherwise creates something through some production process'
+€fibo_fnd_rel_rel[isProvidedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[deprecated].'true'~B
+-[-].€owl[equivalentProperty].€cmns_org[isProvidedBy]
+€fibo_fnd_rel_rel[issues].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_org[provides]
+-[-].€rdfs[label].'issues'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[inverseOf].€fibo_fnd_rel_rel[isIssuedBy]
+-[-].€skos[definition].'officially makes something available'
+€fibo_fnd_rel_rel[manages].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[deprecated].'true'~B
+-[-].€owl[equivalentProperty].€cmns_org[manages]
+€fibo_fnd_rel_rel[mandates].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_rel_rel[confers]
+-[-].€rdfs[label].'mandates'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[inverseOf].€fibo_fnd_rel_rel[isMandatedBy]
+-[-].€skos[definition].'relates something to a commitment, contract, law, obligation, requirement, regulation, or similar concept that requires it'
+€fibo_fnd_rel_rel[produces].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'produces'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'creates through a fabrication, manufacturing or production process'
+€fibo_fnd_rel_rel[provides].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€owl[deprecated].'true'~B
+-[-].€owl[equivalentProperty].€cmns_org[provides]
+€fibo_fnd_rel_rel[wasFormerlyKnownAs].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_txt[hasTextValue]
+-[-].€rdfs[label].'was formerly known as'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/'~V
+-[-].€skos[definition].'indicates a name by which something was known in the past'
+€cmns_cxtdsg[isApplicableIn].€rdf[type].€owl[ObjectProperty]
+-[-].€cmns_av[explanatoryNote].'The context may include the setting in which something is defined, expressed, or represented.'
+€cmns_dsg[isSignifiedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€cmns_av[explanatoryNote]."'is signified by' relates a concept to some textual or other symbol which is intended to convey the sense of that concept or to some form of words that sets out the meaning of that concept."

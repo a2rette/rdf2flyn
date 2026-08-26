@@ -1,0 +1,51 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-07-28 23:27:27
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// http://purl.org/dc/dcam/
+
+$dcam[€_Lie]=dcam.Class.{VocabularyEncodingScheme}
+$dcam[€_Lie]=dcam.Property.{domainIncludes, memberOf, rangeIncludes}
+
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+dcam.€dcterms[title].('Metadata terms for vocabulary description'.Langue.en)
+-.€dcterms[publisher].'http://purl.org/dc/aboutdcmi#DCMI'~V
+-.€dcterms[modified].'2012-06-14'~D
+€dcam[VocabularyEncodingScheme].€rdfs[label].('Vocabulary Encoding Scheme'.Langue.en)
+-[-].€rdfs[comment].('An enumerated set of resources.'.Langue.en)
+-[-].€rdf[type].€rdfs[Class]
+-[-].€rdfs[seeAlso].'https://www.dublincore.org/specifications/dublin-core/2007/06/04/abstract-model/'~V
+-[-].€dcterms[issued].'2008-01-14'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/dcam/'~V
+€dcam[domainIncludes].€rdfs[label].('Domain Includes'.Langue.en)
+-[-].€rdfs[comment].('A suggested class for subjects of this property.'.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+-[-].€dcterms[issued].'2020-01-20'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/dcam/'~V
+€dcam[memberOf].€rdfs[label].('Member Of'.Langue.en)
+-[-].€rdfs[comment].('A relationship between a resource and a vocabulary encoding scheme which indicates that the resource is a member of a set.'.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+-[-].€rdfs[range].€dcam[VocabularyEncodingScheme]
+-[-].€rdfs[seeAlso].'https://www.dublincore.org/specifications/dublin-core/2007/06/04/abstract-model/'~V
+-[-].€dcterms[issued].'2008-01-14'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/dcam/'~V
+€dcam[rangeIncludes].€rdfs[label].('Range Includes'.Langue.en)
+-[-].€rdfs[comment].('A suggested class for values of this property.'.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+-[-].€dcterms[issued].'2020-01-20'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/dcam/'~V

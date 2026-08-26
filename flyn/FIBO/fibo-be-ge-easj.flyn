@@ -1,0 +1,197 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/
+
+$fibo_be_ge_easj[€_Lie]=Site.Ontology.'fibo-be-ge-easj'~T
+$fibo_be_ge_easj[€_Lie]='fibo-be-ge-easj'~T.Individual.{GovernmentOfJapan, GovernmentOfMongolia, GovernmentOfTheDemocraticPeoplesRepublicOfKorea, GovernmentOfTheHongKongSpecialAdministrativeRegionOfThePeoplesRepublicOfChina, GovernmentOfTheMacaoSpecialAdministrativeRegionOfThePeoplesRepublicOfChina, GovernmentOfThePeoplesRepublicOfChina, GovernmentOfTheRepublicOfChina, GovernmentOfTheRepublicOfKorea, JurisdictionOfChina, JurisdictionOfHongKong, JurisdictionOfJapan, JurisdictionOfMacao, JurisdictionOfMongolia, JurisdictionOfTheDemocraticPeoplesRepublicOfKorea, JurisdictionOfTheRepublicOfChina, JurisdictionOfTheRepublicOfKorea, RegionalStateOfHongKong, RegionalStateOfMacao, StateOfChina, StateOfJapan, StateOfMongolia, StateOfNorthKorea, StateOfSouthKorea, StateOfTaiwan}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-ge-easj'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Eastern Asia Government Entities and Jurisdictions Ontology'
+-.€dcterms[abstract].'This ontology provides government entities and jurisdictions for countries that are defined as being part of Eastern Asia in the U.N. M49 codes, primarily those that are considered independent countries in ISO 3166, or are important from a banking perspective.'~X
+-.€dcterms[license]."Copyright (c) 2020-2025 EDM Council, Inc.
+Copyright (c) 2020-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions.rdf version of this ontology was modified to address text formatting hygiene issues.'}
+-.€skos[scopeNote].'The initial version of this ontology reflects the national level only.'
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 EDM Council, Inc.', 'Copyright (c) 2020-2025 Object Management Group, Inc.'}
+€fibo_be_ge_easj[GovernmentOfJapan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of Japan'.Langue.en), ('日本国'.Langue.ja)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary parliamentary constitutional monarchy with a bicameral legislature in Eastern Asia, bordered on the west by the Sea of Japan, and extending from the Sea of Okhotsk in the north toward the East China Sea and Taiwan in the south'
+-[-].€cmns_rga[governs].€lcc_3166_1[Japan]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_easj[JurisdictionOfJapan]
+€fibo_be_ge_easj[GovernmentOfMongolia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of Mongolia'.Langue.en), ('Монгол Улс'.Langue.mn)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary semi-presidential representative democratic republic and landlocked country in Eastern Asia, situated between Russia to the north and China to the south, where it neighbours the Inner Mongolia Autonomous Region'
+-[-].€cmns_rga[governs].€lcc_3166_1[Mongolia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_easj[JurisdictionOfMongolia]
+€fibo_be_ge_easj[GovernmentOfTheDemocraticPeoplesRepublicOfKorea].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{("Government of the Democratic People's Republic of Korea".Langue.en), ('조선민주주의인민공화국'.Langue.ko)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary one-party republic under a totalitarian dictatorship in Eastern Asia, constituting the northern part of the Korean Peninsula, bordered to the north by China and by Russia along the Amnok (known as the Yalu in Chinese) and Tumen rivers, and to the south by South Korea, with the heavily fortified Korean Demilitarized Zone (DMZ) separating the two'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[KoreaDemocraticPeoplesRepublicOf]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_easj[JurisdictionOfTheDemocraticPeoplesRepublicOfKorea]
+€fibo_be_ge_easj[GovernmentOfTheHongKongSpecialAdministrativeRegionOfThePeoplesRepublicOfChina].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].{("Government of the Hong Kong Special Administrative Region of the People's Republic of China".Langue.en), ('中華人民共和國香港特別行政區'.Langue.zh)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition]."devolved executive-led system within a socialist republic that is a metropolitan area and special administrative region of the People's Republic of China on the eastern Pearl River Delta of the South China Sea"
+-[-].€cmns_rga[governs].€lcc_3166_1[HongKong]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_easj[JurisdictionOfHongKong]
+€fibo_be_ge_easj[GovernmentOfTheMacaoSpecialAdministrativeRegionOfThePeoplesRepublicOfChina].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalGovernment]}
+-[-].€rdfs[label].{("Government of the Macao Special Administrative Region of the People's Republic of China".Langue.en), ('中華人民共和國澳門特別行政區'.Langue.zh)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition]."devolved executive-led system within a socialist republic that is a metropolitan area and special administrative region of the People's Republic of China in the western Pearl River Delta by the South China Sea"
+-[-].€cmns_rga[governs].€lcc_3166_1[Macao]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_easj[JurisdictionOfMacao]
+€fibo_be_ge_easj[GovernmentOfThePeoplesRepublicOfChina].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{("Government of the People's Republic of China".Langue.en), ('中华人民共和国'.Langue.zh)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition]."unitary Marxist-Leninist single-party socialist republic in Eastern Asia, covering approximately 9.6 million square kilometers (3.7 million square miles), that is the world's third or fourth-largest country by area"
+-[-].€cmns_rga[governs].€lcc_3166_1[China]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_easj[JurisdictionOfChina]
+€fibo_be_ge_easj[GovernmentOfTheRepublicOfChina].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of China'.Langue.en), ('中華民國'.Langue.zh)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition]."unitary semi-presidential constitutional republic whose neighbors include the People's Republic of China (PRC) to the northwest, Japan to the northeast, and the Philippines to the south"
+-[-].€cmns_rga[governs].€lcc_3166_1[Taiwan]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_easj[JurisdictionOfTheRepublicOfChina]
+€fibo_be_ge_easj[GovernmentOfTheRepublicOfKorea].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Korea'.Langue.en), ('대한민국'.Langue.ko)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary presidential constitutional republic in Eastern Asia, constituting the southern part of the Korean Peninsula, and sharing a land border with North Korea'
+-[-].€cmns_rga[governs].€lcc_3166_1[KoreaRepublicOf]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_easj[JurisdictionOfTheRepublicOfKorea]
+€fibo_be_ge_easj[JurisdictionOfChina].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of China'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of China, which is the system of courts that interprets and applies the law in China'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[China]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_easj[GovernmentOfThePeoplesRepublicOfChina]
+€fibo_be_ge_easj[JurisdictionOfHongKong].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Hong Kong'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Hong Kong, which is the system of courts that interprets and applies the law in Hong Kong'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[HongKong]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_easj[GovernmentOfTheHongKongSpecialAdministrativeRegionOfThePeoplesRepublicOfChina]
+€fibo_be_ge_easj[JurisdictionOfJapan].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Japan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Japan, which is the system of courts, divided into four basic tiers including the Supreme Court and three levels of lower courts, that interprets and applies the law in Japan'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Japan]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_easj[GovernmentOfJapan]
+€fibo_be_ge_easj[JurisdictionOfMacao].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Macao'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Macao, which is the system of courts that interprets and applies the law in Macao'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Macao]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_easj[GovernmentOfTheMacaoSpecialAdministrativeRegionOfThePeoplesRepublicOfChina]
+€fibo_be_ge_easj[JurisdictionOfMongolia].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Mongolia'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Mongolia, which is the system of courts that interpret and apply the law in Mongolia'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Mongolia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_easj[GovernmentOfMongolia]
+€fibo_be_ge_easj[JurisdictionOfTheDemocraticPeoplesRepublicOfKorea].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label]."jurisdiction of the Democratic People's Republic of Korea"
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition]."jurisdiction of the judiciary of the Democratic People's Republic of Korea, which is the system of courts that interpret and apply the law in North Korea"
+-[-].€cmns_rga[hasReach].€lcc_3166_1[KoreaDemocraticPeoplesRepublicOf]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_easj[GovernmentOfTheDemocraticPeoplesRepublicOfKorea]
+€fibo_be_ge_easj[JurisdictionOfTheRepublicOfChina].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Republic of China'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of the Republic of China, which is the system of courts, including the Judicial Yuan, Supreme Court, Council of Grand Justices, and lower courts, that interpret and apply the law in Taiwan'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Taiwan]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_easj[GovernmentOfTheRepublicOfChina]
+€fibo_be_ge_easj[JurisdictionOfTheRepublicOfKorea].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Republic of Korea'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of the Republic of Korea, which is the system of courts, including the Supreme Court, Constitutional Court, and lower courts, that interpret and apply the law in South Korea'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[KoreaRepublicOf]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_easj[GovernmentOfTheRepublicOfKorea]
+€fibo_be_ge_easj[RegionalStateOfHongKong].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'regional state of Hong Kong'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'regional sovereignty and polity that is Hong Kong'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[HongKong]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_easj[GovernmentOfTheHongKongSpecialAdministrativeRegionOfThePeoplesRepublicOfChina]
+€fibo_be_ge_easj[RegionalStateOfMacao].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[RegionalSovereignty]}
+-[-].€rdfs[label].'regional state of Macao'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'regional sovereignty and polity that is Macao'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[Macao]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_easj[GovernmentOfTheMacaoSpecialAdministrativeRegionOfThePeoplesRepublicOfChina]
+€fibo_be_ge_easj[StateOfChina].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of China'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is China'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[China]
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].{€lcc_3166_1[HongKong], €lcc_3166_1[Macao]}
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_easj[GovernmentOfThePeoplesRepublicOfChina]
+€fibo_be_ge_easj[StateOfJapan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Japan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Japan'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Japan]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_easj[GovernmentOfJapan]
+€fibo_be_ge_easj[StateOfMongolia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Mongolia'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Mongolia'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Mongolia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_easj[GovernmentOfMongolia]
+€fibo_be_ge_easj[StateOfNorthKorea].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of North Korea'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is North Korea'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[KoreaDemocraticPeoplesRepublicOf]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_easj[GovernmentOfTheDemocraticPeoplesRepublicOfKorea]
+€fibo_be_ge_easj[StateOfSouthKorea].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of South Korea'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is South Korea'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[KoreaRepublicOf]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_easj[GovernmentOfTheRepublicOfKorea]
+€fibo_be_ge_easj[StateOfTaiwan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'regional state of Taiwan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'regional sovereignty and polity that is Taiwan'
+-[-].€fibo_be_ge_ge[hasSharedSovereigntyOver].€lcc_3166_1[Taiwan]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_easj[GovernmentOfTheRepublicOfChina]

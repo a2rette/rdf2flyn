@@ -1,0 +1,196 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles/
+
+$fibo_fnd_arr_lif[€_Lie]=Site.Ontology.'fibo-fnd-arr-lif'~T
+$fibo_fnd_arr_lif[€_Lie]='fibo-fnd-arr-lif'~T.Class.{Lifecycle, LifecycleEvent, LifecycleEventOccurrence, LifecycleOccurrence, LifecycleStage, LifecycleStageOccurrence, LifecycleStatus}
+$fibo_fnd_arr_lif[€_Lie]='fibo-fnd-arr-lif'~T.Property.{hasLifecycle, hasStage, isLifecycleOf, isStageOf}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='fibo-fnd-dt-oc'~T.$type~T.$nom~T, $fibo_fnd_dt_oc[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-arr-lif'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Lifecycles Ontology'
+-.€dcterms[abstract].'This ontology defines a set of basic concepts for lifecycles, including the various stages and events that make up a given lifecycle, for use in describing product, trade, instrument, production, and other lifecycles in FIBO.'
+-.€dcterms[license].'https://opensource.org/licenses/MIT'~V
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/DatesAndTimes/Occurrences/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Arrangements/Lifecycles/'~V
+-.€skos[changeNote].{"The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', "The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles.rdf version of this ontology was revised to add lifecycle stage as the superclass of maturity level.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles.rdf version of this ontology was revised to define lifecycle status, normalize definitions per ISO 704 and eliminate duplication with concepts in LCC.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles.rdf version of this ontology was revised to eliminate references to external dictionary sites that no longer resolve.', 'The https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles.rdf version of this ontology was revised to replace hasDefinition with isDefinedIn to clarify intent.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2017-2024 EDM Council, Inc.', 'Copyright (c) 2017-2024 Object Management Group, Inc.'}
+€fibo_fnd_arr_lif[Lifecycle].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[Arrangement]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[hasStage],
+	€owl[someValuesFrom].€fibo_fnd_arr_lif[LifecycleStage]
+	})
+€fibo_fnd_arr_lif[Lifecycle].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[isLifecycleOf],
+	€owl[someValuesFrom].€owl[Thing]
+	})
+€fibo_fnd_arr_lif[Lifecycle].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[someValuesFrom].€fibo_fnd_arr_lif[LifecycleStage]
+	})
+€fibo_fnd_arr_lif[Lifecycle].€rdfs[label].'lifecycle'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles/'~V
+-[-].€skos[definition].'arrangement that compares the cyclical nature of families, organizations, processes, products, marketing, and order management, portfolio management or other systems with the cradle to grave life stages (birth, growth, maturity, decay, and death) of living organisms'~X
+-[-].€skos[example].'The product life cycle describes the period of time over which an item is developed, brought to market and eventually removed from the market. The cycle is broken into four stages: introduction, growth, maturity and decline. The idea of the product life cycle is used in marketing to decide when it is appropriate to advertise, reduce prices, explore new markets or create new packaging.'~X
+€fibo_fnd_arr_lif[LifecycleEvent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[OccurrenceKind]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fnd_arr_lif[LifecycleStage]
+	})
+€fibo_fnd_arr_lif[LifecycleEvent].€rdfs[label].'lifecycle event'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles/'~V
+-[-].€skos[definition].'kind of event that occurs during one or more stages of a lifecycle'
+-[-].€skos[example].'a call notification or coupon payment as a part of a bond lifecycle'
+€fibo_fnd_arr_lif[LifecycleEventOccurrence].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[Occurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[onClass].€fibo_fnd_arr_lif[LifecycleEvent],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_arr_lif[LifecycleEventOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[appliesTo],
+	€owl[someValuesFrom].€fibo_fnd_arr_lif[LifecycleStageOccurrence]
+	})
+€fibo_fnd_arr_lif[LifecycleEventOccurrence].€rdfs[label].'lifecycle event occurrence'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles/'~V
+-[-].€skos[definition].'realization of an event in a stage of a lifecycle'
+€fibo_fnd_arr_lif[LifecycleOccurrence].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[Occurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[onClass].€fibo_fnd_arr_lif[Lifecycle],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_arr_lif[LifecycleOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[hasStage],
+	€owl[someValuesFrom].€fibo_fnd_arr_lif[LifecycleStageOccurrence]
+	})
+€fibo_fnd_arr_lif[LifecycleOccurrence].€rdfs[label].'lifecycle occurrence'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles/'~V
+-[-].€skos[definition].'realization of a lifecycle'
+€fibo_fnd_arr_lif[LifecycleStage].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[isStageOf],
+	€owl[someValuesFrom].€fibo_fnd_arr_lif[Lifecycle]
+	})
+€fibo_fnd_arr_lif[LifecycleStage].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_fnd_arr_lif[LifecycleEvent]
+	})
+€fibo_fnd_arr_lif[LifecycleStage].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[someValuesFrom].€fibo_fnd_arr_lif[Lifecycle]
+	})
+€fibo_fnd_arr_lif[LifecycleStage].€rdfs[label].'lifecycle stage'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles/'~V
+-[-].€skos[definition].'phase in a lifecycle'
+-[-].€skos[example].'a research and development phase of a product lifecycle, the introduction phase in a marketing lifecycle, a growth stage in an economic lifecycle, or the origination phase in the lifecycle of a loan'
+€fibo_fnd_arr_lif[LifecycleStageOccurrence].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_dt_oc[Occurrence]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_rel_rel[exemplifies],
+	€owl[onClass].€fibo_fnd_arr_lif[LifecycleStage],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_fnd_arr_lif[LifecycleStageOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[isStageOf],
+	€owl[someValuesFrom].€fibo_fnd_arr_lif[LifecycleOccurrence]
+	})
+€fibo_fnd_arr_lif[LifecycleStageOccurrence].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[someValuesFrom].€fibo_fnd_arr_lif[LifecycleEventOccurrence]
+	})
+€fibo_fnd_arr_lif[LifecycleStageOccurrence].€rdfs[label].'lifecycle stage occurrence'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles/'~V
+-[-].€skos[definition].'realization of a phase in a given lifecycle'
+€fibo_fnd_arr_lif[LifecycleStatus].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_arr_lif[hasStage],
+	€owl[someValuesFrom].€fibo_fnd_arr_lif[LifecycleStageOccurrence]
+	})
+€fibo_fnd_arr_lif[LifecycleStatus].€rdfs[label].'lifecycle status'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles/'~V
+-[-].€skos[definition].'classifier indicating the position or state of something at a particular point in its life-cycle'
+€fibo_fnd_arr_lif[hasLifecycle].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cls[isCharacterizedBy]
+-[-].€rdfs[label].'has lifecycle'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles/'~V
+-[-].€rdfs[range].€fibo_fnd_arr_lif[Lifecycle]
+-[-].€skos[definition].'relates something, such as a product, trade, or related process, to a lifecycle that characterizes it'
+€fibo_fnd_arr_lif[hasStage].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[hasPart]
+-[-].€rdfs[label].'has stage'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles/'~V
+-[-].€rdfs[range].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_fnd_arr_lif[LifecycleStage], €fibo_fnd_arr_lif[LifecycleStageOccurrence]}
+	})
+€fibo_fnd_arr_lif[hasStage].€skos[definition].'relates something, such as a product or trade lifecycle or related process, to a phase or stage in that lifecycle'
+€fibo_fnd_arr_lif[isLifecycleOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_cls[characterizes]
+-[-].€rdfs[label].'is lifecycle of'
+-[-].€rdfs[domain].€fibo_fnd_arr_lif[Lifecycle]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles/'~V
+-[-].€owl[inverseOf].€fibo_fnd_arr_lif[hasLifecycle]
+-[-].€skos[definition].'relates a lifecycle to something it characterizes'
+€fibo_fnd_arr_lif[isStageOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_col[isPartOf]
+-[-].€rdfs[label].'is stage of'
+-[-].€rdfs[domain].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_fnd_arr_lif[LifecycleStage], €fibo_fnd_arr_lif[LifecycleStageOccurrence]}
+	})
+€fibo_fnd_arr_lif[isStageOf].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles/'~V
+-[-].€owl[inverseOf].€fibo_fnd_arr_lif[hasStage]
+-[-].€skos[definition].'relates a stage in a product or trade lifecycle or process to the lifecycle or process that it is a stage of'
+€fibo_fnd_utl_av[MaturityLevel].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_arr_lif[LifecycleStage]

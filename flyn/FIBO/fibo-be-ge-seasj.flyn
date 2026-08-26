@@ -1,0 +1,255 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/
+
+$fibo_be_ge_seasj[€_Lie]=Site.Ontology.'fibo-be-ge-seasj'~T
+$fibo_be_ge_seasj[€_Lie]='fibo-be-ge-seasj'~T.Individual.{GovernmentOfMalaysia, 'GovernmentOfTheDemocraticRepublicOfTimor-Leste'~T, GovernmentOfTheKingdomOfCambodia, GovernmentOfTheLaoPeoplesDemocraticRepublic, GovernmentOfTheNationOfBruneiTheAbodeOfPeace, GovernmentOfTheRepublicOfIndonesia, GovernmentOfTheRepublicOfSingapore, GovernmentOfTheRepublicOfThePhilippines, GovernmentOfTheRepublicOfTheUnionOfMyanmar, GovernmentOfTheSocialistRepublicOfVietNam, JurisdictionOfBrunei, JurisdictionOfCambodia, JurisdictionOfIndonesia, JurisdictionOfMalaysia, 'JurisdictionOfTheDemocraticRepublicOfTimor-Leste'~T, JurisdictionOfTheLaoPeoplesDemocraticRepublic, JurisdictionOfTheRepublicOfSingapore, JurisdictionOfTheRepublicOfThePhilippines, JurisdictionOfTheRepublicOfTheUnionOfMyanmar, JurisdictionOfTheRoyalThaiGovernment, JurisdictionOfTheSocialistRepublicOfVietNam, RoyalThaiGovernment, StateOfBrunei, StateOfCambodia, StateOfIndonesia, StateOfLaos, StateOfMalaysia, StateOfMyanmar, StateOfSingapore, StateOfThailand, StateOfThePhilippines, 'StateOfTimor-Leste'~T, StateOfVietNam}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-ge-seasj'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Southeastern Asia Government Entities and Jurisdictions Ontology'
+-.€dcterms[abstract].'This ontology provides government entities and jurisdictions for countries that are defined as being part of Southeastern Asia in the U.N. M49 codes, primarily those that are considered independent countries in ISO 3166, or are important from a banking perspective.'~X
+-.€dcterms[license]."Copyright (c) 2020-2025 EDM Council, Inc.
+Copyright (c) 2020-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/RegulatoryAgencies/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X}
+-.€skos[scopeNote].'The initial version of this ontology reflects the national level only.'
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 EDM Council, Inc.', 'Copyright (c) 2020-2025 Object Management Group, Inc.'}
+€fibo_be_ge_seasj[GovernmentOfMalaysia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederalGovernment]}
+-[-].€rdfs[label].('Government of Malaysia'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition]."federal parliamentary constitutional elective monarchy in Southeastern Asia, separated by the South China Sea into two regions, Peninsular Malaysia and Borneo's East Malaysia, that shares land and maritime borders with Thailand, Brunei, and Indonesia, and maritime borders with Singapore, Vietnam, and the Philippines"~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Malaysia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seasj[JurisdictionOfMalaysia]
+€fibo_be_ge_seasj['GovernmentOfTheDemocraticRepublicOfTimor-Leste'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Democratic Republic of Timor-Leste'.Langue.en), ('República Democrática de Timor-Leste'.Langue.pt), ('Repúblika Demokrátika Timór-Leste'.Langue.tet)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary semi-presidential constitutional republic in Southeastern Asia, an island country that comprises the eastern half of the island of Timor, the nearby islands of Atauro and Jaco, and Oecusse, an exclave on the northwestern side of the island surrounded by Indonesian West Timor'~X
+-[-].€cmns_rga[governs].€lcc_3166_1['Timor-Leste'~T]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seasj['JurisdictionOfTheDemocraticRepublicOfTimor-Leste'~T]
+€fibo_be_ge_seasj[GovernmentOfTheKingdomOfCambodia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].('Government of the Kingdom of Cambodia'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary dominant-party parliamentary elective constitutional monarchy in Southeastern Asia, located in the southern portion of the Indochinese peninsula, bordered by Thailand to the northwest, Laos to the northeast, Vietnam to the east and the Gulf of Thailand to the southwest'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Cambodia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seasj[JurisdictionOfCambodia]
+€fibo_be_ge_seasj[GovernmentOfTheLaoPeoplesDemocraticRepublic].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{("Government of the Lao People's Democratic Republic".Langue.en), ('ສາທາລະນະລັດ ປະຊາທິປະໄຕ ປະຊາຊົນລາວ'.Langue.lo)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary Marxist-Leninist one-party socialist republic in Southeastern Asia, located on the Indochinese Peninsula, bordered by Myanmar and China to the northwest, Vietnam to the east, Cambodia to the southeast and Thailand to the west and southwest'
+-[-].€cmns_rga[governs].€lcc_3166_1[LaoPeoplesDemocraticRepublic]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seasj[JurisdictionOfTheLaoPeoplesDemocraticRepublic]
+€fibo_be_ge_seasj[GovernmentOfTheNationOfBruneiTheAbodeOfPeace].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Nation of Brunei, the Abode of Peace'.Langue.en), ('Negara Brunei Darussalam'.Langue.ms)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary Islamic absolute monarchy in Southeastern Asia, located on the north coast of the island of Borneo'
+-[-].€cmns_rga[governs].€lcc_3166_1[BruneiDarussalam]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seasj[JurisdictionOfBrunei]
+€fibo_be_ge_seasj[GovernmentOfTheRepublicOfIndonesia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Indonesia'.Langue.en), ('Republik Indonesia'.Langue.id)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary presidential constitutional republic in Southeastern Asia, consisting of more than seventeen thousand islands, including Sumatra, Java, Sulawesi, and parts of Borneo and New Guinea, located between the Indian and Pacific oceans'
+-[-].€cmns_rga[governs].€lcc_3166_1[Indonesia]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seasj[JurisdictionOfIndonesia]
+€fibo_be_ge_seasj[GovernmentOfTheRepublicOfSingapore].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Singapore'.Langue.en), ('Republik Singapura'.Langue.ms), ('சிங்கப்பூர் குடியரசு'.Langue.ta), ('新加坡共和国'.Langue.zh)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary dominant-party parliamentary constitutional republic in Southeastern Asia, located off the southern tip of the Malay Peninsula, bordering the Straits of Malacca to the west, the Riau Islands (Indonesia) to the south, and the South China Sea to the east'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Singapore]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seasj[JurisdictionOfTheRepublicOfSingapore]
+€fibo_be_ge_seasj[GovernmentOfTheRepublicOfThePhilippines].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of the Philippines'.Langue.en), ('Republika ng Pilipinas'.Langue.tl)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'https://www.gov.ph/'~V
+-[-].€skos[definition].'unitary presidential constitutional republic in Southeastern Asia, an archipelagic country bordered by the South China Sea to the west, the Philippine Sea to the east, and the Celebes Sea to the southwest, and shares maritime borders with Taiwan to the north, Japan to the northeast, Palau to the east and southeast, Indonesia to the south, Malaysia and Brunei to the southwest, Vietnam to the west, and China to the northwest'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Philippines]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seasj[JurisdictionOfTheRepublicOfThePhilippines]
+€fibo_be_ge_seasj[GovernmentOfTheRepublicOfTheUnionOfMyanmar].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of the Union of Myanmar'.Langue.en), ('ပြည်ထောင်စု သမ္မတ မြန်မာနိုင်ငံတော်'.Langue.my)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary parliamentary assembly-independent republic under a military junta in Southeastern Asia, bordered by Bangladesh and India to its northwest, China to its northeast, Laos and Thailand to its east and southeast, and the Andaman Sea and the Bay of Bengal to its south and southwest'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Myanmar]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seasj[JurisdictionOfTheRepublicOfTheUnionOfMyanmar]
+€fibo_be_ge_seasj[GovernmentOfTheSocialistRepublicOfVietNam].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Cộng hòa Xã hội chủ nghĩa Việt Nam'.Langue.vi), ('Government of the Socialist Republic of Viet Nam'.Langue.en)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary Marxist-Leninist one-party socialist republic in Southeastern Asia, located at the eastern edge of the Indochinese Peninsula, bordering China to the north, and Laos and Cambodia to the west; while maintaining maritime borders with Thailand through the Gulf of Thailand, and the Philippines, Indonesia and Malaysia through the South China Sea'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[VietNam]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seasj[JurisdictionOfTheSocialistRepublicOfVietNam]
+€fibo_be_ge_seasj[JurisdictionOfBrunei].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Brunei'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Brunei, which is the system of courts that interprets and applies the law in Brunei'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[BruneiDarussalam]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seasj[GovernmentOfTheNationOfBruneiTheAbodeOfPeace]
+€fibo_be_ge_seasj[JurisdictionOfCambodia].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Cambodia'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Cambodia, which is the system of courts that interprets and applies the law in Cambodia'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Cambodia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seasj[GovernmentOfTheKingdomOfCambodia]
+€fibo_be_ge_seasj[JurisdictionOfIndonesia].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Indonesia'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Indonesia, which is the system of courts, including the Supreme Court of Indonesia, that interprets and applies the law in Indonesia'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Indonesia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seasj[GovernmentOfTheRepublicOfIndonesia]
+€fibo_be_ge_seasj[JurisdictionOfMalaysia].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Malaysia'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.kehakiman.gov.my/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Malaysia, which is the system of courts, including the Federal Court of Malaysia, that interprets and applies the law in Malaysia'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Malaysia]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seasj[GovernmentOfMalaysia]
+€fibo_be_ge_seasj['JurisdictionOfTheDemocraticRepublicOfTimor-Leste'~T].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Democratic Republic of Timor-Leste'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Timor-Leste, which is the system of courts that interprets and applies the law in Timor-Leste'
+-[-].€cmns_rga[hasReach].€lcc_3166_1['Timor-Leste'~T]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seasj['GovernmentOfTheDemocraticRepublicOfTimor-Leste'~T]
+€fibo_be_ge_seasj[JurisdictionOfTheLaoPeoplesDemocraticRepublic].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label]."jurisdiction of the Lao People's Democratic Republic"
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition]."jurisdiction of the judiciary of the Lao People's Democratic Republic, which is the system of courts that interprets and applies the law in Laos"
+-[-].€cmns_rga[hasReach].€lcc_3166_1[LaoPeoplesDemocraticRepublic]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seasj[GovernmentOfTheLaoPeoplesDemocraticRepublic]
+€fibo_be_ge_seasj[JurisdictionOfTheRepublicOfSingapore].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Republic of Singapore'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.supremecourt.gov.sg/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Singapore, which is the system of courts, including the Supreme Court and State Courts, that interprets and applies the law in Singapore'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Singapore]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seasj[GovernmentOfTheRepublicOfSingapore]
+€fibo_be_ge_seasj[JurisdictionOfTheRepublicOfThePhilippines].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Republic of the Philippines'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://sc.judiciary.gov.ph/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of the Philippines, which is the system of courts, including the Supreme Court of the Philippines, that interprets and applies the law in the Philippines'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Philippines]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seasj[GovernmentOfTheRepublicOfThePhilippines]
+€fibo_be_ge_seasj[JurisdictionOfTheRepublicOfTheUnionOfMyanmar].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Republic of the Union of Myanmar'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Myanmar, which is the system of courts that interprets and applies the law in Myanmar'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Myanmar]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seasj[GovernmentOfTheRepublicOfTheUnionOfMyanmar]
+€fibo_be_ge_seasj[JurisdictionOfTheRoyalThaiGovernment].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Royal Thai Government'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Thailand, which is the system of courts that interprets and applies the law in Thailand'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Thailand]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seasj[RoyalThaiGovernment]
+€fibo_be_ge_seasj[JurisdictionOfTheSocialistRepublicOfVietNam].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Socialist Republic of Viet Nam'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€rdfs[seeAlso].'http://www.toaan.gov.vn/'~V
+-[-].€skos[definition]."jurisdiction of the judiciary of Viet Nam, which is the system of courts, including the Supreme People's Court of Viet Nam, that interprets and applies the law in the Viet Nam"
+-[-].€cmns_rga[hasReach].€lcc_3166_1[VietNam]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_seasj[GovernmentOfTheSocialistRepublicOfVietNam]
+€fibo_be_ge_seasj[RoyalThaiGovernment].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Royal Thai Government'.Langue.en), ('รัฐบาลไทย'.Langue.th)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary military-junta constitutional monarchy in Southeastern Asia, bordered to the north by Myanmar and Laos, to the east by Laos and Cambodia, to the south by the Gulf of Thailand and Malaysia, and to the west by the Andaman Sea and the southern extremity of Myanmar, and sharing maritime borders with Vietnam in the Gulf of Thailand to the southeast, and Indonesia and India on the Andaman Sea to the southwest'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Thailand]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_seasj[JurisdictionOfTheRoyalThaiGovernment]
+€fibo_be_ge_seasj[StateOfBrunei].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Brunei'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Brunei'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[BruneiDarussalam]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seasj[GovernmentOfTheNationOfBruneiTheAbodeOfPeace]
+€fibo_be_ge_seasj[StateOfCambodia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Cambodia'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Cambodia'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Cambodia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seasj[GovernmentOfTheKingdomOfCambodia]
+€fibo_be_ge_seasj[StateOfIndonesia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Indonesia'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Indonesia'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Indonesia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seasj[GovernmentOfTheRepublicOfIndonesia]
+€fibo_be_ge_seasj[StateOfLaos].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Laos'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition]."sovereign state and polity that is the Lao People's Democratic Republic"
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[LaoPeoplesDemocraticRepublic]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seasj[GovernmentOfTheLaoPeoplesDemocraticRepublic]
+€fibo_be_ge_seasj[StateOfMalaysia].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[FederatedSovereignty]}
+-[-].€rdfs[label].'state of Malaysia'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'federated sovereignty and polity that is Malaysia'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Malaysia]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seasj[GovernmentOfMalaysia]
+€fibo_be_ge_seasj[StateOfMyanmar].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Myanmar'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Myanmar'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Myanmar]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seasj[GovernmentOfTheRepublicOfTheUnionOfMyanmar]
+€fibo_be_ge_seasj[StateOfSingapore].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Singapore'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Singapore'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Singapore]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seasj[GovernmentOfTheRepublicOfSingapore]
+€fibo_be_ge_seasj[StateOfThailand].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Thailand'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Thailand'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Thailand]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seasj[RoyalThaiGovernment]
+€fibo_be_ge_seasj[StateOfThePhilippines].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of the Philippines'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is the Philippines'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Philippines]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seasj[GovernmentOfTheRepublicOfThePhilippines]
+€fibo_be_ge_seasj['StateOfTimor-Leste'~T].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Timor-Leste'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Timor-Leste'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1['Timor-Leste'~T]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seasj['GovernmentOfTheDemocraticRepublicOfTimor-Leste'~T]
+€fibo_be_ge_seasj[StateOfVietNam].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Viet Nam'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Viet Nam'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[VietNam]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_seasj[GovernmentOfTheSocialistRepublicOfVietNam]

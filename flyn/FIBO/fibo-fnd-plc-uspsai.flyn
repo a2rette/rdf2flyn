@@ -1,0 +1,1959 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/
+
+$fibo_fnd_plc_uspsai[€_Lie]=Site.Ontology.'fibo-fnd-plc-uspsai'~T
+$fibo_fnd_plc_uspsai[€_Lie]='fibo-fnd-plc-uspsai'~T.Individual.{AA, AB, AE, AK, AL, AP, AR, AS, AZ, Alley, Annex, Arcade, ArmedForcesAmericas, ArmedForcesEurope, ArmedForcesPacific, Avenue, BC, Bayou, Beach, Bend, Bluff, Bluffs, Bottom, Boulevard, Branch, Bridge, Brook, Brooks, Burg, Burgs, Bypass, CA, CO, CT, Camp, Canyon, Cape, Causeway, Center, Centers, Circle, Circles, Cliff, Cliffs, Club, Common, Commons, Corner, Corners, Course, Court, Courts, Cove, Coves, Creek, Crescent, Crest, Crossing, Crossroad, Crossroads, Curve, DC, DE, Dale, Dam, Divide, Drive, Drives, Estate, Estates, Expressway, Extension, Extensions, FL, Fall, Falls, Ferry, Field, Fields, Flat, Flats, Ford, Fords, Forest, Forge, Forges, Fork, Forks, Fort, Freeway, GA, GU, Garden, Gardens, Gateway, Glen, Glens, Green, Greens, Grove, Groves, HI, Harbor, Harbors, Haven, Heights, Highway, Hill, Hills, Hollow, IA, ID, IL, IN, Inlet, Island, Islands, Isle, Junction, Junctions, KS, KY, Key, Keys, Knoll, Knolls, LA, Lake, Lakes, Land, Landing, Lane, Light, Lights, Loaf, Lock, Locks, Lodge, Loop, MA, MB, MD, ME, MI, MN, MO, MP, MS, MT, Mall, Manor, Manors, Meadow, Meadows, Mews, Mill, Mills, Mission, Motorway, Mount, Mountain, Mountains, NB, NC, ND, NE, NH, NJ, NL, NM, NS, NT, NU, NV, NY, Neck, OH, OK, ON, OR, Orchard, Oval, Overpass, PA, PE, PR, Park, Parks, Parkway, Parkways, Pass, Passage, Path, Pike, Pine, Pines, Place, Plain, Plains, Plaza, Point, Points, Port, Ports, Prairie, QC, RI, Radial, Ramp, Ranch, Rapid, Rapids, Rest, Ridge, Ridges, River, Road, Roads, Route, Row, Rue, Run, SC, SD, SK, Shoal, Shoals, Shore, Shores, Skyway, Spring, Springs, Spur, Spurs, Square, Squares, Station, Stravenue, Stream, Street, Streets, Summit, TN, TX, Terrace, Throughway, Trace, Track, Trafficway, Trail, Trailer, Tunnel, Turnpike, UM, 'US-AA'~T, 'US-AE'~T, 'US-AP'~T, UT, Underpass, Union, Unions, VA, VI, VT, Valley, Valleys, Viaduct, View, Views, Village, Villages, Ville, Vista, WA, WI, WV, WY, Walk, Walks, Wall, Way, Ways, Well, Wells, YT}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-plc-adr'~T.$type~T.$nom~T, $fibo_fnd_plc_adr[€nom]=€id}
+{$id='fibo-fnd-rel-rel'~T.$type~T.$nom~T, $fibo_fnd_rel_rel[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='lcc-3166-2-ca'~T.$type~T.$nom~T, $lcc_3166_2_ca[€nom]=€id}
+{$id='lcc-3166-2-us'~T.$type~T.$nom~T, $lcc_3166_2_us[€nom]=€id}
+{$id='cmns-loc'~T.$type~T.$nom~T, $cmns_loc[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id='lcc-cr'~T.$type~T.$nom~T, $lcc_cr[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-fnd-plc-uspsai'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'U.S. Postal Service Addresses Individuals Ontology'
+-.€dcterms[abstract].'This ontology augments the U.S. Postal Service Address ontology with individuals for various street suffixes, military and U.S. Department of State specific individuals, and preferred designations for state and territory codes.'
+-.€dcterms[contributor].'Thematix Partners LLC'
+-.€dcterms[license]."Copyright (c) 2019-2025 EDM Council, Inc.
+		Copyright (c) 2019-2025 Object Management Group, Inc.
+		
+		Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€rdfs[seeAlso].{'https://about.usps.com/who/profile/'~V, 'https://pe.usps.com/cpim/ftp/pubs/Pub28/pub28.pdf'~V}
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/Addresses/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/NorthAmerica/USPostalServiceAddresses/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V, 'https://www.omg.org/spec/Commons/Locations/'~V, 'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V, 'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/'~V, 'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, "The https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC) and to eliminate redundancies in FIBO as appropriate."~X, 'The https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals.rdf version of this ontology was revised to update a dead link.'}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2019-2025 EDM Council, Inc.', 'Copyright (c) 2019-2025 Object Management Group, Inc.'}
+€fibo_fnd_plc_uspsai[AA].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'AA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the state designation for Armed Forces Americas, excluding Canada'
+-[-].€fibo_fnd_rel_rel[hasTag].'AA'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AA'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€fibo_fnd_plc_uspsai[ArmedForcesAmericas]
+-[-].€cmns_id[identifies].€fibo_fnd_plc_uspsai[ArmedForcesAmericas]
+€fibo_fnd_plc_uspsai[AB].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'AB'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'Canadian and US-specific code for the designation for Alberta'
+-[-].€fibo_fnd_rel_rel[hasTag].'AB'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AB'
+-[-].€cmns_cxtdsg[isUsedBy].{€lcc_3166_1[Canada], €lcc_3166_1[UnitedStatesOfAmerica]}
+-[-].€cmns_dsg[denotes].€lcc_3166_2_ca[Alberta]
+-[-].€cmns_id[identifies].€lcc_3166_2_ca[Alberta]
+€fibo_fnd_plc_uspsai[AE].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'AE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the state designation for Armed Forces Europe, the Middle East, and Canada'
+-[-].€fibo_fnd_rel_rel[hasTag].'AE'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AE'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€fibo_fnd_plc_uspsai[ArmedForcesEurope]
+-[-].€cmns_id[identifies].€fibo_fnd_plc_uspsai[ArmedForcesEurope]
+€fibo_fnd_plc_uspsai[AK].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'AK'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Alaska'
+-[-].€fibo_fnd_rel_rel[hasTag].'AK'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AK'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Alaska]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Alaska]
+€fibo_fnd_plc_uspsai[AL].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'AL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Alabama'
+-[-].€fibo_fnd_rel_rel[hasTag].'AL'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AL'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Alabama]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Alabama]
+€fibo_fnd_plc_uspsai[AP].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'AP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the state designation for Armed Forces Pacific'
+-[-].€fibo_fnd_rel_rel[hasTag].'AP'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AP'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€fibo_fnd_plc_uspsai[ArmedForcesPacific]
+-[-].€cmns_id[identifies].€fibo_fnd_plc_uspsai[ArmedForcesPacific]
+€fibo_fnd_plc_uspsai[AR].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'AR'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Arkansas'
+-[-].€fibo_fnd_rel_rel[hasTag].'AR'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AR'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Arkansas]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Arkansas]
+€fibo_fnd_plc_uspsai[AS].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'AS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for American Samoa'
+-[-].€fibo_fnd_rel_rel[hasTag].'AS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AS'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[AmericanSamoa]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[AmericanSamoa]
+€fibo_fnd_plc_uspsai[AZ].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'AZ'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Arizona'
+-[-].€fibo_fnd_rel_rel[hasTag].'AZ'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AZ'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Arizona]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Arizona]
+€fibo_fnd_plc_uspsai[Alley].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'alley'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'narrow passageway between or behind buildings'
+-[-].€fibo_fnd_utl_av[commonDesignation].{'ALLEE', 'ALLEY', 'ALLY', 'ALY'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'ALY'
+€fibo_fnd_plc_uspsai[Annex].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'annex'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'addition appended to something else, such as another street'
+-[-].€fibo_fnd_utl_av[commonDesignation].{'ANEX', 'ANNEX', 'ANNX', 'ANX'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'ANX'
+€fibo_fnd_plc_uspsai[Arcade].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'arcade'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'arched or covered passageway, usually with shops on each side'
+-[-].€fibo_fnd_utl_av[commonDesignation].{'ARC', 'ARCADE'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'ARC'
+€fibo_fnd_plc_uspsai[ArmedForcesAmericas].€rdf[type].{€owl[NamedIndividual], €cmns_loc[CountrySubdivision]}
+-[-].€rdfs[label].'Armed Forces Americas'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'state designation for Armed Forces Americas, excluding Canada'
+-[-].€cmns_cls[isClassifiedBy].€lcc_3166_2_us[State]
+-[-].€cmns_loc[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Armed Forces Americas'.Langue.en)
+€fibo_fnd_plc_uspsai[ArmedForcesEurope].€rdf[type].{€owl[NamedIndividual], €cmns_loc[CountrySubdivision]}
+-[-].€rdfs[label].'Armed Forces Europe'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'state designation for Armed Forces Europe, the Middle East, and Canada'
+-[-].€cmns_cls[isClassifiedBy].€lcc_3166_2_us[State]
+-[-].€cmns_loc[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Armed Forces Europe, the Middle East, and Canada'.Langue.en)
+€fibo_fnd_plc_uspsai[ArmedForcesPacific].€rdf[type].{€owl[NamedIndividual], €cmns_loc[CountrySubdivision]}
+-[-].€rdfs[label].'Armed Forces Pacific'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'state designation for Armed Forces Pacific'
+-[-].€cmns_cls[isClassifiedBy].€lcc_3166_2_us[State]
+-[-].€cmns_loc[isSubregionOf].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€lcc_cr[hasEnglishShortName].('Armed Forces Pacific'.Langue.en)
+€fibo_fnd_plc_uspsai[Avenue].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'avenue'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'broad road in a town or city, typically having trees at regular intervals along its sides'
+-[-].€fibo_fnd_utl_av[commonDesignation].{'AV', 'AVE', 'AVEN', 'AVENU', 'AVENUE', 'AVN', 'AVNUE'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AVE'
+€fibo_fnd_plc_uspsai[BC].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'BC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'Canadian and US-specific code for the designation for British Columbia'
+-[-].€fibo_fnd_rel_rel[hasTag].'BC'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'BC'
+-[-].€cmns_cxtdsg[isUsedBy].{€lcc_3166_1[Canada], €lcc_3166_1[UnitedStatesOfAmerica]}
+-[-].€cmns_dsg[denotes].€lcc_3166_2_ca[BritishColumbia]
+-[-].€cmns_id[identifies].€lcc_3166_2_ca[BritishColumbia]
+€fibo_fnd_plc_uspsai[Bayou].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'bayou'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'creek, secondary watercourse, or minor river that is tributary to another body of water'
+-[-].€fibo_fnd_utl_av[commonDesignation].{'BAYOO', 'BAYOU'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'BYU'
+€fibo_fnd_plc_uspsai[Beach].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'beach'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'shore of a body of water covered by sand, gravel, or larger rock fragments'
+-[-].€fibo_fnd_utl_av[commonDesignation].{'BCH', 'BEACH'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'BCH'
+€fibo_fnd_plc_uspsai[Bend].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'bend'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'curve, especially a sharp one, in a road, river, racecourse, or path'
+-[-].€fibo_fnd_utl_av[commonDesignation].{'BEND', 'BND'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'BND'
+€fibo_fnd_plc_uspsai[Bluff].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'bluff'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'broad, rounded cliff'
+-[-].€fibo_fnd_utl_av[commonDesignation].{'BLF', 'BLUF', 'BLUFF'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'BLF'
+€fibo_fnd_plc_uspsai[Bluffs].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'bluffs'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'multiple broad, rounded cliffs'
+-[-].€fibo_fnd_utl_av[commonDesignation].'BLUFFS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'BLFS'
+€fibo_fnd_plc_uspsai[Bottom].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'bottom'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'deepest or lowest part of something, such as the bottom of a hill'
+-[-].€fibo_fnd_utl_av[commonDesignation].{'BOT', 'BOTTM', 'BOTTOM', 'BTM'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'BTM'
+€fibo_fnd_plc_uspsai[Boulevard].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'boulevard'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'broad thoroughfare in a city, usually having areas at the sides or center for trees, grass, or flowers'
+-[-].€fibo_fnd_utl_av[commonDesignation].{'BLVD', 'BOUL', 'BOULEVARD', 'BOULV'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'BLVD'
+€fibo_fnd_plc_uspsai[Branch].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'branch'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'division of a road or path'
+-[-].€fibo_fnd_utl_av[commonDesignation].{'BR', 'BRANCH', 'BRNCH'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'BR'
+€fibo_fnd_plc_uspsai[Bridge].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'bridge'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'structure carrying a road, path, railroad, or canal across a river, ravine, road, railroad, or other obstacle'
+-[-].€fibo_fnd_utl_av[commonDesignation].{'BRDGE', 'BRG', 'BRIDGE'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'BRG'
+€fibo_fnd_plc_uspsai[Brook].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'brook'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'small, natural freshwater stream'
+-[-].€fibo_fnd_utl_av[commonDesignation].{'BRK', 'BROOK'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'BRK'
+€fibo_fnd_plc_uspsai[Brooks].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'brooks'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'multiple small, natural freshwater streams'
+-[-].€fibo_fnd_utl_av[commonDesignation].'BROOKS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'BRKS'
+€fibo_fnd_plc_uspsai[Burg].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'burg'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'city or town (informal)'
+-[-].€fibo_fnd_utl_av[commonDesignation].'BURG'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'BG'
+€fibo_fnd_plc_uspsai[Burgs].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'burgs'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'multiple cities or towns (informal)'
+-[-].€fibo_fnd_utl_av[commonDesignation].'BURGS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'BGS'
+€fibo_fnd_plc_uspsai[Bypass].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'bypass'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'road passing around a town or its center to provide an alternative route for through traffic'
+-[-].€fibo_fnd_utl_av[commonDesignation].{'BYP', 'BYPA', 'BYPAS', 'BYPASS', 'BYS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'BYP'
+€fibo_fnd_plc_uspsai[CA].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'CA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for California'
+-[-].€fibo_fnd_rel_rel[hasTag].'CA'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CA'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[California]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[California]
+€fibo_fnd_plc_uspsai[CO].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'CO'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Colorado'
+-[-].€fibo_fnd_rel_rel[hasTag].'CO'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CO'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Colorado]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Colorado]
+€fibo_fnd_plc_uspsai[CT].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'CT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Connecticut'
+-[-].€fibo_fnd_rel_rel[hasTag].'CT'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CT'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Connecticut]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Connecticut]
+€fibo_fnd_plc_uspsai[Camp].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'camp'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'CAMP', 'CMP', 'CP'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CP'
+€fibo_fnd_plc_uspsai[Canyon].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'canyon'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'CANYN', 'CANYON', 'CNYN'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CYN'
+€fibo_fnd_plc_uspsai[Cape].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'cape'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'CAPE', 'CPE'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CPE'
+€fibo_fnd_plc_uspsai[Causeway].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'causeway'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'CAUSEWAY', 'CAUSWA', 'CSWY'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CSWY'
+€fibo_fnd_plc_uspsai[Center].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'center'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'CEN', 'CENT', 'CENTER', 'CENTR', 'CENTRE', 'CNTER', 'CNTR', 'CTR'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CTR'
+€fibo_fnd_plc_uspsai[Centers].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'centers'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'CENTERS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CTRS'
+€fibo_fnd_plc_uspsai[Circle].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'circle'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'CIR', 'CIRC', 'CIRCL', 'CIRCLE', 'CRCL', 'CRCLE'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CIR'
+€fibo_fnd_plc_uspsai[Circles].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'circles'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'CIRCLES'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CIRS'
+€fibo_fnd_plc_uspsai[Cliff].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'cliff'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'CLF', 'CLIFF'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CLF'
+€fibo_fnd_plc_uspsai[Cliffs].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'cliffs'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'CLFS', 'CLIFFS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CLFS'
+€fibo_fnd_plc_uspsai[Club].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'club'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'CLB', 'CLUB'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CLB'
+€fibo_fnd_plc_uspsai[Common].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'common'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'COMMON'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CMN'
+€fibo_fnd_plc_uspsai[Commons].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'commons'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'COMMONS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CMNS'
+€fibo_fnd_plc_uspsai[Corner].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'corner'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'COR', 'CORNER'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'COR'
+€fibo_fnd_plc_uspsai[Corners].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'corners'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'CORNERS', 'CORS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CORS'
+€fibo_fnd_plc_uspsai[Course].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'course'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'COURSE', 'CRSE'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CRSE'
+€fibo_fnd_plc_uspsai[Court].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'court'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'COURT', 'CT'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CT'
+€fibo_fnd_plc_uspsai[Courts].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'courts'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'COURTS', 'CTS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CTS'
+€fibo_fnd_plc_uspsai[Cove].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'cove'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'COVE', 'CV'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CV'
+€fibo_fnd_plc_uspsai[Coves].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'coves'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'COVES'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CVS'
+€fibo_fnd_plc_uspsai[Creek].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'creek'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'CREEK', 'CRK'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CRK'
+€fibo_fnd_plc_uspsai[Crescent].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'crescent'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'CRES', 'CRESCENT', 'CRSENT', 'CRSNT'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CRES'
+€fibo_fnd_plc_uspsai[Crest].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'crest'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'CREST'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CRST'
+€fibo_fnd_plc_uspsai[Crossing].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'crossing'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'CROSSING', 'CRSSNG', 'XING'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'XING'
+€fibo_fnd_plc_uspsai[Crossroad].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'crossroad'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'CROSSROAD'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'XRD'
+€fibo_fnd_plc_uspsai[Crossroads].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'crossroads'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'CROSSROADS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'XRDS'
+€fibo_fnd_plc_uspsai[Curve].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'curve'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'CURVE'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CURV'
+€fibo_fnd_plc_uspsai[DC].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'DC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for the District of Colombia'
+-[-].€fibo_fnd_rel_rel[hasTag].'DC'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'DC'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[DistrictOfColumbia]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[DistrictOfColumbia]
+€fibo_fnd_plc_uspsai[DE].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'DE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Delaware'
+-[-].€fibo_fnd_rel_rel[hasTag].'DE'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'DE'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Delaware]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Delaware]
+€fibo_fnd_plc_uspsai[Dale].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'dale'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'DALE', 'DL'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'DL'
+€fibo_fnd_plc_uspsai[Dam].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'dam'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'DAM', 'DM'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'DM'
+€fibo_fnd_plc_uspsai[Divide].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'divide'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'DIV', 'DIVIDE', 'DV', 'DVD'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'DV'
+€fibo_fnd_plc_uspsai[Drive].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'drive'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'DR', 'DRIV', 'DRIVE', 'DRV'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'DR'
+€fibo_fnd_plc_uspsai[Drives].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'drives'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'DRIVES'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'DRS'
+€fibo_fnd_plc_uspsai[Estate].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'estate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'EST', 'ESTATE'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'EST'
+€fibo_fnd_plc_uspsai[Estates].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'estates'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'ESTATES', 'ESTS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'ESTS'
+€fibo_fnd_plc_uspsai[Expressway].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'expressway'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'EXP', 'EXPR', 'EXPRESS', 'EXPRESSWAY', 'EXPW', 'EXPY'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'EXPY'
+€fibo_fnd_plc_uspsai[Extension].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'extension'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'EXT', 'EXTENSION', 'EXTN', 'EXTNSN'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'EXT'
+€fibo_fnd_plc_uspsai[Extensions].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'extensions'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'EXTS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'EXTS'
+€fibo_fnd_plc_uspsai[FL].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'FL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Florida'
+-[-].€fibo_fnd_rel_rel[hasTag].'FL'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FL'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Florida]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Florida]
+€fibo_fnd_plc_uspsai[Fall].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'fall'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'FALL'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FALL'
+€fibo_fnd_plc_uspsai[Falls].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'falls'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'FALLS', 'FLS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FLS'
+€fibo_fnd_plc_uspsai[Ferry].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'ferry'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'FERRY', 'FRRY', 'FRY'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FRY'
+€fibo_fnd_plc_uspsai[Field].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'field'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'FIELD', 'FLD'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FLD'
+€fibo_fnd_plc_uspsai[Fields].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'fields'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'FIELDS', 'FLDS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FLDS'
+€fibo_fnd_plc_uspsai[Flat].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'flat'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'FLAT', 'FLT'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FLT'
+€fibo_fnd_plc_uspsai[Flats].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'flats'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'FLATS', 'FLTS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FLTS'
+€fibo_fnd_plc_uspsai[Ford].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'ford'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'FORD', 'FRD'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FRD'
+€fibo_fnd_plc_uspsai[Fords].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'fords'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'FORDS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FRDS'
+€fibo_fnd_plc_uspsai[Forest].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'forest'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'FOREST', 'FORESTS', 'FRST'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FRST'
+€fibo_fnd_plc_uspsai[Forge].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'forge'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'FORG', 'FORGE', 'FRG'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FRG'
+€fibo_fnd_plc_uspsai[Forges].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'forges'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'FORGES'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FRGS'
+€fibo_fnd_plc_uspsai[Fork].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'fork'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'FORK', 'FRK'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FRK'
+€fibo_fnd_plc_uspsai[Forks].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'forks'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'FORKS', 'FRKS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FRKS'
+€fibo_fnd_plc_uspsai[Fort].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'fort'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'FORT', 'FRT', 'FT'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FT'
+€fibo_fnd_plc_uspsai[Freeway].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'freeway'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'FREEWAY', 'FREEWY', 'FRWAY', 'FRWY', 'FWY'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FWY'
+€fibo_fnd_plc_uspsai[GA].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'GA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Georgia'
+-[-].€fibo_fnd_rel_rel[hasTag].'GA'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'GA'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Georgia]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Georgia]
+€fibo_fnd_plc_uspsai[GU].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'GU'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Guam'
+-[-].€fibo_fnd_rel_rel[hasTag].'GU'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'GU'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Guam]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Guam]
+€fibo_fnd_plc_uspsai[Garden].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'garden'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'GARDEN', 'GARDN', 'GRDEN', 'GRDN'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'GDN'
+€fibo_fnd_plc_uspsai[Gardens].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'gardens'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'GARDENS', 'GDNS', 'GRDNS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'GDNS'
+€fibo_fnd_plc_uspsai[Gateway].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'gateway'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'GATEWAY', 'GATEWY', 'GATWAY', 'GTWAY', 'GTWY'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'GTWY'
+€fibo_fnd_plc_uspsai[Glen].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'glen'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'GLEN', 'GLN'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'GLN'
+€fibo_fnd_plc_uspsai[Glens].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'glens'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'GLENS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'GLNS'
+€fibo_fnd_plc_uspsai[Green].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'green'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'GREEN', 'GRN'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'GRN'
+€fibo_fnd_plc_uspsai[Greens].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'greens'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'GREENS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'GRNS'
+€fibo_fnd_plc_uspsai[Grove].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'grove'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'GROV', 'GROVE', 'GRV'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'GRV'
+€fibo_fnd_plc_uspsai[Groves].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'groves'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'GROVES'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'GRVS'
+€fibo_fnd_plc_uspsai[HI].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'HI'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Hawaii'
+-[-].€fibo_fnd_rel_rel[hasTag].'HI'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'HI'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Hawaii]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Hawaii]
+€fibo_fnd_plc_uspsai[Harbor].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'harbor'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'HARB', 'HARBOR', 'HARBR', 'HBR', 'HRBOR'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'HBR'
+€fibo_fnd_plc_uspsai[Harbors].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'harbors'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'HARBORS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'HBRS'
+€fibo_fnd_plc_uspsai[Haven].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'haven'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'HAVEN', 'HVN'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'HVN'
+€fibo_fnd_plc_uspsai[Heights].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'heights'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'HT', 'HTS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'HTS'
+€fibo_fnd_plc_uspsai[Highway].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'highway'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'HIGHWAY', 'HIGHWY', 'HIWAY', 'HIWY', 'HWAY', 'HWY'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'HWY'
+€fibo_fnd_plc_uspsai[Hill].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'hill'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'HILL', 'HL'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'HL'
+€fibo_fnd_plc_uspsai[Hills].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'hills'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'HILLS', 'HLS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'HLS'
+€fibo_fnd_plc_uspsai[Hollow].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'hollow'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'HLLW', 'HOLLOW', 'HOLLOWS', 'HOLW', 'HOLWS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'HOLW'
+€fibo_fnd_plc_uspsai[IA].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'IA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Iowa'
+-[-].€fibo_fnd_rel_rel[hasTag].'IA'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'IA'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Iowa]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Iowa]
+€fibo_fnd_plc_uspsai[ID].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'ID'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Idaho'
+-[-].€fibo_fnd_rel_rel[hasTag].'ID'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'ID'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Idaho]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Idaho]
+€fibo_fnd_plc_uspsai[IL].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'IL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Illinois'
+-[-].€fibo_fnd_rel_rel[hasTag].'IL'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'IL'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Illinois]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Illinois]
+€fibo_fnd_plc_uspsai[IN].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'IN'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Indiana'
+-[-].€fibo_fnd_rel_rel[hasTag].'IN'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'IN'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Indiana]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Indiana]
+€fibo_fnd_plc_uspsai[Inlet].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'inlet'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'INLT'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'INLT'
+€fibo_fnd_plc_uspsai[Island].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'island'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'IS', 'ISLAND', 'ISLND'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'IS'
+€fibo_fnd_plc_uspsai[Islands].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'islands'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'ISLANDS', 'ISLNDS', 'ISS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'ISS'
+€fibo_fnd_plc_uspsai[Isle].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'isle'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'ISLE', 'ISLES'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'ISLE'
+€fibo_fnd_plc_uspsai[Junction].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'junction'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'JCT', 'JCTION', 'JCTN', 'JUNCTION', 'JUNCTN', 'JUNCTON'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'JCT'
+€fibo_fnd_plc_uspsai[Junctions].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'junctions'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'JCTNS', 'JCTS', 'JUNCTIONS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'JCTS'
+€fibo_fnd_plc_uspsai[KS].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'KS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Kansas'
+-[-].€fibo_fnd_rel_rel[hasTag].'KS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'KS'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Kansas]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Kansas]
+€fibo_fnd_plc_uspsai[KY].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'KY'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Kentucky'
+-[-].€fibo_fnd_rel_rel[hasTag].'KY'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'KY'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Kentucky]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Kentucky]
+€fibo_fnd_plc_uspsai[Key].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'key'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'KEY', 'KY'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'KY'
+€fibo_fnd_plc_uspsai[Keys].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'keys'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'KEYS', 'KYS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'KYS'
+€fibo_fnd_plc_uspsai[Knoll].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'knoll'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'KNL', 'KNOL', 'KNOLL'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'KNL'
+€fibo_fnd_plc_uspsai[Knolls].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'knolls'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'KNLS', 'KNOLLS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'KNLS'
+€fibo_fnd_plc_uspsai[LA].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'LA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Louisiana'
+-[-].€fibo_fnd_rel_rel[hasTag].'LA'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'LA'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Louisiana]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Louisiana]
+€fibo_fnd_plc_uspsai[Lake].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'lake'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'LAKE', 'LK'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'LK'
+€fibo_fnd_plc_uspsai[Lakes].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'lakes'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'LAKES', 'LKS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'LKS'
+€fibo_fnd_plc_uspsai[Land].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'land'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'LAND'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'LAND'
+€fibo_fnd_plc_uspsai[Landing].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'landing'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'LANDING', 'LNDG', 'LNDNG'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'LNDG'
+€fibo_fnd_plc_uspsai[Lane].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'lane'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'LANE', 'LN'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'LN'
+€fibo_fnd_plc_uspsai[Light].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'light'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'LGT', 'LIGHT'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'LGT'
+€fibo_fnd_plc_uspsai[Lights].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'lights'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'LIGHTS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'LGTS'
+€fibo_fnd_plc_uspsai[Loaf].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'loaf'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'LF', 'LOAF'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'LF'
+€fibo_fnd_plc_uspsai[Lock].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'lock'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'LCK', 'LOCK'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'LCK'
+€fibo_fnd_plc_uspsai[Locks].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'locks'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'LCKS', 'LOCKS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'LCKS'
+€fibo_fnd_plc_uspsai[Lodge].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'lodge'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'LDG', 'LDGE', 'LODG', 'LODGE'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'LDG'
+€fibo_fnd_plc_uspsai[Loop].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'loop'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'LOOP', 'LOOPS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'LOOP'
+€fibo_fnd_plc_uspsai[MA].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'MA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Massachusetts'
+-[-].€fibo_fnd_rel_rel[hasTag].'MA'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MA'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Massachusetts]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Massachusetts]
+€fibo_fnd_plc_uspsai[MB].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'MB'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'Canadian and US-specific code for the designation for Manitoba'
+-[-].€fibo_fnd_rel_rel[hasTag].'MB'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MB'
+-[-].€cmns_cxtdsg[isUsedBy].{€lcc_3166_1[Canada], €lcc_3166_1[UnitedStatesOfAmerica]}
+-[-].€cmns_dsg[denotes].€lcc_3166_2_ca[Manitoba]
+-[-].€cmns_id[identifies].€lcc_3166_2_ca[Manitoba]
+€fibo_fnd_plc_uspsai[MD].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'MD'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Maryland'
+-[-].€fibo_fnd_rel_rel[hasTag].'MD'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MD'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Maryland]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Maryland]
+€fibo_fnd_plc_uspsai[ME].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'ME'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Maine'
+-[-].€fibo_fnd_rel_rel[hasTag].'ME'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'ME'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Maine]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Maine]
+€fibo_fnd_plc_uspsai[MI].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'MI'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Michigan'
+-[-].€fibo_fnd_rel_rel[hasTag].'MI'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MI'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Michigan]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Michigan]
+€fibo_fnd_plc_uspsai[MN].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'MN'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Minnesota'
+-[-].€fibo_fnd_rel_rel[hasTag].'MN'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MN'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Minnesota]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Minnesota]
+€fibo_fnd_plc_uspsai[MO].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'MO'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Missouri'
+-[-].€fibo_fnd_rel_rel[hasTag].'MO'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MO'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Missouri]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Missouri]
+€fibo_fnd_plc_uspsai[MP].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'MP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for the outlying area of Northern Mariana Islands'
+-[-].€fibo_fnd_rel_rel[hasTag].'MP'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MP'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[NorthernMarianaIslands]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[NorthernMarianaIslands]
+€fibo_fnd_plc_uspsai[MS].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'MS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Mississippi'
+-[-].€fibo_fnd_rel_rel[hasTag].'MS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MS'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Mississippi]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Mississippi]
+€fibo_fnd_plc_uspsai[MT].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'MT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Montana'
+-[-].€fibo_fnd_rel_rel[hasTag].'MT'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MT'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Montana]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Montana]
+€fibo_fnd_plc_uspsai[Mall].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'mall'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'MALL'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MALL'
+€fibo_fnd_plc_uspsai[Manor].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'manor'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'MANOR', 'MNR'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MNR'
+€fibo_fnd_plc_uspsai[Manors].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'manors'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'MANORS', 'MNRS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MNRS'
+€fibo_fnd_plc_uspsai[Meadow].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'meadow'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'MEADOW'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MDW'
+€fibo_fnd_plc_uspsai[Meadows].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'meadows'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'MDW', 'MDWS', 'MEADOWS', 'MEDOWS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MDWS'
+€fibo_fnd_plc_uspsai[Mews].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'mews'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'MEWS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MEWS'
+€fibo_fnd_plc_uspsai[Mill].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'mill'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'MILL'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'ML'
+€fibo_fnd_plc_uspsai[Mills].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'mills'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'MILLS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MLS'
+€fibo_fnd_plc_uspsai[Mission].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'mission'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'MISSN', 'MSSN'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MSN'
+€fibo_fnd_plc_uspsai[Motorway].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'motorway'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'MOTORWAY'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MTWY'
+€fibo_fnd_plc_uspsai[Mount].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'mount'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'MNT', 'MOUNT', 'MT'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MT'
+€fibo_fnd_plc_uspsai[Mountain].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'mountain'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'MNTAIN', 'MNTN', 'MOUNTAIN', 'MOUNTIN', 'MTIN', 'MTN'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MTN'
+€fibo_fnd_plc_uspsai[Mountains].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'mountains'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'MNTNS', 'MOUNTAINS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MTNS'
+€fibo_fnd_plc_uspsai[NB].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'NB'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'Canadian and US-specific code for the designation for New Brunswick'
+-[-].€fibo_fnd_rel_rel[hasTag].'NB'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NB'
+-[-].€cmns_cxtdsg[isUsedBy].{€lcc_3166_1[Canada], €lcc_3166_1[UnitedStatesOfAmerica]}
+-[-].€cmns_dsg[denotes].€lcc_3166_2_ca[NewBrunswick]
+-[-].€cmns_id[identifies].€lcc_3166_2_ca[NewBrunswick]
+€fibo_fnd_plc_uspsai[NC].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'NC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for North Carolina'
+-[-].€fibo_fnd_rel_rel[hasTag].'NC'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NC'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[NorthCarolina]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[NorthCarolina]
+€fibo_fnd_plc_uspsai[ND].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'ND'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for North Dakota'
+-[-].€fibo_fnd_rel_rel[hasTag].'ND'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'ND'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[NorthDakota]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[NorthDakota]
+€fibo_fnd_plc_uspsai[NE].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'NE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Nebraska'
+-[-].€fibo_fnd_rel_rel[hasTag].'NE'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NE'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Nebraska]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Nebraska]
+€fibo_fnd_plc_uspsai[NH].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'NH'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for New Hampshire'
+-[-].€fibo_fnd_rel_rel[hasTag].'NH'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NH'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[NewHampshire]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[NewHampshire]
+€fibo_fnd_plc_uspsai[NJ].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'NJ'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for New Jersey'
+-[-].€fibo_fnd_rel_rel[hasTag].'NJ'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NJ'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[NewJersey]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[NewJersey]
+€fibo_fnd_plc_uspsai[NL].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'NL'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'Canadian and US-specific code for the designation for Newfoundland and Labrador'
+-[-].€fibo_fnd_rel_rel[hasTag].'NL'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NL'
+-[-].€cmns_cxtdsg[isUsedBy].{€lcc_3166_1[Canada], €lcc_3166_1[UnitedStatesOfAmerica]}
+-[-].€cmns_dsg[denotes].€lcc_3166_2_ca[NewfoundlandAndLabrador]
+-[-].€cmns_id[identifies].€lcc_3166_2_ca[NewfoundlandAndLabrador]
+€fibo_fnd_plc_uspsai[NM].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'NM'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for New Mexico'
+-[-].€fibo_fnd_rel_rel[hasTag].'NM'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NM'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[NewMexico]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[NewMexico]
+€fibo_fnd_plc_uspsai[NS].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'NS'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'Canadian and US-specific code for the designation for Nova Scotia'
+-[-].€fibo_fnd_rel_rel[hasTag].'NS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NS'
+-[-].€cmns_cxtdsg[isUsedBy].{€lcc_3166_1[Canada], €lcc_3166_1[UnitedStatesOfAmerica]}
+-[-].€cmns_dsg[denotes].€lcc_3166_2_ca[NovaScotia]
+-[-].€cmns_id[identifies].€lcc_3166_2_ca[NovaScotia]
+€fibo_fnd_plc_uspsai[NT].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'NT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'Canadian and US-specific code for the designation for Northwest Territories'
+-[-].€fibo_fnd_rel_rel[hasTag].'NT'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NT'
+-[-].€cmns_cxtdsg[isUsedBy].{€lcc_3166_1[Canada], €lcc_3166_1[UnitedStatesOfAmerica]}
+-[-].€cmns_dsg[denotes].€lcc_3166_2_ca[NorthwestTerritories]
+-[-].€cmns_id[identifies].€lcc_3166_2_ca[NorthwestTerritories]
+€fibo_fnd_plc_uspsai[NU].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'NU'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'Canadian and US-specific code for the designation for Nunavut'
+-[-].€fibo_fnd_rel_rel[hasTag].'NU'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NU'
+-[-].€cmns_cxtdsg[isUsedBy].{€lcc_3166_1[Canada], €lcc_3166_1[UnitedStatesOfAmerica]}
+-[-].€cmns_dsg[denotes].€lcc_3166_2_ca[Nunavut]
+-[-].€cmns_id[identifies].€lcc_3166_2_ca[Nunavut]
+€fibo_fnd_plc_uspsai[NV].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'NV'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Nevada'
+-[-].€fibo_fnd_rel_rel[hasTag].'NV'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NV'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Nevada]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Nevada]
+€fibo_fnd_plc_uspsai[NY].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'NY'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for New York'
+-[-].€fibo_fnd_rel_rel[hasTag].'NY'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NY'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[NewYork]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[NewYork]
+€fibo_fnd_plc_uspsai[Neck].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'neck'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'NCK', 'NECK'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NCK'
+€fibo_fnd_plc_uspsai[OH].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'OH'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Ohio'
+-[-].€fibo_fnd_rel_rel[hasTag].'OH'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'OH'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Ohio]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Ohio]
+€fibo_fnd_plc_uspsai[OK].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'OK'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Oklahoma'
+-[-].€fibo_fnd_rel_rel[hasTag].'OK'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'OK'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Oklahoma]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Oklahoma]
+€fibo_fnd_plc_uspsai[ON].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'ON'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'Canadian and US-specific code for the designation for Ontario'
+-[-].€fibo_fnd_rel_rel[hasTag].'ON'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'ON'
+-[-].€cmns_cxtdsg[isUsedBy].{€lcc_3166_1[Canada], €lcc_3166_1[UnitedStatesOfAmerica]}
+-[-].€cmns_dsg[denotes].€lcc_3166_2_ca[Ontario]
+-[-].€cmns_id[identifies].€lcc_3166_2_ca[Ontario]
+€fibo_fnd_plc_uspsai[OR].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'OR'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Oregon'
+-[-].€fibo_fnd_rel_rel[hasTag].'OR'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'OR'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Oregon]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Oregon]
+€fibo_fnd_plc_uspsai[Orchard].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'orchard'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'ORCH', 'ORCHARD', 'ORCHRD'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'ORCH'
+€fibo_fnd_plc_uspsai[Oval].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'oval'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'OVAL', 'OVL'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'OVAL'
+€fibo_fnd_plc_uspsai[Overpass].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'overpass'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'OVERPASS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'OPAS'
+€fibo_fnd_plc_uspsai[PA].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'PA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Pennsylvania'
+-[-].€fibo_fnd_rel_rel[hasTag].'PA'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PA'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Pennsylvania]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Pennsylvania]
+€fibo_fnd_plc_uspsai[PE].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'PE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'Canadian and US-specific code for the designation for Prince Edward Island'
+-[-].€fibo_fnd_rel_rel[hasTag].'PE'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PE'
+-[-].€cmns_cxtdsg[isUsedBy].{€lcc_3166_1[Canada], €lcc_3166_1[UnitedStatesOfAmerica]}
+-[-].€cmns_dsg[denotes].€lcc_3166_2_ca[PrinceEdwardIsland]
+-[-].€cmns_id[identifies].€lcc_3166_2_ca[PrinceEdwardIsland]
+€fibo_fnd_plc_uspsai[PR].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'PR'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Puerto Rico'
+-[-].€fibo_fnd_rel_rel[hasTag].'PR'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PR'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[PuertoRico]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[PuertoRico]
+€fibo_fnd_plc_uspsai[Park].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'park'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'PARK', 'PRK'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PARK'
+€fibo_fnd_plc_uspsai[Parks].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'parks'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'PARKS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PARK'
+€fibo_fnd_plc_uspsai[Parkway].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'parkway'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'PARKWAY', 'PARKWY', 'PKWAY', 'PKWY', 'PKY'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PKWY'
+€fibo_fnd_plc_uspsai[Parkways].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'parkways'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'PARKWAYS', 'PKWYS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PKWY'
+€fibo_fnd_plc_uspsai[Pass].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'pass'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'PASS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PASS'
+€fibo_fnd_plc_uspsai[Passage].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'passage'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'PASSAGE'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PSGE'
+€fibo_fnd_plc_uspsai[Path].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'path'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'PATH', 'PATHS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PATH'
+€fibo_fnd_plc_uspsai[Pike].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'pike'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'PIKE', 'PIKES'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PIKE'
+€fibo_fnd_plc_uspsai[Pine].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'pine'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'PINE'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PNE'
+€fibo_fnd_plc_uspsai[Pines].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'pines'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'PINES', 'PNES'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PNES'
+€fibo_fnd_plc_uspsai[Place].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'place'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'PL'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PL'
+€fibo_fnd_plc_uspsai[Plain].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'plain'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'PLAIN', 'PLN'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PLN'
+€fibo_fnd_plc_uspsai[Plains].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'plains'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'PLAINS', 'PLNS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PLNS'
+€fibo_fnd_plc_uspsai[Plaza].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'plaza'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'PLAZA', 'PLZ', 'PLZA'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PLZ'
+€fibo_fnd_plc_uspsai[Point].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'point'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'POINT', 'PT'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PT'
+€fibo_fnd_plc_uspsai[Points].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'points'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'POINTS', 'PTS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PTS'
+€fibo_fnd_plc_uspsai[Port].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'port'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'PORT', 'PRT'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PRT'
+€fibo_fnd_plc_uspsai[Ports].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'ports'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'PORTS', 'PRTS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PRTS'
+€fibo_fnd_plc_uspsai[Prairie].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'prairie'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'PR', 'PRAIRIE', 'PRR'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PR'
+€fibo_fnd_plc_uspsai[QC].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'QC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'Canadian and US-specific code for the designation for Quebec'
+-[-].€fibo_fnd_rel_rel[hasTag].'QC'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'QC'
+-[-].€cmns_cxtdsg[isUsedBy].{€lcc_3166_1[Canada], €lcc_3166_1[UnitedStatesOfAmerica]}
+-[-].€cmns_dsg[denotes].€lcc_3166_2_ca[Quebec]
+-[-].€cmns_id[identifies].€lcc_3166_2_ca[Quebec]
+€fibo_fnd_plc_uspsai[RI].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'RI'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Rhode Island'
+-[-].€fibo_fnd_rel_rel[hasTag].'RI'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'RI'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[RhodeIsland]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[RhodeIsland]
+€fibo_fnd_plc_uspsai[Radial].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'radial'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'RAD', 'RADIAL', 'RADIEL', 'RADL'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'RADL'
+€fibo_fnd_plc_uspsai[Ramp].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'ramp'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'RAMP'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'RAMP'
+€fibo_fnd_plc_uspsai[Ranch].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'ranch'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'RANCH', 'RANCHES', 'RNCH', 'RNCHS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'RNCH'
+€fibo_fnd_plc_uspsai[Rapid].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'rapid'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'RAPID', 'RPD'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'RPD'
+€fibo_fnd_plc_uspsai[Rapids].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'rapids'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'RAPIDS', 'RPDS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'RPDS'
+€fibo_fnd_plc_uspsai[Rest].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'rest'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'REST', 'RST'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'RST'
+€fibo_fnd_plc_uspsai[Ridge].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'ridge'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'RDG', 'RDGE', 'RIDGE'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'RDG'
+€fibo_fnd_plc_uspsai[Ridges].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'ridges'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'RDGS', 'RIDGES'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'RDGS'
+€fibo_fnd_plc_uspsai[River].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'river'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'RIV', 'RIVER', 'RIVR', 'RVR'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'RIV'
+€fibo_fnd_plc_uspsai[Road].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'road'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'RD', 'ROAD'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'RD'
+€fibo_fnd_plc_uspsai[Roads].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'roads'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'RDS', 'ROADS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'RDS'
+€fibo_fnd_plc_uspsai[Route].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'route'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'ROUTE'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'RTE'
+€fibo_fnd_plc_uspsai[Row].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'row'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'ROW'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'ROW'
+€fibo_fnd_plc_uspsai[Rue].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'rue'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'RUE'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'RUE'
+€fibo_fnd_plc_uspsai[Run].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'run'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'RUN'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'RUN'
+€fibo_fnd_plc_uspsai[SC].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'SC'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for South Carolina'
+-[-].€fibo_fnd_rel_rel[hasTag].'SC'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'SC'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[SouthCarolina]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[SouthCarolina]
+€fibo_fnd_plc_uspsai[SD].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'SD'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for South Dakota'
+-[-].€fibo_fnd_rel_rel[hasTag].'SD'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'SD'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[SouthDakota]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[SouthDakota]
+€fibo_fnd_plc_uspsai[SK].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'SK'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'Canadian and US-specific code for the designation for Saskatchewan'
+-[-].€fibo_fnd_rel_rel[hasTag].'SK'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'SK'
+-[-].€cmns_cxtdsg[isUsedBy].{€lcc_3166_1[Canada], €lcc_3166_1[UnitedStatesOfAmerica]}
+-[-].€cmns_dsg[denotes].€lcc_3166_2_ca[Saskatchewan]
+-[-].€cmns_id[identifies].€lcc_3166_2_ca[Saskatchewan]
+€fibo_fnd_plc_uspsai[Shoal].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'shoal'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'SHL', 'SHOAL'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'SHL'
+€fibo_fnd_plc_uspsai[Shoals].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'shoals'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'SHLS', 'SHOALS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'SHLS'
+€fibo_fnd_plc_uspsai[Shore].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'shore'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'SHOAR', 'SHORE', 'SHR'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'SHR'
+€fibo_fnd_plc_uspsai[Shores].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'shores'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'SHOARS', 'SHORES', 'SHRS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'SHRS'
+€fibo_fnd_plc_uspsai[Skyway].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'skyway'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'SKYWAY'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'SKWY'
+€fibo_fnd_plc_uspsai[Spring].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'spring'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'SPG', 'SPNG', 'SPRING', 'SPRNG'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'SPG'
+€fibo_fnd_plc_uspsai[Springs].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'springs'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'SPGS', 'SPNGS', 'SPRINGS', 'SPRNGS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'SPGS'
+€fibo_fnd_plc_uspsai[Spur].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'spur'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'SPUR'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'SPUR'
+€fibo_fnd_plc_uspsai[Spurs].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'spurs'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'SPURS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'SPUR'
+€fibo_fnd_plc_uspsai[Square].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'square'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'SQ', 'SQR', 'SQRE', 'SQU', 'SQUARE'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'SQ'
+€fibo_fnd_plc_uspsai[Squares].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'squares'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'SQRS', 'SQUARES'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'SQS'
+€fibo_fnd_plc_uspsai[Station].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'station'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'STA', 'STATION', 'STATN', 'STN'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'STA'
+€fibo_fnd_plc_uspsai[Stravenue].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'stravenue'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'STRA', 'STRAV', 'STRAVEN', 'STRAVENUE', 'STRAVN', 'STRVN', 'STRVNUE'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'STRA'
+€fibo_fnd_plc_uspsai[Stream].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'stream'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'STREAM', 'STREME', 'STRM'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'STRM'
+€fibo_fnd_plc_uspsai[Street].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'street'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'ST', 'STR', 'STREET', 'STRT'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'ST'
+€fibo_fnd_plc_uspsai[Streets].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'streets'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'STREETS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'STS'
+€fibo_fnd_plc_uspsai[Summit].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'summit'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'SMT', 'SUMIT', 'SUMITT', 'SUMMIT'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'SMT'
+€fibo_fnd_plc_uspsai[TN].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'TN'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Tennessee'
+-[-].€fibo_fnd_rel_rel[hasTag].'TN'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'TN'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Tennessee]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Tennessee]
+€fibo_fnd_plc_uspsai[TX].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'TX'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Texas'
+-[-].€fibo_fnd_rel_rel[hasTag].'TX'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'TX'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Texas]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Texas]
+€fibo_fnd_plc_uspsai[Terrace].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'terrace'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'TER', 'TERR', 'TERRACE'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'TER'
+€fibo_fnd_plc_uspsai[Throughway].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'throughway'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'THROUGHWAY'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'TRWY'
+€fibo_fnd_plc_uspsai[Trace].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'trace'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'TRACE', 'TRACES', 'TRCE'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'TRCE'
+€fibo_fnd_plc_uspsai[Track].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'track'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'TRACK', 'TRACKS', 'TRAK', 'TRK', 'TRKS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'TRAK'
+€fibo_fnd_plc_uspsai[Trafficway].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'trafficway'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'TRAFFICWAY'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'TRFY'
+€fibo_fnd_plc_uspsai[Trail].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'trail'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'TRAIL', 'TRAILS', 'TRL', 'TRLS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'TRL'
+€fibo_fnd_plc_uspsai[Trailer].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'trailer'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'TRAILER', 'TRLR', 'TRLRS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'TRLR'
+€fibo_fnd_plc_uspsai[Tunnel].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'tunnel'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'TUNEL', 'TUNL', 'TUNLS', 'TUNNEL', 'TUNNELS', 'TUNNL'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'TUNL'
+€fibo_fnd_plc_uspsai[Turnpike].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'turnpike'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'TRNPK', 'TURNPIKE', 'TURNPK'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'TPKE'
+€fibo_fnd_plc_uspsai[UM].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'UM'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for the United States Minor Outlying Islands'
+-[-].€fibo_fnd_rel_rel[hasTag].'UM'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'UM'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[UnitedStatesMinorOutlyingIslands]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[UnitedStatesMinorOutlyingIslands]
+€fibo_fnd_plc_uspsai['US-AA'~T].€rdf[type].{€owl[NamedIndividual], €cmns_loc[GeographicRegionIdentifier]}
+-[-].€rdfs[label].'US-AA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'subdivision code for the state designation for Armed Forces Americas, excluding Canada'
+-[-].€fibo_fnd_rel_rel[hasTag].'US-AA'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AA'
+-[-].€cmns_dsg[denotes].€fibo_fnd_plc_uspsai[ArmedForcesAmericas]
+-[-].€cmns_id[identifies].€fibo_fnd_plc_uspsai[ArmedForcesAmericas]
+€fibo_fnd_plc_uspsai['US-AE'~T].€rdf[type].{€owl[NamedIndividual], €cmns_loc[GeographicRegionIdentifier]}
+-[-].€rdfs[label].'US-AE'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'subdivision code for the state designation for Armed Forces Europe, the Middle East, and Canada'
+-[-].€fibo_fnd_rel_rel[hasTag].'US-AE'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AE'
+-[-].€cmns_dsg[denotes].€fibo_fnd_plc_uspsai[ArmedForcesEurope]
+-[-].€cmns_id[identifies].€fibo_fnd_plc_uspsai[ArmedForcesEurope]
+€fibo_fnd_plc_uspsai['US-AP'~T].€rdf[type].{€owl[NamedIndividual], €cmns_loc[GeographicRegionIdentifier]}
+-[-].€rdfs[label].'US-AP'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'subdivision code for the state designation for Armed Forces Pacific'
+-[-].€fibo_fnd_rel_rel[hasTag].'US-AP'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AP'
+-[-].€cmns_dsg[denotes].€fibo_fnd_plc_uspsai[ArmedForcesPacific]
+-[-].€cmns_id[identifies].€fibo_fnd_plc_uspsai[ArmedForcesPacific]
+€fibo_fnd_plc_uspsai[UT].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'UT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Utah'
+-[-].€fibo_fnd_rel_rel[hasTag].'UT'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'UT'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Utah]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Utah]
+€fibo_fnd_plc_uspsai[Underpass].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'underpass'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'UNDERPASS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'UPAS'
+€fibo_fnd_plc_uspsai[Union].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'union'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'UN', 'UNION'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'UN'
+€fibo_fnd_plc_uspsai[Unions].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'unions'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'UNIONS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'UNS'
+€fibo_fnd_plc_uspsai[VA].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'VA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Virginia'
+-[-].€fibo_fnd_rel_rel[hasTag].'VA'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'VA'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Virginia]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Virginia]
+€fibo_fnd_plc_uspsai[VI].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'VI'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for the U.S. Virgin Islands'
+-[-].€fibo_fnd_rel_rel[hasTag].'VI'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'VI'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[VirginIslands]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[VirginIslands]
+€fibo_fnd_plc_uspsai[VT].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'VT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Vermont'
+-[-].€fibo_fnd_rel_rel[hasTag].'VT'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'VT'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Vermont]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Vermont]
+€fibo_fnd_plc_uspsai[Valley].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'valley'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'VALLEY', 'VALLY', 'VLLY', 'VLY'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'VLY'
+€fibo_fnd_plc_uspsai[Valleys].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'valleys'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'VALLEYS', 'VLYS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'VLYS'
+€fibo_fnd_plc_uspsai[Viaduct].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'viaduct'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'VDCT', 'VIA', 'VIADCT', 'VIADUCT'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'VIA'
+€fibo_fnd_plc_uspsai[View].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'view'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'VIEW', 'VW'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'VW'
+€fibo_fnd_plc_uspsai[Views].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'views'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'VIEWS', 'VWS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'VWS'
+€fibo_fnd_plc_uspsai[Village].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'village'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'VILL', 'VILLAG', 'VILLAGE', 'VILLG', 'VILLIAGE', 'VLG'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'VLG'
+€fibo_fnd_plc_uspsai[Villages].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'villages'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'VILLAGES', 'VLGS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'VLGS'
+€fibo_fnd_plc_uspsai[Ville].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'ville'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'VILLE', 'VL'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'VL'
+€fibo_fnd_plc_uspsai[Vista].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'vista'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'VIS', 'VIST', 'VISTA', 'VST', 'VSTA'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'VIS'
+€fibo_fnd_plc_uspsai[WA].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'WA'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Washington'
+-[-].€fibo_fnd_rel_rel[hasTag].'WA'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'WA'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Washington]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Washington]
+€fibo_fnd_plc_uspsai[WI].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'WI'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Wisconsin'
+-[-].€fibo_fnd_rel_rel[hasTag].'WI'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'WI'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Wisconsin]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Wisconsin]
+€fibo_fnd_plc_uspsai[WV].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'WV'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for West Virginia'
+-[-].€fibo_fnd_rel_rel[hasTag].'WV'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'WV'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[WestVirginia]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[WestVirginia]
+€fibo_fnd_plc_uspsai[WY].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'WY'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'US-specific code for the designation for Wyoming'
+-[-].€fibo_fnd_rel_rel[hasTag].'WY'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'WY'
+-[-].€cmns_cxtdsg[isUsedBy].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€cmns_dsg[denotes].€lcc_3166_2_us[Wyoming]
+-[-].€cmns_id[identifies].€lcc_3166_2_us[Wyoming]
+€fibo_fnd_plc_uspsai[Walk].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'walk'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'WALK'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'WALK'
+€fibo_fnd_plc_uspsai[Walks].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'walks'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'WALKS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'WALK'
+€fibo_fnd_plc_uspsai[Wall].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'wall'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'WALL'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'WALL'
+€fibo_fnd_plc_uspsai[Way].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'way'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'WAY', 'WY'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'WAY'
+€fibo_fnd_plc_uspsai[Ways].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'ways'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'WAYS'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'WAYS'
+€fibo_fnd_plc_uspsai[Well].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'well'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].'WELL'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'WL'
+€fibo_fnd_plc_uspsai[Wells].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[StreetSuffix]}
+-[-].€rdfs[label].'wells'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€fibo_fnd_utl_av[commonDesignation].{'WELLS', 'WLS'}
+-[-].€fibo_fnd_utl_av[preferredDesignation].'WLS'
+€fibo_fnd_plc_uspsai[YT].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_plc_adr[RegionSpecificIdentifier]}
+-[-].€rdfs[label].'YT'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/'~V
+-[-].€skos[definition].'Canadian and US-specific code for the designation for Yukon'
+-[-].€fibo_fnd_rel_rel[hasTag].'YT'
+-[-].€fibo_fnd_utl_av[preferredDesignation].'YT'
+-[-].€cmns_cxtdsg[isUsedBy].{€lcc_3166_1[Canada], €lcc_3166_1[UnitedStatesOfAmerica]}
+-[-].€cmns_dsg[denotes].€lcc_3166_2_ca[Yukon]
+-[-].€cmns_id[identifies].€lcc_3166_2_ca[Yukon]
+€lcc_3166_1[FM].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FM'
+€lcc_3166_1[GU].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'GU'
+€lcc_3166_1[MH].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MH'
+€lcc_3166_1[PW].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PW'
+€lcc_3166_2_ca['CA-AB'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AB'
+€lcc_3166_2_ca['CA-BC'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'BC'
+€lcc_3166_2_ca['CA-MB'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MB'
+€lcc_3166_2_ca['CA-NB'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NB'
+€lcc_3166_2_ca['CA-NL'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NL'
+€lcc_3166_2_ca['CA-NS'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NS'
+€lcc_3166_2_ca['CA-NT'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NT'
+€lcc_3166_2_ca['CA-NU'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NU'
+€lcc_3166_2_ca['CA-ON'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'ON'
+€lcc_3166_2_ca['CA-PE'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PE'
+€lcc_3166_2_ca['CA-QC'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'QC'
+€lcc_3166_2_ca['CA-SK'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'SK'
+€lcc_3166_2_ca['CA-YT'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'YT'
+€lcc_3166_2_us['US-AK'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AK'
+€lcc_3166_2_us['US-AL'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AL'
+€lcc_3166_2_us['US-AR'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AR'
+€lcc_3166_2_us['US-AS'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AS'
+€lcc_3166_2_us['US-AZ'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'AZ'
+€lcc_3166_2_us['US-CA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CA'
+€lcc_3166_2_us['US-CO'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CO'
+€lcc_3166_2_us['US-CT'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'CT'
+€lcc_3166_2_us['US-DC'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'DC'
+€lcc_3166_2_us['US-DE'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'DE'
+€lcc_3166_2_us['US-FL'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'FL'
+€lcc_3166_2_us['US-GA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'GA'
+€lcc_3166_2_us['US-GU'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'GU'
+€lcc_3166_2_us['US-HI'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'HI'
+€lcc_3166_2_us['US-IA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'IA'
+€lcc_3166_2_us['US-ID'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'ID'
+€lcc_3166_2_us['US-IL'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'IL'
+€lcc_3166_2_us['US-IN'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'IN'
+€lcc_3166_2_us['US-KS'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'KS'
+€lcc_3166_2_us['US-KY'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'KY'
+€lcc_3166_2_us['US-LA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'LA'
+€lcc_3166_2_us['US-MA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MA'
+€lcc_3166_2_us['US-MD'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MD'
+€lcc_3166_2_us['US-ME'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'ME'
+€lcc_3166_2_us['US-MI'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MI'
+€lcc_3166_2_us['US-MN'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MN'
+€lcc_3166_2_us['US-MO'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MO'
+€lcc_3166_2_us['US-MP'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MP'
+€lcc_3166_2_us['US-MS'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MS'
+€lcc_3166_2_us['US-MT'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'MT'
+€lcc_3166_2_us['US-NC'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NC'
+€lcc_3166_2_us['US-ND'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'ND'
+€lcc_3166_2_us['US-NE'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NE'
+€lcc_3166_2_us['US-NH'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NH'
+€lcc_3166_2_us['US-NJ'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NJ'
+€lcc_3166_2_us['US-NM'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NM'
+€lcc_3166_2_us['US-NV'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NV'
+€lcc_3166_2_us['US-NY'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'NY'
+€lcc_3166_2_us['US-OH'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'OH'
+€lcc_3166_2_us['US-OK'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'OK'
+€lcc_3166_2_us['US-OR'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'OR'
+€lcc_3166_2_us['US-PA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PA'
+€lcc_3166_2_us['US-PR'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'PR'
+€lcc_3166_2_us['US-RI'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'RI'
+€lcc_3166_2_us['US-SC'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'SC'
+€lcc_3166_2_us['US-SD'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'SD'
+€lcc_3166_2_us['US-TN'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'TN'
+€lcc_3166_2_us['US-TX'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'TX'
+€lcc_3166_2_us['US-UM'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'UM'
+€lcc_3166_2_us['US-UT'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'UT'
+€lcc_3166_2_us['US-VA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'VA'
+€lcc_3166_2_us['US-VI'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'VI'
+€lcc_3166_2_us['US-VT'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'VT'
+€lcc_3166_2_us['US-WA'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'WA'
+€lcc_3166_2_us['US-WI'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'WI'
+€lcc_3166_2_us['US-WV'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'WV'
+€lcc_3166_2_us['US-WY'~T].€rdf[type].€owl[NamedIndividual]
+-[-].€fibo_fnd_utl_av[preferredDesignation].'WY'

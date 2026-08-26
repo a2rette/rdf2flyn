@@ -1,0 +1,134 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-07-28 23:27:27
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// http://purl.org/dc/elements/1.1/
+// https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_elements.rdf
+
+
+$dc[€_Lie]=dc.Property.{contributor, coverage, creator, date, description, format, identifier, language, publisher, relation, rights, source, subject, title, type}
+
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+$dcterms[€_Lie]=dcterms.Property.{title, publisher, modified, description, issued}		// rajouté manuellement, car RDF/flyn pas forcément chargé
+$skos[€_Lie]=skos.Property.note
+
+dc.€dcterms[title].('Dublin Core Metadata Element Set, Version 1.1'.Langue.en)
+-.€dcterms[publisher].'http://purl.org/dc/aboutdcmi#DCMI'~V
+-.€dcterms[modified].'2012-06-14'~D
+€dc[contributor].€rdfs[label].('Contributor'.Langue.en)
+-[-].€rdfs[comment].('An entity responsible for making contributions to the resource.'.Langue.en)
+-[-].€dcterms[description].('The guidelines for using names of persons or organizations as creators also apply to contributors.  Typically, the name of a Contributor should be used to indicate the entity.'.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+-[-].€dcterms[issued].'1999-07-02'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/elements/1.1/'~V
+-[-].€skos[note].('A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/contributor) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation.'~X.Langue.en)
+€dc[coverage].€rdfs[label].('Coverage'.Langue.en)
+-[-].€rdfs[comment].('The spatial or temporal topic of the resource, spatial applicability of the resource, or jurisdiction under which the resource is relevant.'.Langue.en)
+-[-].€dcterms[description].('Spatial topic and spatial applicability may be a named place or a location specified by its geographic coordinates. Temporal topic may be a named period, date, or date range. A jurisdiction may be a named administrative entity or a geographic place to which the resource applies. Recommended practice is to use a controlled vocabulary such as the Getty Thesaurus of Geographic Names [[TGN](https://www.getty.edu/research/tools/vocabulary/tgn/index.html)]. Where appropriate, named places or time periods may be used in preference to numeric identifiers such as sets of coordinates or date ranges.'~X.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+-[-].€dcterms[issued].'1999-07-02'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/elements/1.1/'~V
+-[-].€skos[note].('A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/coverage) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation.'~X.Langue.en)
+€dc[creator].€rdfs[label].('Creator'.Langue.en)
+-[-].€rdfs[comment].('An entity primarily responsible for making the resource.'.Langue.en)
+-[-].€dcterms[description].('Examples of a Creator include a person, an organization, or a service. Typically, the name of a Creator should be used to indicate the entity.'.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+-[-].€dcterms[issued].'1999-07-02'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/elements/1.1/'~V
+-[-].€skos[note].('A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/creator) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation.'~X.Langue.en)
+€dc[date].€rdfs[label].('Date'.Langue.en)
+-[-].€rdfs[comment].('A point or period of time associated with an event in the lifecycle of the resource.'.Langue.en)
+-[-].€dcterms[description].("Date may be used to express temporal information at any level of granularity.  Recommended practice is to express the date, date/time, or period of time according to ISO 8601-1 [[ISO 8601-1](https://www.iso.org/iso-8601-date-and-time-format.html)] or a published profile of the ISO standard, such as the W3C Note on Date and Time Formats [[W3CDTF](https://www.w3.org/TR/NOTE-datetime)] or the Extended Date/Time Format Specification [[EDTF](http://www.loc.gov/standards/datetime/)].  If the full date is unknown, month and year (YYYY-MM) or just year (YYYY) may be used. Date ranges may be specified using ISO 8601 period of time specification in which start and end dates are separated by a '/' (slash) character.  Either the start or end date may be missing."~X.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+-[-].€dcterms[issued].'1999-07-02'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/elements/1.1/'~V
+-[-].€skos[note].('A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/date) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation.'~X.Langue.en)
+€dc[description].€rdfs[label].('Description'.Langue.en)
+-[-].€rdfs[comment].('An account of the resource.'.Langue.en)
+-[-].€dcterms[description].('Description may include but is not limited to: an abstract, a table of contents, a graphical representation, or a free-text account of the resource.'.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+-[-].€dcterms[issued].'1999-07-02'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/elements/1.1/'~V
+-[-].€skos[note].('A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/description) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation.'~X.Langue.en)
+€dc[format].€rdfs[label].('Format'.Langue.en)
+-[-].€rdfs[comment].('The file format, physical medium, or dimensions of the resource.'.Langue.en)
+-[-].€dcterms[description].('Recommended practice is to use a controlled vocabulary where available. For example, for file formats one could use the list of Internet Media Types [[MIME](https://www.iana.org/assignments/media-types/media-types.xhtml)].'.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+-[-].€dcterms[issued].'1999-07-02'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/elements/1.1/'~V
+-[-].€skos[note].('A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/format) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation.'~X.Langue.en)
+€dc[identifier].€rdfs[label].('Identifier'.Langue.en)
+-[-].€rdfs[comment].('An unambiguous reference to the resource within a given context.'.Langue.en)
+-[-].€dcterms[description].('Recommended practice is to identify the resource by means of a string conforming to an identification system.'.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+-[-].€dcterms[issued].'1999-07-02'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/elements/1.1/'~V
+-[-].€skos[note].('A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/identifier) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation.'~X.Langue.en)
+€dc[language].€rdfs[label].('Language'.Langue.en)
+-[-].€rdfs[comment].('A language of the resource.'.Langue.en)
+-[-].€dcterms[description].('Recommended practice is to use either a non-literal value representing a language from a controlled vocabulary such as ISO 639-2 or ISO 639-3, or a literal value consisting of an IETF Best Current Practice 47 [[IETF-BCP47](https://tools.ietf.org/html/bcp47)] language tag.'~X.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+-[-].€dcterms[issued].'1999-07-02'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/elements/1.1/'~V
+-[-].€skos[note].('A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/language) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation.'~X.Langue.en)
+€dc[publisher].€rdfs[label].('Publisher'.Langue.en)
+-[-].€rdfs[comment].('An entity responsible for making the resource available.'.Langue.en)
+-[-].€dcterms[description].('Examples of a Publisher include a person, an organization, or a service. Typically, the name of a Publisher should be used to indicate the entity.'.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+-[-].€dcterms[issued].'1999-07-02'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/elements/1.1/'~V
+-[-].€skos[note].('A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/publisher) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation.'~X.Langue.en)
+€dc[relation].€rdfs[label].('Relation'.Langue.en)
+-[-].€rdfs[comment].('A related resource.'.Langue.en)
+-[-].€dcterms[description].('Recommended practice is to identify the related resource by means of a URI. If this is not possible or feasible, a string conforming to a formal identification system may be provided.'.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+-[-].€dcterms[issued].'1999-07-02'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/elements/1.1/'~V
+-[-].€skos[note].('A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/relation) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation.'~X.Langue.en)
+€dc[rights].€rdfs[label].('Rights'.Langue.en)
+-[-].€rdfs[comment].('Information about rights held in and over the resource.'.Langue.en)
+-[-].€dcterms[description].('Typically, rights information includes a statement about various property rights associated with the resource, including intellectual property rights.'.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+-[-].€dcterms[issued].'1999-07-02'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/elements/1.1/'~V
+-[-].€skos[note].('A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/rights) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation.'~X.Langue.en)
+€dc[source].€rdfs[label].('Source'.Langue.en)
+-[-].€rdfs[comment].('A related resource from which the described resource is derived.'.Langue.en)
+-[-].€dcterms[description].('The described resource may be derived from the related resource in whole or in part. Recommended best practice is to identify the related resource by means of a string conforming to a formal identification system.'.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+-[-].€dcterms[issued].'1999-07-02'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/elements/1.1/'~V
+-[-].€skos[note].('A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/source) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation.'~X.Langue.en)
+€dc[subject].€rdfs[label].('Subject'.Langue.en)
+-[-].€rdfs[comment].('The topic of the resource.'.Langue.en)
+-[-].€dcterms[description].('Typically, the subject will be represented using keywords, key phrases, or classification codes.  Recommended best practice is to use a controlled vocabulary.'.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+-[-].€dcterms[issued].'1999-07-02'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/elements/1.1/'~V
+-[-].€skos[note].('A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/subject) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation.'~X.Langue.en)
+€dc[title].€rdfs[label].('Title'.Langue.en)
+-[-].€rdfs[comment].('A name given to the resource.'.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+-[-].€dcterms[issued].'1999-07-02'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/elements/1.1/'~V
+-[-].€skos[note].('A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/title) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation.'~X.Langue.en)
+€dc[type].€rdfs[label].('Type'.Langue.en)
+-[-].€rdfs[comment].('The nature or genre of the resource.'.Langue.en)
+-[-].€dcterms[description].('Recommended practice is to use a controlled vocabulary such as the DCMI Type Vocabulary [[DCMI-TYPE](http://dublincore.org/documents/dcmi-type-vocabulary/)]. To describe the file format, physical medium, or dimensions of the resource, use the Format element.'~X.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+-[-].€dcterms[issued].'1999-07-02'~D
+-[-].€rdfs[isDefinedBy].'http://purl.org/dc/elements/1.1/'~V
+-[-].€skos[note].('A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/type) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation.'~X.Langue.en)

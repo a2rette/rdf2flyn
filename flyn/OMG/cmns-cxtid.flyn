@@ -1,0 +1,79 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/Commons/ContextualIdentifiers/
+
+$cmns_cxtid[€_Lie]=Site.Ontology.'cmns-cxtid'~T
+$cmns_cxtid[€_Lie]='cmns-cxtid'~T.Class.{ContextualIdentificationScheme, ContextualIdentifier, StructuredIdentifier}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-id'~T.$type~T.$nom~T, $cmns_id[€nom]=€id}
+{$id='cmns-cxtdsg'~T.$type~T.$nom~T, $cmns_cxtdsg[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-cds'~T.$type~T.$nom~T, $cmns_cds[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'cmns-cxtid'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Commons Contextual Identifiers Ontology'
+-.€dcterms[abstract].'The contextual identifiers ontology defines commonly used concepts for describing more complex identifiers, including those that apply for some period of time as well as those that are structured and include other codes or identifiers.'
+-.€dcterms[contributor].{'Elisa Kendall, Thematix Partners LLC', 'Evan Wallace, U.S. National Institute of Standards and Technology (NIST)'}
+-.€dcterms[license].'http://opensource.org/licenses/MIT'~V
+-.€owl[imports].{'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/CodesAndCodeSets/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/ContextualDesignators/'~V, 'https://www.omg.org/spec/Commons/Identifiers/'~V}
+-.€owl[versionIRI].'https://www.omg.org/spec/Commons/20221101/ContextualIdentifiers/'~V
+-.€skos[changeNote].'https://www.omg.org/spec/Commons/20220501/ContextualIdentifiers.rdf version of this ontology was modified to add a ContextualIdentificationScheme and require a ContextualIdentifier to have context (COMMONS-26).'
+-.€cmns_av[copyright].{'Copyright (c) 2022 Object Management Group, Inc.', 'Copyright (c) 2022 Thematix Partners LLC'}
+€cmns_cxtid[ContextualIdentificationScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[IdentificationScheme]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[someValuesFrom].€cmns_cxtdsg[Context]
+	})
+€cmns_cxtid[ContextualIdentificationScheme].€rdfs[label].'contextual identification scheme'
+-[-].€skos[definition].'identification scheme that applies within one or more contexts'
+€cmns_cxtid[ContextualIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€cmns_cxtdsg[ContextualDesignation], €cmns_id[Identifier]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_cxtdsg[isApplicableIn],
+	€owl[someValuesFrom].€cmns_cxtdsg[Context]
+	})
+€cmns_cxtid[ContextualIdentifier].€rdfs[label].'contextual identifier'
+-[-].€skos[definition].'sequence of characters uniquely identifying that with which it is associated, within a specified context'
+-[-].€skos[note].'The context within which an identifier is unique may be limited to a given data source, registry or jurisdiction, or may be designed to be globally unique such as a legal entity identifier issued by a registrar authorized by the Global LEI Foundation. Such identifiers may have other features associated with them, such as the date they were originally issued, and information related to registration, validation, recency, and so forth.'~X
+€cmns_cxtid[StructuredIdentifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_id[Identifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€cmns_cds[CodeElement],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_cxtid[StructuredIdentifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[comprises],
+	€owl[onClass].€cmns_id[Identifier],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_cxtid[StructuredIdentifier].€rdfs[label].'structured identifier'
+-[-].€skos[definition].'sequence of characters uniquely identifying that with which it is associated, that includes other codes or identifiers, or that is constructed from other notions'
+-[-].€skos[example].{'A vehicle identification number (VIN) includes a world-wide manufacturer identifier, a vehicle description (i.e., make, model), check digits, the year, plant and a specific vehicle number.', 'An international security identification number (ISIN) includes a country code and the national security identification number (NSIN), as defined in ISO 6166.'}
+-[-].€skos[note].'Many structured identifiers can be validated using a regular expression, such as a social security number in the United States.'

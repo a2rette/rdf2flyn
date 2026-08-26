@@ -1,0 +1,47 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/MD/DerivativesTemporal/MetadataMDDerivativesTemporal/
+
+$fibo_md_derx_mod[€_Lie]=Site.Ontology.'fibo-md-derx-mod'~T
+$fibo_md_derx_mod[€_Lie]='fibo-md-derx-mod'~T.Individual.{DerivativesTemporalModule}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-md-derx-mod'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Metadata for the EDMC-FIBO Market Data (MD) DerivativesTemporal Module'
+-.€dcterms[abstract].'This module covers time-dependent concepts related to derivative instruments, such as the various derivatives-related greeks and other analytics.'
+-.€dcterms[issued].'2018-08-27T18:00:00'~S
+-.€dcterms[license].'https://opensource.org/licenses/MIT'~V
+-.€dcterms[modified].'2023-03-31T18:00:00'~S
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/MD/DerivativesTemporal/MetadataMDDerivativesTemporal/'~V
+-.€cmns_av[copyright].'Copyright (c) 2018-2023 EDM Council, Inc.'
+€fibo_md_derx_mod[DerivativesTemporalModule].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_utl_av[Module]}
+-[-].€rdfs[label].'derivatives temporal module'
+-[-].€dcterms[abstract].'This module covers time-dependent concepts related to derivative instruments, such as the various derivatives-related greeks and other analytics.'
+-[-].€dcterms[hasPart].{'https://spec.edmcouncil.org/fibo/ontology/MD/DerivativesTemporal/ETOptionsTemporal/'~V, 'https://spec.edmcouncil.org/fibo/ontology/MD/DerivativesTemporal/FuturesTemporal/'~V}
+-[-].€dcterms[license].'http://opensource.org/licenses/MIT'~V
+-[-].€dcterms[title].{'FIBO MD Derivatives Temporal Module', 'Financial Industry Business Ontology (FIBO) Market Data (MD) Derivatives Temporal Module'}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/MD/DerivativesTemporal/MetadataMDDerivativesTemporal/'~V
+-[-].€rdfs[seeAlso].'https://spec.edmcouncil.org/fibo/'~V
+-[-].€cmns_av[copyright].'Copyright (c) 2018-2023 EDM Council, Inc.'

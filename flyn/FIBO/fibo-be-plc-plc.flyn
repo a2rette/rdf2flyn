@@ -1,0 +1,165 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/
+
+$fibo_be_plc_plc[€_Lie]=Site.Ontology.'fibo-be-plc-plc'~T
+$fibo_be_plc_plc[€_Lie]='fibo-be-plc-plc'~T.Class.{LimitedLiabilityCompany, LimitedLiabilityCompanyMember, LimitedLiabilityCompanyTaxedAsACorporation, ManagerManagedLimitedLiabilityCompany, ManagingMember, PrivateCompanyWithLimitedLiability, PrivateLimitedCompany}
+$fibo_be_plc_plc[€_Lie]='fibo-be-plc-plc'~T.Property.{hasManagingMember, isManagingMemberOf}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-be-oac-cpty'~T.$type~T.$nom~T, $fibo_be_oac_cpty[€nom]=€id}
+{$id='fibo-be-oac-opty'~T.$type~T.$nom~T, $fibo_be_oac_opty[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-be-le-lp'~T.$type~T.$nom~T, $fibo_be_le_lp[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='fibo-be-oac-exec'~T.$type~T.$nom~T, $fibo_be_oac_exec[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-plc-plc'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Private Limited Companies Ontology'
+-.€dcterms[abstract].'This ontology defines the fundamental concepts for representing private limited companies -- i.e., companies that have characteristics of corporations and of partnerships but are neither.'
+-.€dcterms[license]."Copyright (c) 2013-2025 EDM Council, Inc.
+		Copyright (c) 2013-2025 Object Management Group, Inc.
+		
+		Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/LegalPersons/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/ControlParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/Executives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/OwnershipParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', "The https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies.rdf version of this ontology was modified per the FIBO 2.0 RFC.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies.rdf version of this ontology was modified to eliminate a smart quote in an explanatory note on manager-managed limited liability company, and to reflect the move of OrganizationMember from Parties to Organizations in FND'~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies.rdf version of this ontology was modified to fix spelling errors.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies.rdf version of this ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies.rdf version of this ontology was modified to simplify / merge the legal person and formal organization class hierarchies, and add limited liability company, limited liability company taxed as a corporation, managing member, and private limited company.'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies.rdf version of this ontology was modified to use the Commons Ontology Library (Commons) rather than the OMG's Languages, Countries and Codes (LCC), eliminating redundancies in FIBO as appropriate."~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2016-2025 EDM Council, Inc.', 'Copyright (c) 2016-2025 Object Management Group, Inc.'}
+€fibo_be_plc_plc[LimitedLiabilityCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_plc_plc[PrivateCompanyWithLimitedLiability]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[playsRole],
+	€owl[onClass].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_be_plc_plc[hasManagingMember],
+		€owl[someValuesFrom].€fibo_be_plc_plc[ManagingMember]
+		}),
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_be_plc_plc[LimitedLiabilityCompany].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[playsRole],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€fibo_be_oac_cpty[hasControllingOrganizationMember],
+		€owl[someValuesFrom].€fibo_be_plc_plc[LimitedLiabilityCompanyMember]
+		})
+	})
+€fibo_be_plc_plc[LimitedLiabilityCompany].€rdfs[label].'limited liability company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/'~V
+-[-].€skos[definition].'private limited company that combines the pass through taxation of a sole proprietorship or partnership with the limited liability of a corporation'
+-[-].€cmns_av[abbreviation].'LLC'
+€fibo_be_plc_plc[LimitedLiabilityCompanyMember].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_oac_cpty[DeJureControllingInterestParty], €fibo_be_oac_cpty[EntityControllingParty], €fibo_be_oac_opty[EntityOwner], €cmns_org[OrganizationMember]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_oac_cpty[isControllingMemberOf],
+	€owl[onClass].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_be_plc_plc[LimitedLiabilityCompany]
+		}),
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€fibo_be_plc_plc[LimitedLiabilityCompanyMember].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[onClass].€fibo_be_le_lp[LegallyCompetentNaturalPerson],
+	€owl[qualifiedCardinality].'1'~E
+	})
+€fibo_be_plc_plc[LimitedLiabilityCompanyMember].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_col[isMemberOf],
+		€owl[someValuesFrom].€fibo_be_plc_plc[LimitedLiabilityCompany]
+		})
+	})
+€fibo_be_plc_plc[LimitedLiabilityCompanyMember].€rdfs[label].'limited liability company member'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/'~V
+-[-].€skos[definition].'owner of an interest in a limited liability company'
+€fibo_be_plc_plc[LimitedLiabilityCompanyTaxedAsACorporation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_plc_plc[LimitedLiabilityCompany]
+-[-].€rdfs[label].'limited liability company taxed as a corporation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/'~V
+-[-].€skos[definition].'limited liability company that has elected to have corporate tax status'
+-[-].€cmns_av[abbreviation].'C-LLC'
+-[-].€cmns_av[explanatoryNote].'In the United States, LLCs that elect to be taxed as a corporation do so by filing an IRS Form 8832.'
+€fibo_be_plc_plc[ManagerManagedLimitedLiabilityCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_plc_plc[LimitedLiabilityCompany]
+-[-].€rdfs[label].'manager-managed limited liability company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/'~V
+-[-].€skos[definition].'limited liability company in which the members appoint one or more managers to handle the daily operations and administrative responsibilities of the organization'
+-[-].€cmns_av[explanatoryNote]."If no members are interested in managing the LLC, an external manager (someone who doesn't own any portion of the LLC) can be hired to run the business operations, including, in some jurisdictions, a third-party entity, such as another company."
+€fibo_be_plc_plc[ManagingMember].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_oac_exec[PrincipalParty], €fibo_be_plc_plc[LimitedLiabilityCompanyMember]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_plc_plc[isManagingMemberOf],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Restriction],
+		€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+		€owl[someValuesFrom].€fibo_be_plc_plc[LimitedLiabilityCompany]
+		})
+	})
+€fibo_be_plc_plc[ManagingMember].€rdfs[label].'managing member'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/'~V
+-[-].€skos[definition].'owner of an interest in a limited liability company who also runs the day-to-day business operations'
+€fibo_be_plc_plc[PrivateCompanyWithLimitedLiability].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_le_lp[BusinessEntity], €cmns_org[LegalEntity]}
+-[-].€rdfs[label].'private company with limited liability'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/'~V
+-[-].€skos[definition].'hybrid business entity having characteristics of both a corporation and a partnership or sole proprietorship (depending on how many owners there are)'
+-[-].€cmns_av[adaptedFrom].'https://en.wikipedia.org/wiki/Limited_liability_company#Overview'~V
+-[-].€cmns_av[explanatoryNote].'A private company with limited liability, although a business entity, is not a corporation. The primary characteristic this legal form shares with a corporation is limited liability, and the primary characteristic it shares with a partnership is the availability of pass-through income taxation. It is often more flexible than a corporation, and it is well-suited for companies with a single owner.'~X
+€fibo_be_plc_plc[PrivateLimitedCompany].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_plc_plc[PrivateCompanyWithLimitedLiability]
+-[-].€rdfs[label].'private limited company'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/'~V
+-[-].€skos[definition]."private limited company whose shareholders' liability is limited to the capital they originally invested"
+-[-].€cmns_av[abbreviation].'Ltd.'
+-[-].€cmns_av[explanatoryNote].'Private limited companies are common in countries including the U.K., Ireland, and Canada. They have one or more members, also called shareholders or owners, who buy in through private sales. Directors are company employees who keep up with all administrative tasks and tax filings but do not need to be shareholders.'~X
+€fibo_be_plc_plc[hasManagingMember].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_be_oac_cpty[hasControllingOrganizationMember]
+-[-].€rdfs[label].'has managing member'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/'~V
+-[-].€rdfs[range].€fibo_be_plc_plc[ManagingMember]
+-[-].€skos[definition].'indicates a managing member in a controlling role of a limited liability company that has responsibility for the day-to-day business operations'
+€fibo_be_plc_plc[isManagingMemberOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_be_oac_cpty[isControllingMemberOf]
+-[-].€rdfs[label].'is managing member of'
+-[-].€rdfs[domain].€fibo_be_plc_plc[ManagingMember]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/'~V
+-[-].€owl[inverseOf].€fibo_be_plc_plc[hasManagingMember]
+-[-].€skos[definition].'indicates the controlled limited liability company that the managing member runs'

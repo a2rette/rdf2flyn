@@ -1,0 +1,48 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/MetadataDERSecurityBasedDerivatives/
+
+$fibo_der_sbd_mod[€_Lie]=Site.Ontology.'fibo-der-sbd-mod'~T
+$fibo_der_sbd_mod[€_Lie]='fibo-der-sbd-mod'~T.Individual.{SecurityBasedDerivativesModule}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-der-sbd-mod'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Metadata about the EDMC-FIBO Derivatives (DER) Security-Based Derivatives Module'
+-.€dcterms[abstract].'The security-based derivatives module covers derivatives that have underlying securities, including those based on market indices or baskets securities.'
+-.€dcterms[issued].'2018-03-31T18:00:00'~S
+-.€dcterms[license].'http://opensource.org/licenses/MIT'~V
+-.€dcterms[modified].'2023-02-03T18:00:00'~S
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/DER/SecurityBasedDerivatives/MetadataDERSecurityBasedDerivatives/'~V
+-.€cmns_av[copyright].{'Copyright (c) 2018-2023 EDM Council, Inc.', 'Copyright (c) 2018-2023 Object Management Group, Inc.'}
+€fibo_der_sbd_mod[SecurityBasedDerivativesModule].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_utl_av[Module]}
+-[-].€rdfs[label].'security-based derivatives module'
+-[-].€dcterms[abstract].'The security-based derivatives module covers derivatives that have underlying securities, including those based on market indices or baskets securities.'
+-[-].€dcterms[contributor].{'Adaptive, Inc.', 'Bloomberg LP', 'Citigroup', 'Commodities Futures Trading Commission (CFTC)', 'Credit Suisse', 'Deutsche Bank', 'Exprentis', 'Federated Knowledge LLC', 'John F. Gemski', 'John F. Tierney', 'Mizuho Financial Group, Inc.', 'Nordea Bank AB', 'Office of Financial Research (US Dept of the Treasury)', 'Quarule', 'State Street Bank and Trust', 'Tahoe Blue Ltd', 'Thematix Partners LLC', 'Wells Fargo Bank, N.A.', 'Working Ontologist', 'agnos.ai'}
+-[-].€dcterms[hasPart].{'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/'~V, 'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/'~V}
+-[-].€dcterms[license].'http://opensource.org/licenses/MIT'~V
+-[-].€dcterms[title].{'FIBO DER Security-based Derivatives Module', 'Financial Industry Business Ontology (FIBO) Derivatives (DER) Security-based Derivatives Module'}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/MetadataDERSecurityBasedDerivatives/'~V
+-[-].€rdfs[seeAlso].'https://spec.edmcouncil.org/fibo/'~V
+-[-].€cmns_av[copyright].{'Copyright (c) 2018-2023 EDM Council, Inc.', 'Copyright (c) 2018-2023 Object Management Group, Inc.'}

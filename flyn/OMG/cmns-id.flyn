@@ -1,0 +1,76 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/Commons/Identifiers/
+
+$cmns_id[€_Lie]=Site.Ontology.'cmns-id'~T
+$cmns_id[€_Lie]='cmns-id'~T.Class.{IdentificationScheme, Identifier}
+$cmns_id[€_Lie]='cmns-id'~T.Property.{identifies, isIdentifiedBy}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'cmns-id'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Commons Identifiers Ontology'
+-.€dcterms[abstract].'The identifiers ontology defines commonly used concepts for describing identifiers and the identification schemes that define them, such as various national and international identifiers for legal entities, financial instruments, and the like, derived from the patterns specified in ISO 11179-3, Metadata Registries.'~X
+-.€dcterms[contributor].{'Elisa Kendall, Thematix Partners LLC', 'Evan Wallace, U.S. National Institute of Standards and Technology (NIST)', 'Pete Rivett, agnos.ai U.K. Ltd'}
+-.€dcterms[license].'http://opensource.org/licenses/MIT'~V
+-.€owl[imports].{'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V}
+-.€owl[versionIRI].'https://www.omg.org/spec/Commons/20221101/Identifiers/'~V
+-.€skos[changeNote]."The https://www.omg.org/spec/Commons/20220501/Identifiers.rdf version of this ontology was modified to make the property 'identifies' functional (COMMONS-26)."
+-.€skos[note].{'The identifiers ontology conforms with the OWL 2 DL semantics, and is outside of OWL 2 RL due to (1) imported axioms from the designations ontology, and (2) the inclusion of local some values constraints on the Identifier class. The latter could be removed as needed to support OWL RL rule-based applications that cannot be extended to support it.'~X, 'This ontology was originally designed for use in the OMG Languages, Countries and Codes (LCC) specification as part of the broader LanguageRepresentation ontology. The concepts have also been used in the Financial Industry Business Ontology (FIBO) for representing financial instrument, legal entity, and other identifiers.'~X}
+-.€cmns_av[copyright].{'Copyright (c) 2014-2022 Thematix Partners LLC', 'Copyright (c) 2021-2022 EDM Council, Inc.', 'Copyright (c) 2021-2022 Object Management Group, Inc.', 'Copyright (c) 2021-2022 agnos.ai U.K. Ltd'}
+€cmns_id[IdentificationScheme].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[Arrangement]
+-[-].€rdfs[label].'identification scheme'
+-[-].€skos[definition].'system for minting identifiers for things that specifies constraints on the structure of the identifier'
+-[-].€cmns_av[adaptedFrom].'ISO/IEC 11179-3 Information technology - Metadata registries (MDR) - Part 3: Registry metamodel and basic attributes, Third edition, 2013-02-15'
+€cmns_id[Identifier].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_dsg[Designation]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_col[compliesWith],
+	€owl[onClass].€cmns_id[IdentificationScheme],
+	€owl[minQualifiedCardinality].'0'~E
+	})
+€cmns_id[Identifier].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_id[identifies],
+	€owl[someValuesFrom].€owl[Thing]
+	})
+€cmns_id[Identifier].€rdfs[label].'identifier'
+-[-].€dcterms[source].'ISO/IEC 11179-3 Information technology - Metadata registries (MDR) - Part 3: Registry metamodel and basic attributes, Third edition, 2013-02-15, clause 3.1.1'
+-[-].€owl[disjointWith].€cmns_dsg[Name]
+-[-].€skos[definition].'sequence of characters uniquely identifying that with which it is associated'
+-[-].€skos[note]."Note that some identifiers may be reused, or may be components of other identifiers, thus the restriction on what an identifier identifies is a 'some values' restriction rather than an exact cardinality. Examples of reusable identifiers include ticker symbols, and in the United States, vehicle license numbers, such as vanity plates that can be reassigned and moved from one car to another. Narrower constraints can be added to specific kinds of identifiers that are not reassignable and that identify exactly one thing, such as many national identifiers for people including passport numbers and, in the United States, social security numbers. Also, not all identifiers are explicitly defined in formal schemes, although they may be created or generated according to some formula."~X
+€cmns_id[identifies].€rdf[type].{€owl[ObjectProperty], €owl[FunctionalProperty]}
+-[-].€rdfs[subPropertyOf].€cmns_dsg[denotes]
+-[-].€rdfs[label].'identifies'
+-[-].€rdfs[domain].€cmns_id[Identifier]
+-[-].€skos[definition].'recognizes or establishes identity within some context'
+€cmns_id[isIdentifiedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dsg[isSignifiedBy]
+-[-].€rdfs[label].'is identified by'
+-[-].€rdfs[range].€cmns_id[Identifier]
+-[-].€owl[inverseOf].€cmns_id[identifies]
+-[-].€skos[definition].'has an identifier that is unique within some context'

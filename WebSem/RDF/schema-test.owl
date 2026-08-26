@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns="https://schema.org/" xmlns:schema="https://schema.org/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xml:base="https://schema.org/">
+	<!--
+	//////////////////////////////////////////////////////////////
+	/ Generated from Schema.org version: 29.3 released: 2025-09-04
+	//////////////////////////////////////////////////////////////
+
+	-->
+	<owl:Ontology rdf:about="https://schema.org/">
+		<owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29.3</owl:versionInfo>
+		<rdfs:label>Schema.org Vocabulary</rdfs:label>
+		<dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-09-04</dcterms:modified>
+	</owl:Ontology>
+	<!--
+	/////////////
+	/ Definitions
+	/////////////
+
+	-->
+	<!--
+	///////////////////
+	/ Class Definitions
+	///////////////////
+
+	-->
+	<owl:Class rdf:about="https://schema.org/3DModel">
+		<rdfs:comment xml:lang="en">A 3D model represents some kind of 3D content, which may have &lt;a class=&quot;localLink&quot; href=&quot;/encoding&quot;&gt;encoding&lt;/a&gt;s in one or more &lt;a class=&quot;localLink&quot; href=&quot;/MediaObject&quot;&gt;MediaObject&lt;/a&gt;s. Many 3D formats are available (e.g. see &lt;a href=&quot;https://en.wikipedia.org/wiki/Category:3D_graphics_file_formats&quot;&gt;Wikipedia&lt;/a&gt;); specific encoding formats can be represented using the &lt;a class=&quot;localLink&quot; href=&quot;/encodingFormat&quot;&gt;encodingFormat&lt;/a&gt; property applied to the relevant &lt;a class=&quot;localLink&quot; href=&quot;/MediaObject&quot;&gt;MediaObject&lt;/a&gt;. For the
+case of a single file published after Zip compression, the convention of appending '+zip' to the &lt;a class=&quot;localLink&quot; href=&quot;/encodingFormat&quot;&gt;encodingFormat&lt;/a&gt; can be used. Geospatial, AR/VR, artistic/animation, gaming, engineering and scientific content can all be represented using &lt;a class=&quot;localLink&quot; href=&quot;/3DModel&quot;&gt;3DModel&lt;/a&gt;.</rdfs:comment>
+		<rdfs:subClassOf rdf:resource="https://schema.org/MediaObject"/>
+		<rdfs:label xml:lang="en">3DModel</rdfs:label>
+		<rdfs:isDefinedBy rdf:resource="https://pending.schema.org/3DModel"/>
+	</owl:Class>
+	<owl:Class rdf:about="https://schema.org/AMRadioChannel">
+		<rdfs:comment xml:lang="en">A radio channel that uses AM.</rdfs:comment>
+		<rdfs:subClassOf rdf:resource="https://schema.org/RadioChannel"/>
+		<rdfs:label xml:lang="en">AMRadioChannel</rdfs:label>
+		<rdfs:isDefinedBy rdf:resource="https://schema.org/AMRadioChannel"/>
+	</owl:Class>
+	<owl:Class rdf:about="https://schema.org/APIReference">
+		<rdfs:label xml:lang="en">APIReference</rdfs:label>
+		<rdfs:subClassOf rdf:resource="https://schema.org/TechArticle"/>
+		<rdfs:comment xml:lang="en">Reference documentation for application programming interfaces (APIs).</rdfs:comment>
+		<rdfs:isDefinedBy rdf:resource="https://schema.org/APIReference"/>
+	</owl:Class>
+	<owl:Class rdf:about="https://schema.org/AboutPage">
+		<rdfs:subClassOf rdf:resource="https://schema.org/WebPage"/>
+		<rdfs:label xml:lang="en">AboutPage</rdfs:label>
+		<rdfs:comment xml:lang="en">Web page type: About page.</rdfs:comment>
+		<rdfs:isDefinedBy rdf:resource="https://schema.org/AboutPage"/>
+	</owl:Class>
+	<owl:Class rdf:about="https://schema.org/AcceptAction">
+		<rdfs:comment xml:lang="en">The act of committing to/adopting an object.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/RejectAction&quot;&gt;RejectAction&lt;/a&gt;: The antonym of AcceptAction.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+		<rdfs:label xml:lang="en">AcceptAction</rdfs:label>
+		<rdfs:subClassOf rdf:resource="https://schema.org/AllocateAction"/>
+		<rdfs:isDefinedBy rdf:resource="https://schema.org/AcceptAction"/>
+	</owl:Class>
+	<owl:Class rdf:about="https://schema.org/Accommodation">
+		<rdfs:label xml:lang="en">Accommodation</rdfs:label>
+		<rdfs:comment xml:lang="en">An accommodation is a place that can accommodate human beings, e.g. a hotel room, a camping pitch, or a meeting room. Many accommodations are for overnight stays, but this is not a mandatory requirement.
+For more specific types of accommodations not defined in schema.org, one can use &lt;a class=&quot;localLink&quot; href=&quot;/additionalType&quot;&gt;additionalType&lt;/a&gt; with external vocabularies.
+&lt;br /&gt;&lt;br /&gt;
+See also the &lt;a href=&quot;/docs/hotels.html&quot;&gt;dedicated document on the use of schema.org for marking up hotels and other forms of accommodations&lt;/a&gt;.</rdfs:comment>
+		<rdfs:subClassOf rdf:resource="https://schema.org/Place"/>
+		<rdfs:isDefinedBy rdf:resource="https://schema.org/Accommodation"/>
+	</owl:Class>
+	<owl:Class rdf:about="https://schema.org/AccountingService">
+		<rdfs:subClassOf rdf:resource="https://schema.org/FinancialService"/>
+		<rdfs:comment xml:lang="en">Accountancy business.&lt;br/&gt;&lt;br/&gt;
+
+As a &lt;a class=&quot;localLink&quot; href=&quot;/LocalBusiness&quot;&gt;LocalBusiness&lt;/a&gt; it can be described as a &lt;a class=&quot;localLink&quot; href=&quot;/provider&quot;&gt;provider&lt;/a&gt; of one or more &lt;a class=&quot;localLink&quot; href=&quot;/Service&quot;&gt;Service&lt;/a&gt;(s).</rdfs:comment>
+		<rdfs:label xml:lang="en">AccountingService</rdfs:label>
+		<rdfs:isDefinedBy rdf:resource="https://schema.org/AccountingService"/>
+	</owl:Class>
+	<owl:Class rdf:about="https://schema.org/AchieveAction">
+		<rdfs:label xml:lang="en">AchieveAction</rdfs:label>
+		<rdfs:subClassOf rdf:resource="https://schema.org/Action"/>
+		<rdfs:comment xml:lang="en">The act of accomplishing something via previous efforts. It is an instantaneous action rather than an ongoing process.</rdfs:comment>
+		<rdfs:isDefinedBy rdf:resource="https://schema.org/AchieveAction"/>
+	</owl:Class>
+</rdf:RDF>

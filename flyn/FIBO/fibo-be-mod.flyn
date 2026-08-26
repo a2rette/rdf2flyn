@@ -1,0 +1,92 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/MetadataBE/
+
+$fibo_be_mod[€_Lie]=Site.Ontology.'fibo-be-mod'~T
+$fibo_be_mod[€_Lie]='fibo-be-mod'~T.Individual.{BEDomain}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='fibo-be-fct-mod'~T.$type~T.$nom~T, $fibo_be_fct_mod[€nom]=€id}
+{$id='fibo-be-ge-mod'~T.$type~T.$nom~T, $fibo_be_ge_mod[€nom]=€id}
+{$id='fibo-be-le-mod'~T.$type~T.$nom~T, $fibo_be_le_mod[€nom]=€id}
+{$id='fibo-be-oac-mod'~T.$type~T.$nom~T, $fibo_be_oac_mod[€nom]=€id}
+{$id='fibo-be-ptr-mod'~T.$type~T.$nom~T, $fibo_be_ptr_mod[€nom]=€id}
+{$id='fibo-be-plc-mod'~T.$type~T.$nom~T, $fibo_be_plc_mod[€nom]=€id}
+{$id='fibo-be-sps-mod'~T.$type~T.$nom~T, $fibo_be_sps_mod[€nom]=€id}
+{$id='fibo-be-tr-mod'~T.$type~T.$nom~T, $fibo_be_tr_mod[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-mod'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Metadata about the FIBO Business Entities (BE) Domain'
+-.€dcterms[abstract].'This ontology provides metadata about the FIBO Business Entities (BE) Domain, which defines business concepts for data governance, interoperability, and in regulatory reporting about business entities.
+
+The scope of the BE domain includes business and legal entity concepts that are considered by financial industry firms, regulators and other industry participants relevant to financial services and more broadly, including:
+ - Legal entities generally
+ - Corporate structure, ownership and control, including primary executive roles for businesses,
+ - Functional entities such as governments and government entities, non-governmental organizations, international organizations, not-for-profit organizations, etc.
+ - Concepts specific to corporations, partnerships, private limited companies, sole proprietorships, and trusts.'~X
+-.€dcterms[issued].'2018-08-27T18:00:00'~S
+-.€dcterms[license]."Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2018-2026 Object Management Group
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€dcterms[modified].'2026-04-15T18:00:00'~S
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/FunctionalEntities/MetadataBEFunctionalEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/MetadataBEGovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/MetadataBELegalEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/MetadataBEOwnershipAndControl/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/Partnerships/MetadataBEPartnerships/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/PrivateLimitedCompanies/MetadataBEPrivateLimitedCompanies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/SoleProprietorships/MetadataBESoleProprietorships/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/Trusts/MetadataBETrusts/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/MetadataBE/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/BE/BE/MetadataBE.rdf version of this ontology was modified to eliminate informative Functional Entities ontologies, merging their content into others as appropriate.', "The https://spec.edmcouncil.org/fibo/ontology/BE/MetadataBE.rdf version of the ontology and subordinate module-specific BE metadata ontologies were modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/MetadataBE.rdf version of the ontology was modified to merge details from the old corporations ontology into corporate bodies for consistency and useability (BE-259).', 'The https://spec.edmcouncil.org/fibo/ontology/BE/MetadataBE.rdf version of the ontology was modified to update metadata including providing an expanded domain name for usability in business glossaries (FND-404).'}
+-.€cmns_av[copyright].{'Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.', 'Copyright (c) 2018-2026 Object Management Group'}
+€fibo_be_mod[BEDomain].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_utl_av[Module]}
+-[-].€rdfs[label].'business entities (BE) domain'
+-[-].€dcterms[abstract].'The FIBO Business Entities (BE) Domain covers defines business concepts that are used for data governance, interoperability, and in regulatory reporting about business entities.
+
+The scope of the BE domain includes business and legal entity concepts that are considered by financial industry firms, regulators and other industry participants relevant to financial services and more broadly, including:
+ - Legal entities generally
+ - Corporate structure, ownership and control, including primary executive roles for businesses,
+ - Functional entities such as governments and government entities, non-governmental organizations, international organizations, not-for-profit organization, etc.
+ - Concepts specific to corporations, partnerships, private limited companies, sole proprietorships, and trusts.'~X
+-[-].€dcterms[contributor].{'Adaptive Analytics, Inc.', 'Bloomberg LP', 'Citigroup', 'Credit Suisse', 'Deutsche Bank', 'Exprentis', 'Federated Knowledge, LLC', 'Hypercube Ltd.', 'Intuitive Technology Partners, Inc.', 'John F. Gemski', 'Nordea Bank AB', 'Office of Financial Research (US Dept of the Treasury)', 'Pinnacle Bank (Morgan Hill, California)', 'State Street Bank and Trust', 'Statistics Canada', 'Tahoe Blue Ltd', 'Thematix Partners, LLC', 'Wells Fargo', 'Working Ontologist', 'agnos.ai UK Ltd.'}
+-[-].€dcterms[creator].'https://wiki.edmcouncil.org/display/BE/FIBO+-+FCT+-+Business+Entities+Home'~V
+-[-].€dcterms[hasPart].{€fibo_be_fct_mod[FunctionalEntitiesModule], €fibo_be_ge_mod[GovernmentEntitiesModule], €fibo_be_le_mod[LegalEntitiesModule], €fibo_be_oac_mod[OwnershipAndControlModule], €fibo_be_ptr_mod[PartnershipsModule], €fibo_be_plc_mod[PrivateLimitedCompaniesModule], €fibo_be_sps_mod[SoleProprietorshipsModule], €fibo_be_tr_mod[TrustsModule]}
+-[-].€dcterms[issued].'2018-08-27T18:00:00'~S
+-[-].€dcterms[license]."Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2018-2026 Object Management Group
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-[-].€dcterms[modified].'2026-04-15T18:00:00'~S
+-[-].€dcterms[title].{'EDMC Financial Industry Business Ontology (FIBO) Business Entities (BE) Domain', 'FIBO BE Domain'}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/MetadataBE/'~V
+-[-].€rdfs[seeAlso].'https://spec.edmcouncil.org/fibo/'~V
+-[-].€skos[altLabel].'Business Entities (BE)'
+-[-].€cmns_av[copyright].{'Copyright (c) 2018-2026 EDM Association dba EDM Council, Inc.', 'Copyright (c) 2018-2026 Object Management Group'}

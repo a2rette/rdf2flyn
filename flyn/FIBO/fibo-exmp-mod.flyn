@@ -1,0 +1,69 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/EXMP/MetadataEXMP/
+
+$fibo_exmp_mod[€_Lie]=Site.Ontology.'fibo-exmp-mod'~T
+$fibo_exmp_mod[€_Lie]='fibo-exmp-mod'~T.Individual.{ExamplesModule}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='fibo-exmp-le-mod'~T.$type~T.$nom~T, $fibo_exmp_le_mod[€nom]=€id}
+{$id='fibo-exmp-sec-mod'~T.$type~T.$nom~T, $fibo_exmp_sec_mod[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-exmp-mod'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Metadata about the FIBO Examples Module'
+-.€dcterms[abstract].'This module contains example individuals of various kinds, representing common concepts that FIBO users might find helpful with respect to implementation strategies. Some of these examples have been part of FIBO for a number of releases, but scattered across domain areas. Our goal through consolidation of the examples is to provide increasing coverage and support for our users.'~X
+-.€dcterms[issued].'2026-06-02T18:00:00'~S
+-.€dcterms[license]."Copyright (c) 2026 EDM Association dba EDM Council, Inc.
+		
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€dcterms[modified].'2026-06-02T18:00:00'~S
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/EXMP/LegalEntities/MetadataEXMPLegalEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/EXMP/Securities/MetadataEXMPSecurities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/EXMP/MetadataEXMP/'~V
+-.€cmns_av[copyright].'Copyright (c) 2026 EDM Association dba EDM Council, Inc.'
+€fibo_exmp_mod[ExamplesModule].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_utl_av[Module]}
+-[-].€rdfs[label].'examples module'
+-[-].€dcterms[abstract].'This module contains example individuals of various kinds, representing common concepts that FIBO users might find helpful with respect to implementation strategies. Some of these examples have been part of FIBO for a number of releases, but scattered across domain areas. Our goal through consolidation of the examples is to provide increasing coverage and support for our users.'~X
+-[-].€dcterms[hasPart].{€fibo_exmp_le_mod[ExampleLegalEntitiesModule], €fibo_exmp_sec_mod[ExampleSecuritiesModule]}
+-[-].€dcterms[issued].'2026-06-02T18:00:00'~S
+-[-].€dcterms[license]."Copyright (c) 2026 EDM Association dba EDM Council, Inc.
+		
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-[-].€dcterms[modified].'2026-06-02T18:00:00'~S
+-[-].€dcterms[title].{'FIBO Examples Module', 'Financial Industry Business Ontology (FIBO) Examples Module'}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/MetadataEXMP/'~V
+-[-].€rdfs[seeAlso].'https://spec.edmcouncil.org/fibo/'~V
+-[-].€skos[altLabel].'Examples (EXMP)'
+-[-].€cmns_av[copyright].'Copyright (c) 2026 EDM Association dba EDM Council, Inc.'

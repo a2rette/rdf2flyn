@@ -1,0 +1,290 @@
+// genaitrix 0.72 Copyright Arnaud De Rette 2019-2026. Tous droits réservés
+
+// Peuplement de la PTable OntologiePrefixe avec les préfixes (namespaces) de l'arbre FIBO (Financial Industry Business Ontology, EDM Council / OMG).
+// Cette table est utilisée par le Convertisseur Ontologie-Rdf2flyn pour résoudre les IRI préfixées lors de la conversion RDF -> flyn.
+// Source : C:\Users\a2ret\Documents\Software\genaitrix\WebSem\FIBO\Ontology2026Q2 (version FIBO 2026 Q2, 220 fichiers .rdf).
+// Un préfixe fibo-* correspond à un fichier .rdf (son xml:base) ; les autres blocs déclarent les namespaces importés/référencés par ces fichiers.
+
+(UserAction.Maj.ajoute)%ajouteAction{IdLien_Action, IdTache, IdUser, DonneeJson}
+$IdUserAction=^ajouteAction{Site.Inst.peuple, Site, admin, '{"Fichier": "peuple OntologiePrefixe FIBO.flyn"}'} 	// déclare l'action courante à laquelle tous les historiques vont se rattacher
+
+(PTable.Srv.recherche)%PTable{MotCle}
+$tableOntologiePrefixe=^PTable{'OntologiePrefixe'}
+
+// ---------------------------------------- FIBO ontologies (EDM Council) - 220 fichiers ----------------------------------------
+
+(PTableLigne.Maj.ajoute)%{IdBocal, 	ValeurColonne[]}				// Code, Url, Fournisseur, Description
+^{€tableOntologiePrefixe, {'fibo-actus-act'~T,       	'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTerms/', 'EDM Council', 'ACTUS Contract Terms'}}
+^{-, {'fibo-actus-actm'~T,      	'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSContractTermMapping/', 'EDM Council', 'ACTUS Contract Term Mapping'}}
+^{-, {'fibo-actus-acv'~T,       	'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/', 'EDM Council', 'ACTUS Controlled Vocabulary'}}
+^{-, {'fibo-actus-mod'~T,       	'https://spec.edmcouncil.org/fibo/ontology/ACTUS/MetadataACTUS/', 'EDM Council', 'Metadata about the FIBO Algorithmic Contract Types Unified Standards (ACTUS) Domain'}}
+^{-, {'fibo-be-fct-fct'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/FunctionalEntities/', 'EDM Council', 'Functional Entities Ontology'}}
+^{-, {'fibo-be-fct-mod'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/MetadataBEFunctionalEntities/', 'EDM Council', 'Metadata about the EDMC-FIBO Business Entities (BE) Functional Entities Module'}}
+^{-, {'fibo-be-fct-pub'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/', 'EDM Council', 'Publishers Ontology'}}
+^{-, {'fibo-be-ge-caj'~T,       	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CAGovernmentEntitiesAndJurisdictions/', 'EDM Council', 'Canadian Government Entities and Jurisdictions Ontology'}}
+^{-, {'fibo-be-ge-casj'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions/', 'EDM Council', 'Central Asia Government Entities and Jurisdictions Ontology'}}
+^{-, {'fibo-be-ge-cbj'~T,       	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/CaribbeanGovernmentEntitiesAndJurisdictions/', 'EDM Council', 'Caribbean Government Entities and Jurisdictions Ontology'}}
+^{-, {'fibo-be-ge-ctlaj'~T,     	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/CentralAmericanGovernmentEntitiesAndJurisdictions/', 'EDM Council', 'Central American Government Entities and Jurisdictions Ontology'}}
+^{-, {'fibo-be-ge-easj'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/EasternAsiaGovernmentEntitiesAndJurisdictions/', 'EDM Council', 'Eastern Asia Government Entities and Jurisdictions Ontology'}}
+^{-, {'fibo-be-ge-eeuj'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EasternEuropeGovernmentEntitiesAndJurisdictions/', 'EDM Council', 'Eastern Europe Government Entities and Jurisdictions Ontology'}}
+^{-, {'fibo-be-ge-euj'~T,       	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/EUGovernmentEntitiesAndJurisdictions/', 'EDM Council', 'European Government Entities and Jurisdictions Ontology'}}
+^{-, {'fibo-be-ge-ge'~T,        	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/', 'EDM Council', 'Government Entities Ontology'}}
+^{-, {'fibo-be-ge-mod'~T,       	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/MetadataBEGovernmentEntities/', 'EDM Council', 'Metadata about the EDMC-FIBO Business Entities (BE) Government Entities Module'}}
+^{-, {'fibo-be-ge-mxj'~T,       	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/MXGovernmentEntitiesAndJurisdictions/', 'EDM Council', 'Mexican Government Entities and Jurisdictions Ontology'}}
+^{-, {'fibo-be-ge-neuj'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/NorthernEuropeGovernmentEntitiesAndJurisdictions/', 'EDM Council', 'Northern Europe Government Entities and Jurisdictions Ontology'}}
+^{-, {'fibo-be-ge-saj'~T,       	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/LatinAmericanJurisdiction/SouthAmericanGovernmentEntitiesAndJurisdictions/', 'EDM Council', 'South American Government Entities and Jurisdictions Ontology'}}
+^{-, {'fibo-be-ge-sasj'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SouthernAsiaGovernmentEntitiesAndJurisdictions/', 'EDM Council', 'Southern Asia Government Entities and Jurisdictions Ontology'}}
+^{-, {'fibo-be-ge-seasj'~T,     	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/SoutheasternAsiaGovernmentEntitiesAndJurisdictions/', 'EDM Council', 'Southeastern Asia Government Entities and Jurisdictions Ontology'}}
+^{-, {'fibo-be-ge-seuj'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/SouthernEuropeGovernmentEntitiesAndJurisdictions/', 'EDM Council', 'Southern Europe Government Entities and Jurisdictions Ontology'}}
+^{-, {'fibo-be-ge-ukj'~T,       	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/UKGovernmentEntitiesAndJurisdictions/', 'EDM Council', 'Government Entities and Jurisdictions for the United Kingdom of Great Britain and Northern Ireland Ontology'}}
+^{-, {'fibo-be-ge-usj'~T,       	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/NorthAmericanJurisdiction/USGovernmentEntitiesAndJurisdictions/', 'EDM Council', 'US Government Entities and Jurisdictions Ontology'}}
+^{-, {'fibo-be-ge-wasj'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/WesternAsiaGovernmentEntitiesAndJurisdictions/', 'EDM Council', 'Western Asia Government Entities and Jurisdictions Ontology'}}
+^{-, {'fibo-be-ge-weuj'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/EuropeanJurisdiction/WesternEuropeGovernmentEntitiesAndJurisdictions/', 'EDM Council', 'Western Europe Government Entities and Jurisdictions Ontology'}}
+^{-, {'fibo-be-le-cb'~T,        	'https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/', 'EDM Council', 'Corporate Bodies Ontology'}}
+^{-, {'fibo-be-le-fbo'~T,       	'https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/', 'EDM Council', 'Formal Business Organizations Ontology'}}
+^{-, {'fibo-be-le-lei'~T,       	'https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/', 'EDM Council', 'Legal Entity Identifier (LEI) Entities Ontology'}}
+^{-, {'fibo-be-le-lp'~T,        	'https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons/', 'EDM Council', 'Legal Persons Ontology'}}
+^{-, {'fibo-be-le-mod'~T,       	'https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/MetadataBELegalEntities/', 'EDM Council', 'Metadata about the EDMC-FIBO Business Entities (BE) Legal Entities Module'}}
+^{-, {'fibo-be-mod'~T,          	'https://spec.edmcouncil.org/fibo/ontology/BE/MetadataBE/', 'EDM Council', 'Metadata about the FIBO Business Entities (BE) Domain'}}
+^{-, {'fibo-be-oac-cctl'~T,     	'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/', 'EDM Council', 'Corporate Control Ontology'}}
+^{-, {'fibo-be-oac-cown'~T,     	'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/', 'EDM Council', 'Corporate Ownership Ontology'}}
+^{-, {'fibo-be-oac-cpty'~T,     	'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/', 'EDM Council', 'Control Parties Ontology'}}
+^{-, {'fibo-be-oac-exec'~T,     	'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/', 'EDM Council', 'Executives Ontology'}}
+^{-, {'fibo-be-oac-mod'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/MetadataBEOwnershipAndControl/', 'EDM Council', 'Metadata about the EDMC-FIBO Business Entities (BE) Ownership and Control Module'}}
+^{-, {'fibo-be-oac-opty'~T,     	'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/', 'EDM Council', 'Ownership Parties Ontology'}}
+^{-, {'fibo-be-plc-mod'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/MetadataBEPrivateLimitedCompanies/', 'EDM Council', 'Metadata about the EDMC-FIBO Business Entities (BE) Private Limited Companies Module'}}
+^{-, {'fibo-be-plc-plc'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/', 'EDM Council', 'Private Limited Companies Ontology'}}
+^{-, {'fibo-be-ptr-mod'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/MetadataBEPartnerships/', 'EDM Council', 'Metadata about the EDMC-FIBO Business Entities (BE) Partnerships Module'}}
+^{-, {'fibo-be-ptr-ptr'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/', 'EDM Council', 'Partnerships Ontology'}}
+^{-, {'fibo-be-sps-mod'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BE/SoleProprietorships/MetadataBESoleProprietorships/', 'EDM Council', 'Metadata about the EDMC-FIBO Business Entities (BE) Sole Proprietorships Module'}}
+^{-, {'fibo-be-sps-sps'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BE/SoleProprietorships/SoleProprietorships/', 'EDM Council', 'Sole Proprietorships Ontology'}}
+^{-, {'fibo-be-tr-mod'~T,       	'https://spec.edmcouncil.org/fibo/ontology/BE/Trusts/MetadataBETrusts/', 'EDM Council', 'Metadata about the EDMC-FIBO Business Entities (BE) Trusts Module'}}
+^{-, {'fibo-be-tr-tr'~T,        	'https://spec.edmcouncil.org/fibo/ontology/BE/Trusts/Trusts/', 'EDM Council', 'Trusts Ontology'}}
+^{-, {'fibo-bp-iss-mod'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BP/SecuritiesIssuance/MetadataBPSecuritiesIssuance/', 'EDM Council', 'Metadata for the EDMC-FIBO Business Process (BP) Securities Issuance Module'}}
+^{-, {'fibo-bp-mod'~T,          	'https://spec.edmcouncil.org/fibo/ontology/BP/MetadataBP/', 'EDM Council', 'Metadata for the FIBO Business Process (BP) Domain'}}
+^{-, {'fibo-bp-prc-mod'~T,      	'https://spec.edmcouncil.org/fibo/ontology/BP/Process/MetadataBPProcess/', 'EDM Council', 'Metadata for the EDMC-FIBO Business Process (BP) Process Module'}}
+^{-, {'fibo-cae-ce-act'~T,      	'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/CorporateActions/', 'EDM Council', 'Corporate Actions Ontology'}}
+^{-, {'fibo-cae-ce-mod'~T,      	'https://spec.edmcouncil.org/fibo/ontology/CAE/CorporateEvents/MetadataCAECorporateEvents/', 'EDM Council', 'Metadata for the EDMC-FIBO Corporate Actions and Events (CAE) Corporate Events Module'}}
+^{-, {'fibo-cae-mod'~T,         	'https://spec.edmcouncil.org/fibo/ontology/CAE/MetadataCAE/', 'EDM Council', 'Metadata about the FIBO Corporate Actions and Events (CAE) Domain'}}
+^{-, {'fibo-der-cr-cds'~T,      	'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/', 'EDM Council', 'Credit Default Swaps Ontology'}}
+^{-, {'fibo-der-cr-mod'~T,      	'https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/MetadataDERCreditDerivatives/', 'EDM Council', 'Metadata about the EDMC-FIBO Derivatives (DER) Credit Derivatives Module'}}
+^{-, {'fibo-der-drc-bsc'~T,     	'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/', 'EDM Council', 'Derivatives Basics Ontology'}}
+^{-, {'fibo-der-drc-comm'~T,    	'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/', 'EDM Council', 'Commodities Contracts Ontology'}}
+^{-, {'fibo-der-drc-cur'~T,     	'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/', 'EDM Council', 'Currency Contracts Ontology'}}
+^{-, {'fibo-der-drc-exo'~T,     	'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/', 'EDM Council', 'Exotic Options Ontology'}}
+^{-, {'fibo-der-drc-ff'~T,      	'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/', 'EDM Council', 'Futures and Forwards Ontology'}}
+^{-, {'fibo-der-drc-ma'~T,      	'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesMasterAgreements/', 'EDM Council', 'Derivatives Master Agreements Ontology'}}
+^{-, {'fibo-der-drc-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/MetadataDERDerivativesContracts/', 'EDM Council', 'Metadata about the EDMC-FIBO Derivatives (DER) Derivatives Contracts Module'}}
+^{-, {'fibo-der-drc-opt'~T,     	'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/', 'EDM Council', 'Options Ontology'}}
+^{-, {'fibo-der-drc-raw'~T,     	'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/', 'EDM Council', 'Rights and Warrants Ontology'}}
+^{-, {'fibo-der-drc-str'~T,     	'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/', 'EDM Council', 'Structured Instruments Ontology'}}
+^{-, {'fibo-der-drc-swp'~T,     	'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/', 'EDM Council', 'Swaps Ontology'}}
+^{-, {'fibo-der-drc-swpind'~T,  	'https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/SwapsIndividuals/', 'EDM Council', 'Swaps Individuals Ontology'}}
+^{-, {'fibo-der-mod'~T,         	'https://spec.edmcouncil.org/fibo/ontology/DER/MetadataDER/', 'EDM Council', 'Metadata about the FIBO Derivatives (DER) Domain'}}
+^{-, {'fibo-der-rat-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/MetadataDERRateDerivatives/', 'EDM Council', 'Metadata about the EDMC-FIBO Derivatives (DER) Rate Derivatives Module'}}
+^{-, {'fibo-der-rtd-irswp'~T,   	'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/', 'EDM Council', 'Interest Rate Swaps Ontology'}}
+^{-, {'fibo-der-rtd-rtd'~T,     	'https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/RateDerivatives/', 'EDM Council', 'Rate Derivatives Ontology'}}
+^{-, {'fibo-der-sbd-eqs'~T,     	'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/', 'EDM Council', 'Equity Swaps Ontology'}}
+^{-, {'fibo-der-sbd-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/MetadataDERSecurityBasedDerivatives/', 'EDM Council', 'Metadata about the EDMC-FIBO Derivatives (DER) Security-Based Derivatives Module'}}
+^{-, {'fibo-der-sbd-sbd'~T,     	'https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/', 'EDM Council', 'Security-Based Derivatives Ontology'}}
+^{-, {'fibo-exmp-le-djiac'~T,   	'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/', 'EDM Council', 'Dow Jones Industrial Average Companies'}}
+^{-, {'fibo-exmp-le-djiaex'~T,  	'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/', 'EDM Council', 'US Example Executives'}}
+^{-, {'fibo-exmp-le-finst'~T,   	'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/FinancialInstitutionExamples/', 'EDM Council', 'Financial Institution Examples'}}
+^{-, {'fibo-exmp-le-mktex'~T,   	'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MarketsAndExchangesExamples/', 'EDM Council', 'US Markets and Exchanges Individuals'}}
+^{-, {'fibo-exmp-le-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/MetadataEXMPLegalEntities/', 'EDM Council', 'Metadata about the FIBO Example Legal Entities Module'}}
+^{-, {'fibo-exmp-mod'~T,        	'https://spec.edmcouncil.org/fibo/ontology/EXMP/MetadataEXMP/', 'EDM Council', 'Metadata about the FIBO Examples Module'}}
+^{-, {'fibo-exmp-sec-mod'~T,    	'https://spec.edmcouncil.org/fibo/ontology/EXMP/Securities/MetadataEXMPSecurities/', 'EDM Council', 'Metadata about the FIBO Example Securities Module'}}
+^{-, {'fibo-fbc-dae-cre'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/', 'EDM Council', 'Credit Events Ontology'}}
+^{-, {'fibo-fbc-dae-dbt'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/', 'EDM Council', 'Debt Ontology'}}
+^{-, {'fibo-fbc-dae-gty'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/', 'EDM Council', 'Guaranty Ontology'}}
+^{-, {'fibo-fbc-dae-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/MetadataFBCDebtAndEquities/', 'EDM Council', 'Metadata about the EDMC-FIBO Financial Business and Commerce(FBC) Debt and Equities Module'}}
+^{-, {'fibo-fbc-fct-bc'~T,      	'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/BusinessCenters/', 'EDM Council', 'Business Centers Ontology'}}
+^{-, {'fibo-fbc-fct-bci'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/BusinessCentersIndividuals/', 'EDM Council', 'Business Centers Individuals'}}
+^{-, {'fibo-fbc-fct-breg'~T,    	'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/BusinessRegistries/', 'EDM Council', 'Business Registries Ontology'}}
+^{-, {'fibo-fbc-fct-cafse'~T,   	'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CAFinancialServicesEntities/', 'EDM Council', 'Canadian Financial Services Entities Ontology'}}
+^{-, {'fibo-fbc-fct-cajrga'~T,  	'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/CARegulatoryAgencies/', 'EDM Council', 'Canadian Regulatory Agencies Ontology'}}
+^{-, {'fibo-fbc-fct-cra'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/CommercialRegistrationAuthorities/', 'EDM Council', 'Commercial Registration Authorities Ontology'}}
+^{-, {'fibo-fbc-fct-eufse'~T,   	'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EUFinancialServicesEntities/', 'EDM Council', 'European Financial Services Entities Ontology'}}
+^{-, {'fibo-fbc-fct-eufseind'~T,	'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EuropeanFinancialServicesEntitiesIndividuals/', 'EDM Council', 'European Financial Services Entities Individuals Ontology'}}
+^{-, {'fibo-fbc-fct-eurga'~T,   	'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EURegulatoryAgencies/', 'EDM Council', 'European Regulatory Agencies Ontology'}}
+^{-, {'fibo-fbc-fct-fse'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/', 'EDM Council', 'Financial Services Entities Ontology'}}
+^{-, {'fibo-fbc-fct-ireg'~T,    	'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/', 'EDM Council', 'International Registries and Authorities Ontology'}}
+^{-, {'fibo-fbc-fct-mkt'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/', 'EDM Council', 'Markets Ontology'}}
+^{-, {'fibo-fbc-fct-mkti'~T,    	'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/MarketsIndividuals/', 'EDM Council', 'Markets Individuals'}}
+^{-, {'fibo-fbc-fct-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/MetadataFBCFunctionalEntities/', 'EDM Council', 'Metadata about the FIBO Financial Business and Commerce (FBC) Functional Entities Module'}}
+^{-, {'fibo-fbc-fct-rga'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/RegulatoryAgencies/', 'EDM Council', 'Regulatory Agencies Ontology'}}
+^{-, {'fibo-fbc-fct-usfse'~T,   	'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/', 'EDM Council', 'US Financial Services Entities Ontology'}}
+^{-, {'fibo-fbc-fct-usjrga'~T,  	'https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/', 'EDM Council', 'US Regulatory Agencies Ontology'}}
+^{-, {'fibo-fbc-fi-fi'~T,       	'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/', 'EDM Council', 'Financial Instruments Ontology'}}
+^{-, {'fibo-fbc-fi-ip'~T,       	'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/InstrumentPricing/', 'EDM Council', 'Instrument Pricing Ontology'}}
+^{-, {'fibo-fbc-fi-mod'~T,      	'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/MetadataFBCFinancialInstruments/', 'EDM Council', 'Metadata about the EDMC-FIBO Financial Business and Commerce(FBC) Financial Instruments Module'}}
+^{-, {'fibo-fbc-fi-stl'~T,      	'https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/Settlement/', 'EDM Council', 'Settlement Ontology'}}
+^{-, {'fibo-fbc-mod'~T,         	'https://spec.edmcouncil.org/fibo/ontology/FBC/MetadataFBC/', 'EDM Council', 'Metadata about the FIBO Financial Business and Commerce (FBC) Domain'}}
+^{-, {'fibo-fbc-pas-caa'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/ClientsAndAccounts/', 'EDM Council', 'Clients and Accounts Ontology'}}
+^{-, {'fibo-fbc-pas-fpas'~T,    	'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/', 'EDM Council', 'Financial Products and Services Ontology'}}
+^{-, {'fibo-fbc-pas-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/MetadataFBCProductsAndServices/', 'EDM Council', 'Metadata about the EDMC-FIBO Financial Business and Commerce(FBC) Products and Services Module'}}
+^{-, {'fibo-fnd-aap-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/MetadataFNDAgentsAndPeople/', 'EDM Council', 'Metadata for the EDMC-FIBO Foundations (FND) Agents and People Module'}}
+^{-, {'fibo-fnd-aap-ppl'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/AgentsAndPeople/People/', 'EDM Council', 'People Ontology'}}
+^{-, {'fibo-fnd-acc-4217'~T,    	'https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/ISO4217-CurrencyCodes/', 'EDM Council', 'ISO 4217-1 Currency Codes Ontology'}}
+^{-, {'fibo-fnd-acc-csf'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CashFlows/', 'EDM Council', 'CashFlows Ontology'}}
+^{-, {'fibo-fnd-acc-cur'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/', 'EDM Council', 'Currency Amount Ontology'}}
+^{-, {'fibo-fnd-acc-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/MetadataFNDAccounting/', 'EDM Council', 'Metadata for the EDMC-FIBO Foundations (FND) Accounting Module'}}
+^{-, {'fibo-fnd-agr-agr'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/', 'EDM Council', 'Agreements Ontology'}}
+^{-, {'fibo-fnd-agr-ctr'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/', 'EDM Council', 'Contracts Ontology'}}
+^{-, {'fibo-fnd-agr-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/MetadataFNDAgreements/', 'EDM Council', 'Metadata for the EDMC-FIBO Foundations (FND) Agreements Module'}}
+^{-, {'fibo-fnd-arr-arr'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Arrangements/', 'EDM Council', 'Arrangements Ontology'}}
+^{-, {'fibo-fnd-arr-asmt'~T,    	'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/', 'EDM Council', 'Assessments Ontology'}}
+^{-, {'fibo-fnd-arr-cls'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/ClassificationSchemes/', 'EDM Council', 'Classification Schemes Ontology'}}
+^{-, {'fibo-fnd-arr-doc'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Documents/', 'EDM Council', 'Documents Ontology'}}
+^{-, {'fibo-fnd-arr-id'~T,      	'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/IdentifiersAndIndices/', 'EDM Council', 'Identifiers and Indices Ontology'}}
+^{-, {'fibo-fnd-arr-lif'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Lifecycles/', 'EDM Council', 'Lifecycles Ontology'}}
+^{-, {'fibo-fnd-arr-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/MetadataFNDArrangements/', 'EDM Council', 'Metadata for the EDMC-FIBO Foundations (FND) Arrangements Module'}}
+^{-, {'fibo-fnd-arr-rep'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Reporting/', 'EDM Council', 'Reporting Ontology'}}
+^{-, {'fibo-fnd-arr-rt'~T,      	'https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Ratings/', 'EDM Council', 'Ratings Ontology'}}
+^{-, {'fibo-fnd-dt-bd'~T,       	'https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/BusinessDates/', 'EDM Council', 'Business Dates Ontology'}}
+^{-, {'fibo-fnd-dt-fd'~T,       	'https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/FinancialDates/', 'EDM Council', 'Financial Dates Ontology'}}
+^{-, {'fibo-fnd-dt-mod'~T,      	'https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/MetadataFNDDatesAndTimes/', 'EDM Council', 'Metadata for the EDMC-FIBO Foundations (FND) Dates and Times Module'}}
+^{-, {'fibo-fnd-dt-oc'~T,       	'https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/', 'EDM Council', 'Occurrences Ontology'}}
+^{-, {'fibo-fnd-gao-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/GoalsAndObjectives/MetadataFNDGoalsAndObjectives/', 'EDM Council', 'Metadata for the EDMC-FIBO Foundations (FND) Goals and Objectives Module'}}
+^{-, {'fibo-fnd-gao-obj'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/GoalsAndObjectives/Objectives/', 'EDM Council', 'Objectives Ontology'}}
+^{-, {'fibo-fnd-law-cor'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCore/', 'EDM Council', 'Legal Core Ontology'}}
+^{-, {'fibo-fnd-law-lcap'~T,    	'https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/', 'EDM Council', 'Legal Capacity Ontology'}}
+^{-, {'fibo-fnd-law-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Law/MetadataFNDLaw/', 'EDM Council', 'Metadata for the EDMC-FIBO Foundations (FND) Law Module'}}
+^{-, {'fibo-fnd-mod'~T,         	'https://spec.edmcouncil.org/fibo/ontology/FND/MetadataFND/', 'EDM Council', 'Metadata for the FIBO Foundations (FND) Domain'}}
+^{-, {'fibo-fnd-oac-ctl'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/', 'EDM Council', 'Control Ontology'}}
+^{-, {'fibo-fnd-oac-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/MetadataFNDOwnershipAndControl/', 'EDM Council', 'Metadata for the EDMC-FIBO Foundations (FND) Ownership and Control Module'}}
+^{-, {'fibo-fnd-oac-oac'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/OwnershipAndControl/', 'EDM Council', 'Ownership and Control Ontology'}}
+^{-, {'fibo-fnd-oac-own'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/', 'EDM Council', 'Ownership Ontology'}}
+^{-, {'fibo-fnd-org-fm'~T,      	'https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations/', 'EDM Council', 'Formal Organizations Ontology'}}
+^{-, {'fibo-fnd-org-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/MetadataFNDOrganizations/', 'EDM Council', 'Metadata for the EDMC-FIBO Foundations (FND) Organizations Module'}}
+^{-, {'fibo-fnd-pas-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/MetadataFNDProductsAndServices/', 'EDM Council', 'Metadata for the EDMC-FIBO Foundations (FND) Products and Services Module'}}
+^{-, {'fibo-fnd-pas-pas'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/ProductsAndServices/', 'EDM Council', 'Products and Services Ontology'}}
+^{-, {'fibo-fnd-pas-psch'~T,    	'https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/PaymentsAndSchedules/', 'EDM Council', 'Payments and Schedules Ontology'}}
+^{-, {'fibo-fnd-plc-adr'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/', 'EDM Council', 'Addresses Ontology'}}
+^{-, {'fibo-fnd-plc-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Places/MetadataFNDPlaces/', 'EDM Council', 'Metadata for the EDMC-FIBO Foundations (FND) Places Module'}}
+^{-, {'fibo-fnd-plc-rp'~T,      	'https://spec.edmcouncil.org/fibo/ontology/FND/Places/RealProperty/', 'EDM Council', 'Real Property Ontology'}}
+^{-, {'fibo-fnd-plc-uspsa'~T,   	'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddresses/', 'EDM Council', 'U.S. Postal Service Addresses Ontology'}}
+^{-, {'fibo-fnd-plc-uspsai'~T,  	'https://spec.edmcouncil.org/fibo/ontology/FND/Places/NorthAmerica/USPostalServiceAddressesIndividuals/', 'EDM Council', 'U.S. Postal Service Addresses Individuals Ontology'}}
+^{-, {'fibo-fnd-plc-vrt'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Places/VirtualPlaces/', 'EDM Council', 'Virtual Places Ontology'}}
+^{-, {'fibo-fnd-pty-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Parties/MetadataFNDParties/', 'EDM Council', 'Metadata for the EDMC-FIBO Foundations (FND) Parties Module'}}
+^{-, {'fibo-fnd-pty-pty'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Parties/Parties/', 'EDM Council', 'Parties Ontology'}}
+^{-, {'fibo-fnd-rel-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/MetadataFNDRelations/', 'EDM Council', 'Metadata for the EDMC-FIBO Foundations (FND) Relations Module'}}
+^{-, {'fibo-fnd-rel-rel'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/', 'EDM Council', 'Relations Ontology'}}
+^{-, {'fibo-fnd-txn-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/TransactionsExt/MetadataFNDTransactionsExt/', 'EDM Council', 'Metadata for the EDMC-FIBO Foundations (FND) TransactionsExt Module'}}
+^{-, {'fibo-fnd-utl-alx'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Utilities/Analytics/', 'EDM Council', 'Analytics Ontology'}}
+^{-, {'fibo-fnd-utl-av'~T,      	'https://spec.edmcouncil.org/fibo/ontology/FND/Utilities/AnnotationVocabulary/', 'EDM Council', 'FIBO Annotation Vocabulary'}}
+^{-, {'fibo-fnd-utl-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/FND/Utilities/MetadataFNDUtilities/', 'EDM Council', 'Metadata for the EDMC-FIBO Foundations (FND) Utilities Module'}}
+^{-, {'fibo-ind-ei-caei'~T,     	'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators/', 'EDM Council', 'Canadian Economic Indicators Ontology'}}
+^{-, {'fibo-ind-ei-ei'~T,       	'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/EconomicIndicators/', 'EDM Council', 'Economic Indicators Ontology'}}
+^{-, {'fibo-ind-ei-mod'~T,      	'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/MetadataINDEconomicIndicators/', 'EDM Council', 'Metadata about the EDMC-FIBO Indices and Indicators (IND) Economic Indicators Module'}}
+^{-, {'fibo-ind-ei-usei'~T,     	'https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/', 'EDM Council', 'American Economic Indicators Ontology'}}
+^{-, {'fibo-ind-fx-fx'~T,       	'https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/', 'EDM Council', 'Foreign Exchange Ontology'}}
+^{-, {'fibo-ind-fx-mod'~T,      	'https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/MetadataINDForeignExchange/', 'EDM Council', 'Metadata about the EDMC-FIBO Indices and Indicators (IND) Foreign Exchange Module'}}
+^{-, {'fibo-ind-ind-ind'~T,     	'https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/', 'EDM Council', 'Indicators Ontology'}}
+^{-, {'fibo-ind-ind-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/MetadataINDIndicators/', 'EDM Council', 'Metadata about the EDMC-FIBO Indices and Indicators (IND) Indicators Module'}}
+^{-, {'fibo-ind-ir-cm'~T,       	'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/CommonInterestRates/', 'EDM Council', 'Common Interest Rates Ontology'}}
+^{-, {'fibo-ind-ir-ir'~T,       	'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/', 'EDM Council', 'Interest Rates Ontology'}}
+^{-, {'fibo-ind-ir-mdp'~T,      	'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MarketDataProviders/', 'EDM Council', 'Market Data Providers Ontology'}}
+^{-, {'fibo-ind-ir-mod'~T,      	'https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/MetadataINDInterestRates/', 'EDM Council', 'Metadata about the EDMC-FIBO Indices and Indicators (IND) Interest Rates Module'}}
+^{-, {'fibo-ind-mkt-bas'~T,     	'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/', 'EDM Council', 'Basket Indices Ontology'}}
+^{-, {'fibo-ind-mkt-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/MetadataINDMarketIndices/', 'EDM Council', 'Metadata about the EDMC-FIBO Indices and Indicators (IND) Market Indices Module'}}
+^{-, {'fibo-ind-mod'~T,         	'https://spec.edmcouncil.org/fibo/ontology/IND/MetadataIND/', 'EDM Council', 'Metadata about the FIBO Indices and Indicators (IND) Domain'}}
+^{-, {'fibo-loan-ln-ln'~T,      	'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/', 'EDM Council', 'Loans Ontology'}}
+^{-, {'fibo-loan-ln-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/MetadataLOANLoansGeneral/', 'EDM Council', 'Metadata for the EDMC-FIBO Loans (LOAN) Loans General Module'}}
+^{-, {'fibo-loan-mod'~T,        	'https://spec.edmcouncil.org/fibo/ontology/LOAN/MetadataLOAN/', 'EDM Council', 'Metadata for the FIBO Loans (LOAN) Domain'}}
+^{-, {'fibo-loan-reln-mod'~T,   	'https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/MetadataLOANRealEstateLoans/', 'EDM Council', 'Metadata for the EDMC-FIBO Loans (LOAN) Real Estate Loans Module'}}
+^{-, {'fibo-loan-reln-mtg'~T,   	'https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/', 'EDM Council', 'Mortgages Ontology'}}
+^{-, {'fibo-loan-spc-cns'~T,    	'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/', 'EDM Council', 'Consumer Loans Ontology'}}
+^{-, {'fibo-loan-spc-com'~T,    	'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CommercialLoans/', 'EDM Council', 'Commercial Loans Ontology'}}
+^{-, {'fibo-loan-spc-crd'~T,    	'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/', 'EDM Council', 'Card Accounts Ontology'}}
+^{-, {'fibo-loan-spc-grn'~T,    	'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/', 'EDM Council', 'Green Loans Ontology'}}
+^{-, {'fibo-loan-spc-mod'~T,    	'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/MetadataLOANLoansSpecific/', 'EDM Council', 'Metadata for the EDMC-FIBO Loans (LOAN) Loans - Specific Module'}}
+^{-, {'fibo-loan-spc-stu'~T,    	'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/', 'EDM Council', 'Student Loans Ontology'}}
+^{-, {'fibo-md-civx-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/MD/CIVTemporal/MetadataMDCIVTemporal/', 'EDM Council', 'Metadata for the EDMC-FIBO Market Data (MD) CIV Temporal Module'}}
+^{-, {'fibo-md-dbtx-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/MD/DebtTemporal/MetadataMDDebtTemporal/', 'EDM Council', 'Metadata for the EDMC-FIBO Market Data (MD) DebtTemporal Module'}}
+^{-, {'fibo-md-derx-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/MD/DerivativesTemporal/MetadataMDDerivativesTemporal/', 'EDM Council', 'Metadata for the EDMC-FIBO Market Data (MD) DerivativesTemporal Module'}}
+^{-, {'fibo-md-mod'~T,          	'https://spec.edmcouncil.org/fibo/ontology/MD/MetadataMD/', 'EDM Council', 'Metadata for the FIBO Market Data (MD) Domain'}}
+^{-, {'fibo-md-temx-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/MD/TemporalCore/MetadataMDTemporalCore/', 'EDM Council', 'Metadata for the EDMC-FIBO Market Data (MD) TemporalCore Module'}}
+^{-, {'fibo-prod'~T,            	'https://spec.edmcouncil.org/fibo/ontology/AboutFIBOProd/', 'EDM Council', 'About FIBO Production'}}
+^{-, {'fibo-sec-dbt-abs'~T,     	'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/AssetBackedSecurities/', 'EDM Council', 'Asset-backed Securities Ontology'}}
+^{-, {'fibo-sec-dbt-bnd'~T,     	'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/', 'EDM Council', 'Bonds Ontology'}}
+^{-, {'fibo-sec-dbt-dbti'~T,    	'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/', 'EDM Council', 'Debt Instruments Ontology'}}
+^{-, {'fibo-sec-dbt-dln'~T,     	'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DistributedLoans/', 'EDM Council', 'Distributed Loans Ontology'}}
+^{-, {'fibo-sec-dbt-ex'~T,      	'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/', 'EDM Council', 'Exercise Conventions Ontology'}}
+^{-, {'fibo-sec-dbt-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/MetadataSECDebt/', 'EDM Council', 'Metadata about the EDMC-FIBO Securities (SEC) Debt Module'}}
+^{-, {'fibo-sec-dbt-pbs'~T,     	'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/', 'EDM Council', 'Pool-backed Securities Ontology'}}
+^{-, {'fibo-sec-dbt-tstd'~T,    	'https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/TradedShortTermDebt/', 'EDM Council', 'Traded Short-Term Debt Ontology'}}
+^{-, {'fibo-sec-eq-10962'~T,    	'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/', 'EDM Council', 'Equities CFI Classification Individuals Ontology'}}
+^{-, {'fibo-sec-eq-dr'~T,       	'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/', 'EDM Council', 'Depositary Receipts'}}
+^{-, {'fibo-sec-eq-eq'~T,       	'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/', 'EDM Council', 'Equity Instruments Ontology'}}
+^{-, {'fibo-sec-eq-mod'~T,      	'https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/MetadataSECEquities/', 'EDM Council', 'Metadata about the EDMC-FIBO Securities (SEC), Equities Module'}}
+^{-, {'fibo-sec-fnd-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/MetadataSECFunds/', 'EDM Council', 'Metadata SEC Funds Module'}}
+^{-, {'fibo-sec-fund-fund'~T,   	'https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/', 'EDM Council', 'Funds Ontology'}}
+^{-, {'fibo-sec-mod'~T,         	'https://spec.edmcouncil.org/fibo/ontology/SEC/MetadataSEC/', 'EDM Council', 'Metadata about the FIBO Securities (SEC) Domain'}}
+^{-, {'fibo-sec-sec-bsk'~T,     	'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets/', 'EDM Council', 'Baskets Ontology'}}
+^{-, {'fibo-sec-sec-cls'~T,     	'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesClassification/', 'EDM Council', 'Securities Classification Ontology'}}
+^{-, {'fibo-sec-sec-eurst'~T,   	'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/EuropeanSecurities/EUSecuritiesRestrictions/', 'EDM Council', 'EU Securities Restrictions Ontology'}}
+^{-, {'fibo-sec-sec-id'~T,      	'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/', 'EDM Council', 'Securities Identification Ontology'}}
+^{-, {'fibo-sec-sec-idind'~T,   	'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentificationIndividuals/', 'EDM Council', 'Securities Identification Individuals Ontology'}}
+^{-, {'fibo-sec-sec-iss'~T,     	'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/', 'EDM Council', 'Securities Issuance Ontology'}}
+^{-, {'fibo-sec-sec-lst'~T,     	'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesListings/', 'EDM Council', 'Securities Listings Ontology'}}
+^{-, {'fibo-sec-sec-mod'~T,     	'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/MetadataSECSecurities/', 'EDM Council', 'Metadata about the EDMC-FIBO Securities (SEC), Securities Module'}}
+^{-, {'fibo-sec-sec-pls'~T,     	'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Pools/', 'EDM Council', 'Securities Pools Ontology'}}
+^{-, {'fibo-sec-sec-rst'~T,     	'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesRestrictions/', 'EDM Council', 'Securities Restrictions Ontology'}}
+^{-, {'fibo-sec-sec-sch'~T,     	'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/', 'EDM Council', 'Parametric Schedules Ontology'}}
+^{-, {'fibo-sec-sec-usrst'~T,   	'https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/NorthAmericanSecurities/USSecuritiesRestrictions/', 'EDM Council', 'US Securities Restrictions Ontology'}}
+^{-, {'fibo-spec'~T,            	'https://spec.edmcouncil.org/fibo/ontology/MetadataFIBO/', 'EDM Council', 'Metadata for FIBO'}}
+
+// ---------------------------------------- OMG Commons Ontology Library (importée par FIBO) ----------------------------------------
+
+^{-, {'cmns-abt'~T,		'https://www.omg.org/spec/Commons/AboutCommons/',			'OMG', 'Commons About Commons'}}	// pas dans FIBO
+^{-, {'cmns-av'~T,		'https://www.omg.org/spec/Commons/AnnotationVocabulary/',	'OMG', 'Commons Annotation Vocabulary'}}
+^{-, {'cmns-bauth'~T,	'https://www.omg.org/spec/Commons/BusinessAuthorizations/',	'OMG', 'Commons Business Authorizations'}}
+^{-, {'cmns-cds'~T,		'https://www.omg.org/spec/Commons/CodesAndCodeSets/',		'OMG', 'Commons Codes and Code Sets'}}
+^{-, {'cmns-cls'~T,		'https://www.omg.org/spec/Commons/Classifiers/',			'OMG', 'Commons Classifiers'}}
+^{-, {'cmns-col'~T,		'https://www.omg.org/spec/Commons/Collections/',			'OMG', 'Commons Collections'}}
+^{-, {'cmns-cxtdsg'~T,	'https://www.omg.org/spec/Commons/ContextualDesignators/',	'OMG', 'Commons Contextual Designators'}}
+^{-, {'cmns-cxtid'~T,	'https://www.omg.org/spec/Commons/ContextualIdentifiers/',	'OMG', 'Commons Contextual Identifiers'}}
+^{-, {'cmns-doc'~T,		'https://www.omg.org/spec/Commons/Documents/',				'OMG', 'Commons Documents'}}
+^{-, {'cmns-dsg'~T,		'https://www.omg.org/spec/Commons/Designators/',			'OMG', 'Commons Designators'}}
+^{-, {'cmns-dt'~T,		'https://www.omg.org/spec/Commons/DatesAndTimes/',			'OMG', 'Commons Dates and Times'}}
+^{-, {'cmns-id'~T,		'https://www.omg.org/spec/Commons/Identifiers/',			'OMG', 'Commons Identifiers'}}
+^{-, {'cmns-lang'~T, 	'https://www.omg.org/spec/Commons/Languages/',				'OMG', 'Commons Languages'}}	// pas dans FIBO
+^{-, {'cmns-loc'~T,		'https://www.omg.org/spec/Commons/Locations/',				'OMG', 'Commons Locations'}}
+^{-, {'cmns-mdt'~T,		'https://www.omg.org/spec/Commons/MappingDatesAndTimesToOWLTime/', 'OMG', 'Mapping Dates And Times To OWL Time'}}		// pas dans FIBO
+^{-, {'cmns-org'~T,		'https://www.omg.org/spec/Commons/Organizations/',			'OMG', 'Commons Organizations'}}
+^{-, {'cmns-pts'~T,		'https://www.omg.org/spec/Commons/PartiesAndSituations/',	'OMG', 'Commons Parties and Situations'}}
+^{-, {'cmns-qtu'~T,		'https://www.omg.org/spec/Commons/QuantitiesAndUnits/',		'OMG', 'Commons Quantities and Units'}}
+^{-, {'cmns-ra'~T,		'https://www.omg.org/spec/Commons/RegistrationAuthorities/', 'OMG', 'Commons Registration Authorities'}}
+^{-, {'cmns-rga'~T,		'https://www.omg.org/spec/Commons/RegulatoryAgencies/',		'OMG', 'Commons Regulatory Agencies'}}
+^{-, {'cmns-rlcmp'~T,	'https://www.omg.org/spec/Commons/RolesAndCompositions/',	'OMG', 'Commons Roles and Compositions'}}
+^{-, {'cmns-sfc'~T,		'https://www.omg.org/spec/Commons/SitesAndFacilities/',		'OMG', 'Commons Sites and Facilities'}}
+^{-, {'cmns-strcol'~T,	'https://www.omg.org/spec/Commons/StructuredCollections/',	'OMG', 'Commons Structured Collections'}}		// pas dans FIBO
+^{-, {'cmns-txt'~T,		'https://www.omg.org/spec/Commons/TextDatatype/',			'OMG', 'Commons Text Datatype'}}
+
+// ---------------------------------------- OMG LCC (Languages, Countries and Codes) ----------------------------------------
+
+^{-, {'lcc-cr'~T,			'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/',					'OMG', 'LCC Country Representation'}}
+^{-, {'lcc-lr'~T,			'https://www.omg.org/spec/LCC/Languages/LanguageRepresentation/',					'OMG', 'LCC Language Representation'}}
+^{-, {'lcc-3166-1'~T,		'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/',					'OMG', 'LCC ISO 3166-1 Country Codes'}}
+^{-, {'lcc-3166-2-ca'~T,	'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-CA/',	'OMG', 'LCC ISO 3166-2 Subdivision Codes - Canada'}}
+^{-, {'lcc-3166-2-gb'~T,	'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-GB/',	'OMG', 'LCC ISO 3166-2 Subdivision Codes - United Kingdom'}}
+^{-, {'lcc-3166-2-mx'~T,	'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-MX/',	'OMG', 'LCC ISO 3166-2 Subdivision Codes - Mexico'}}
+^{-, {'lcc-3166-2-us'~T,	'https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-US/',	'OMG', 'LCC ISO 3166-2 Subdivision Codes - United States'}}
+
+// ---------------------------------------- Autres OMG ----------------------------------------
+
+^{-, {sm,		'http://www.omg.org/techprocess/ab/SpecificationMetadata/',	'OMG', 'Specification Metadata'}}
+
+
+// ---------------------------------------- GLEIF (Legal entities) ----------------------------------------
+
+^{-, {'gleif-L1-data'~T,	'https://rdf.gleif.org/L1/',	'GLEIF', 'GLEIF Level 1 data - Who is who'}}	
+
+
+// Note : les préfixes standards rdf, rdfs, owl, xsd, skos et dcterms utilisés par FIBO sont déjà déclarés par Flynn.Inst.peuple.flyn.
+
+// ============================================= Fin peuple =====================================================
+
+(UserAction.Maj.termine)%{}
+	€IdUserAction^{}

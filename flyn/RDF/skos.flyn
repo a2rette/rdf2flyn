@@ -1,0 +1,261 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-07-28 23:27:27
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// http://www.w3.org/2004/02/skos/core#
+
+$skos[€_Lie]=skos.Class.{Concept, ConceptScheme, Collection, OrderedCollection}
+$skos[€_Lie]=skos.Property.{inScheme, hasTopConcept, topConceptOf, prefLabel, altLabel, hiddenLabel, notation, note, changeNote, definition, editorialNote, example, historyNote, scopeNote, semanticRelation, broader, narrower, related, broaderTransitive, narrowerTransitive, member, memberList, mappingRelation, broadMatch, narrowMatch, relatedMatch, exactMatch, closeMatch}
+
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+skos.€rdf[type].€owl[Ontology]
+-.€dcterms[title].('SKOS Vocabulary'.Langue.en)
+-.€dcterms[contributor].{'Dave Beckett', 'Nikki Rogers', "Participants in W3C's Semantic Web Deployment Working Group."}
+-.€dcterms[description].("An RDF vocabulary for describing the basic structure and content of concept schemes such as thesauri, classification schemes, subject heading lists, taxonomies, 'folksonomies', other types of controlled vocabulary, and also concept schemes embedded in glossaries and terminologies."~X.Langue.en)
+-.€dcterms[creator].{'Alistair Miles', 'Sean Bechhofer'}
+-.€rdfs[seeAlso].'http://www.w3.org/TR/skos-reference/'~V
+€skos[Concept].€rdfs[label].('Concept'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('An idea or notion; a unit of thought.'.Langue.en)
+-[-].€rdf[type].€owl[Class]
+€skos[ConceptScheme].€rdfs[label].('Concept Scheme'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('A set of concepts, optionally including statements about semantic relationships between those concepts.'.Langue.en)
+-[-].€skos[scopeNote].('A concept scheme may be defined to include concepts from different sources.'.Langue.en)
+-[-].€skos[example].("Thesauri, classification schemes, subject heading lists, taxonomies, 'folksonomies', and other types of controlled vocabulary are all examples of concept schemes. Concept schemes are also embedded in glossaries and terminologies.".Langue.en)
+-[-].€rdf[type].€owl[Class]
+-[-].€owl[disjointWith].€skos[Concept]
+€skos[Collection].€rdfs[label].('Collection'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('A meaningful collection of concepts.'.Langue.en)
+-[-].€skos[scopeNote].("Labelled collections can be used where you would like a set of concepts to be displayed under a 'node label' in the hierarchy.".Langue.en)
+-[-].€rdf[type].€owl[Class]
+-[-].€owl[disjointWith].{€skos[Concept], €skos[ConceptScheme]}
+€skos[OrderedCollection].€rdfs[label].('Ordered Collection'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('An ordered collection of concepts, where both the grouping and the ordering are meaningful.'.Langue.en)
+-[-].€skos[scopeNote].("Ordered collections can be used where you would like a set of concepts to be displayed in a specific order, and optionally under a 'node label'.".Langue.en)
+-[-].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€skos[Collection]
+€skos[inScheme].€rdfs[label].('is in scheme'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('Relates a resource (for example a concept) to a concept scheme in which it is included.'.Langue.en)
+-[-].€skos[scopeNote].('A concept may be a member of more than one concept scheme.'.Langue.en)
+-[-].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[range].€skos[ConceptScheme]
+-[-].€rdf[type].€rdf[Property]
+€skos[hasTopConcept].€rdfs[label].('has top concept'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('Relates, by convention, a concept scheme to a concept which is topmost in the broader/narrower concept hierarchies for that scheme, providing an entry point to these hierarchies.'.Langue.en)
+-[-].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[domain].€skos[ConceptScheme]
+-[-].€rdfs[range].€skos[Concept]
+-[-].€owl[inverseOf].€skos[topConceptOf]
+-[-].€rdf[type].€rdf[Property]
+€skos[topConceptOf].€rdfs[label].('is top concept in scheme'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('Relates a concept to the concept scheme that it is a top level concept of.'.Langue.en)
+-[-].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€skos[inScheme]
+-[-].€owl[inverseOf].€skos[hasTopConcept]
+-[-].€rdf[type].€rdf[Property]
+-[-].€rdfs[domain].€skos[Concept]
+-[-].€rdfs[range].€skos[ConceptScheme]
+€skos[prefLabel].€rdfs[label].('preferred label'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('The preferred lexical label for a resource, in a given language.'.Langue.en)
+-[-].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[subPropertyOf].€rdfs[label]
+-[-].€rdfs[comment].{('A resource has no more than one value of skos:prefLabel per language tag, and no more than one value of skos:prefLabel without language tag.'.Langue.en), ('The range of skos:prefLabel is the class of RDF plain literals.'.Langue.en), ('skos:prefLabel, skos:altLabel and skos:hiddenLabel are pairwise
+      disjoint properties.'~X.Langue.en)}
+-[-].€rdf[type].€rdf[Property]
+€skos[altLabel].€rdfs[label].('alternative label'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('An alternative lexical label for a resource.'.Langue.en)
+-[-].€skos[example].('Acronyms, abbreviations, spelling variants, and irregular plural/singular forms may be included among the alternative labels for a concept. Mis-spelled terms are normally included as hidden labels (see skos:hiddenLabel).'.Langue.en)
+-[-].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[subPropertyOf].€rdfs[label]
+-[-].€rdfs[comment].{('The range of skos:altLabel is the class of RDF plain literals.'.Langue.en), ('skos:prefLabel, skos:altLabel and skos:hiddenLabel are pairwise disjoint properties.'.Langue.en)}
+-[-].€rdf[type].€rdf[Property]
+€skos[hiddenLabel].€rdfs[label].('hidden label'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('A lexical label for a resource that should be hidden when generating visual displays of the resource, but should still be accessible to free text search operations.'.Langue.en)
+-[-].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[subPropertyOf].€rdfs[label]
+-[-].€rdfs[comment].{('The range of skos:hiddenLabel is the class of RDF plain literals.'.Langue.en), ('skos:prefLabel, skos:altLabel and skos:hiddenLabel are pairwise disjoint properties.'.Langue.en)}
+-[-].€rdf[type].€rdf[Property]
+€skos[notation].€rdfs[label].('notation'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('A notation, also known as classification code, is a string of characters such as "T58.5" or "303.4833" used to uniquely identify a concept within the scope of a given concept scheme.'.Langue.en)
+-[-].€skos[scopeNote].('By convention, skos:notation is used with a typed literal in the object position of the triple.'.Langue.en)
+-[-].€rdf[type].{€owl[DatatypeProperty], €rdf[Property]}
+€skos[note].€rdfs[label].('note'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('A general note, for any purpose.'.Langue.en)
+-[-].€skos[scopeNote].('This property may be used directly, or as a super-property for more specific note types.'.Langue.en)
+-[-].€rdf[type].{€owl[AnnotationProperty], €rdf[Property]}
+€skos[changeNote].€rdfs[label].('change note'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('A note about a modification to a concept.'.Langue.en)
+-[-].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[subPropertyOf].€skos[note]
+-[-].€rdf[type].€rdf[Property]
+€skos[definition].€rdfs[label].('definition'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('A statement or formal explanation of the meaning of a concept.'.Langue.en)
+-[-].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[subPropertyOf].€skos[note]
+-[-].€rdf[type].€rdf[Property]
+€skos[editorialNote].€rdfs[label].('editorial note'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('A note for an editor, translator or maintainer of the vocabulary.'.Langue.en)
+-[-].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[subPropertyOf].€skos[note]
+-[-].€rdf[type].€rdf[Property]
+€skos[example].€rdfs[label].('example'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('An example of the use of a concept.'.Langue.en)
+-[-].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[subPropertyOf].€skos[note]
+-[-].€rdf[type].€rdf[Property]
+€skos[historyNote].€rdfs[label].('history note'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('A note about the past state/use/meaning of a concept.'.Langue.en)
+-[-].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[subPropertyOf].€skos[note]
+-[-].€rdf[type].€rdf[Property]
+€skos[scopeNote].€rdfs[label].('scope note'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('A note that helps to clarify the meaning and/or the use of a concept.'.Langue.en)
+-[-].€rdf[type].€owl[AnnotationProperty]
+-[-].€rdfs[subPropertyOf].€skos[note]
+-[-].€rdf[type].€rdf[Property]
+€skos[semanticRelation].€rdfs[label].('is in semantic relation with'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('Links a concept to a concept related by meaning.'.Langue.en)
+-[-].€skos[scopeNote].('This property should not be used directly, but as a super-property for all properties denoting a relationship of meaning between concepts.'.Langue.en)
+-[-].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[domain].€skos[Concept]
+-[-].€rdfs[range].€skos[Concept]
+-[-].€rdf[type].€rdf[Property]
+€skos[broader].€rdfs[label].('has broader'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('Relates a concept to a concept that is more general in meaning.'.Langue.en)
+-[-].€rdfs[comment].('Broader concepts are typically rendered as parents in a concept hierarchy (tree).'.Langue.en)
+-[-].€skos[scopeNote].('By convention, skos:broader is only used to assert an immediate (i.e. direct) hierarchical link between two conceptual resources.'.Langue.en)
+-[-].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€skos[broaderTransitive]
+-[-].€owl[inverseOf].€skos[narrower]
+-[-].€rdf[type].€rdf[Property]
+€skos[narrower].€rdfs[label].('has narrower'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('Relates a concept to a concept that is more specific in meaning.'.Langue.en)
+-[-].€skos[scopeNote].('By convention, skos:broader is only used to assert an immediate (i.e. direct) hierarchical link between two conceptual resources.'.Langue.en)
+-[-].€rdfs[comment].('Narrower concepts are typically rendered as children in a concept hierarchy (tree).'.Langue.en)
+-[-].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€skos[narrowerTransitive]
+-[-].€owl[inverseOf].€skos[broader]
+-[-].€rdf[type].€rdf[Property]
+€skos[related].€rdfs[label].('has related'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('Relates a concept to a concept with which there is an associative semantic relationship.'.Langue.en)
+-[-].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€skos[semanticRelation]
+-[-].€rdf[type].€owl[SymmetricProperty]
+-[-].€rdfs[comment].('skos:related is disjoint with skos:broaderTransitive'.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+€skos[broaderTransitive].€rdfs[label].('has broader transitive'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].'skos:broaderTransitive is a transitive superproperty of skos:broader.'
+-[-].€skos[scopeNote].('By convention, skos:broaderTransitive is not used to make assertions. Rather, the properties can be used to draw inferences about the transitive closure of the hierarchical relation, which is useful e.g. when implementing a simple query expansion algorithm in a search application.'~X.Langue.en)
+-[-].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€skos[semanticRelation]
+-[-].€rdf[type].€owl[TransitiveProperty]
+-[-].€owl[inverseOf].€skos[narrowerTransitive]
+-[-].€rdf[type].€rdf[Property]
+€skos[narrowerTransitive].€rdfs[label].('has narrower transitive'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].'skos:narrowerTransitive is a transitive superproperty of skos:narrower.'
+-[-].€skos[scopeNote].('By convention, skos:narrowerTransitive is not used to make assertions. Rather, the properties can be used to draw inferences about the transitive closure of the hierarchical relation, which is useful e.g. when implementing a simple query expansion algorithm in a search application.'~X.Langue.en)
+-[-].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€skos[semanticRelation]
+-[-].€rdf[type].€owl[TransitiveProperty]
+-[-].€owl[inverseOf].€skos[broaderTransitive]
+-[-].€rdf[type].€rdf[Property]
+€skos[member].€rdfs[label].('has member'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('Relates a collection to one of its members.'.Langue.en)
+-[-].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[domain].€skos[Collection]
+-[-].€rdfs[range].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€skos[Concept], €skos[Collection]}
+	})
+€skos[member].€rdf[type].€rdf[Property]
+€skos[memberList].€rdfs[label].('has member list'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('Relates an ordered collection to the RDF list containing its members.'.Langue.en)
+-[-].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[domain].€skos[OrderedCollection]
+-[-].€rdf[type].€owl[FunctionalProperty]
+-[-].€rdfs[range].€rdf[List]
+-[-].€rdfs[comment].('For any resource, every item in the list given as the value of the
+      skos:memberList property is also a value of the skos:member property.'~X.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+€skos[mappingRelation].€rdfs[label].('is in mapping relation with'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('Relates two concepts coming, by convention, from different schemes, and that have comparable meanings'.Langue.en)
+-[-].€rdfs[comment].('These concept mapping relations mirror semantic relations, and the data model defined below is similar (with the exception of skos:exactMatch) to the data model defined for semantic relations. A distinct vocabulary is provided for concept mapping relations, to provide a convenient way to differentiate links within a concept scheme from links between concept schemes. However, this pattern of usage is not a formal requirement of the SKOS data model, and relies on informal definitions of best practice.'~X.Langue.en)
+-[-].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€skos[semanticRelation]
+-[-].€rdf[type].€rdf[Property]
+€skos[broadMatch].€rdfs[label].('has broader match'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('skos:broadMatch is used to state a hierarchical mapping link between two conceptual resources in different concept schemes.'.Langue.en)
+-[-].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€skos[mappingRelation], €skos[broader]}
+-[-].€owl[inverseOf].€skos[narrowMatch]
+-[-].€rdf[type].€rdf[Property]
+€skos[narrowMatch].€rdfs[label].('has narrower match'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('skos:narrowMatch is used to state a hierarchical mapping link between two conceptual resources in different concept schemes.'.Langue.en)
+-[-].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€skos[mappingRelation], €skos[narrower]}
+-[-].€owl[inverseOf].€skos[broadMatch]
+-[-].€rdf[type].€rdf[Property]
+€skos[relatedMatch].€rdfs[label].('has related match'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('skos:relatedMatch is used to state an associative mapping link between two conceptual resources in different concept schemes.'.Langue.en)
+-[-].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€skos[mappingRelation], €skos[related]}
+-[-].€rdf[type].{€owl[SymmetricProperty], €rdf[Property]}
+€skos[exactMatch].€rdfs[label].('has exact match'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('skos:exactMatch is used to link two concepts, indicating a high degree of confidence that the concepts can be used interchangeably across a wide range of information retrieval applications. skos:exactMatch is a transitive property, and is a sub-property of skos:closeMatch.'~X.Langue.en)
+-[-].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€skos[closeMatch]
+-[-].€rdf[type].{€owl[SymmetricProperty], €owl[TransitiveProperty]}
+-[-].€rdfs[comment].('skos:exactMatch is disjoint with each of the properties skos:broadMatch and skos:relatedMatch.'.Langue.en)
+-[-].€rdf[type].€rdf[Property]
+€skos[closeMatch].€rdfs[label].('has close match'.Langue.en)
+-[-].€rdfs[isDefinedBy].'http://www.w3.org/2004/02/skos/core'~V
+-[-].€skos[definition].('skos:closeMatch is used to link two concepts that are sufficiently similar that they can be used interchangeably in some information retrieval applications. In order to avoid the possibility of "compound errors" when combining mappings across more than two concept schemes, skos:closeMatch is not declared to be a transitive property.'~X.Langue.en)
+-[-].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€skos[mappingRelation]
+-[-].€rdf[type].{€owl[SymmetricProperty], €rdf[Property]}

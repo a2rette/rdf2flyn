@@ -1,0 +1,105 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/
+
+$fibo_loan_spc_cns[€_Lie]=Site.Ontology.'fibo-loan-spc-cns'~T
+$fibo_loan_spc_cns[€_Lie]='fibo-loan-spc-cns'~T.Class.{ConsumerLoan, HomeEquityLineOfCredit, MotorVehicleLoan, SecuredConsumerLoan, UnsecuredConsumerLoan}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-loan-ln-ln'~T.$type~T.$nom~T, $fibo_loan_ln_ln[€nom]=€id}
+{$id='fibo-fbc-dae-dbt'~T.$type~T.$nom~T, $fibo_fbc_dae_dbt[€nom]=€id}
+{$id='fibo-fnd-pas-pas'~T.$type~T.$nom~T, $fibo_fnd_pas_pas[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-be-le-lp'~T.$type~T.$nom~T, $fibo_be_le_lp[€nom]=€id}
+{$id='fibo-loan-reln-mtg'~T.$type~T.$nom~T, $fibo_loan_reln_mtg[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-loan-spc-cns'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].('Consumer Loans Ontology'.Langue.en)
+-.€dcterms[abstract].'The consumer loans ontology defines concepts specific to loans that are offered only to consumers rather than to organization, primarily for personal, family, or household purposes.'
+-.€dcterms[license]."Copyright (c) 2015-2025 EDM Council, Inc.
+Copyright (c) 2015-2025 Object Management Group, Inc.
+		
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/LegalPersons/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FBC/DebtAndEquities/Debt/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/ProductsAndServices/ProductsAndServices/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/LOAN/LoansGeneral/Loans/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/LOAN/RealEstateLoans/Mortgages/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/LOAN/LoansSpecific/ConsumerLoans/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans.rdf version of the ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380) and to integrate the concept that a HELOC is a loan secured by real estate (LOAN-169).'~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2015-2025 EDM Council, Inc.', 'Copyright (c) 2015-2025 Object Management Group, Inc.'}
+€fibo_loan_spc_cns[ConsumerLoan].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_loan_ln_ln[Loan]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[hasBorrower],
+	€owl[someValuesFrom].(^;{
+		€rdf[type].€owl[Class],
+		€owl[unionOf].€fibo_fnd_pas_pas[Consumer],
+		€owl[unionOf].(^;{
+			€rdf[type].€owl[Restriction],
+			€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+			€owl[someValuesFrom].€fibo_be_le_lp[LegallyCompetentNaturalPerson]
+			})
+		})
+	})
+€fibo_loan_spc_cns[ConsumerLoan].€rdfs[label].('consumer loan'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/'~V
+-[-].€skos[definition].('loan to one or more individuals for household, family, or other personal expenditures, excluding mortgages and student loans'.Langue.en)
+-[-].€skos[example].("Other secured consumer loans may include loans against insurance policies, against securities held in a retirement account, loans secured with collateral other than for the loan's stated purpose, lines of credit other than credit card agreements, and so forth."~X.Langue.en)
+-[-].€cmns_av[adaptedFrom].('12 CFR § 228.12, https://www.law.cornell.edu/cfr/text/12/228.12'.Langue.en)
+-[-].€cmns_av[explanatoryNote].{('In the United Kingdom and per the Bank of England, lending to individuals (excluding student loans) consists of sterling lending secured on dwellings (i.e. mortgages) and sterling consumer credit to UK-resident individuals. See https://www.bankofengland.co.uk/statistics/details/further-details-about-total-lending-to-individuals-data. This definition is broader than the definition used in the US, however.'~X.Langue.en), ("In the United States, consumer loans do not include a home mortgage, small business, or small farm loans. They are defined by law to include the following: (1) Motor vehicle loan, which is a consumer loan extended for the purchase of and secured by a motor vehicle; (2) Credit card loan, which is a line of credit for household, family, or other personal expenditures that is accessed by a borrower's use of a 'credit card,' as this term is defined in § 1026.2 of 12 CFR § 228.12; (3) Other secured consumer loan, which is a secured consumer loan that is not included in one of the other categories of consumer loans; and (4) Other unsecured consumer loan, which is an unsecured consumer loan that is not included in one of the other categories of consumer loans."~X.Langue.en)}
+€fibo_loan_spc_cns[HomeEquityLineOfCredit].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_fbc_dae_dbt[RevolvingLineOfCredit], €fibo_loan_spc_cns[SecuredConsumerLoan], €fibo_loan_reln_mtg[LoanSecuredByRealEstate]}
+-[-].€rdfs[label].('home equity line of credit'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/'~V
+-[-].€skos[definition].("line of credit granted to a homeowner secured by the equity value in a borrower's home or other property".Langue.en)
+-[-].€cmns_av[acronym].('HELOC'.Langue.en)
+-[-].€cmns_av[explanatoryNote].{('Home equity loans allow the borrower to borrow against the difference between the fair market value of the property, as determined by an appraisal, and the amount of any outstanding debt on that property, which is typically a first mortgage. Common practice is to set the maximum amount that can be borrowed of up to 80 percent of the fair market value less any outstanding debt.'~X.Langue.en), ('Usually, the term of a HELOC can vary from 5 to up to 25 years, with an initial draw period during which the borrower can access the line of credit, followed by a repayment period during which monthly payments on principal and interest are due until the loan is paid in full. Note that there are restrictions in the US on the nature of the property that may be used as collateral for a HELOC - it must be classified as a 1-4 family dwelling. That determination is independent from the use of proceeds.'~X.Langue.en)}
+€fibo_loan_spc_cns[MotorVehicleLoan].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_loan_ln_ln[CollateralizedLoan], €fibo_loan_spc_cns[SecuredConsumerLoan]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fbc_dae_dbt[isCollateralizedBy],
+	€owl[someValuesFrom].€fibo_fbc_dae_dbt[PhysicalCollateral]
+	})
+€fibo_loan_spc_cns[MotorVehicleLoan].€rdfs[label].('motor vehicle loan'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/'~V
+-[-].€skos[definition].('collateralized, simple-interest loan that is repaid in monthly installments over a period of typically three to five years, for the purpose of purchasing a vehicle'.Langue.en)
+-[-].€cmns_av[adaptedFrom].('12 CFR § 228.12, https://www.law.cornell.edu/cfr/text/12/228.12'.Langue.en)
+-[-].€cmns_av[explanatoryNote].("Many lenders will only approve auto loans for vehicles (i.e., cars, trucks) that are a certain age (typically 5 years or less) due to depreciation of the value of the vehicle. Because an auto loan is a 'secured' type of loan, the vehicle that is being financed is used as collateral (i.e. if the borrower fails to repay the loan, the vehicle may be seized by the lender)."~X.Langue.en)
+-[-].€cmns_av[synonym].('auto loan'.Langue.en)
+€fibo_loan_spc_cns[SecuredConsumerLoan].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_loan_ln_ln[SecuredLoan], €fibo_loan_spc_cns[ConsumerLoan]}
+-[-].€rdfs[label].('secured consumer loan'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/'~V
+-[-].€skos[definition].('loan to one or more individuals for household, family, or other personal expenditures in which the borrower pledges some asset via a security agreement as collateral for the loan, or that is secured via third-party guarantee'.Langue.en)
+€fibo_loan_spc_cns[UnsecuredConsumerLoan].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_loan_ln_ln[UnsecuredLoan], €fibo_loan_spc_cns[ConsumerLoan]}
+-[-].€rdfs[label].('unsecured consumer loan'.Langue.en)
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/'~V
+-[-].€skos[definition].("loan to one or more individuals for household, family, or other personal expenditures granted based on the strength of the borrower's credit history or reputation in the community".Langue.en)

@@ -1,0 +1,514 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/
+
+
+// €skos[isNarrowerThan] n'existe pas dans skos. Remplacé manuellement par €skos[broader]. Voir https://www.w3.org/TR/skos-reference/#mapping
+
+$fibo_actus_acv[€_Lie]=Site.Ontology.'fibo-actus-acv'~T
+$fibo_actus_acv[€_Lie]='fibo-actus-acv'~T.Class.{ACTUSContractType, AlgorithmicContractCategory, AlgorithmicContractFamily}
+$fibo_actus_acv[€_Lie]='fibo-actus-acv'~T.Individual.{'ACTUSContractType-Annuity'~T, 'ACTUSContractType-BondWithWarrant'~T, 'ACTUSContractType-BoundaryControlledSwitch'~T, 'ACTUSContractType-CallMoney'~T, 'ACTUSContractType-CapFloorOption'~T, 'ACTUSContractType-Cash'~T, 'ACTUSContractType-Collateral'~T, 'ACTUSContractType-Commodity'~T, 'ACTUSContractType-ConvertibleNote'~T, 'ACTUSContractType-CreditDefaultSwap'~T, 'ACTUSContractType-CreditLinkedNote'~T, 'ACTUSContractType-ExoticAnnuity'~T, 'ACTUSContractType-ExoticLinearAmortizer'~T, 'ACTUSContractType-ExoticNegativeAmortizer'~T, 'ACTUSContractType-ExoticOption'~T, 'ACTUSContractType-ForeignExchangeOutright'~T, 'ACTUSContractType-Future'~T, 'ACTUSContractType-Guarantee'~T, 'ACTUSContractType-LinearAmortizer'~T, 'ACTUSContractType-Margining'~T, 'ACTUSContractType-NegativeAmortizer'~T, 'ACTUSContractType-Option'~T, 'ACTUSContractType-PerpetualBond'~T, 'ACTUSContractType-PlainVanillaSwap'~T, 'ACTUSContractType-PrincipalAtMaturity'~T, 'ACTUSContractType-RepurchaseAgreement'~T, 'ACTUSContractType-SecuritizationCreditRisk'~T, 'ACTUSContractType-SecuritizationMarketRisk'~T, 'ACTUSContractType-Stock'~T, 'ACTUSContractType-Swap'~T, 'ACTUSContractType-TotalReturnSwap'~T, 'ACTUSContractType-UndefinedMaturityProfile'~T, 'AlgorithmicContractCategory-Asymmetric'~T, 'AlgorithmicContractCategory-CreditEnhancement'~T, 'AlgorithmicContractCategory-FixedIncome'~T, 'AlgorithmicContractCategory-Ownership'~T, 'AlgorithmicContractCategory-Securitization'~T, 'AlgorithmicContractCategory-Symmetric'~T, 'AlgorithmicContractFamily-Basic'~T, 'AlgorithmicContractFamily-Combined'~T, 'AlgorithmicContractFamily-CreditEnhancement'~T, AlgorithmicContractTypesClassificationScheme}
+$fibo_actus_acv[€_Lie]='fibo-actus-acv'~T.Property.{hasCoverageDescription}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-cls'~T.$type~T.$nom~T, $cmns_cls[€nom]=€id}
+{$id=xsd.$type~T.$nom~T, $xsd[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='cmns-txt'~T.$type~T.$nom~T, $cmns_txt[€nom]=€id}
+{$id='cmns-col'~T.$type~T.$nom~T, $cmns_col[€nom]=€id}
+{$id='cmns-cds'~T.$type~T.$nom~T, $cmns_cds[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-actus-acv'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'ACTUS Controlled Vocabulary'
+-.€dcterms[abstract].'This ontology represents the ACTUS taxonomy as a controlled vocabulary and maps it to FIBO, providing the corresponding semantics and enabling integration of knowledge graphs based on FIBO with the ACTUS system.'
+-.€dcterms[license]."Copyright (c) 2024-2026 ACTUS Financial Research Foundation
+2024-2026 EDM Association dba EDM Council, Inc.
+Copyright (c) 2024-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+See https://opensource.org/licenses/MIT."~X
+-.€dcterms[source].'https://www.actusfrf.org'~V
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Classifiers/'~V, 'https://www.omg.org/spec/Commons/CodesAndCodeSets/'~V, 'https://www.omg.org/spec/Commons/Collections/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/Documents/'~V, 'https://www.omg.org/spec/Commons/TextDatatype/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/ACTUS/ACTUSTaxonomy/'~V
+-.€skos[note].'This version of the ACTUS taxonomy, which is provisional in FIBO, is as of the end of June 2026. It is considered ACTUS 1.1 by the ACTUS team. We anticipate additional changes over the course of Q3 2026.'
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Provisional]
+-.€cmns_av[copyright].{'Copyright (c) 2024-2025 Object Management Group, Inc.', 'Copyright (c) 2024-2026 ACTUS Financial Research Foundation', 'Copyright (c) 2024-2026 EDM Association dba EDM Council, Inc.'}
+€fibo_actus_acv[ACTUSContractType].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_actus_acv[hasCoverageDescription],
+	€owl[allValuesFrom].€xsd[string]
+	})
+€fibo_actus_acv[ACTUSContractType].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[hasValue].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+	})
+€fibo_actus_acv[ACTUSContractType].€rdfs[label].'ACTUS contract type'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'classifier for an algorithmic capability, i.e., the rules, from which the cashflows for a credit agreement, financial instrument or related contract, based on their characteristics, can be analyzed'
+-[-].€cmns_av[explanatoryNote].'Cashflows in ACTUS are classified as basic, combined / derivatives, or credit enhancement, and then each of these areas breaks down into a number of subclassifications.'
+-[-].€cmns_txt[hasTextValue].'CT'
+€fibo_actus_acv['ACTUSContractType-Annuity'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - annuity'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to contracts whose principal is paid fully at the initial exchange date and principal plus interest is repaid periodically in constant amounts until maturity'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-FixedIncome'~T], €fibo_actus_acv['AlgorithmicContractFamily-Basic'~T]}
+-[-].€skos[note].'If the contract has a variable rate, the total amount of principal and interest is recalculated to be fully matured at the maturity date.'
+-[-].€fibo_actus_acv[hasCoverageDescription].'classic level payment mortgages, leasing contracts, etc.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'ANN'
+€fibo_actus_acv['ACTUSContractType-BondWithWarrant'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - bond with warrant'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to bonds with attached warrants'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-Asymmetric'~T], €fibo_actus_acv['AlgorithmicContractFamily-Combined'~T]}
+-[-].€fibo_actus_acv[hasCoverageDescription].'Warrants.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'BNDWR'
+€fibo_actus_acv['ACTUSContractType-BoundaryControlledSwitch'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - boundary controlled switch'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to derivative contracts with subcontract legs which can be activated (knocked in) or extinguished (knocked out) when the underlying asset price reaches a specified value'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-Asymmetric'~T], €fibo_actus_acv['AlgorithmicContractFamily-Combined'~T]}
+-[-].€skos[note].'The underlying asset may be a stock, index, or exchange-traded fund. Boundary controlled switch contracts with a single boundary are currently defined.'
+-[-].€fibo_actus_acv[hasCoverageDescription].'Knock-in and Knock-out barrier options with a single boundary. Bonus contracts with payout when underlying asset price remains above or below a specified level for specified period.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'BCS'
+€fibo_actus_acv['ACTUSContractType-CallMoney'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - call money'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to loans that are rolled over as long as they are not called'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-FixedIncome'~T], €fibo_actus_acv['AlgorithmicContractFamily-Basic'~T]}
+-[-].€skos[note].'Once called, they must be repaid after the stipulated notice period.'
+-[-].€fibo_actus_acv[hasCoverageDescription].'Interbank loans with call features.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'CLM'
+€fibo_actus_acv['ACTUSContractType-CapFloorOption'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - cap floor option'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to interest rate options expressed with a maximum or minimum interest rate'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-Asymmetric'~T], €fibo_actus_acv['AlgorithmicContractFamily-Combined'~T]}
+-[-].€fibo_actus_acv[hasCoverageDescription].'Cap and floor options.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'CAPFL'
+€fibo_actus_acv['ACTUSContractType-Cash'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - cash'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to cash or cash equivalent positions'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-Ownership'~T], €fibo_actus_acv['AlgorithmicContractFamily-Basic'~T]}
+-[-].€fibo_actus_acv[hasCoverageDescription].'Cash, deposits at a central or other institution'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'CSH'
+€fibo_actus_acv['ACTUSContractType-Collateral'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - collateral'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to relationships between collateral, an obligee and a debtor, covering the exposure from the debtor with the collateral'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-CreditEnhancement'~T], €fibo_actus_acv['AlgorithmicContractFamily-CreditEnhancement'~T]}
+-[-].€fibo_actus_acv[hasCoverageDescription].'Mortgages include a collateral contract. Any coverage with financial or physical collateral.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'CEC'
+€fibo_actus_acv['ACTUSContractType-Commodity'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - commodity'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to movements of commodities such as oil, gas or even houses that can serve as underlyings of commodity futures, guarantees or simply asset positions'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-Ownership'~T], €fibo_actus_acv['AlgorithmicContractFamily-Basic'~T]}
+-[-].€fibo_actus_acv[hasCoverageDescription].'Oil, gas, electricity, houses etc.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'CEC'
+€fibo_actus_acv['ACTUSContractType-ConvertibleNote'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - convertible note'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to bonds with a call or put option'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-Asymmetric'~T], €fibo_actus_acv['AlgorithmicContractFamily-Combined'~T]}
+-[-].€skos[note].'If the option is exercised, the underlying bond ceases to exist.'
+-[-].€fibo_actus_acv[hasCoverageDescription].'Callable and puttable bonds or loans.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'BNDCP'
+€fibo_actus_acv['ACTUSContractType-CreditDefaultSwap'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - credit default swap'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to contracts for which a payment is triggered if one or more of the underlying counterparties defaults'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-Asymmetric'~T], €fibo_actus_acv['AlgorithmicContractFamily-Combined'~T]}
+-[-].€fibo_actus_acv[hasCoverageDescription].'All sorts of credit default swaps.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'CDSWP'
+€fibo_actus_acv['ACTUSContractType-CreditLinkedNote'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - credit linked note'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition]."cashflow classifier that applies to securities with an embedded credit default swap, linking the credit risk of a reference entity to the note's performance"
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-Asymmetric'~T], €fibo_actus_acv['AlgorithmicContractFamily-Combined'~T]}
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'CLNTE'
+€fibo_actus_acv['ACTUSContractType-ExoticAnnuity'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - exotic annuity'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to contracts whose principal is paid fully at the initial exchange date and principal plus interest payments may include step ups in principal and/or interest until maturity'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-FixedIncome'~T], €fibo_actus_acv['AlgorithmicContractFamily-Basic'~T]}
+-[-].€skos[note].'Highly flexible to match totally irregular principal payments. Principal can also be paid out in steps.'
+-[-].€fibo_actus_acv[hasCoverageDescription].'A special version of this kind are teaser rate loans and mortgages with annuity features.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'ANX'
+€fibo_actus_acv['ACTUSContractType-ExoticLinearAmortizer'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - exotic linear amortizer'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to contracts whose principal is typically, but not always, paid fully at the initial exchange date and where the principal is typically repaid in equal amounts until a step change or maturity, with interest payments decreasing accordingly until a step change in the interest amount'~X
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-FixedIncome'~T], €fibo_actus_acv['AlgorithmicContractFamily-Basic'~T]}
+-[-].€skos[note].'Loans with highly flexible schedules to match totally irregular principal payments are possible. In such cases, the principal can also be paid out in steps.'
+-[-].€fibo_actus_acv[hasCoverageDescription].'A special version of this kind are teaser rate loans and mortgages.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'LAX'
+€fibo_actus_acv['ACTUSContractType-ExoticNegativeAmortizer'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - exotic negative amortizer'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to negative amortizing contracts but allowing step ups in principal and interest'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-FixedIncome'~T], €fibo_actus_acv['AlgorithmicContractFamily-Basic'~T]}
+-[-].€skos[note].'Highly flexible to match totally irregular principal payments. Principal can also be paid out in steps.'
+-[-].€fibo_actus_acv[hasCoverageDescription].'A special version of this kind are teaser rate loans and mortgages with a variable maturity date.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'NAX'
+€fibo_actus_acv['ACTUSContractType-ExoticOption'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - exotic option'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to exotic options'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-Asymmetric'~T], €fibo_actus_acv['AlgorithmicContractFamily-Combined'~T]}
+-[-].€skos[note].'As of current, most of the exotic options which were popular before 2008 are out of favor and factually irrelevant. Which of the exotic options will be implemented will depend on the real relevance in the future.'
+-[-].€fibo_actus_acv[hasCoverageDescription].'Knock-in and Knock-out, Barrier, Ladder, Rainbow options etc.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'EXOTi'
+€fibo_actus_acv['ACTUSContractType-ForeignExchangeOutright'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - foreign exchange outright'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to agreements where two parties agree to exchange fixed cash flows in different currencies at a specified future date'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-Symmetric'~T], €fibo_actus_acv['AlgorithmicContractFamily-Combined'~T]}
+-[-].€fibo_actus_acv[hasCoverageDescription].'Standard interest rate, FX, stock and commodity futures.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'FXOUT'
+€fibo_actus_acv['ACTUSContractType-Future'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - future'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to futures'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-Symmetric'~T], €fibo_actus_acv['AlgorithmicContractFamily-Combined'~T]}
+-[-].€skos[note].'Keeps track of value changes for any basic contract as underlying (PAM, ANN etc. but also FXOUT, STK, COM). Handles margining calls.'
+-[-].€fibo_actus_acv[hasCoverageDescription].'Standard interest rate, FX, stock and commodity futures.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'FUTUR'
+€fibo_actus_acv['ACTUSContractType-Guarantee'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - guarantee'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to credit enhancements that create a relationship between a guarantor, an obligee and a debtor, moving the exposure from the debtor to the guarantor'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-CreditEnhancement'~T], €fibo_actus_acv['AlgorithmicContractFamily-CreditEnhancement'~T]}
+-[-].€fibo_actus_acv[hasCoverageDescription]."Personal guarantee. Government guarantee. Underlyings of CDO's."
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'CEG'
+€fibo_actus_acv['ACTUSContractType-LinearAmortizer'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - linear amortizer'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to contracts whose principal is paid fully at the initial exchange date and where the principal is repaid in equal amounts until maturity, with interest payments decreasing accordingly'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-FixedIncome'~T], €fibo_actus_acv['AlgorithmicContractFamily-Basic'~T]}
+-[-].€skos[note].'Interest payments decrease over time as the outstanding principal reduces.'
+-[-].€fibo_actus_acv[hasCoverageDescription].'Standard amortizing loans with fixed principal repayments.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'LAM'
+€fibo_actus_acv['ACTUSContractType-Margining'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - margining'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to margin contracts that traces the value changes and the different margin categories like inital and variation margin'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-CreditEnhancement'~T], €fibo_actus_acv['AlgorithmicContractFamily-CreditEnhancement'~T]}
+-[-].€fibo_actus_acv[hasCoverageDescription].'Margin contracts as applied in central depositories for any underlying or portfolio of underlying instruments.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'MAR'
+€fibo_actus_acv['ACTUSContractType-NegativeAmortizer'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - negative amortizer'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to contracts whose principal is paid fully at the initial exchange date and principal plus interest is repaid periodically in constant amounts until maturity, however, when resetting the rate, the total payment (principal plus interest remains constant) thus the maturity changes'~X
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-FixedIncome'~T], €fibo_actus_acv['AlgorithmicContractFamily-Basic'~T]}
+-[-].€skos[note].'For loans where scheduled payments are insufficient to cover interest due to an increase in the rate, the principal increases with deferred interest payments leading to growing principal balances, and extending the maturity date.'
+-[-].€fibo_actus_acv[hasCoverageDescription].'Special class of ARMs (adjustable rate mortgages), certain other loans, with payment caps.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'NAM'
+€fibo_actus_acv['ACTUSContractType-Option'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - option'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that calculates straight option pay-off for any basic contract as underlying (PAM, ANN etc.) but also SWAPS, FXOUT, STK and COM'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-Asymmetric'~T], €fibo_actus_acv['AlgorithmicContractFamily-Combined'~T]}
+-[-].€skos[note].'Single, periodic and continuous strike is supported.'
+-[-].€fibo_actus_acv[hasCoverageDescription].'European, American and Bermudan options with Interest rate, FX and stock futures as underlying instruments.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'OPTNS'
+€fibo_actus_acv['ACTUSContractType-PerpetualBond'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - perpetual bond'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to bonds without any maturity date'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-FixedIncome'~T], €fibo_actus_acv['AlgorithmicContractFamily-Basic'~T]}
+-[-].€skos[note].'Interest is paid into eternity if is not terminated.'
+-[-].€fibo_actus_acv[hasCoverageDescription].'Consoles, war loans.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'PBN'
+€fibo_actus_acv['ACTUSContractType-PlainVanillaSwap'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - plain vanilla swap'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition]."cashflow classifier that applies to swaps where the underlyings are always two identical PAM's however with one leg fixed and the other variable"
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-Symmetric'~T], €fibo_actus_acv['AlgorithmicContractFamily-Combined'~T]}
+-[-].€fibo_actus_acv[hasCoverageDescription].'More than 90% of all interest rate swaps follow this simple pattern.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'SWPPV'
+€fibo_actus_acv['ACTUSContractType-PrincipalAtMaturity'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - principal at maturity'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to contracts whose principal is paid fully at the initial exchange date and repaid at maturity'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-FixedIncome'~T], €fibo_actus_acv['AlgorithmicContractFamily-Basic'~T]}
+-[-].€fibo_actus_acv[hasCoverageDescription].'all kinds of bonds, term deposits, bullet loans, and so forth'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'PAM'
+€fibo_actus_acv['ACTUSContractType-RepurchaseAgreement'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - repurchase agreement'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to contracts that control and manage the sale and repurchase of assets on the books'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-CreditEnhancement'~T], €fibo_actus_acv['AlgorithmicContractFamily-CreditEnhancement'~T]}
+-[-].€fibo_actus_acv[hasCoverageDescription].'Classical repo and reverse repo agreements.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'REP'
+€fibo_actus_acv['ACTUSContractType-SecuritizationCreditRisk'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - securitization credit risk'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to securitization contracts ranked according to credit default'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-Securitization'~T], €fibo_actus_acv['AlgorithmicContractFamily-Combined'~T]}
+-[-].€fibo_actus_acv[hasCoverageDescription].'CDOs'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'SCRCR'
+€fibo_actus_acv['ACTUSContractType-SecuritizationMarketRisk'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - securitization market risk'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to securitization contracts where all underlying contracts are treated equally'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-Securitization'~T], €fibo_actus_acv['AlgorithmicContractFamily-Combined'~T]}
+-[-].€skos[note].'The buyer of a tranche gets a part of the cash-flows.'
+-[-].€fibo_actus_acv[hasCoverageDescription]."ABS's, MBS's of all sorts. Could be a simple tranche or more complex tranch like interest only and principal only."
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'SCRMR'
+€fibo_actus_acv['ACTUSContractType-Stock'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - stock'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to equity instruments representing ownership in a company, that is bought at a certain amount (normally market price), that then follows an index'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-Ownership'~T], €fibo_actus_acv['AlgorithmicContractFamily-Basic'~T]}
+-[-].€fibo_actus_acv[hasCoverageDescription].'All straight stocks.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'STK'
+€fibo_actus_acv['ACTUSContractType-Swap'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - swap'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to derivative contracts where two parties exchange contracts'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-Symmetric'~T], €fibo_actus_acv['AlgorithmicContractFamily-Combined'~T]}
+-[-].€skos[note].'Normally one leg is fixed, the other variable. However all variants possible including different currencies for cross currency swaps, basic swaps or even different principal exchange programs.'
+-[-].€fibo_actus_acv[hasCoverageDescription]."All kind of swaps. The variety is defined by the underlying CT's which often are PAM and ANN in all its flavors. With each new basic CT the variety rises."
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'SWAPS'
+€fibo_actus_acv['ACTUSContractType-TotalReturnSwap'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - total return swap'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to swaps in which one party makes payments based on a set rate, either fixed or variable, while the other party makes payments based on the return of an underlying asset, which includes both the income it generates and any capital gains'~X
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-Asymmetric'~T], €fibo_actus_acv['AlgorithmicContractFamily-Combined'~T]}
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'TRSWP'
+€fibo_actus_acv['ACTUSContractType-UndefinedMaturityProfile'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[ACTUSContractType]}
+-[-].€rdfs[label].'ACTUS contract type - undefined maturity profile'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow classifier that applies to contracts whose principal may be paid in and out at any point in time without prefixed schedule'
+-[-].€skos[broader].{€fibo_actus_acv['AlgorithmicContractCategory-FixedIncome'~T], €fibo_actus_acv['AlgorithmicContractFamily-Basic'~T]}
+-[-].€skos[note].'Interest calculated on outstanding and capitalized periodically. Needs link to a behavioral function describing expected flows.'
+-[-].€fibo_actus_acv[hasCoverageDescription].'Saving products of all kind, current accounts. In some countries even variable rate mortgages can be represented with this contract type.'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'UMP'
+€fibo_actus_acv[AlgorithmicContractCategory].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_cls[Classifier]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[hasValue].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+	})
+€fibo_actus_acv[AlgorithmicContractCategory].€rdfs[label].'algorithmic contract category'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'classifier for the cashflows generated by a group of credit agreements, financial instruments, or related contracts, within an ACTUS cashflow family, based on their more specific, common characteristics'
+€fibo_actus_acv['AlgorithmicContractCategory-Asymmetric'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[AlgorithmicContractCategory]}
+-[-].€rdfs[label].'algorithmic contract category - asymmetric'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow category that applies to combined contracts processed as members of the asymmetric class'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'Asymmetric'
+€fibo_actus_acv['AlgorithmicContractCategory-CreditEnhancement'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[AlgorithmicContractCategory]}
+-[-].€rdfs[label].'algorithmic contract category - credit enhancement'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow category that applies to basic contracts processed as members of the credit enhancement class'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'Credit Enhancement'
+€fibo_actus_acv['AlgorithmicContractCategory-FixedIncome'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[AlgorithmicContractCategory]}
+-[-].€rdfs[label].'algorithmic contract category - fixed income'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow category that applies to basic contracts processed as members of the fixed-income class'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'Fixed Income'
+€fibo_actus_acv['AlgorithmicContractCategory-Ownership'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[AlgorithmicContractCategory]}
+-[-].€rdfs[label].'algorithmic contract category - ownership'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow category that applies to basic contracts processed as members of the ownership class'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'Ownership'
+€fibo_actus_acv['AlgorithmicContractCategory-Securitization'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[AlgorithmicContractCategory]}
+-[-].€rdfs[label].'algorithmic contract category - securitization'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow category that applies to combined contracts processed as members of the securitization class'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'Securitization'
+€fibo_actus_acv['AlgorithmicContractCategory-Symmetric'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[AlgorithmicContractCategory]}
+-[-].€rdfs[label].'algorithmic contract category - symmetric'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'cashflow category that applies to combined contracts processed as members of the symmetric class'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'Symmetric'
+€fibo_actus_acv[AlgorithmicContractFamily].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_col[Collection]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[isDefinedIn],
+	€owl[hasValue].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+	})
+€fibo_actus_acv[AlgorithmicContractFamily].€rdfs[label].'algorithmic contract family'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'classifier for a collection of types of contracts, such as credit agreements, financial instruments, or related kinds of contracts, based on their common characteristics from an ACTUS perspective'
+€fibo_actus_acv['AlgorithmicContractFamily-Basic'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[AlgorithmicContractFamily]}
+-[-].€rdfs[label].'algorithmic contract family - basic'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€owl[differentFrom].{€fibo_actus_acv['AlgorithmicContractFamily-Combined'~T], €fibo_actus_acv['AlgorithmicContractFamily-CreditEnhancement'~T]}
+-[-].€skos[definition].'contract family classifier that applies to single (simple) contracts'
+-[-].€cmns_av[explanatoryNote].'Basic, or atomic contracts include those individual contracts that have schedules associated with them, i.e., that have traditional maturity dates and future cash flows, or that represent demand deposits, i.e., accounts that have no structured maturity term, whose cash flows or amounts depend on counterparty behavior, as well as other assets such as stocks. Such contracts and related assets are typically bilateral.'~X
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'Basic'
+€fibo_actus_acv['AlgorithmicContractFamily-Combined'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[AlgorithmicContractFamily]}
+-[-].€rdfs[label].'algorithmic contract family - combined'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€owl[differentFrom].{€fibo_actus_acv['AlgorithmicContractFamily-Basic'~T], €fibo_actus_acv['AlgorithmicContractFamily-CreditEnhancement'~T]}
+-[-].€skos[definition].'contract family classifier that applies to combined (complex, derived) contracts, such as derivatives'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'Combined'
+€fibo_actus_acv['AlgorithmicContractFamily-CreditEnhancement'~T].€rdf[type].{€owl[NamedIndividual], €fibo_actus_acv[AlgorithmicContractFamily]}
+-[-].€rdfs[label].'algorithmic contract family - credit enhancement'
+-[-].€dcterms[source].'https://www.actusfrf.org/taxonomy'~V
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€owl[differentFrom].{€fibo_actus_acv['AlgorithmicContractFamily-Basic'~T], €fibo_actus_acv['AlgorithmicContractFamily-Combined'~T]}
+-[-].€skos[definition].'contract family classifier that applies to agreements that are related to other agreements or accounts, and provide credit support to existing contracts'
+-[-].€cmns_col[isMemberOf].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_dsg[isDefinedIn].€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme]
+-[-].€cmns_txt[hasTextValue].'Credit Enhancement'
+€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme].€rdf[type].{€owl[NamedIndividual], €cmns_cls[ClassificationScheme], €cmns_cds[CodeSet]}
+-[-].€rdf[type].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_dsg[defines],
+	€owl[someValuesFrom].€fibo_actus_acv[ACTUSContractType]
+	})
+€fibo_actus_acv[AlgorithmicContractTypesClassificationScheme].€rdfs[label].'Algorithmic Contract Types classification scheme'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'classification scheme behind the ACTUS modeling paradigm, in which standardized Contract Types (CTs) are the granular building blocks of the financial world'
+-[-].€cmns_av[abbreviation].'ACTUS classification scheme'
+-[-].€cmns_av[adaptedFrom].'https://www.actusfrf.org/methodology'~V
+€fibo_actus_acv[hasCoverageDescription].€rdf[type].€owl[DatatypeProperty]
+-[-].€rdfs[subPropertyOf].€cmns_dsg[hasDescription]
+-[-].€rdfs[label].'has coverage description'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/ACTUS/ACTUSTaxonomy/'~V
+-[-].€skos[definition].'describes the contracts that the classifier applies to'

@@ -1,0 +1,217 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/
+
+$fibo_be_oac_cctl[€_Lie]=Site.Ontology.'fibo-be-oac-cctl'~T
+$fibo_be_oac_cctl[€_Lie]='fibo-be-oac-cctl'~T.Class.{Affiliate, Affiliation, ControlledAffiliate, ControllingAffiliate, DomesticUltimateParent, GlobalUltimateParent, JointVenturePartner, SignificantShareholder, Subsidiary, TotalControllingInterestParty, VotingShareholder}
+$fibo_be_oac_cctl[€_Lie]='fibo-be-oac-cctl'~T.Property.{hasAffiliate, hasControllingAffiliate, hasDomesticUltimateParent, hasGlobalUltimateParent, hasSubsidiary, isAffiliateOf, isControllingAffiliateOf, isParentCompanyOf, isSubsidiaryOf, isWhollyOwnedBy}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='fibo-be-oac-cpty'~T.$type~T.$nom~T, $fibo_be_oac_cpty[€nom]=€id}
+{$id='fibo-fnd-oac-ctl'~T.$type~T.$nom~T, $fibo_fnd_oac_ctl[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='cmns-org'~T.$type~T.$nom~T, $cmns_org[€nom]=€id}
+{$id='fibo-be-le-fbo'~T.$type~T.$nom~T, $fibo_be_le_fbo[€nom]=€id}
+{$id='fibo-be-oac-cown'~T.$type~T.$nom~T, $fibo_be_oac_cown[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-oac-cctl'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Corporate Control Ontology'
+-.€dcterms[abstract].'This ontology defines concepts relating to corporation-specific control. These concepts are based on the general types of control (both de facto control and controlling interests), as defined in the ControlParties ontology, and are the specific examples of these concepts as they apply to companies incorporated by the issuance of shares.'~X
+-.€dcterms[license]."Copyright (c) 2013-2025 EDM Council, Inc.
+		Copyright (c) 2013-2025 Object Management Group, Inc.
+		
+		Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/LegalEntities/FormalBusinessOrganizations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/ControlParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/CorporateOwnership/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/OwnershipParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/OwnershipAndControl/Control/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/Organizations/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/CorporateControl/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl.rdf version of the ontology was modified to address text formatting hygiene issues.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl.rdf version of the ontology was modified to incorporate the latest insights into how control relations should integrate with the control situation.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).', 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl.rdf version of the ontology was modified to replace content that is now available in the OMG Commons Ontology Library (Commons) v1.1 (FND-380).', 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl.rdf version of the ontology was modified to simplify control concepts and relations.', "The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary.", 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl.rdf version of this ontology was modified as a part of a simplification strategy for the organizational class hierarchy and to correct reasoning anomalies.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl.rdf version of this ontology was modified per the FIBO 2.0 RFC to add missing definitions and labels, eliminate references to BusinessFacingTypes, replace min 1 QCRs with someValuesFrom, address other hygiene issues, and limit the burden of certain restrictions, such as those on stock corporation, for typical applications.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl.rdf version of this ontology was modified per the issue resolutions identified in the FIBO BE 1.0 FTF report.', 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl.rdf version of this ontology was revised to allow any legal entity to participate in control relations rather than limiting control to a stock corporation, and simplifying others such that any party can be a significant shareholder, for example, rather than limiting this role to a legal entity.'~X, 'The https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl.rdf version of this ontology was revised to further clean up definitions related to control via ownership of shares, which only applies to corporations and some partnerships, and revise and extend the definition of affiliation.'~X}
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2013-2025 EDM Council, Inc.', 'Copyright (c) 2013-2025 Object Management Group, Inc.'}
+€fibo_be_oac_cctl[Affiliate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€cmns_pts[PartyRole]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_be_oac_cctl[isAffiliateOf],
+	€owl[someValuesFrom].€fibo_be_oac_cctl[Affiliate]
+	})
+€fibo_be_oac_cctl[Affiliate].€rdfs[label].'affiliate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€owl[equivalentClass].(^;{
+	€rdf[type].€owl[Class],
+	€owl[unionOf].{€fibo_be_oac_cpty[MajorityControllingParty], €fibo_be_oac_cpty[ControlledParty]}
+	})
+€fibo_be_oac_cctl[Affiliate].€skos[definition].'party that is related to a legal entity, directly, or indirectly through one or more intermediaries, and controls, or is controlled by, or is under common control with that entity, typically determined by the degree of ownership'
+€fibo_be_oac_cctl[Affiliation].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_fnd_oac_ctl[Control]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[hasActor],
+	€owl[someValuesFrom].€fibo_be_oac_cctl[ControllingAffiliate]
+	})
+€fibo_be_oac_cctl[Affiliation].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_pts[hasUndergoer],
+	€owl[someValuesFrom].€fibo_be_oac_cctl[ControlledAffiliate]
+	})
+€fibo_be_oac_cctl[Affiliation].€rdfs[label].'affiliation'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€skos[definition].'situation in which a controlled party is affiliated with a controlling party for some period of time'
+€fibo_be_oac_cctl[ControlledAffiliate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_oac_cpty[ControlledParty], €fibo_be_oac_cctl[Affiliate]}
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€cmns_rlcmp[isPlayedBy],
+	€owl[allValuesFrom].€cmns_org[LegalEntity]
+	})
+€fibo_be_oac_cctl[ControlledAffiliate].€rdfs[label].'controlled affiliate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€skos[definition].'controlled party in an affiliation situation'
+€fibo_be_oac_cctl[ControllingAffiliate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_oac_cpty[MajorityControllingParty], €fibo_be_oac_cctl[Affiliate]}
+-[-].€rdfs[label].'controlling affiliate'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€skos[definition].'controlling party in an affiliation situation'
+€fibo_be_oac_cctl[DomesticUltimateParent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_oac_cctl[TotalControllingInterestParty]
+-[-].€rdfs[label].'domestic ultimate parent'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€skos[definition].'party that is recognized as the ultimate parent of a given organization within the country or jurisdiction of incorporation or organization'
+€fibo_be_oac_cctl[GlobalUltimateParent].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_oac_cctl[TotalControllingInterestParty]
+-[-].€rdfs[label].'global ultimate parent'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€skos[definition].'party that is recognized as the ultimate parent of a given organization world-wide'
+€fibo_be_oac_cctl[JointVenturePartner].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_oac_cpty[EntityControllingParty]
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].€fibo_fnd_oac_ctl[isControllingPartyOf],
+	€owl[someValuesFrom].€fibo_be_le_fbo[JointVenture]
+	})
+€fibo_be_oac_cctl[JointVenturePartner].€rdfs[label].'joint venture partner'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€skos[definition].'party that shares capital, technology, human resources, risks, and benefits of an entity under shared control'
+€fibo_be_oac_cctl[SignificantShareholder].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_oac_cctl[VotingShareholder]
+-[-].€rdfs[label].'significant shareholder'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€skos[definition].'party that owns a significant voting stake in an organization that is less than 50 percent but greater than some threshold'
+-[-].€cmns_av[explanatoryNote].'Note that the concept of significance varies depending on the jurisdiction, and particularly with respect to reporting requirements. For example, in some cases, three (3) percent ownership of any class or series of shares is considered significant, and in others it means more than five or ten percent of the total combined voting power across all classes of securities.'~X
+€fibo_be_oac_cctl[Subsidiary].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].€fibo_be_oac_cctl[ControlledAffiliate]
+-[-].€rdfs[label].'subsidiary'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€skos[definition].'legal entity that is entirely or majority owned and controlled by another legal entity'
+-[-].€cmns_av[explanatoryNote].'A subsidiary is a separate, distinct legal entity from its parent company(ies) for the purposes of taxation, regulatory compliance, and with respect to liability.'
+€fibo_be_oac_cctl[TotalControllingInterestParty].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_oac_cpty[TotalOwner], €fibo_be_oac_cctl[SignificantShareholder]}
+-[-].€rdfs[label].'total controlling interest party'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€skos[definition].'voting shareholder that owns 100 percent of the voting shares in some legal entity'
+-[-].€cmns_av[explanatoryNote].'By virtue of holding 100 percent of the share ownership, the total controlling interest company also holds 100 percent of the controlling equity, if there is a difference. Therefore, it is both a total owner and a total controlling party.'
+-[-].€cmns_av[synonym].'parent company'
+€fibo_be_oac_cctl[VotingShareholder].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].{€fibo_be_oac_cpty[DeJureControllingInterestParty], €fibo_be_oac_cown[Shareholder]}
+-[-].€rdfs[label].'voting shareholder'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€skos[definition].'shareholder whose shares confer the right to vote in corporate elections, including the right to elect directors at annual or special meetings, and to express their views to corporate management and directors on significant issues that may affect the value of those shares'~X
+€fibo_be_oac_cctl[hasAffiliate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_fnd_oac_ctl[isControlledPartyOf]
+-[-].€rdfs[label].'has affiliate'
+-[-].€rdfs[domain].€cmns_org[LegalEntity]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€rdfs[range].€fibo_be_oac_cctl[Affiliate]
+-[-].€skos[definition].'has a party which directly, or indirectly through one or more intermediaries, controls, or is controlled by, or is under common control with the company'
+€fibo_be_oac_cctl[hasControllingAffiliate].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€fibo_be_oac_cctl[isAffiliateOf], €cmns_pts[isAffectedBy]}
+-[-].€rdfs[label].'has controlling affiliate'
+-[-].€rdfs[domain].€fibo_be_oac_cctl[ControlledAffiliate]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€rdfs[range].€fibo_be_oac_cctl[ControllingAffiliate]
+-[-].€skos[definition].'is directly, or indirectly through one or more intermediaries, controlled by'
+€fibo_be_oac_cctl[hasDomesticUltimateParent].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_be_oac_cpty[hasMajorityControllingParty]
+-[-].€rdfs[label].'has domestic ultimate parent'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€rdfs[range].€fibo_be_oac_cctl[DomesticUltimateParent]
+-[-].€skos[definition].'relates an organization to another recognized as its ultimate parent, within its country or jurisdiction of incorporation, if it has one'
+-[-].€skos[editorialNote].'In the case of companies that are subsidiaries of another company that itself has a parent, this identifies the organization at the top of the hierarchy of organizations in the country of registration. Adapted from consensus definition of Ultimate Parent, now that this is split into national and global parent.'~X
+-[-].€cmns_av[adaptedFrom].'consensus definition of ultimate parent, with the split between domestic and global parent'
+€fibo_be_oac_cctl[hasGlobalUltimateParent].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_be_oac_cpty[hasMajorityControllingParty]
+-[-].€rdfs[label].'has global ultimate parent'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€rdfs[range].€fibo_be_oac_cctl[GlobalUltimateParent]
+-[-].€skos[definition].'relates an organization to another recognized as its ultimate parent, if it has one'
+-[-].€skos[editorialNote].'In the case of companies that are subsidiaries of another company that itself has a parent, this identifies the organization at the top of the hierarchy, world-wide. Adapted from consensus definition of Ultimate Parent, now that this is split into national and global parent.'~X
+-[-].€cmns_av[adaptedFrom].'consensus definition of ultimate parent, with the split between domestic and global parent'
+€fibo_be_oac_cctl[hasSubsidiary].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'has subsidiary'
+-[-].€rdfs[domain].€cmns_org[LegalEntity]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€rdfs[range].€fibo_be_oac_cctl[Subsidiary]
+-[-].€owl[propertyChainAxiom].{€cmns_rlcmp[playsRole], €fibo_be_oac_cctl[isParentCompanyOf]}
+-[-].€skos[definition].'relates a legal entity to another organization that it owns at least 50 percent of'
+€fibo_be_oac_cctl[isAffiliateOf].€rdf[type].{€owl[ObjectProperty], €owl[SymmetricProperty]}
+-[-].€rdfs[label].'is affiliate of'
+-[-].€rdfs[domain].€fibo_be_oac_cctl[Affiliate]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€rdfs[range].€fibo_be_oac_cctl[Affiliate]
+-[-].€skos[definition].'relates a party which directly, or indirectly through one or more intermediaries, controls, or is controlled by, or is under common control by another party to that party'
+€fibo_be_oac_cctl[isControllingAffiliateOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].{€fibo_be_oac_cctl[isAffiliateOf], €cmns_pts[actsOn]}
+-[-].€rdfs[label].'is controlling affiliate of'
+-[-].€rdfs[domain].€fibo_be_oac_cctl[ControllingAffiliate]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€rdfs[range].€fibo_be_oac_cctl[ControlledAffiliate]
+-[-].€owl[inverseOf].€fibo_be_oac_cctl[hasControllingAffiliate]
+-[-].€skos[definition].'controls directly, or indirectly through one or more intermediaries'
+€fibo_be_oac_cctl[isParentCompanyOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_be_oac_cctl[isControllingAffiliateOf]
+-[-].€rdfs[label].'is parent company of'
+-[-].€rdfs[domain].€fibo_be_oac_cctl[ControllingAffiliate]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€rdfs[range].€fibo_be_oac_cctl[Subsidiary]
+-[-].€owl[inverseOf].€fibo_be_oac_cctl[isSubsidiaryOf]
+-[-].€skos[definition].'indicates a controlled affiliate that it owns at least 50 percent of'
+€fibo_be_oac_cctl[isSubsidiaryOf].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[subPropertyOf].€fibo_be_oac_cctl[hasControllingAffiliate]
+-[-].€rdfs[label].'is subsidiary of'
+-[-].€rdfs[domain].€fibo_be_oac_cctl[Subsidiary]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€rdfs[range].€fibo_be_oac_cctl[ControllingAffiliate]
+-[-].€skos[definition].'is controlled directly, or indirectly through one or more intermediaries and owned at least 50 percent by'
+€fibo_be_oac_cctl[isWhollyOwnedBy].€rdf[type].€owl[ObjectProperty]
+-[-].€rdfs[label].'is wholly owned by'
+-[-].€rdfs[domain].€cmns_org[LegalEntity]
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/'~V
+-[-].€rdfs[range].€fibo_be_oac_cctl[TotalControllingInterestParty]
+-[-].€owl[propertyChainAxiom].{€cmns_rlcmp[playsRole], €fibo_be_oac_cctl[isSubsidiaryOf]}
+-[-].€skos[definition].'relates a legal entity to a party that has 100 percent ownership and control over it'

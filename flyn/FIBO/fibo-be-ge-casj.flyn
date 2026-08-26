@@ -1,0 +1,142 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions/
+
+$fibo_be_ge_casj[€_Lie]=Site.Ontology.'fibo-be-ge-casj'~T
+$fibo_be_ge_casj[€_Lie]='fibo-be-ge-casj'~T.Individual.{GovernmentOfTheKyrgyzRepublic, GovernmentOfTheRepublicOfKazakhstan, GovernmentOfTheRepublicOfTajikistan, GovernmentOfTheRepublicOfUzbekistan, GovernmentOfTurkmenistan, JurisdictionOfTheKyrgyzRepublic, JurisdictionOfTheRepublicOfKazakhstan, JurisdictionOfTheRepublicOfTajikistan, JurisdictionOfTheRepublicOfUzbekistan, JurisdictionOfTurkmenistan, StateOfKazakhstan, StateOfKyrgyzstan, StateOfTajikistan, StateOfTurkmenistan, StateOfUzbekistan}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-be-ge-ge'~T.$type~T.$nom~T, $fibo_be_ge_ge[€nom]=€id}
+{$id='cmns-rga'~T.$type~T.$nom~T, $cmns_rga[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-be-ge-casj'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Central Asia Government Entities and Jurisdictions Ontology'
+-.€dcterms[abstract].'This ontology provides government entities and jurisdictions for countries that are defined as being part of Central Asia in the U.N. M49 codes, primarily those that are considered independent countries in ISO 3166, or are important from a banking perspective.'~X
+-.€dcterms[license]."Copyright (c) 2020-2025 EDM Council, Inc.
+Copyright (c) 2020-2025 Object Management Group, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/GovernmentEntities/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/LCC/Countries/CountryRepresentation/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions/'~V
+-.€skos[changeNote].{'The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to replace additional content that is now available in the OMG Commons Ontology Library (Commons) v1.2 (FND-389).'~X, "The https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions.rdf version of the ontology was modified to use the Commons Ontology Library (Commons) Annotation Vocabulary rather than the OMG's Specification Metadata vocabulary."~X}
+-.€skos[scopeNote].'The initial version of this ontology reflects the national level only.'
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2020-2025 EDM Council, Inc.', 'Copyright (c) 2020-2025 Object Management Group, Inc.'}
+€fibo_be_ge_casj[GovernmentOfTheKyrgyzRepublic].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Kyrgyz Republic'.Langue.en), ('Кыргыз Республикасы'.Langue.ky)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary parliamentary secular constitutional republic in Central Asia, bordered by Kazakhstan, Uzbekistan, Tajikistan, and China'
+-[-].€cmns_rga[governs].€lcc_3166_1[Kyrgyzstan]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_casj[JurisdictionOfTheKyrgyzRepublic]
+€fibo_be_ge_casj[GovernmentOfTheRepublicOfKazakhstan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Kazakhstan'.Langue.en), ('Қазақстан Республикасы'.Langue.kk)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary dominant-party presidential constitutional republic in Central Asia, bordered by Russia in the north, China in the east, and Kyrgyzstan, Uzbekistan, and Turkmenistan in the south while also adjoining a large part of the Caspian Sea in the southwest'
+-[-].€cmns_rga[governs].€lcc_3166_1[Kazakhstan]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_casj[JurisdictionOfTheRepublicOfKazakhstan]
+€fibo_be_ge_casj[GovernmentOfTheRepublicOfTajikistan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Tajikistan'.Langue.en), ('Ҷумҳурии Тоҷикистон'.Langue.tg)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary dominant-party presidential constitutional secular republic in Central Asia, bordered by Afghanistan to the south, Uzbekistan to the west, Kyrgyzstan to the north and China to the east'
+-[-].€cmns_rga[governs].€lcc_3166_1[Tajikistan]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_casj[JurisdictionOfTheRepublicOfTajikistan]
+€fibo_be_ge_casj[GovernmentOfTheRepublicOfUzbekistan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of the Republic of Uzbekistan'.Langue.en), ('Oʻzbekiston Respublikasi'.Langue.uz)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary presidential constitutional secular republic in Central Asia, bordered by Kazakhstan to the north, Kyrgyzstan to the northeast, Tajikistan to the southeast, Afghanistan to the south, Turkmenistan and the autonomous republic of Karakalpakstan to the south-west'~X
+-[-].€cmns_rga[governs].€lcc_3166_1[Uzbekistan]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_casj[JurisdictionOfTheRepublicOfUzbekistan]
+€fibo_be_ge_casj[GovernmentOfTurkmenistan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[NationalGovernment]}
+-[-].€rdfs[label].{('Government of Turkmenistan'.Langue.en), ('Türkmenistan'.Langue.tk)}
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'unitary dominant-party presidential republic in Central Asia, bordered by Kazakhstan to the northwest, Uzbekistan to the north, east and northeast, Afghanistan to the southeast, Iran to the south and southwest and the Caspian Sea to the west'
+-[-].€cmns_rga[governs].€lcc_3166_1[Turkmenistan]
+-[-].€cmns_rga[hasJurisdiction].€fibo_be_ge_casj[JurisdictionOfTurkmenistan]
+€fibo_be_ge_casj[JurisdictionOfTheKyrgyzRepublic].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Kyrgyz Republic'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Kyrgyzstan, which is the system of courts, including the Supreme Court, that interprets and applies the law in Kyrgyzstan'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Kyrgyzstan]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_casj[GovernmentOfTheKyrgyzRepublic]
+€fibo_be_ge_casj[JurisdictionOfTheRepublicOfKazakhstan].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Republic of Kazakhstan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Kazakhstan, which is the system of courts that interprets and applies the law in Kazakhstan'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Kazakhstan]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_casj[GovernmentOfTheRepublicOfKazakhstan]
+€fibo_be_ge_casj[JurisdictionOfTheRepublicOfTajikistan].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Republic of Tajikistan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Tajikistan, which is the system of courts that interprets and applies the law in Tajikistan'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Tajikistan]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_casj[GovernmentOfTheRepublicOfTajikistan]
+€fibo_be_ge_casj[JurisdictionOfTheRepublicOfUzbekistan].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of the Republic of Uzbekistan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Uzbekistan, which is the system of courts that interprets and applies the law in Uzbekistan'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Uzbekistan]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_casj[GovernmentOfTheRepublicOfUzbekistan]
+€fibo_be_ge_casj[JurisdictionOfTurkmenistan].€rdf[type].{€owl[NamedIndividual], €cmns_rga[Jurisdiction]}
+-[-].€rdfs[label].'jurisdiction of Turkmenistan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'jurisdiction of the judiciary of Turkmenistan, which is the system of courts, including the Supreme Court of Turkmenistan and its divisions, that interprets and applies the law in Turkmenistan'
+-[-].€cmns_rga[hasReach].€lcc_3166_1[Turkmenistan]
+-[-].€cmns_rga[isJurisdictionOf].€fibo_be_ge_casj[GovernmentOfTurkmenistan]
+€fibo_be_ge_casj[StateOfKazakhstan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Kazakhstan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Kazakhstan'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Kazakhstan]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_casj[GovernmentOfTheRepublicOfKazakhstan]
+€fibo_be_ge_casj[StateOfKyrgyzstan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Kyrgyzstan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Kyrgyzstan'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Kyrgyzstan]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_casj[GovernmentOfTheKyrgyzRepublic]
+€fibo_be_ge_casj[StateOfTajikistan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Tajikistan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Tajikistan'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Tajikistan]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_casj[GovernmentOfTheRepublicOfTajikistan]
+€fibo_be_ge_casj[StateOfTurkmenistan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Turkmenistan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Turkmenistan'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Turkmenistan]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_casj[GovernmentOfTurkmenistan]
+€fibo_be_ge_casj[StateOfUzbekistan].€rdf[type].{€owl[NamedIndividual], €fibo_be_ge_ge[SovereignState]}
+-[-].€rdfs[label].'state of Uzbekistan'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/AsianJurisdiction/CentralAsiaGovernmentEntitiesAndJurisdictions/'~V
+-[-].€skos[definition].'sovereign state and polity that is Uzbekistan'
+-[-].€fibo_be_ge_ge[hasFullSovereigntyOver].€lcc_3166_1[Uzbekistan]
+-[-].€fibo_be_ge_ge[isRepresentedBy].€fibo_be_ge_casj[GovernmentOfTheRepublicOfUzbekistan]

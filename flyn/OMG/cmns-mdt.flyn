@@ -1,0 +1,72 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-12 10:52:30
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://www.omg.org/spec/Commons/MappingDatesAndTimesToOWLTime/
+
+$cmns_mdt[€_Lie]=Site.Ontology.'cmns-mdt'~T
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'cmns-mdt'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'Commons Mapping Dates and Times to OWL Time Ontology'
+-.€dcterms[abstract].'This ontology maps the Commons Dates and Times ontology to the widely used W3C Time Ontology in OWL recommendation, available at https://www.w3.org/TR/owl-time/. Note that users of this mapping need to be aware of the usage of datatypes that are not allowed in RDFS or OWL in the W3C Time ontology. Usage of this mapping enables use of the Allen intervals defined in the W3C ontology, however, which are useful for a number of applications.'~X
+-.€dcterms[license].'http://opensource.org/licenses/MIT'~V
+-.€dcterms[contributor].'Elisa Kendall, Thematix Partners LLC'
+-.€cmns_av[copyright].{'Copyright (c) 2021-2022 Thematix Partners LLC', 'Copyright (c) 2022 Object Management Group, Inc.'}
+-.€owl[imports].{'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'http://www.w3.org/2006/time'~V}
+-.€owl[versionIRI].'https://www.omg.org/spec/Commons/20220501/MappingDatesAndTimesToOWLTime/'~V
+€cmns_dt[Duration].€rdf[type].€owl[Class]
+-[-].€owl[equivalentClass].'http://www.w3.org/2006/time#TemporalDuration'~V
+€cmns_dt[ExplicitDate].€rdf[type].€owl[Class]
+-[-].€rdfs[subClassOf].'http://www.w3.org/2006/time#GeneralDateTimeDescription'~V
+-[-].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].'http://www.w3.org/2006/time#year'~V,
+	€owl[cardinality].'1'~E
+	})
+€cmns_dt[ExplicitDate].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].'http://www.w3.org/2006/time#month'~V,
+	€owl[cardinality].'1'~E
+	})
+€cmns_dt[ExplicitDate].€rdfs[subClassOf].(^;{
+	€rdf[type].€owl[Restriction],
+	€owl[onProperty].'http://www.w3.org/2006/time#day'~V,
+	€owl[cardinality].'1'~E
+	})
+€cmns_dt[ProperInterval].€rdf[type].€owl[Class]
+-[-].€owl[equivalentClass].'http://www.w3.org/2006/time#ProperInterval'~V
+€cmns_dt[TemporalEntity].€rdf[type].€owl[Class]
+-[-].€owl[equivalentClass].'http://www.w3.org/2006/time#TemporalEntity'~V
+€cmns_dt[TimeInstant].€rdf[type].€owl[Class]
+-[-].€owl[equivalentClass].'http://www.w3.org/2006/time#Instant'~V
+€cmns_dt[TimeInterval].€rdf[type].€owl[Class]
+-[-].€owl[equivalentClass].'http://www.w3.org/2006/time#Interval'~V
+
+
+// ---------- 6 triplet(s) non converti(s), à vérifier / compléter manuellement ----------
+// http://www.w3.org/2006/time#hasXSDDuration . rdf:type . owl:DatatypeProperty
+// http://www.w3.org/2006/time#hasXSDDuration . rdfs:subPropertyOf . https://www.omg.org/spec/Commons/DatesAndTimes/hasDurationValue
+// http://www.w3.org/2006/time#inXSDDateTimeStamp . rdf:type . owl:DatatypeProperty
+// http://www.w3.org/2006/time#inXSDDateTimeStamp . rdfs:subPropertyOf . https://www.omg.org/spec/Commons/DatesAndTimes/hasDateTimeStampValue
+// http://www.w3.org/2006/time#inXSDDate . rdf:type . owl:DatatypeProperty
+// http://www.w3.org/2006/time#inXSDDate . rdfs:subPropertyOf . https://www.omg.org/spec/Commons/DatesAndTimes/hasDateValue

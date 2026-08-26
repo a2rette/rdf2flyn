@@ -1,0 +1,158 @@
+// genaitrix 0.73.01-a. Arnaud De Rette 2019-2025.
+
+// Généré par Ontologie-Rdf2flyn le 2026-08-11 23:44:33
+
+// -------------------------------- Avertissement de propriété intellectuelle ------------------------------------------------
+// Ce fichier est une conversion de métadonnées issues de sources publiques (W3C, Dublin Core, etc.) vers un format propriétaire.
+// Les données originales peuvent être soumises à des licences spécifiques (ex : Creative Commons, domaine public).
+// L’utilisation de ce fichier est réservée à un usage interne et ne confère aucun droit sur les données sources.
+// Toute redistribution ou utilisation commerciale doit respecter les licences d’origine.
+
+// https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/
+
+$fibo_exmp_le_djiaex[€_Lie]=Site.Ontology.'fibo-exmp-le-djiaex'~T
+$fibo_exmp_le_djiaex[€_Lie]='fibo-exmp-le-djiaex'~T.Individual.{AppleIncAsControlledParty, AppleIncAsEmployer, EmploymentOfKatherineAdamsAtAppleInc, EmploymentOfTimCookAtAppleInc, KatherineAdams, KatherineAdamsAsEmployee, KatherineAdamsAsSeniorVicePresidentOfGovernmentAffairs, KatherineAdamsDateOfBirth, KatherineAdamsFullLegalName, TimCook, TimCookAsChiefExecutiveOfficer, TimCookAsEmployee, TimCookDateOfBirth, TimCookFullLegalName, TimCookHireDate, TimCookPeriodOfEmployment, TimCookRetirementDate}
+
+$_SelectNbLigne~E=10000~E								// par défaut 1000 lignes (parfois insuffisant)
+$_Journal~B=0~B											// suspension du journal flyn avant chargement des variables
+{$id=rdf.$type~T.$nom~T, $rdf[€nom]=€id}
+{$id=owl.$type~T.$nom~T, $owl[€nom]=€id}
+{$id=rdfs.$type~T.$nom~T, $rdfs[€nom]=€id}
+{$id=dcterms.$type~T.$nom~T, $dcterms[€nom]=€id}
+{$id='fibo-fnd-utl-av'~T.$type~T.$nom~T, $fibo_fnd_utl_av[€nom]=€id}
+{$id='cmns-av'~T.$type~T.$nom~T, $cmns_av[€nom]=€id}
+{$id='fibo-be-oac-cpty'~T.$type~T.$nom~T, $fibo_be_oac_cpty[€nom]=€id}
+{$id=skos.$type~T.$nom~T, $skos[€nom]=€id}
+{$id='cmns-rlcmp'~T.$type~T.$nom~T, $cmns_rlcmp[€nom]=€id}
+{$id='fibo-exmp-le-djiac'~T.$type~T.$nom~T, $fibo_exmp_le_djiac[€nom]=€id}
+{$id='fibo-fnd-org-fm'~T.$type~T.$nom~T, $fibo_fnd_org_fm[€nom]=€id}
+{$id='cmns-pts'~T.$type~T.$nom~T, $cmns_pts[€nom]=€id}
+{$id='fibo-fnd-aap-ppl'~T.$type~T.$nom~T, $fibo_fnd_aap_ppl[€nom]=€id}
+{$id='lcc-3166-1'~T.$type~T.$nom~T, $lcc_3166_1[€nom]=€id}
+{$id='cmns-dsg'~T.$type~T.$nom~T, $cmns_dsg[€nom]=€id}
+{$id='fibo-be-oac-exec'~T.$type~T.$nom~T, $fibo_be_oac_exec[€nom]=€id}
+{$id='cmns-dt'~T.$type~T.$nom~T, $cmns_dt[€nom]=€id}
+
+$id=													// ménage
+$nom=
+$_Journal~B=1~B											// rétablissement du journal
+
+
+'fibo-exmp-le-djiaex'~T.€rdf[type].€owl[Ontology]
+-.€rdfs[label].'US Example Executives'
+-.€dcterms[abstract].'This ontology includes example corporate executives and other people to demonstrate how to model them using FIBO.'
+-.€dcterms[license]."Copyright (c) 2022-2026 EDM Association dba EDM Council, Inc.
+		Copyright (c) 2022-2025 Object Management Group, Inc.
+		
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+		
+		See https://opensource.org/licenses/MIT."~X
+-.€owl[imports].{'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/ControlParties/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/BE/OwnershipAndControl/Executives/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/EXMP/LegalEntities/DowJonesIndustrialAverageCompanies/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/AgentsAndPeople/People/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Organizations/FormalOrganizations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Relations/Relations/'~V, 'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/FND/Utilities/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'~V, 'https://www.omg.org/spec/Commons/DatesAndTimes/'~V, 'https://www.omg.org/spec/Commons/Designators/'~V, 'https://www.omg.org/spec/Commons/PartiesAndSituations/'~V, 'https://www.omg.org/spec/Commons/RolesAndCompositions/'~V, 'https://www.omg.org/spec/LCC/Countries/ISO3166-1-CountryCodes/'~V}
+-.€owl[versionIRI].'https://spec.edmcouncil.org/fibo/ontology/master/2026Q2/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/'~V
+-.€fibo_fnd_utl_av[hasMaturityLevel].€fibo_fnd_utl_av[Release]
+-.€cmns_av[copyright].{'Copyright (c) 2022-2025 Object Management Group, Inc.', 'Copyright (c) 2022-2026 EDM Association dba EDM Council, Inc.'}
+€fibo_exmp_le_djiaex[AppleIncAsControlledParty].€rdf[type].{€owl[NamedIndividual], €fibo_be_oac_cpty[ControlledParty]}
+-[-].€rdfs[label].'Apple Inc. as controlled party'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/'~V
+-[-].€skos[definition].'Apple Inc. in its role as a corporation that is controlled to some degree by its corporate officers'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_djiac['AppleInc-US-CA'~T]
+€fibo_exmp_le_djiaex[AppleIncAsEmployer].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_org_fm[Employer]}
+-[-].€rdfs[label].'Apple Inc. as employer'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/'~V
+-[-].€skos[definition].'Apple Inc. in its role as a corporation that has employees'
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_djiac['AppleInc-US-CA'~T]
+€fibo_exmp_le_djiaex[EmploymentOfKatherineAdamsAtAppleInc].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_org_fm[Employment]}
+-[-].€rdfs[label].'Employment of Katherine Adams at Apple Inc.'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/'~V
+-[-].€skos[definition].'situation representing the relationship between Apple Inc. as an employer and Katherine Adams as an employee'
+-[-].€fibo_fnd_org_fm[hasEmployedParty].€fibo_exmp_le_djiaex[KatherineAdamsAsEmployee]
+-[-].€fibo_fnd_org_fm[hasEmployingParty].€fibo_exmp_le_djiaex[AppleIncAsEmployer]
+€fibo_exmp_le_djiaex[EmploymentOfTimCookAtAppleInc].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_org_fm[Employment]}
+-[-].€rdfs[label].'Employment of Tim Cook at Apple Inc.'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/'~V
+-[-].€skos[definition].'situation representing the relationship between Apple Inc. as an employer and Tim Cook as an employee'
+-[-].€fibo_fnd_org_fm[hasEmployedParty].€fibo_exmp_le_djiaex[TimCookAsEmployee]
+-[-].€fibo_fnd_org_fm[hasEmployingParty].€fibo_exmp_le_djiaex[AppleIncAsEmployer]
+-[-].€cmns_pts[holdsDuring].€fibo_exmp_le_djiaex[TimCookPeriodOfEmployment]
+€fibo_exmp_le_djiaex[KatherineAdams].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_aap_ppl[Person]}
+-[-].€rdfs[label].'Katherine Adams'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/'~V
+-[-].€skos[definition].'person that is an American attorney and corporate lawyer'
+-[-].€fibo_fnd_aap_ppl[hasCitizenship].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€fibo_fnd_aap_ppl[hasDateOfBirth].€fibo_exmp_le_djiaex[KatherineAdamsDateOfBirth]
+-[-].€cmns_dsg[hasName].€fibo_exmp_le_djiaex[KatherineAdamsFullLegalName]
+€fibo_exmp_le_djiaex[KatherineAdamsAsEmployee].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_org_fm[Employee]}
+-[-].€rdfs[label].'Katherine Adams as employee'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/'~V
+-[-].€skos[definition].'Katherine Adams in the role of being employed by Apple Inc.'
+-[-].€fibo_fnd_org_fm[isEmployedIn].€fibo_exmp_le_djiaex[EmploymentOfKatherineAdamsAtAppleInc]
+-[-].€fibo_fnd_org_fm[isEmployeeOf].€fibo_exmp_le_djiaex[AppleIncAsEmployer]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_djiaex[KatherineAdams]
+€fibo_exmp_le_djiaex[KatherineAdamsAsSeniorVicePresidentOfGovernmentAffairs].€rdf[type].{€owl[NamedIndividual], €fibo_be_oac_exec[CorporateOfficer]}
+-[-].€rdfs[label].'Katherine Adams as senior vice president of Government Affairs'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/'~V
+-[-].€skos[definition].'Katherine Adams in the role of Senior Vice President of Government Affairs of Apple Inc.'
+-[-].€fibo_be_oac_exec[isOfficerOf].€fibo_exmp_le_djiaex[AppleIncAsControlledParty]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_djiaex[KatherineAdams]
+€fibo_exmp_le_djiaex[KatherineAdamsDateOfBirth].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_aap_ppl[DateOfBirth]}
+-[-].€rdfs[label].'Katherine Adams date of birth'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/'~V
+-[-].€skos[definition].'date on which Katherine Adams was born'
+-[-].€cmns_dt[hasDateValue].'1964-04-20'~D
+€fibo_exmp_le_djiaex[KatherineAdamsFullLegalName].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_aap_ppl[PersonName]}
+-[-].€rdfs[label].'Katherine Adams full legal name'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/'~V
+-[-].€skos[definition]."name that is on Katherine Adams' birth certificate and that she uses for legal purposes"
+-[-].€fibo_fnd_aap_ppl[hasFullLegalName].'Katherine Leatherman Adams'
+-[-].€cmns_dsg[isNameOf].€fibo_exmp_le_djiaex[KatherineAdams]
+€fibo_exmp_le_djiaex[TimCook].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_aap_ppl[Person]}
+-[-].€rdfs[label].'Tim Cook'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/'~V
+-[-].€skos[definition].'person that lives in Palo Alto, California in the San Francisco Bay Area'
+-[-].€fibo_fnd_aap_ppl[hasCitizenship].€lcc_3166_1[UnitedStatesOfAmerica]
+-[-].€fibo_fnd_aap_ppl[hasDateOfBirth].€fibo_exmp_le_djiaex[TimCookDateOfBirth]
+-[-].€cmns_dsg[hasName].€fibo_exmp_le_djiaex[TimCookFullLegalName]
+€fibo_exmp_le_djiaex[TimCookAsChiefExecutiveOfficer].€rdf[type].{€owl[NamedIndividual], €fibo_be_oac_exec[ChiefExecutiveOfficer]}
+-[-].€rdfs[label].'Tim Cook as Chief Executive Officer'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/'~V
+-[-].€skos[definition].'Tim Cook in the role of CEO of Apple Inc.'
+-[-].€fibo_be_oac_exec[isOfficerOf].€fibo_exmp_le_djiaex[AppleIncAsControlledParty]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_djiaex[TimCook]
+€fibo_exmp_le_djiaex[TimCookAsEmployee].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_org_fm[Employee]}
+-[-].€rdfs[label].'Tim Cook as employee'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/'~V
+-[-].€skos[definition].'Tim Cook in the role of being employed by Apple Inc.'
+-[-].€fibo_fnd_org_fm[isEmployedIn].€fibo_exmp_le_djiaex[EmploymentOfTimCookAtAppleInc]
+-[-].€fibo_fnd_org_fm[isEmployeeOf].€fibo_exmp_le_djiaex[AppleIncAsEmployer]
+-[-].€cmns_rlcmp[isPlayedBy].€fibo_exmp_le_djiaex[TimCook]
+€fibo_exmp_le_djiaex[TimCookDateOfBirth].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_aap_ppl[DateOfBirth]}
+-[-].€rdfs[label].'Tim Cook date of birth'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/'~V
+-[-].€skos[definition].'date on which Tim Cook was born'
+-[-].€cmns_dt[hasDateValue].'1960-11-01'~D
+€fibo_exmp_le_djiaex[TimCookFullLegalName].€rdf[type].{€owl[NamedIndividual], €fibo_fnd_aap_ppl[PersonName]}
+-[-].€rdfs[label].'Tim Cook full legal name'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/'~V
+-[-].€skos[definition]."name that is on Tim Cook's birth certificate and that he uses for legal purposes"
+-[-].€fibo_fnd_aap_ppl[hasFullLegalName].'Timothy Donald Cook'
+-[-].€cmns_dsg[isNameOf].€fibo_exmp_le_djiaex[TimCook]
+€fibo_exmp_le_djiaex[TimCookHireDate].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Tim Cook hire date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/'~V
+-[-].€skos[definition].'date on which Tim Cook was hired by Apple Inc.'
+-[-].€cmns_dt[hasDateValue].'1998-03-01'~D
+€fibo_exmp_le_djiaex[TimCookPeriodOfEmployment].€rdf[type].{€owl[NamedIndividual], €cmns_dt[DatePeriod]}
+-[-].€rdfs[label].'Tim Cook period of employment'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/'~V
+-[-].€skos[definition].'date period reflecting when Tim Cook was (is) employed by Apple Inc.'
+-[-].€cmns_dt[hasStartDate].€fibo_exmp_le_djiaex[TimCookHireDate]
+-[-].€cmns_dt[hasEndDate].€fibo_exmp_le_djiaex[TimCookRetirementDate]
+€fibo_exmp_le_djiaex[TimCookRetirementDate].€rdf[type].{€owl[NamedIndividual], €cmns_dt[ExplicitDate]}
+-[-].€rdfs[label].'Tim Cook retirement date'
+-[-].€rdfs[isDefinedBy].'https://spec.edmcouncil.org/fibo/ontology/EXMP/LegalEntities/DowJonesIndustrialAverageExecutives/'~V
+-[-].€skos[definition].'effective date on which Tim Cook retires from Apple Inc.'
+-[-].€cmns_dt[hasDateValue].'2026-09-01'~D
