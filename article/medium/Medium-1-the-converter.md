@@ -2,7 +2,7 @@
 
 *Part 1 of 3 — what a converter actually has to reconstruct*
 
-The converter turns RDF/XML documents into `.flyn` scripts. Those scripts are replayed into a GenAItrix ontology stored as Terminal / Link / Sequence tables. Two complete ontologies have gone through it end to end: BFO 1.1, and the whole of FIBO with its OMG Commons prerequisites — 220 FIBO files, 32 OMG, 9 RDF vocabularies. The result is queryable with the same language that declared it. No reasoner. Asserted triples only.
+The converter I have built turns RDF/XML documents into `.flyn` scripts. Those scripts are replayed into a GenAItrix ontology stored as Terminal / Link / Sequence tables. Two complete ontologies have gone through it end to end: BFO 1.1, and the whole of FIBO with its OMG Commons prerequisites — 220 FIBO files, 32 OMG, 9 RDF vocabularies. The result is queryable with the same language that declared it: flyn. No reasoner. Asserted triples only.
 
 This is a report on what that took — including the parts that do not automate.
 
@@ -17,7 +17,7 @@ This article is 80% LLM-generated. The work it presents is 100% human-designed a
 
 ---
 
-## 1. The semantic web layer you actually have to load
+## 1. The semantic web layer
 
 The semantic web has exactly one data structure: the triple. `subject predicate object`. There is nothing else — no records, no tables, no nesting. A graph is a bag of triples, and every interesting structure is a pattern of them.
 
@@ -235,7 +235,7 @@ rdf2flyn/
 
 Nothing above is exotic. Striped syntax, deferred name resolution, a declaration header per namespace, a skip report — that is the whole of it, and once those four are right the conversion of any single file is uninteresting.
 
-What stays interesting is the ontologies themselves. Part 2 puts two of them through this: BFO, forty classes in one file, which needs seven levels of prerequisites and manual patching in almost every one of them; and FIBO, 220 files and 2 474 classes across 26 dependency levels, which needs no manual patching at all. That inversion — all the pain concentrated in the small foundational layer, none of it in the enormous governed one — is the thing I did not expect. Along with five errors in the published sources, which the conversion did not catch and the load did.
+What stays interesting is the ontologies themselves. Part 2 puts two of them through this: BFO, 40 classes in one file, which needs seven levels of prerequisites and manual patching in almost every one of them; and FIBO, 220 files and 2 474 classes across 26 dependency levels, which needs no manual patching at all. That inversion — all the pain concentrated in the small foundational layer, none of it in the enormous governed one — is the thing I did not expect. Along with five errors in the published sources, which the conversion did not catch and the load did.
 
 ---
 

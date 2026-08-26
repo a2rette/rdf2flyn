@@ -1,6 +1,6 @@
 # Converting BFO and FIBO ontologies to flyn
 
-*Part 2 of 3 — forty classes that fight back, 2 474 that don't, and five errors in the published sources.*
+*Converting RDF/OWL to flyn, part 2 of 3 — two case studies.*
 
 > **The series.** [Part 1](#) covered the RDF layer, the flyn target format, and the converter itself. This part is the two ontologies that went through it. Part 3 is creating, loading and querying the ontology.
 > The whole thing as one document is in the [repository](https://github.com/a2rette/rdf2flyn/blob/main/article/From-rdf-owl-to-flyn.md).

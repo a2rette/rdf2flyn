@@ -1,6 +1,6 @@
 # Querying metagraph ontologies in GenAItrix
 
-*Part 3 of 3 — creating the store, loading 262 files into it, and reading what landed.*
+*Converting RDF/OWL to flyn, part 3 of 3 — creating the store, loading files into it, and querying the store.*
 
 > **The series.** [Part 1](#) covered the RDF layer, the flyn target format, and the converter. [Part 2](#) was BFO and FIBO going through it. This part is the store itself.
 > The whole thing as one document is in the [repository](https://github.com/a2rette/rdf2flyn/blob/main/article/From-rdf-owl-to-flyn.md).
@@ -167,9 +167,9 @@ And walking *into* the blank nodes found by the count above. This is the payoff 
 
 Two utilities to finish. `$_SelectNbLigne~E` raises the result cap, which the default 1 000 will hit constantly at this scale. And `$_GenereCodeRequete` emits the generated SQL instead of running it — the query language is inspectable, which matters when a count comes out wrong and you need to know whether the graph or the query is at fault.
 
-![IMAGE: interpreter output for one of the queries](../Interpreter-flyn-query-on-FIBO.png)
+![IMAGE: Interpreter output for one of the queries](../Interpreter-flyn-query-on-FIBO.png)
 
-*interpreter output for one of the queries*
+*Interpreter output for one of the queries*
 
 ## 4. Inferences
 
@@ -203,13 +203,13 @@ Now the first query of this section returns all 576 rows, even without recursion
 
 When executing these instructions, you can tell the flyn interpreter to commit the new links to the database, or to roll back to the previous content.
 
-![IMAGE: interpreter console with inference, log](../Interpreter-Inference-1.png)
+![IMAGE: Interpreter console with inference, log](../Interpreter-Inference-1.png)
 
-*interpreter console with inference, log*
+*Interpreter console with inference, log*
 
-![IMAGE: interpreter log after inference](../Interpreter-Inference-2.png)
+![IMAGE: Interpreter log after inference](../Interpreter-Inference-2.png)
 
-*interpreter log after inference*
+*Interpreter log after inference*
 
 ## 5. Where this stops
 

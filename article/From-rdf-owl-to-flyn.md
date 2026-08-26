@@ -2,18 +2,17 @@
 
 *220 FIBO files, 32 OMG, 9 RDF vocabularies — and what a converter actually has to handle.*
 
-The converter turns RDF/XML documents into `.flyn` scripts. Those scripts are replayed into a GenAItrix ontology stored as Terminal / Link / Sequence tables. Two complete ontologies have gone through it end to end: BFO 1.1, and the whole of FIBO with its OMG Commons prerequisites. The result is queryable with the same language that declared it. No reasoner. Asserted triples only.
+The converter I have built turns RDF/XML documents into `.flyn` scripts. Those scripts are replayed into a GenAItrix ontology stored as Terminal / Link / Sequence tables. Two complete ontologies have gone through it end to end: BFO 1.1, and the whole of FIBO with its OMG Commons prerequisites. The result is queryable with the same language that declared it: flyn. No reasoner. Asserted triples only.
 
 This is a report on what that took — including the parts that do not automate.
 This article is 80% LLM-generated. The work it presents is 100% human-designed and 90% human-implemented (pre-LLM era).
 
 ![IMAGE: The water metagraph](the-water-metagraph.png)
-
 *The water metagraph*
 
 ---
 
-## 1. The semantic web layer you actually have to load
+## 1. The semantic web layer
 
 The semantic web has exactly one data structure: the triple. `subject predicate object`. There is nothing else — no records, no tables, no nesting. A graph is a bag of triples, and every interesting structure is a pattern of them.
 
@@ -102,11 +101,9 @@ $CheminFichierCible~P='Flynn\RDF\xsd.flyn'
 The pipeline — read, convert, write — is generic. `'Ontologie-Rdf2flyn'` is a string parameter naming a pluggable *Convertisseur*; swapping it converts something else entirely. Changing the three variables at the top converts any of the 260-odd files in this project. The source can be a local path or a live URL, and the driver script carries the official W3C, DCMI and schema.org URLs commented out beside each file, so a conversion can be re-run against upstream at any time.
 
 ![IMAGE: Interpreter's console running a file conversion](Interpreter-conversion.png)
-
 *Interpreter's console running a file conversion*
 
 ![IMAGE: bfo.owl converted to flyn](Convertisseur.Aff.journal.png)
-
 *bfo.owl converted to flyn*
 
 ### 3.2 Parsing documents from the web
@@ -203,7 +200,6 @@ The general point: a converter for real-world input will always have a residue. 
 This is the point raised in §1: the prefixes of IRIs must be uniquely defined in GenAItrix so that the converter can substitute them consistently. This is done through a dedicated PTable (a parameter table held in GenAItrix) named `OntologiePrefixe`, which is initialised for RDF, BFO and FIBO when GenAItrix is installed. For any other RDF/OWL file, you have to add the entries yourself.
 
 ![IMAGE: PTable OntologiePrefixe](PTable-OntologiePrefixe.png)
-
 *PTable OntologiePrefixe*
 
 ### 3.8 Reproducing it
@@ -271,7 +267,6 @@ Three things are worth pointing at in those nine lines. The **repeater** `-[-]` 
 BFO sits at level 7 of the RDF layer, depending on `rdf`, `rdfs`, `dc`, `owl` and `skos`.
 
 ![IMAGE: the BFO ontology in the explorer, expanded on bfo:Entity](Explorer-BFO-Ontology.png)
-
 *the BFO ontology in the explorer, expanded on bfo:Entity*
 
 ## 5. FIBO — The Financial Industry Business Ontology
@@ -372,7 +367,6 @@ Note the source modules: four properties from four different ontologies. FIBO re
 Converting FIBO to flyn is the easy half. The hard half is turning it into a usable object model, and that is a different problem: open world versus closed world, properties that belong to no class, multiple inheritance everywhere, restrictions that carry the constraints that `domain`/`range` cannot express, and a 220-class facet lattice that wants to be one class and five enums. That ongoing work is written up separately in [`fibo.md`](https://github.com/a2rette/rdf2flyn/blob/main/fibo.md).
 
 ![IMAGE: the FIBO ontology detail page](Explorer-FIBO-Ontology.png)
-
 *the FIBO ontology detail page*
 
 ## 6. Points of attention
@@ -435,7 +429,6 @@ $OntologieBFO=^recherche{'BFO'}:$trouve
 The `^Partage` action at the end shares the ontology with a domain — `Compagnie`, `Public` — which is how it becomes visible to anyone other than its creator.
 
 ![IMAGE: List of the ontologies and creation form](Ontology-list.png)
-
 *List of the ontologies and creation form*
 
 ## 9. Loading the converted files
@@ -472,7 +465,6 @@ Remark: in my local dev environment, `/prive/commun/Flynn/ontology/` is a symbol
 And the warning from §6 belongs here too, at the moment someone is about to re-run something: **files containing blank nodes are not safe to replay.** Every `(^;{ … })` creates fresh anonymous nodes on each pass, because there is nothing to deduplicate them against. Reset the ontology and reload rather than loading twice — or, if the change is a small one, patch the file or edit the links by hand.
 
 ![IMAGE: the flyn interpreter console during a load](Interpreter-loading-batch.png)
-
 *the flyn interpreter console during a load*
 
 ### 9.1 Load order
@@ -504,7 +496,6 @@ Filter on id, node, relation, target and state; each position is a terminal look
 You can also manually modify and create links there.
 
 ![IMAGE: the link filter, filtered on relation = rdfs.Property.subClassOf](Link-filter-subClassOf.png)
-
 *the link filter, filtered on relation = rdfs.Property.subClassOf*
 
 ### 10.2 The ontology explorer
@@ -513,7 +504,6 @@ Pick a node and walk: ascendants, descendants, one relation at a time. This is t
 It is metagraph-aware: the current node and its two direct ascendants together form a link (rendered as `(-.-.-)`), and the explorer then offers that link's own relations.
 
 ![IMAGE: the explorer, filtered on Class Contract%, with the relations of terminal Contract and the relations of link fibo-fnd-agr-ctr.Class.Contract](Ontology-explorer.png)
-
 *the explorer, filtered on Class Contract%, with the relations of terminal Contract and the relations of link fibo-fnd-agr-ctr.Class.Contract*
 
 ### 10.3 flyn queries
@@ -561,9 +551,8 @@ And walking *into* the blank nodes found by the count above — the payoff of §
 
 Two utilities to finish. `$_SelectNbLigne~E` raises the result cap, which the default 1 000 will hit constantly at this scale. And `$_GenereCodeRequete` emits the generated SQL instead of running it — the query language is inspectable, which matters when a count comes out wrong and you need to know whether the graph or the query is at fault.
 
-![IMAGE: interpreter output for one of the queries](Interpreter-flyn-query-on-FIBO.png)
-
-*interpreter output for one of the queries*
+![IMAGE: Interpreter output for one of the queries](Interpreter-flyn-query-on-FIBO.png)
+*Interpreter output for one of the queries*
 
 ## 11. Inferences
 
@@ -597,13 +586,11 @@ Now the first query of this section returns all 576 rows, even without recursion
 
 When executing these instructions, you can tell the flyn interpreter to commit the new links to the database, or to roll back to the previous content.
 
-![IMAGE: interpreter console with inference, log](Interpreter-Inference-1.png)
+![IMAGE: Interpreter console with inference, log](Interpreter-Inference-1.png)
+*Interpreter console with inference, log*
 
-*interpreter console with inference, log*
-
-![IMAGE: interpreter log after inference](Interpreter-Inference-2.png)
-
-*interpreter log after inference*
+![IMAGE: Interpreter log after inference](Interpreter-Inference-2.png)
+*Interpreter log after inference*
 
 ## 12. Where this stops
 
